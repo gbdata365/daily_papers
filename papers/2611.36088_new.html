@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>롱더블유엠벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-01</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 57</span>
+    </div>
+    <h1 class="article-title">LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction</h1>
+    <p class="article-title-ko">롱더블유엠벤치: 장기 상호작용에서의 지속적이고 탐색 가능한 월드 벤치마킹</p>
+    <p class="article-sub">인터랙티브 월드 모델(World Model)이 60~180초의 긴 상호작용 동안에도 제어 가능성과 기억 일관성을 유지하는지 평가하는 300개 과제 규모의 벤치마크, LongWM-Bench를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.36088" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.36088" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction</li>
+<li><strong>저자</strong>: Jiaming Wang, Yufei Chen, Jiangtao Wu 등 (NJU, Alibaba ATH, CASIA, HKUST 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2611.36088v1 [cs.CV] (2026년 11월 26일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/NJU-LINK/LongWM-Bench">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.36088">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>인터랙티브 월드 모델(World Model)이 60~180초의 긴 상호작용 동안에도 제어 가능성과 기억 일관성을 유지하는지 평가하는 300개 과제 규모의 벤치마크, LongWM-Bench를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>Genie, GameNGen, HappyOyster 등 인터랙티브 월드 모델은 비디오 생성을 넘어 사용자가 실시간으로 탐색하고 조작할 수 있는 환경을 생성하는 방향으로 발전하고 있다. 그러나 개별 프레임의 시각적 품질이나 짧은 구간의 액션 반응만으로는 모델이 장시간 상호작용 중에도 신뢰할 수 있는지 알기 어렵다. 장면이 국소적으로는 올바르게 반응하면서도, 레이아웃이 점차 드리프트하거나 이전에 방문했던 장소의 상태가 사라지는 문제가 발생할 수 있다. WorldScore, WBench, WorldRoamBench 등 기존 벤치마크는 대개 60초 이하의 상호작용만 다루어, 수 분 단위의 장기 상호작용에서 제어성과 기억이 유지되는지는 충분히 검증되지 않았다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>LongWM-Bench</strong>: 60~180초 롤아웃을 갖는 300개 과제로 구성된 장기 탐색성(long-horizon navigability) 벤치마크. 복합 제어(complex control)와 재방문 기억(revisit memory)이라는 두 가지 상호 보완적 과제 묶음으로 설계됨.</li>
+<li><strong>다차원 진단 평가 체계</strong>: 자동 시각/모션 측정, 재방문 기반 비교, MLLM(멀티모달 LLM) 기반 이벤트 수준 판정을 결합하여 행동 제어성(Action Controllability), 지각 품질(Perceptual Quality), 물리·인과 타당성(Physical &amp; Causal Validity), 시간적 일관성(Temporal Consistency), 재방문 기억(Revisit Memory) 5개 축을 평가.</li>
+<li><strong>12개 모델에 대한 장기 분석</strong>: 카메라 제어, 재방문 유지, 물리·인과 타당성, 지속적 장면 진화(ongoing evolution) 측면에서 모델별로 뚜렷하게 다른 약점 프로파일을 드러냄.</li>
+</ul>
+<h2>방법론</h2>
+<p>3단계 데이터 구축 파이프라인을 사용한다. (1) 실제 이미지·게임 스크린샷·GPT-Image-2 생성 이미지에서 9개 장면 도메인에 걸쳐 초기 프레임과 캡션을 구성하고, Gemini 3.8 Flash로 환경·주체·시점을 기술한 뒤 GPT-5.6 Sol, Qwen3.8-Max, Claude Sonnet 5 등 여러 모델로 재작성·검증(사람이 10% 수정). (2) 동일한 4개 모델 풀로 복합 제어 시퀀스와 6가지 재방문 유형(제자리 회전, Step-Look-Return, 방사형, 동일경로 왕복, 다른경로 루프, 다중 경유지 교차 방문 등)을 생성하고 구조·지속시간·다양성을 자동 검증 후 약 5%를 사람이 수정. (3) 체크리스트 생성 단계에서 평가 슬롯을 추출해 1~5점 채점 규칙을 가진 체크리스트 항목(과제당 평균 4.68개)으로 변환하고, 사람이 중복·모호한 항목을 걸러 약 78%를 최종 채택. 평가 지표로는 MUSIQ 기반 Visual Quality, 광학 흐름 기반 Dynamic Degree, TransNetV2 기반 장면전환 탐지(JP), DINOv2/CLIP 기반 주체·배경 일관성(SC, BC), DINOv2 기반 전역/지역 기억 점수(GMS, LMS), Gemini 3.1 Pro Preview의 체크리스트 채점에 기반한 물리·내용·진화 인과성(PC, CC, EC), ViPE로 복원한 카메라 궤적 기반 이동·회전 반응 정확도(TR, CR)를 사용한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>HappyOyster, Genie 3, DreamX-World, Lyra 2.0, Echo-WM, Alaya-EVOKE, LingBot-World-v2, Matrix-Game 3.0/2.0, Cosmos 3, Yume-1.5, ABot-World 등 12개 인터랙티브 월드 모델을 동일한 입력·과제·상호작용 예산 하에서 평가했다. 주요 발견은 다음과 같다. ① 12개 모델 중 10개가 시각 품질(VQ) 60~70점대에 몰려 있으나, 8개 모델이 진화 일관성(EC) 20점 미만을 기록해 지속적인 장면 진화가 공통된 약점으로 드러났다(Alaya-EVOKE는 물리·내용 인과성에서 60점 이상이지만 EC는 29.67점에 불과). ② Lyra 2.0과 Matrix-Game 2.0은 주체 일관성(SC)이 거의 동일(약 79.4점)하지만 전역 기억 점수(GMS)는 79.81점 대 24.78점으로 크게 달라, 외형적 일관성만으로는 재방문 기억력을 가늠할 수 없음을 보였다. ③ Cosmos 3는 재방문 시 장면 보존(GMS 79.27)이 강하지만 카메라 회전 반응(CR 23.64)은 약한 반면, Matrix-Game 3.0은 정반대 양상(GMS 39.41, CR 95.55)을 보이며 물리·인과 체크 점수도 모두 10점 미만이었다. 자동 평가와 사람 평가 간 모델 순위 상관은 스피어만 기준 평균 0.945, 피어슨 기준 0.933으로 높은 일치를 보였고, 기본 판정 모델인 Gemini 3.1 Pro Preview가 사람 순위와 가장 유사했다(켄달 τ=0.911).</p>
+<h2>한계점</h2>
+<p>논문은 별도의 '한계점' 절을 두지 않았으나 본문에서 다음을 밝힌다. 비공개(closed-source) 모델인 Genie 3는 공식 호스팅 인터페이스의 최대 60초 제약 때문에 장기 지표(재방문 기억 등)를 측정할 수 없어 N/A로 표기되었다. 또한 물리·인과·진화 타당성 평가는 Gemini 3.1 Pro Preview 등 MLLM 판정에 의존하며, 사람과의 상관이 높지만(τ≈0.9) 완전히 일치하지는 않는다.</p>
+<h2>시사점</h2>
+<p>단기 지표에서 우수한 모델이라도 장시간 상호작용에서는 재방문 기억이나 지속적 장면 진화 같은 별도의 능력이 부족할 수 있음을 보여주며, 월드 모델을 평가할 때 제어성·지속성·진화를 함께 측정해야 한다는 점을 시사한다. 이는 향후 에이전트가 장시간 탐색해야 하는 실제 응용(로보틱스 시뮬레이션, 게임 월드 생성 등)에서 모델 신뢰성을 검증하는 표준 진단 도구로 활용될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.36088" target="_blank" rel="noopener">huggingface.co/papers/2611.36088</a> · 2026-12-01</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

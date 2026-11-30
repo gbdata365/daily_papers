@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>슈퍼내비-1.5</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-01</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 25</span>
+    </div>
+    <h1 class="article-title">SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems</h1>
+    <p class="article-title-ko">슈퍼내비-1.5: 에이전틱 내비게이션을 위한 구조적 공간 기억</p>
+    <p class="article-sub">SuperNav-1.5는 에이전트가 직접 생성·관리하는 "구조적 공간 기억(structured spatial memory)"을 점유 지도(occupancy map)에 결합해, 여러 세션과 여러 목표물에 걸친 로봇 내비게이션의 경로 효율성을 크게 끌어올린 에이전틱 내비게이션 시스템이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.29912" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.29912" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems</li>
+<li><strong>저자</strong>: Jiarui Guo, Jinkai Zhang, Yuanhong Yu 등 (Zhejiang University, BYD New Technology Research Institute, Shenzhen University 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2611.29912v2 [cs.RO] (2026년 11월 24일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://zju3dv.github.io/SuperNav-1.5/">https://zju3dv.github.io/SuperNav-1.5/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.29912">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>SuperNav-1.5는 에이전트가 직접 생성·관리하는 "구조적 공간 기억(structured spatial memory)"을 점유 지도(occupancy map)에 결합해, 여러 세션과 여러 목표물에 걸친 로봇 내비게이션의 경로 효율성을 크게 끌어올린 에이전틱 내비게이션 시스템이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 공간 기억 방식은 두 갈래로 나뉜다. 장면 그래프(scene graph) 등 그래프 기반 표현은 구조적이지만 노드와 관계가 누적될수록 멀티모달 LLM에 과도한 추론·컨텍스트 부담을 준다. 반면 이미지-텍스트 기록 방식은 과거 관찰을 회상할 수 있지만, 회상된 정보가 목적지까지의 실행 가능한 기하학적 경로로 바로 연결되지는 않는다. 즉, 에이전트가 쉽게 질의할 수 있으면서도 기하학적으로 실행 가능한 지속적 공간 기억이 필요하다는 것이 저자들의 문제의식이다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>지속적인 2차원 점유 지도 위에 에이전트가 선택적으로 생성한 메모리 노드를 결합한 구조적 공간 기억을 제안하여, 장면 회상과 실제 이동 가능 위치를 직접 연결했다.</li>
+<li>현재 세션의 제한된 기하학적 관찰만으로 저장된 지도 내 로봇 위치를 추정하는 "에이전트 안내 재지역화(agent-guided relocalization)" 기법을 제시했다.</li>
+<li>지도 기반 탐색·기하학적 내비게이션·재지역화를 통합한 단일 에이전틱 내비게이션 시스템을 구축해, 장기 수행 내비게이션과 다중 세션 기억 재사용을 모두 지원한다.</li>
+</ul>
+<h2>방법론</h2>
+<p>시스템은 Cartographer 기반 2D SLAM이 비동기적으로 점유 지도를 구축하고, Watershed 알고리즘으로 지도를 영역 단위로 분할한다. 에이전트는 이 지도를 보면서 이름(name), 장면 설명(description), 사실 기록(records), SLAM 위치 좌표(x, y, θ)로 구성된 메모리 노드를 직접 생성·수정하는 도구를 호출한다. 아직 노드가 만들어지지 않은 미방문 영역에는 근처 키프레임을 경량 VLM(Qwen3.5-2B)으로 캡션하여 자동으로 설명을 붙인다. 내비게이션 시에는 에이전트가 메모리 노드나 미방문 영역 마커를 목적지로 선택하면, A* 알고리즘 기반의 기하학적 도구가 실제 경로를 계산·실행한다. 세션이 바뀌면, 에이전트가 현재 관찰과 저장된 메모리를 비교해 자신이 위치할 영역을 먼저 추론(에이전트 안내 재지역화)하고, 이 영역으로 범위를 좁혀 기하학적 매칭을 수행함으로써 이전 지도와의 정합을 구한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>추론 모델로는 GPT-5.6-terra를 기본으로 사용했으며, HM3D-OVON, Habitat-GS, Demand-Bench 등의 벤치마크와 실제 쿼드러페드 로봇(Unitree Go2)에서 평가했다. HM3D-OVON val-unseen에서 1m 기준 성공률(SR) 80.00%로 기존 베이스라인(SuperNav 73.33%, HarnessVLN 53.33%)을 앞섰다. Habitat-GS 다중 목표 내비게이션에서는 경로 효율성 지표(SPL)가 SuperNav의 0.1388에서 0.2494로 크게 향상되었고, 목표가 늘어날수록(1번째→5번째 목표) 성능 격차가 더 커지는 경향을 보였다. 다중 세션 평가에서는 스폰 위치가 달라져도 기억을 재사용하면 SPL이 0.4364→0.5022로 향상되었다. Ablation 결과, 메모리 노드·점유 지도·재지역화 요소를 각각 제거하면 성능이 저하되어 각 구성요소의 기여가 확인되었으며, KIMI-k3-256k·GLM-5.3-flash 등 다른 추론 모델로 교체해도 유사한 성능을 보여 모델 범용성도 입증했다.</p>
+<h2>한계점</h2>
+<p>점유 지도와 기하학적 내비게이션 도구가 LiDAR/깊이 센서와 오도메트리 관측치의 정확도에 의존하므로, 센서 오류나 오도메트리 드리프트가 발생하면 재구성된 지도 기하가 왜곡될 수 있다. 저자들은 이러한 장기적 지도 안정성 개선을 향후 과제로 제시했다.</p>
+<h2>시사점</h2>
+<p>의미 정보를 그래프로 과도하게 구조화하지 않고 기하학적 지도에 에이전트가 선택한 메모리만 선택적으로 결합하는 방식이, 복잡한 그래프 기반 기억보다 더 적은 컨텍스트 부담으로도 더 나은 다중 세션·다중 목표 내비게이션 성능을 낼 수 있음을 보여준다. 이는 에이전틱 로봇 시스템에서 "무엇을 기억할지"를 에이전트에게 맡기고 "어떻게 거기까지 갈지"는 기하학적 도구에 맡기는 역할 분리가 실용적인 설계 원칙이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.29912" target="_blank" rel="noopener">huggingface.co/papers/2611.29912</a> · 2026-12-01</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,118 @@
+<meta charset="UTF-8">
+<title>더 많이 아는 교사</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-01</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 30</span>
+    </div>
+    <h1 class="article-title">More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation</h1>
+    <p class="article-title-ko">더 많이 아는 교사, 덜 신뢰할 수 있는 지도: 검색증강생성을 위한 특권적 온폴리시 증류의 실증 분석</p>
+    <p class="article-sub">검색증강생성(RAG) 환경에서 교사 모델에게 정답과 근거(Gold Evidence)를 더 많이 알려줄수록 온폴리시 증류(On-Policy Distillation, OPD)의 학생 모델 성능이 오히려 떨어질 수 있음을 실증적으로 보이고, 그 원인을 도달 가능성(Reachability)·투영(Projection)·호환성(Compatibility)이라는 세 가지 요건으로 분석한 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.36826" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.36826" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation</li>
+<li><strong>저자</strong>: Shaoping Huang, Chenhui Hu, Zhuoran Jin, Jiachun Li 등 (중국과학원 자동화연구소(Institute of Automation, Chinese Academy of Sciences) 및 중국과학원대학(University of Chinese Academy of Sciences))</li>
+<li><strong>출처</strong>: arXiv:2611.36826v1 [cs.CL] (2026-11-27)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.36826">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>검색증강생성(RAG) 환경에서 교사 모델에게 정답과 근거(Gold Evidence)를 더 많이 알려줄수록 온폴리시 증류(On-Policy Distillation, OPD)의 학생 모델 성능이 오히려 떨어질 수 있음을 실증적으로 보이고, 그 원인을 도달 가능성(Reachability)·투영(Projection)·호환성(Compatibility)이라는 세 가지 요건으로 분석한 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>OPD는 학생이 스스로 생성한 응답을 교사가 채점하여 학습 신호로 사용하는 증류 방식으로, 교사에게 정답이나 근거 문서 같은 특권 정보(Privileged Information)를 추가로 제공하면 더 나은 지도가 이루어질 것이라는 직관적 기대가 있다. 그러나 지도미세조정(SFT)과 달리 OPD는 교사의 답변이 아니라 학생이 이미 생성한 토큰을 학습 대상으로 삼기 때문에, 교사가 더 많이 알더라도 그 지식이 학생의 업데이트로 온전히 전달되는지는 불분명하다. 이 연구는 다중 홉(Multi-hop) RAG를 통제된 실험 환경으로 사용해 "교사 정보가 많을수록 OPD 지도 품질이 좋아지는가"라는 질문에 답한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>HotpotQA, 2WikiMultiHopQA, MuSiQue 세 개의 전체 개발셋과 세 개의 랜덤 시드에 걸친 매칭 실험을 통해, 정답과 근거를 함께 제공한 교사(Evidence-and-answer teacher)가 정답만 제공한 교사(Answer-only teacher)보다 오히려 더 낮은 F1 성능을 낸다는 반직관적 현상을 확인했다.</li>
+<li>이 현상을 설명하기 위해 도달 가능성(학생의 롤아웃에 사용 가능한 정답이 포함되는지), 투영(그 정답이 과제 관련 후보로 정확히 추출되는지), 호환성(토큰 가중치가 그 후보를 실제로 지지하는지)이라는 세 가지 순차적 요건을 제시했다.</li>
+<li>OPD와 SFT가 동일하게 정규화된 정답 시퀀스를 채점하도록 통제하면 두 방법의 계층별 그래디언트 일치도 차이(gradient-coherence gap)가 93.8~99.3% 줄어든다는 것을 보여, 학습 대상 시퀀스의 내용이 SFT와의 방향 정합성을 좌우함을 입증했다.</li>
+<li>보상 재조정, 정답 공간 투영(answer-space projection), 호환성 인식 토큰 선택(ASA-OPD)이라는 세 가지 목표 개입(Targeted Intervention)을 통해 각 병목이 서로 다른 지점에서 발생함을 분리해서 보여주었다.</li>
+</ol>
+<h2>방법론</h2>
+<p>질문 q, 검색된 문서 D, 정답 a로 구성된 다중 홉 RAG 설정에서, 학생 모델(Qwen3-14B + LoRA)은 (q, D)만으로 응답을 샘플링하고, 교사 모델은 정답만 보는 경우(Answer-only)와 정답과 모든 주석된 근거를 함께 보는 경우(Evidence-and-answer), 그리고 학생이 실제로 검색한 문서 안에 있는 근거만 보는 경우(Visible-evidence)로 나뉜다. 학생과 검색 문서, 학습 예제, 최적화 예산은 모든 조건에서 동일하게 유지하여 오직 교사가 보유한 특권 정보만을 변수로 삼았다. 이후 저자들은 도달 가능성·투영·호환성을 정량적으로 측정하기 위해 각 토큰 위치에서 교사와 학생의 로그확률 차이로 정의되는 신호 가중치(signed weight)를 분석하고, SFT와의 그래디언트 일치도(Gradient Alignment, 코사인 유사도)를 계층별로 계산했다. 마지막으로 보상 재조정(Reward Rescaling), 정답만 추출해 학습하는 투영 전용(Projection-only), 두 교사가 모두 지지하는 토큰만 남기는 ASA-OPD라는 세 가지 개입을 설계해 각 병목을 분리 검증했다.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>HotpotQA 전체 개발셋에서 정답만 제공한 교사는 69.33% F1, 정답+근거를 제공한 교사는 67.28% F1로 모든 시드에서 답변만 제공한 교사가 더 높았다(−2.05 F1). MuSiQue에서도 −2.72 F1로 동일한 경향이 나타났고, 2Wiki에서는 유의한 차이가 없었다(+0.13 F1).</li>
+<li>782개의 매칭된 학습 궤적(trace) 분석에서, 정답+근거 교사는 무작위 선택(56.1%)보다 높은 비율(60.4%)로 더 올바른 응답을 선택했지만, 올바르게 선택된 응답 중 57.6%는 정답 토큰 구간에 음(-)의 가중치를 받아 실제로는 억제되었다.</li>
+<li>롤아웃 최대 길이를 32에서 128 토큰으로 늘리면 정답 포함률(도달 가능성)은 69.3%에서 81.1%로, 정확한 추출률(투영)은 41.1%에서 47.3%로 올라갔지만, 여전히 3분의 1 이상의 사례에서 정확한 답변 추출이 되지 않았다.</li>
+<li>OPD와 SFT가 동일한 정규화된 정답 시퀀스를 채점하도록 하면 계층별 그래디언트 일치도 격차가 93.8~99.3% 줄어들었으며, 이는 36~37개 층 중 최소 36개 층에서 관찰되었다.</li>
+<li>개입 실험에서 보상 표준화는 HotpotQA F1을 33.28%에서 38.93%로 올렸지만 답변만 제공한 교사와의 격차(약 15점)는 해소하지 못했고, 정답 공간 투영은 HotpotQA·2Wiki에서는 성능을 떨어뜨리고 QASC에서는 크게 개선하는 등 데이터셋에 따라 효과가 엇갈렸다. ASA-OPD(호환성 인식 토큰 선택)는 동일한 토큰 유지율의 무작위 게이트보다 HotpotQA·2Wiki·MuSiQue에서 각각 14.21, 14.62, 7.37 F1 포인트 앞섰다.</li>
+</ul>
+<h2>한계점</h2>
+<p>저자들은 본 연구의 도달 가능성-투영-호환성 프레임워크가 장문 생성(long-form generation), 오픈 코퍼스 검색, 다국어 환경으로는 아직 확장되지 않았다고 명시했다. 또한 학습된 정답 투영기나 적응형 호환성 추정기, 더 다양한 모델·검색기 조합에 대한 검증이 향후 과제로 남아있다고 밝혔다.</p>
+<h2>시사점</h2>
+<p>이 연구는 "교사에게 더 많은 정보를 주면 증류 품질이 좋아진다"는 통상적 가정이 온폴리시 증류에서는 성립하지 않을 수 있음을 보여준다. 특권 정보가 유용한 지도로 이어지려면 단순히 교사의 판단력이 좋아지는 것만으로는 부족하며, 그 판단이 학생이 실제로 생성한 토큰 시퀀스에 호환 가능한 형태로 전달되어야 한다는 원칙을 제시한다. 이는 RAG 기반 증류 파이프라인을 설계할 때 근거 제공 여부보다 학습 대상 시퀀스와 토큰 선택 전략을 먼저 점검해야 한다는 실무적 함의를 준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.36826" target="_blank" rel="noopener">huggingface.co/papers/2611.36826</a> · 2026-12-01</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,114 @@
+<meta charset="UTF-8">
+<title>스킬비너스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-02</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 75</span>
+    </div>
+    <h1 class="article-title">Skill-Venus: Towards Agent-Oriented Skill Search</h1>
+    <p class="article-title-ko">스킬비너스: 에이전트 지향 스킬 검색을 향하여</p>
+    <p class="article-sub">LLM 에이전트가 과제를 수행하는 도중 실시간으로 필요한 스킬을 스스로 검색·적재하도록 하는 "에이전트 지향 스킬 검색" 프레임워크 Skill-Venus를 제안하고, 이를 위한 대규모 학습 데이터 파이프라인과 전용 벤치마크를 함께 공개했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.38132" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.38132" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Skill-Venus: Towards Agent-Oriented Skill Search</li>
+<li><strong>저자</strong>: Venus Team (Ant Group) — 핵심 기여자 Sunhao Dai, Changle Qu, Minghao Tang, Xiaofeng Wu 외, 지도 Keping Bi, Changhua Meng, Weiqiang Wang</li>
+<li><strong>출처</strong>: arXiv:2611.38132v1 [cs.CL] (2026년 11월 27일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/inclusionAI/Skill-Venus">GitHub (코드 및 벤치마크)</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.38132">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>LLM 에이전트가 과제를 수행하는 도중 실시간으로 필요한 스킬을 스스로 검색·적재하도록 하는 "에이전트 지향 스킬 검색" 프레임워크 Skill-Venus를 제안하고, 이를 위한 대규모 학습 데이터 파이프라인과 전용 벤치마크를 함께 공개했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>에이전트 스킬(재사용 가능한 절차적 지침과 리소스) 저장소가 빠르게 커지면서(SkillsMP 기준 약 1년 만에 1,727개에서 410만 개 이상으로 증가), 방대한 저장소에서 적합한 스킬을 찾는 일이 어려워지고 있다. 기존 스킬 검색 방식은 "사용자 지향(user-oriented)" 방식으로, 작업 시작 시 전체 사용자 지시문을 하나의 쿼리로 사용해 한 번만 스킬을 검색한다. 그러나 복잡한 작업은 여러 단계로 진행되며 에이전트가 도구를 사용하고 중간 결과를 관찰하면서 필요한 능력이 계속 바뀐다. 초기 요청만으로는 드러나지 않던 능력 요구가 실행 중에 나타날 수 있으므로, 처음 한 번의 검색으로는 한계가 있다는 문제의식에서 출발한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>새로운 패러다임 제안</strong>: 스킬 검색을 "메타 스킬(meta-skill)"로 패키징하여, 에이전트가 실행 중 상황에 맞춰 스스로 쿼리를 만들고(SEARCH), 후보를 검토해 적합한 스킬을 가져오고(FETCH) 적용하며, 필요하면 다시 검색하는 "에이전트 지향 스킬 검색" 방식을 도입했다.</li>
+<li><strong>데이터 생성 파이프라인</strong>: 기존 스킬로부터 약 10만 개의 실행 가능한 작업을 합성하고, 에이전트의 실행 궤적을 수집해 약 15만 6천 개의 쿼리-스킬 양성 쌍을 추출하는 "스킬 기반 작업 합성" 파이프라인을 구축했다.</li>
+<li><strong>벤치마크 공개</strong>: 오프라인 스킬 검색 품질을 평가하는 SkillBench-Venus-S(1,000개 쿼리)와, 종단간(end-to-end) 작업 수행력을 평가하는 SkillBench-Venus-E(250개 검증된 작업)를 새로 구축했다.</li>
+<li><strong>성능 개선</strong>: Skill-Venus는 기존 모델 대비 Recall@5를 최대 13.27%p 향상시켰고, 세 가지 에이전트 모델에서 평균 종단간 작업 점수를 6.3% 높이면서 검색 호출 수는 26.4% 줄였다.</li>
+</ul>
+<h2>방법론</h2>
+<p>전체 파이프라인은 크게 두 단계로 구성된다. 첫째, 약 96만 5천 개 스킬로 이루어진 통합 스킬 저장소를 구축하고, 단일 스킬 또는 2~5개 스킬 조합에 대해 작업 생성기, 검증기(프로그램 기반 체커 또는 고정된 루브릭), 검토자를 거쳐 실행 가능한 작업을 합성한다. 합성된 작업은 솔버블리티(해결 가능성) 검증과 "유틸리티 필터링"(스킬이 실제로 과제 완료에 도움이 되는지, 스킬 제공 유무에 따른 점수 차이를 측정)을 거쳐 약 10만 개 작업으로 정제된다.</p>
+<p>둘째, 이 작업들에 대해 에이전트(여러 LLM과 검색기 조합)를 실행시켜 궤적을 수집하고, 각 쿼리-스킬 쌍에 대해 루브릭 심사자가 (1) 쿼리-스킬 관련성, (2) 스킬 채택 여부(실제로 그 내용을 따라 행동했는지), (3) 과제 진전 여부(그 적용 이후 실질적인 진전이 있었는지)를 평가해 유틸리티 기반 학습 신호를 만든다. 최종적으로 Qwen3-Embedding-0.6B를 초기화 모델로 삼아, 알려진 양성 스킬을 네거티브 풀에서 제외하는 "마스크드 대조 학습(masked contrastive objective, masked InfoNCE)" 목적함수로 미세조정하여 Skill-Venus-Embedding 검색 모델을 학습시킨다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>BM25, Qwen3-Embedding(0.6B/4B/8B), 그리고 SkillRouter, SkillRep, SkillRet, R3-Embedding 등 기존 스킬 특화 검색 모델들을 베이스라인으로 비교했다. SkillBench-Venus-S(에이전트가 실행 중 던진 쿼리 기준)에서 Skill-Venus-Embedding-0.6B는 다섯 개 지표(H@1, H@3, H@5, R@5, N@5) 모두에서 최고 성능을 기록했으며, Qwen3 베이스 대비 Hit@1을 12.2%p 향상시켰다. 완전한 사용자 요청을 쿼리로 쓰는 SkillRet 벤치마크에서도 강한 성능을 유지했다.</p>
+<p>종단간 평가(SkillBench-Venus-E, SkillEval-v1)에서는 Qwen3.8-27B, GLM-5.3-Flash, DeepSeek-V4.1-Flash 세 에이전트 모델 모두에서 Skill-Venus가 가장 높은 평균 작업 점수를 달성했으며, 검색 호출 수는 눈에 띄게 줄었다(예: DeepSeek 모델 기준 평균 검색 호출 26.64회→22.66회). 학습 쿼리 수, 스킬 저장소 규모, 검색 모델 크기를 늘릴수록 성능이 꾸준히 향상되는 스케일링 경향도 확인했으며, Ant Group 내부 스킬 플랫폼(Ant ToolCenter)의 실제 사용자 로그에 대한 OOD(분포 외) 평가에서도 기존 서비스 대비 Hit@5 +12.74%, NDCG@5 +15.57% 등의 개선을 보였다.</p>
+<h2>한계점</h2>
+<p>논문은 명시적인 '한계점' 절을 따로 두지는 않았으나, 본문 내용에서 다음과 같은 제약이 드러난다. 스킬 접근이 과제 완료를 보장하지는 않아, 스킬 사용률이 95%를 넘는 모델들도 완전 완료(full-completion) 점수는 68~73% 수준에 그쳤다. 또한 스킬 저장소 규모가 커질수록(50k→965k) 모든 검색 모델의 성능과 종단간 점수가 함께 하락하는 경향이 관찰되어, 초대형 저장소에서의 검색 난이도가 여전히 과제로 남아 있다. 데이터 합성과 유틸리티 라벨링 과정이 여러 LLM(GLM-5.3-Flash, Qwen3.8 계열, DeepSeek 등)의 판단에 의존하므로 이들 모델의 편향이 반영될 가능성도 존재한다.</p>
+<h2>시사점</h2>
+<p>이 연구는 스킬 검색을 "작업 시작 전 한 번"이 아니라 "에이전트 실행 전반에 걸친 지속적 과정"으로 재정의함으로써, 에이전틱 시스템 설계에서 검색과 실행의 상호작용을 강조한다. 메타 스킬 형태로 검색 능력 자체를 하나의 재사용 가능한 스킬로 패키징하는 접근은, 향후 다양한 에이전트 프레임워크(Claude Code, Codex 등 점진적 공개 방식을 쓰는 시스템 포함)에 쉽게 통합될 수 있는 실용적 설계로 볼 수 있다. 또한 실행 궤적으로부터 쿼리-스킬 유틸리티를 자동 마이닝하는 방법론은, 스킬 검색뿐 아니라 도구 검색, 문서 검색 등 다른 에이전틱 검색 문제에도 적용 가능한 일반적 데이터 구축 전략을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.38132" target="_blank" rel="noopener">huggingface.co/papers/2611.38132</a> · 2026-12-02</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

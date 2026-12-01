@@ -1,0 +1,124 @@
+<meta charset="UTF-8">
+<title>루프타이탄</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-02</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 89</span>
+    </div>
+    <h1 class="article-title">LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?</h1>
+    <p class="article-title-ko">루프타이탄: Mixture-of-Experts에서 파라미터 재방문이 주는 것은 무엇인가?</p>
+    <p class="article-sub">루프형(Mixture-of-Experts, MoE) 구조에서 레이어 파라미터를 반복 재사용하는 "parameter revisit" 기법 자체는 성능 향상에 거의 기여하지 않으며, 기존에 보고된 이득은 사실 네트워크 형태 변화와 옵티마이저 설정에서 비롯된 것임을 통제된 실험으로 밝힌 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.34821" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.34821" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?</li>
+<li><strong>저자</strong>: Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun 등 (Shanghai Artificial Intelligence Laboratory, Singapore Management University)</li>
+<li><strong>출처</strong>: arXiv:2611.34821v1 [cs.LG] (2026년 11월 25일)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.34821">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>루프형(Mixture-of-Experts, MoE) 구조에서 레이어 파라미터를 반복 재사용하는 "parameter revisit" 기법 자체는 성능 향상에 거의 기여하지 않으며, 기존에 보고된 이득은 사실 네트워크 형태 변화와 옵티마이저 설정에서 비롯된 것임을 통제된 실험으로 밝힌 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>루프형 트랜스포머와 루프형 MoE는 같은 레이어 파라미터를 깊이 방향으로 여러 번 재사용함으로써 파라미터를 추가하지 않고도 유효 깊이를 늘리는 설계이다. 최근 연구들은 동일한 파라미터·FLOPs·KV 캐시 예산에서 루프형 MoE가 표준 MoE보다 상당히 우수하다고 보고해 왔다. 그러나 저자들은 이러한 비교에서 네트워크 형태(더 깊고 좁은 구조, 더 세분화된 전문가)나 잔차 스케일링(residual scaling) 같은 부수적 설계 선택이 파라미터 재방문의 효과와 혼재되어 있음을 지적하며, "파라미터 재방문 자체가 실제로 무엇을 가져다주는가"라는 질문을 던진다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>동일 예산(파라미터, 연산량, KV 캐시) 조건에서 최신 루프형 MoE 설계 레시피를 네트워크 형태 변경, 전문가 배치, 잔차 스케일링, 파라미터 재방문의 순차적 단계로 분해하여 각 요소의 기여도를 정량화했다.</li>
+<li>파라미터를 공유하지 않는 "비재방문 통제(non-revisit control)" 모델을 구성하여 재방문의 순수 효과만을 분리해 측정했다.</li>
+<li>잔차 스케일링이 사실상 옵티마이저 설정(초기화·학습률·가중치 감쇠의 재조정)과 동등함을 증명했다(Proposition 1). 이는 AdamW처럼 레이어별로 불균등한 스텝 크기를 쓰는 옵티마이저에서는 효과가 있지만, 레이어 간 스텝을 균등화하는 Muon 옵티마이저에서는 사라진다.</li>
+<li>예산을 넘어선 추가 연산(한 번의 추가 방문)이 주는 이득의 90% 이상을, 재방문 없이 전문가 수를 유지하고 레이어만 늘린 깊은 표준 MoE로도 거의 재현할 수 있음을 보였다.</li>
+<li>더 강력한 비루프 MoE 기준선인 LoopTitan-Base를 제안하고, 루프형 MoE 연구를 위한 공개 인프라(LoopTitan)와 17개의 사전학습 모델, 482건의 실험 기록을 공개했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>표준 MoE(MoE-12)에서 출발해 (1) 형태 변경(더 깊고 좁은 레이어, 더 세분화된 전문가로 구성된 MoE-18), (2) 전문가 배치 변경(외곽 레이어에 전문가를 더 배치), (3) 잔차 스케일링(재방문 레이어 출력에 스케일 a=1/2 적용), (4) 파라미터 재방문(가운데 레이어들을 공유 파라미터로 두 번 통과)의 순서로 단계적으로 적용하며 각 단계 직후의 테스트 손실(비트당 퍼비트, BPB)을 측정했다. 이와 별개로 동일한 계산된 깊이와 자원을 갖지만 레이어마다 독립된 파라미터를 쓰는 "비재방문 통제" 모델과, 추가 연산(한 번의 방문)에 상응하는 독립 파라미터 깊은 모델("deeper control")을 구성해 비교했다. 모든 비교는 AdamW와 Muon 두 옵티마이저 하에서 수행되었으며, 1.3B~3.0B 저장 파라미터, 5B~24B 토큰 규모에서 검증되었다.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>매칭된 예산에서 루프형 MoE는 표준 MoE 대비 AdamW에서 6.3 mBPB, Muon에서 3.2 mBPB의 손실 감소를 보였으나, 비재방문 통제 모델이 이 이득의 거의 전부(각각 7.0, 변동폭 내)를 재현했다. 이득의 대부분(약 70~90%)은 네트워크 형태 변경에서 나왔고, 재방문 자체의 기여는 노이즈 범위 내(±2.1 mBPB 수준)에 그쳤다.</li>
+<li>AdamW에서 잔차 스케일링은 추가로 3.6 mBPB의 이득을 주지만 이는 비재방문 모델에서도 동일하게 나타나 재방문과 무관함이 확인되었고, Muon에서는 이 효과 자체가 사라졌다.</li>
+<li>예산을 넘어 연산을 추가하는 실험에서, 전문가 수를 두 배로 늘리는 것보다 한 번의 추가 방문(루프)이 더 큰 이득(Muon 기준 11.5 대 9.3 mBPB)을 주었으나, 재방문 없이 레이어를 늘린 깊은 통제 모델이 이 추가 방문 이득의 90.2%를 이미 확보했다.</li>
+<li>장기 학습(최대 24B 토큰)과 더 큰 모델(3.0B 파라미터)로 확장해도 결론은 유지되었으며, 형태 변경의 기여가 항상 가장 컸다.</li>
+<li>옵티마이저를 AdamW에서 Muon으로 바꾸는 것만으로도(23.6 mBPB 개선) 전체 루프 레시피가 AdamW에서 주는 이득(6.3 mBPB)보다 3.7배 큰 효과를 얻었다.</li>
+<li>제안된 LoopTitan-Base는 재방문이나 잔차 스케일링 없이도 Muon 하에서 최신 루프형 MoE(SMELT 기반)와 거의 동일한 손실(차이 0.2 mBPB)을 달성했다.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>결론은 고정된 방문 횟수(주로 1~2회)의 루프 구조에 한정되며, 단일 데이터셋과 테스트 손실 기준 비교에 기반한다.</li>
+<li>비재방문 통제 모델은 최신 레시피 하나에 대해서만 구성되었고, 연산 확장 비교는 추가 방문 1회와 전문가 2배 확장 각 1가지 설정만 다루었다.</li>
+<li>깊은 통제 모델은 Muon에서만 학습되었고, 대부분의 결과는 1~3개의 시드(seed)로만 검증되어 통계적 변동 폭이 상대적으로 크다.</li>
+<li>더 큰 규모(파라미터 수)에서도 재방문의 효과가 미미하게 유지되는지는 아직 열린 질문으로 남아 있다.</li>
+</ul>
+<h2>시사점</h2>
+<p>이 연구는 루프형 MoE의 성능 이득을 주장하는 기존 연구 결과들이 파라미터 재방문의 순수한 효과라기보다 네트워크 형태, 옵티마이저 선택, 추가 연산량이라는 혼재된 요인에서 비롯되었을 가능성을 제기한다. MoE는 이미 희소성(sparsity)을 통해 전문가 수와 레이어 깊이를 자유롭게 맞바꿀 수 있는 구조이므로, 파라미터 재방문이 제공하는 "자유도"는 MoE가 원래 가진 자유도와 사실상 동일하다는 것이다. 따라서 향후 새로운 루프형 아키텍처를 평가할 때는 반드시 동일 자원의 비재방문 통제 모델, 복수 옵티마이저, 그리고 잘 튜닝된 표준 MoE 기준선(LoopTitan-Base와 같은)과 비교해야 함을 제안하며, 공개된 인프라와 실험 기록을 통해 후속 연구의 엄밀한 검증을 돕고자 한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.34821" target="_blank" rel="noopener">huggingface.co/papers/2611.34821</a> · 2026-12-02</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

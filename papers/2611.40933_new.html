@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>LiveCue</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-02</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 38</span>
+    </div>
+    <h1 class="article-title">LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant</h1>
+    <p class="article-title-ko">LiveCue: 당신의 VLM은 사실 능동형 스트리밍 어시스턴트다</p>
+    <p class="article-sub">범용 비전-언어 모델(VLM)은 별도의 스트리밍 전용 학습 없이도 "언제, 무엇을 보고할지"를 결정하는 간단한 추론 시(inference-time) 조직화 기법만으로 기존의 특화 학습 모델과 에이전트 프레임워크를 능가하는 능동적(proactive) 스트리밍 비디오 어시스턴트가 될 수 있음을 보인다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.40933" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.40933" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant</li>
+<li><strong>저자</strong>: Yuandong Yang, Xiangyu Zeng 등 (Nanjing University, Shanghai AI Laboratory, JD.com, Shanghai Jiao Tong University 소속, 교신저자 Limin Wang)</li>
+<li><strong>출처</strong>: arXiv:2611.40933v1 [cs.CV] (2026-11-30)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://mcg-nju.github.io/LiveCue">https://mcg-nju.github.io/LiveCue</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.40933">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>범용 비전-언어 모델(VLM)은 별도의 스트리밍 전용 학습 없이도 "언제, 무엇을 보고할지"를 결정하는 간단한 추론 시(inference-time) 조직화 기법만으로 기존의 특화 학습 모델과 에이전트 프레임워크를 능가하는 능동적(proactive) 스트리밍 비디오 어시스턴트가 될 수 있음을 보인다.</p>
+<h2>배경 및 문제의식</h2>
+<p>스트리밍 비디오 어시스턴트는 사용자가 한 번 지시한 작업을 계속 수행하면서, 영상이 전개됨에 따라 언제 응답할지, 무엇을 보고할지를 스스로 판단해야 한다. 이는 질의(query)가 매번 명시적으로 주어지는 기존의 비디오 질의응답(VQA)과는 근본적으로 다른 문제다. 최근 연구들은 이를 위해 모델을 처음부터 스트리밍 환경에 맞춰 재학습시키는 방향으로 발전해왔지만, 저자들은 "별도 학습 없이 범용 VLM만으로 어디까지 가능한가"라는 질문을 다시 던진다. 분석 결과, 기존 VLM은 질의에 대한 응답 능력(견고한 답변 내용 생성, 이벤트 인지 능력)은 이미 충분히 뛰어나지만, 이를 사용자 의도·작업 진행 상황·이전 보고 내역에 맞춰 일관되게 지속적인 상호작용으로 전환하는 "조직화(organization)" 능력이 부족함을 확인했다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>질의 기반 응답(query-driven answering)과 지속적 능동 상호작용(continuous proactive interaction) 사이의 패러다임 차이를 분석하여, 범용 VLM의 답변 역량과 실제 능동적 행동 사이의 간극을 드러냄.</li>
+<li>추가 학습 없이 기존 VLM의 능력을 조직화하는 간단한 프레임워크 LiveCue를 제안. 명시적 응답 결정, 작업 적합 상태(state) 유지, 응답 커밋(commitment)이라는 세 가지 요소로 구성된 "의도 정렬 상호작용 프로토콜(intent-aligned interaction protocol)"을 도입.</li>
+<li>여섯 개의 능동형 벤치마크와 세 종류의 VLM 백본에서, 학습 없는 이 조직화 방식이 학습 기반 스트리밍 모델 및 에이전트 프레임워크를 일관되게 능가함을 실증.</li>
+</ol>
+<h2>방법론</h2>
+<p>LiveCue는 동결된(frozen) VLM 위에서 작동하는 training-free 하네스로, 세 단계로 구성된다. (1) 프로토콜 라우팅: 작업이 시작되면 같은 VLM이 텍스트 전용 호출을 통해 사용자의 요청을 알림, 절차적 단계, 이벤트 카운트, 변화 감지형 업데이트, 개방형 모니터링 등 미리 정의된 "상호작용 프로토콜" 라이브러리 중 하나로 라우팅한다. 이 프로토콜은 어떤 시각적 증거를 볼지, 보고의 단위가 무엇인지, 언제 대기·응답·갱신할지를 명시한다. (2) 작업 상태를 포함한 실행: 매 추론 시점(tick)마다 모델은 요청, 선택된 프로토콜, 최근 시각적 맥락(causal frames), 상호작용 히스토리, 그리고 절차 진행 상황이나 누적 카운트 같은 "작업 상태(task state)"를 바탕으로 Silence 또는 Response 중 하나를 명시적으로 결정한다. 절차적 보고와 이벤트 카운팅에는 "스텝 상태"와 "카운트 상태"라는 소형 상태 도구가 추가로 제공되어 이전에 보고된 내용을 기억한다. (3) 응답 커밋과 페이싱: 실제로 전달된 응답만 히스토리와 상태에 반영(커밋)하고, 응답 직후에는 다음 추론 틱을 한 번 건너뛰어(cooldown) 중복 보고를 방지하면서 새로운 증거가 누적될 시간을 준다. 이 모든 과정은 모델 파라미터를 전혀 갱신하지 않고, 프롬프트와 경량의 상태 추적 메커니즘만으로 이루어진다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>ProactiveVideoQA, OVO-Timing, OmniMMI-PA, ViSpeak, InteractionBench, OmniStar-RNG 등 총 3,859개 항목으로 구성된 여섯 개의 능동형 상호작용 벤치마크에서, 네이티브 스트리밍 설정과 각 벤치마크 고유의 평가지표를 사용해 평가했다. Qwen3.5-4B, Qwen3.6-35B-A3B, Qwen3.8-27B 세 가지 VLM 백본에 LiveCue를 적용한 결과, Qwen3.8-27B 기준 평균(Overall) 54.2점으로 비교 대상인 모든 스트리밍 전용 학습 모델(MOSS-VL-Realtime, JoyAI-VL-Interaction, AURA, VideoChat3, Mage-VL)과 같은 VLM 위에 구축된 에이전트 프레임워크(JoyAI-system, IPI-Agent)를 모든 벤치마크에서 능가했다. 4B 규모의 작은 백본에서도 평균 43.1점으로, 11B 규모의 특화 학습 모델(MOSS-VL-Realtime, 41.3점)과 대등하거나 더 높은 성능을 보였다. 또한 세 백본 모두에서 일관되게 성능이 개선되어, 더 강력한 범용 VLM일수록 LiveCue의 효과도 함께 커지는 경향을 확인했다. 효율성 측면에서는 LiveCue가 추가하는 연산 비용이 매우 적어(호출당 약 20개의 추가 컨텍스트 토큰, 평균 0.58초의 결정 시간) 1Hz의 실시간 상호작용 주기 내에서 충분히 처리 가능함을 보였다.</p>
+<h2>한계점</h2>
+<p>독립적인(학습 데이터에 포함되지 않은) 능동형 벤치마크에서의 성능은 여전히 제한적이며, 스트리밍 특화 학습은 Video-MME, MVBench, LongVideoBench, EgoSchema 같은 일반 비디오 이해 벤치마크에서의 성능을 오히려 저하시킬 수 있다는 기존 연구의 한계가 지적된다. 또한 학습 기반 방식은 새로운 백본마다 재학습이 필요한 반면, LiveCue와 같은 조직화 방식의 상한은 결국 기반이 되는 동결 VLM 자체의 역량에 의해 제약된다.</p>
+<h2>시사점</h2>
+<p>이 연구는 범용 VLM이 이미 능동적 상호작용에 필요한 능력의 상당 부분을 잠재적으로 보유하고 있으며, 부족한 것은 능력 자체가 아니라 이를 사용자 의도·작업 진행·이전 보고 이력에 맞춰 체계적으로 조직화하는 메커니즘임을 보여준다. 따라서 특화된 스트리밍 학습의 실질적 효과는 이러한 학습 없는 조직화 기법 대비 얼마나 개선되는지를 기준으로 재평가되어야 하며, training-free 조직화가 향후 능동형 비디오 상호작용 연구의 강력한 베이스라인으로 자리잡을 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.40933" target="_blank" rel="noopener">huggingface.co/papers/2611.40933</a> · 2026-12-02</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

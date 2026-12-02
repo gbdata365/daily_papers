@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>VideoRSI</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-03</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 49</span>
+    </div>
+    <h1 class="article-title">VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation</h1>
+    <p class="article-title-ko">VideoRSI: 코드-투-비디오 생성을 위한 검증 가능한 자기개선</p>
+    <p class="article-sub">코드-투-비디오(code-to-video) 생성에서 LLM 디렉터가 작성한 3D 장면 프로그램의 4D(기하·시간) 상태를 직접 실행·검증해, VLM이 놓치는 물리적 충돌이나 카메라 오류를 잡아내고 이를 신호로 모델을 자기개선시키는 VideoRSI 프레임워크를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.38151" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.38151" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation</li>
+<li><strong>저자</strong>: Cheng Chen, Yi Tan, Tianrun Chen 외 (Nanyang Technological University, A*STAR, 저장대, Moxin Technology, 난징정보과학기술대, 내몽골대, 중국과학기술대, 퉁지대, 푸단대)</li>
+<li><strong>출처</strong>: arXiv:2611.38151v1 [cs.CV] (2026년 11월 27일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://steller-chen.github.io/VideoRSI/">steller-chen.github.io/VideoRSI</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.38151">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코드-투-비디오(code-to-video) 생성에서 LLM 디렉터가 작성한 3D 장면 프로그램의 4D(기하·시간) 상태를 직접 실행·검증해, VLM이 놓치는 물리적 충돌이나 카메라 오류를 잡아내고 이를 신호로 모델을 자기개선시키는 VideoRSI 프레임워크를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>코드-투-비디오 생성에서는 LLM "디렉터"가 실행 가능한 3D 장면 프로그램(Three.js)을 작성하면, 비디오 생성 모델이 이 프로그램이 렌더링한 프록시 영상을 사실적인 영상으로 바꾼다. 문제는 비디오 생성기가 외관(appearance)은 자유롭게 다시 그리지만, 레이아웃·모션·타이밍·카메라 같은 4D 구조는 프로그램을 그대로 충실히 따른다는 점이다. 즉 프로그램에 카메라가 문을 통과하는 충돌 같은 오류가 있으면 최종 영상도 그 오류를 그대로 물려받는데, 이런 4D 오류는 몇 개의 2D 키프레임만 보는 VLM-as-a-Judge 방식으로는 거의 보이지 않는다. 저자들은 "무엇을 검증해야 하는가(4D 품질)"와 "어떻게 검증해야 하는가(프로그램 실행 상태 직접 확인)"라는 두 질문에 답하고자 한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>코드-투-비디오 생성에서 비디오 생성기가 외관은 재창조하지만 4D 구조(프로그램의 오류 포함)는 충실히 보존한다는 비대칭성을 규명.</li>
+<li>실행 가능한 4D 검증(executable 4D verification) 제안: 헤드리스 브라우저에서 프로그램을 실행해 객체·카메라의 통합 4D 상태를 읽어, 기하학적 타당성·카메라 제어·모션 가독성·공간 접지(spatial grounding) 네 차원을 차원별로 효율적이고 재현 가능하게 점검.</li>
+<li>이 검증기를 게이트로 삼아 2단계 자기개선 적용: (1) 검증된 자기생성 궤적에 대한 거부 샘플링 기반 미세조정(RS-SFT)으로 가중치 업데이트, (2) 검증기가 개선을 확인한 경우에만 적용되는 하네스(지침·스킬·실행전략) 진화.</li>
+</ul>
+<h2>방법론</h2>
+<p>오픈소스 디렉터(Qwen3.8-27B, 가중치 θ, 하네스 h)가 프롬프트 p를 받아 Three.js 장면 프로그램 P를 생성하고, 이를 실행한 프록시 비디오와 프롬프트를 입력받은 고정된 비디오 생성기(MiniMax-H3)가 최종 비디오 V를 만든다. VideoRSI는 프로그램 실행 시 객체 i의 3D 바운딩박스 B_i(t), 화면 투영 S_i(t), 카메라 상태 C(t)로 구성된 통합 4D 표현 Z(P)를 기록한다. 이 상태로부터 기하 타당성(침투·비정상적 부유 등), 카메라 제어(카메라 관통·과도한 롤·피사체 과소/과대), 모션 가독성(화면상 크기·가시시간), 공간 접지(VLM이 텍스트 참조를 프로그램 객체와 연결 후 3D 기하로 위치관계 판정) 네 가지 품질 점수 벡터 q(P,p)를 산출한다. 1단계 RS-SFT에서는 차원별 제약(식 3)을 만족하는 후보 중 과제 충실도 기준 상위 K개 궤적을 뽑아 지도학습하고, 2단계 하네스 진화에서는 가중치를 고정한 채 모델이 4D 피드백을 읽고 지침·실행전략을 수정 제안하며, 부모 하네스 대비 4D 품질 순 승률(W_4D)이 임계값 η을 넘고 기하 타당성·전달 안정성이 저하되지 않을 때만 채택한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>공개 벤치마크 CodeVideoBench의 22개 과제를 포함한 82개 프롬프트로 평가했으며, 비교 대상은 기본 디렉터(Qwen3.8-27B+CVM), 최신 코드-투-비디오 에이전트 Video-Coder, 프론티어 상용 디렉터 GPT-6.1(Extra-High Reasoning)이다. 평가지표는 카메라 지시 정확도(CIA), 장면 명세 충실도(SSF), 시각적 상호작용 오류율(VIER), VBench 미적 품질·주체 일관성·모션 매끄러움이다. VideoRSI는 CIA 52.6%, VIER 17.3%, SSF 73.2%로 기본 모델 대비 크게 개선되었고, 주체 일관성(89.7%)과 모션 매끄러움(99.1%)에서 GPT-6.1을 포함한 모든 비교 대상 중 최고치를 기록했다(미적 품질은 GPT-6.1에 근소하게 뒤짐). 인간 평가에서도 VideoRSI가 기본 모델 대비 전체 품질 68.9%, 과제 완성도 73.2%의 승률을 보였다. 통제된 섭동 실험에서는 VLM 판정기가 기하 오류의 6.7~13.3%, 카메라 오류의 60~80%만 탐지한 반면, 실행 가능한 4D 검증은 각각 93.3%, 100%를 탐지했다.</p>
+<h2>한계점</h2>
+<p>하네스 진화는 실행 전략과 지침을 개선하지만, 카메라가 피사체를 "따라가게" 만드는 등 협응된 카메라 행동으로의 전환은 여전히 모델이 그 편집을 실제로 만들어내는 데 의존한다고 저자들은 밝힌다. 또한 검증기는 관찰 가능한 상태 위반을 탐지하는 데 초점을 두며 완전한 물리적 타당성을 보증하지는 않는다(기하학적 타당성 체크는 "완전한 물리 정확성 인증이 아니라 관찰 가능한 상태 위반 탐지"라고 명시). 최종 출력 품질은 비디오 생성기가 고정되어 있다는 전제에 의존하므로, 생성기 자체의 한계는 다루지 않는다.</p>
+<h2>시사점</h2>
+<p>비디오 생성 파이프라인에서 품질 신호를 프레임 기반 시각 판정기 대신 프로그램 실행 상태에서 직접 추출하면 더 신뢰할 수 있는 자기개선 신호를 얻을 수 있음을 보여준다. 이는 코드 기반 생성·시뮬레이션 전반에 적용 가능한 "실행 가능한 검증(executable verification)" 패러다임으로, 오픈소스 모델이 상용 프론티어 모델과의 격차를 좁히는 실질적 경로를 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.38151" target="_blank" rel="noopener">huggingface.co/papers/2611.38151</a> · 2026-12-03</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>Sage-Interaction</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-03</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 56</span>
+    </div>
+    <h1 class="article-title">Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation</h1>
+    <p class="article-title-ko">Sage-Interaction: 에이전트형 작업 위임을 지원하는 옴니 인터랙션 모델</p>
+    <p class="article-sub">Sage-Interaction은 실시간 음성·영상 풀듀플렉스(full-duplex) 대화를 유지하면서, 시간이 걸리는 작업은 백그라운드 모델에 위임하고 결과를 자연스럽게 대화에 다시 반영하는 옴니 인터랙션 모델이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.02084" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.02084" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation</li>
+<li><strong>저자</strong>: Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang 외 (Shanghai AI Lab, Sage-Interaction Team)</li>
+<li><strong>출처</strong>: arXiv:2612.02084v1 [cs.AI] (2026년 12월 2일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/InternLM/Sage-Interaction">github.com/InternLM/Sage-Interaction</a>, <a href="https://huggingface.co/internlm/Sage-Interaction">Huggingface: internlm/Sage-Interaction</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.02084">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>Sage-Interaction은 실시간 음성·영상 풀듀플렉스(full-duplex) 대화를 유지하면서, 시간이 걸리는 작업은 백그라운드 모델에 위임하고 결과를 자연스럽게 대화에 다시 반영하는 옴니 인터랙션 모델이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>일상생활이나 연구 업무를 돕는 어시스턴트는 단순 대화 응답보다 훨씬 오래 걸리는 작업(정보 조회, 일정 알림, 여행 계획, 과학 계산 등)을 수행해야 하는 경우가 많다. 기존 음성/영상 실시간 상호작용 모델은 대화에는 강하지만 오래 걸리는 작업을 처리하는 동안 사용자와의 상호작용이 멈추는 문제가 있다. 저자들은 실시간 상호작용과 비동기 백그라운드 작업 실행을 하나의 모델 안에서 연결하는 문제를 다룬다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>MiniCPM-o 4.5를 기반으로, 풀듀플렉스 상호작용과 에이전트형 작업 위임(agentic task delegation)을 결합한 Sage-Interaction 모델 제안.</li>
+<li>여행 계획, 과학 계산 등 실제 시나리오를 바탕으로 한 역할극(role-playing) 멀티에이전트 시스템으로 대규모 상호작용 학습 데이터를 생성.</li>
+<li>음성 신호는 조밀하고 영상 신호는 희소한 특성을 반영한 비대칭 오디오-비디오 학습 목적함수 도입.</li>
+<li>FD-Bench V1.5에서 종합 점수 80.73으로 공개/비공개 풀듀플렉스 시스템 중 최고 성능을 달성하고, 턴 전환 지연 1.29초, Daily Delegation 위임 F1 80.47(최고 수준), 스트리밍 비디오 이해에서도 공개 모델 중 선두권 성능 확보.</li>
+</ul>
+<h2>방법론</h2>
+<p>Sage-Interaction은 실시간 처리를 담당하는 프런트엔드와 위임된 작업을 처리하는 백엔드(DeepSeek-V4.1-Flash)로 구성된 프런트엔드-백엔드 시스템에서 동작한다. 입력 스트림을 1초 단위로 받아 각 유닛마다 <code>listen</code>(계속 듣기), <code>speak</code>(응답), <code>delegate</code>(위임) 중 하나의 행동을 선택하는 듀플렉스 포맷을 사용하며, 위임 시 <code>&lt;|delegate|&gt;</code> 토큰과 함께 자연어 요청을 생성해 백엔드로 전달한다. 백엔드는 작업 완료 후 결과를 짧은 발화 형태로 반환하고, 프런트엔드는 사용자의 말이 끝나는 적절한 시점에 이를 대화에 삽입한다. 학습 데이터는 멀티에이전트 역할극(사용자/프런트엔드/백엔드 실행자 3자 구도)으로 생성한 음성 상호작용 5.12만 건과 비디오 주석 87.7만 건으로 구성되며, MiniCPM-o 4.5를 백본으로 비전·오디오 인코더를 고정한 채 리샘플러와 언어모델을 전체 파라미터 미세조정했다. 손실함수는 행동 토큰(<code>listen</code>/<code>speak</code>/<code>delegate</code>)에 가중 교차엔트로피와 행동 분류 보조항을 결합한 음성 목적함수, 그리고 포컬 가중치를 적용한 비디오 목적함수로 구성된다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>64개의 NVIDIA H200 GPU, FSDP 분산학습, 배치 크기 512, 최대 컨텍스트 길이 32,768 토큰 환경에서 학습했다. 평가는 세 영역으로 나뉜다: (1) 풀듀플렉스 음성 상호작용(FD-Bench V1/V1.5) — 종합 점수 80.73으로 Moss-Live(79.28), Realtime-Venus(78.84), MiniCPM-o 4.5(69.36)를 능가하고 턴 전환 지연 1.29초 달성; (2) 에이전트형 위임(Daily Delegation, TimeSpeak) — Daily Delegation 위임 F1 80.47로 GPT-2.1-mini(67.61) 등을 크게 상회, TimeSpeak 위임 F1 85.96, 발화까지 걸리는 지연 1.02초; (3) 스트리밍/옴니 비디오 이해 — Charades mIoU 21.6, ProactiveVideoQA PAUC 42.3로 1위, OmniVideoBench 41.1·LVOmniBench 40.5로 공개 모델 중 선두, StreamingBench·Daily-Omni·WorldSense에서는 Realtime-Venus에 근소하게 뒤처진 2위 기록.</p>
+<h2>한계점</h2>
+<p>논문은 현재 모델이 기존 백본에 대한 사후학습(post-training)만으로 구축되어, 응답 지연이 1초 이상으로 제한된다는 점을 한계로 명시한다. 추후에는 사전학습부터 아키텍처까지 통합하는 엔드투엔드 학습으로 전환해 자체 옴니모달 기반 모델을 구축하고 모델 크기·데이터 규모를 함께 확장함으로써 실시간 응답 성능과 추론 속도를 더 높일 계획이라고 밝힌다.</p>
+<h2>시사점</h2>
+<p>실시간 대화와 비동기 작업 실행을 단일 어시스턴트 시스템 안에서 결합할 수 있다는 것을 실증적으로 보여주며, 음성 비서나 멀티모달 에이전트를 설계할 때 '언제 위임할지'와 '대화를 어떻게 유지하며 결과를 재통합할지'를 모델 자체의 학습된 능력으로 다룰 수 있다는 방향을 제시한다. 공개 모델·데이터로 구현되어 있어 후속 연구자들이 유사한 프런트엔드-백엔드 위임 구조를 재현하거나 확장하는 데 참고 자료로 활용될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.02084" target="_blank" rel="noopener">huggingface.co/papers/2612.02084</a> · 2026-12-03</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

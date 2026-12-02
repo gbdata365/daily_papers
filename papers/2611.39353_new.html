@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>LIFE-VLR</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-03</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 33</span>
+    </div>
+    <h1 class="article-title">LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning</h1>
+    <p class="article-title-ko">LIFE-VLR: 시각적 잠재추론에서 형성·진화·읽기 재검토</p>
+    <p class="article-sub">시각적 잠재추론(visual latent reasoning)에서 "상태를 어느 레이어에서 뽑을지", "단계마다 상태가 변해야 하는지", "상태에서 무엇을 읽어낼지"에 대한 기존의 당연시된 설계 관행 세 가지가 모두 최적이 아님을 실증하고, 이를 교정하는 통합 학습 기법 LIFE-VLR을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.39353" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.39353" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning</li>
+<li><strong>저자</strong>: Hangui Lin, Yan Shu, Zequn Yang 외 (Shadoweave, University of Trento, Shanghai Jiao Tong University, HKUST Guangzhou, University of International Relations)</li>
+<li><strong>출처</strong>: arXiv:2611.39353v1 [cs.CV] (2026년 11월 29일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/Sammy20207109/LIFE-VLR">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.39353">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>시각적 잠재추론(visual latent reasoning)에서 "상태를 어느 레이어에서 뽑을지", "단계마다 상태가 변해야 하는지", "상태에서 무엇을 읽어낼지"에 대한 기존의 당연시된 설계 관행 세 가지가 모두 최적이 아님을 실증하고, 이를 교정하는 통합 학습 기법 LIFE-VLR을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>멀티모달 LLM이 이미지와 질문을 보고 답을 생성할 때, 연속적인 은닉 상태(잠재 상태)를 중간 표현으로 사용하는 "시각적 잠재추론" 방식(LVR, MONET 등)이 주목받고 있다. 그러나 기존 시스템들은 검증되지 않은 세 가지 기본 가정에 의존한다: (1) 잠재 상태는 항상 디코더의 마지막 레이어에서 추출한다, (2) 단계가 진행될수록 상태가 달라져야 한다, (3) 답변 생성 시 상태에서 주로 시각적 세부정보를 복원하는 것이 핵심이다. 저자들은 이 가정들이 실제로 타당한지 "형성(formation)-진화(evolution)-읽기(readout)"라는 잠재 상태의 생애주기 관점에서 체계적으로 검증한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>잠재추론의 생애주기를 형성·진화·읽기 세 단계로 나누어 진단, 세 가지 반직관적 병목을 발견: (1) 마지막 레이어보다 앞쪽 레이어가 시각적 정렬이 더 강함, (2) 단계 간 상태 다양성보다 시각적 초점 유지가 더 중요, (3) 과제 관련 정보가 잠재 상태에 남아있지만 모델이 충분히 활용하지 못함.</li>
+<li>위 세 병목을 겨냥한 통합 학습 레시피 제안: 시각적으로 정렬된 레이어 선택, 시각 서브스페이스 기반 그라운딩, 시각·과제 읽기를 위한 단계적 커리큘럼.</li>
+<li>9개 벤치마크, 2개 프레임워크(LVR, MONET), 3B~27B 규모의 3개 백본에서 54개 비교 중 51개에서 정확도 향상(최대 17.35%p), 강화학습(RL) 이후에도 이득 유지.</li>
+</ul>
+<h2>방법론</h2>
+<p>저자들은 먼저 LVR-3B, MONET-7B를 동결한 채 레이어별로 우회(bypass)하거나 레이어 범위를 바꿔 학습시켜, 마지막 레이어를 건너뛰면 오히려 정확도가 오르고 앞쪽 레이어의 타깃크롭 코사인 유사도·BBox enrichment(이미지 토큰 주의 집중도)가 더 높다는 것을 보였다. 다음으로 단계별 상태를 동일한 초기 상태 z1로 반복 공급하는 실험을 통해, 네이티브하게 진화하는 시퀀스보다 z1을 반복하는 쪽이 오히려 정확도가 높고, 이후 단계일수록 차원이 확장되며 시각적 초점이 약해짐을 확인했다. 오라클 BBox 기반 시각적 스티어링(steering)은 정확도를 높였지만 무작위 서브스페이스 스티어링이나 상태 비상관화(decorrelation)는 그렇지 못해, "다양성"이 아니라 "시각적 그라운딩"이 핵심임을 입증했다. 마지막으로 질문 또는 이미지를 제거한 채 답변을 생성시켜 보니 질문 제거가 이미지 제거보다 더 큰 정확도 하락을 초래했고, 경량 어댑터만 추가 학습해도 정확도가 크게 올라 과제 관련 정보가 상태에 남아있지만 활용되지 않음을 보였다. 이 세 가지 발견을 바탕으로 LIFE-VLR은 (1) 타깃 이미지 임베딩과의 코사인 유사도가 가장 높은 비-최종 레이어를 상태 소스로 선택하고, (2) 모델이 주의를 기울인 이미지 토큰으로 구성한 서브스페이스로 상태를 스티어링하면서 region-grounding 손실로 학습 시 시각 정보를 고정하며, (3) 학습 중 입력 맥락을 (I,Q)→Q→(I,G) 순으로 단계적으로 제한해 시각·과제 읽기 능력을 모두 강화하는 3단계 커리큘럼을 적용한다. 추론 시에는 추가 파라미터나 영역 주석 없이 작동한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen2.5-VL-3B, Qwen3-VL-8B, Qwen3.5-VL-27B의 세 백본에 LVR과 MONET 두 프레임워크를 적용해 VStarBench, HRBench4K, HRBench8K, BLINK, MMVP, MME-RealWorld, MMStar, VisualPuzzles, CVBench의 9개 벤치마크로 평가했다. LIFE-VLR은 54개 설정 중 51개에서 기존 공식 레시피를 능가했으며(예외 3개도 1%p 이내), CVBench에서는 3B·27B LVR 기준 각각 +12.22%p, +17.35%p의 향상을 보였다. Qwen2.5-VL-3B에서 지속된 RL 학습 후에도 LIFE-VLR 체크포인트는 LVR 기준 최대 +5.51%p, MONET 기준 +3.14%p 앞섰다. 컴포넌트별 제거 실험에서는 세 요소(레이어 선택 F, 시각 보존 E, 읽기 학습 R) 각각이 단독으로도 성능을 높였으나, 요소 간 상호작용이 있어 단순 합산적이지 않음을 확인했다.</p>
+<h2>한계점</h2>
+<p>논문에 명시적인 한계 섹션은 없으나, 컴포넌트 제거 실험에서 F+E, E+R 등 쌍별 조합이 특정 벤치마크(VStarBench, BLINK, MMVP)에서는 전체 조합보다 오히려 더 나은 경우가 있어 구성 요소들이 단순 가산적으로 결합하지 않고 상호작용함을 저자들 스스로 지적한다. 또한 레이어 선택 기준(ℓ*)은 백본별로 한 번의 학습 과정에서 가장 빈번히 선택된 레이어로 고정하는 방식이라, 과제·도메인이 크게 달라지면 재탐색이 필요할 수 있다는 점은 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>시각적 잠재추론을 설계할 때 "마지막 레이어 사용", "단계별 상태 다양화", "시각 정보 복원 위주의 읽기 학습"이라는 통념을 그대로 따르기보다, 레이어별 시각 정렬도를 측정해 소스 레이어를 고르고, 다양성이 아닌 시각적 그라운딩을 유지하도록 상태를 스티어링하며, 질문 맥락을 활용하는 읽기 능력을 명시적으로 학습시켜야 함을 보여준다. 이는 향후 잠재공간 기반 멀티모달 추론 시스템의 설계 기본값을 재고하는 데 실질적인 지침이 된다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.39353" target="_blank" rel="noopener">huggingface.co/papers/2611.39353</a> · 2026-12-03</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

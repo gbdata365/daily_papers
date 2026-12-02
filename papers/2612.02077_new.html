@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>LeanWAM</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-03</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 28</span>
+    </div>
+    <h1 class="article-title">LeanWAM: Lean Imagination for Efficient World Action Model Training</h1>
+    <p class="article-title-ko">LeanWAM: 효율적인 World Action Model 학습을 위한 린 이매지네이션</p>
+    <p class="article-sub">World Action Model(WAM)에서 미래 프레임을 예측하는 미래 토큰(future token)을 백본의 경계(처음 2개 층, 마지막 K-2개 층)에만 통과시키고 중간 층은 건너뛰게 하는 '경계 고정 희소 깊이 라우팅(boundary-anchored sparse depth routing)'을 도입해, 학습 비용을 최대 2.04배 줄이면서도 작업 성공률은 유지하거나 개선했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.02077" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.02077" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LeanWAM: Lean Imagination for Efficient World Action Model Training</li>
+<li><strong>저자</strong>: Ruonan Yu, Junyi Hu, Zigeng Chen 외 (싱가포르국립대, 베이징대, 상하이교통대)</li>
+<li><strong>출처</strong>: arXiv:2612.02077v1 [cs.CV] (2026년 12월 1일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/Lexie-YU/LeanWAM">github.com/Lexie-YU/LeanWAM</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.02077">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>World Action Model(WAM)에서 미래 프레임을 예측하는 미래 토큰(future token)을 백본의 경계(처음 2개 층, 마지막 K-2개 층)에만 통과시키고 중간 층은 건너뛰게 하는 '경계 고정 희소 깊이 라우팅(boundary-anchored sparse depth routing)'을 도입해, 학습 비용을 최대 2.04배 줄이면서도 작업 성공률은 유지하거나 개선했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>WAM은 사전학습된 비디오 생성 백본을 이용해 로봇 행동 예측과 미래 시각 예측(비디오 생성)을 결합하는데, 추론 시 미래 예측을 어떻게 쓰는지와 무관하게 학습 중에는 관찰 토큰, 행동 토큰, 미래 토큰이 모두 전체 L개 층을 동일하게 통과하는 '균일 깊이' 연산을 물려받았다. 그런데 미래 프레임은 전부 같은 관찰 장면에서 파생되므로, 관찰 토큰이 이미 점진적으로 정제해 놓은 표현을 매 층마다 미래 토큰도 똑같이 갱신해야 할 필요가 있는지 의문을 제기한다. 저자들은 관찰·행동 토큰과 달리 미래 토큰은 매 층 갱신 없이도 정제된 관찰 표현을 어텐션으로 참조하는 것만으로 충분할 수 있다고 가정한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>비디오 생성에서 물려받은 '균일 깊이' 연산 패턴이 WAM에는 구조적으로 불필요한 비용을 유발한다는 점을 어텐션 분석, 레이어 스킵 실험, R² 선형 리드아웃 분석으로 입증.</li>
+<li>백본 구조·예측 목표·학습 목적함수를 그대로 유지하면서 파라미터 추가 없이 미래 토큰만 희소하게 처리하는 LeanWAM(경계 고정 희소 깊이 라우팅) 제안.</li>
+<li>Representation-only, Joint prediction, Inverse-dynamics modeling(IDM) 세 가지 WAM 패러다임 모두에 적용 가능함을 실증하고, 학습-추론 간 불일치가 없도록 추론 시에도 동일한 라우팅을 사용.</li>
+</ul>
+<h2>방법론</h2>
+<p>L=30층 백본에서 관찰 토큰과 행동 토큰은 모든 층을 통과하지만, 미래 토큰은 미리 지정한 K개 층(S_K, 기본값 {0,1,27,28,29}, 즉 처음 2개 층과 마지막 3개 층)에서만 갱신되고 그 사이 L-K개 층에서는 값이 변하지 않은 채로 그대로 전달(bypass)된다. 이 경계 위치 선정은 어텐션 패턴 분석 결과(초기 층은 노이즈 섞인 미래 입력으로부터 표현을 확립하고, 마지막 층은 정제된 관찰 표현을 받아들여 속도 예측에 반영)에 근거한다. 이 라우팅은 추가 파라미터 없이 레이어별 토큰 처리 방식만 바꾸며, 학습과 추론에 동일하게 적용된다. 백본은 Wan2.2-TI2V-5B를 사용하고, flow matching으로 관찰·행동·미래 속도를 동시에 예측하도록 학습한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>LIBERO(4개 작업군, 총 40개 과제, 2,000 에피소드)와 RoboTwin 2.0(50개 양팔 조작 과제, clean/randomized 설정, 1만 에피소드)에서 Fast-WAM(Representation-only), Joint-WAM, IDM-WAM 세 베이스라인에 LeanWAM(K=5)을 적용해 비교했다. RoboTwin 2.0에서 LeanWAM은 clean/randomized 평균 각각 93.3%/92.2%/92.0%로 원본 WAM(91.8%/90.6%/91.3%) 대비 동등하거나 더 높았고, LIBERO에서도 97.8~98.7%로 유사하거나 개선된 성능을 보였다. Franka Research 3 로봇을 이용한 실제 실험(Produce in Basket, Block Stack, Bracket Flip)에서도 LeanWAM이 75회 시행 중 57회 성공해 풀뎁스 Fast-WAM의 56회와 대등했다. 학습 효율 측면에서는 단일 NVIDIA H200 GPU 기준 FLOPs가 2.01~2.04배, 학습 시간이 최대 1.90배, 메모리가 최대 1.73배 줄었다(IDM-WAM은 영상 조건화 가지가 전체 깊이를 쓰기 때문에 감소폭이 1.26~1.37배로 더 작음). 커친 층 위치/개수에 대한 ablation에서는 경계(처음+끝) 배치가 초기·중간·후반 배치보다 우수했고, K=5가 가장 높은 성공률을 보였다.</p>
+<h2>한계점</h2>
+<p>논문은 실험이 Fast-WAM이 사용하는 Wan2.2-TI2V-5B 백본 규모에 한정되어 있으며, 계산 자원 제약으로 더 큰 규모의 백본에서는 검증하지 못했다는 점을 한계로 명시한다. 이는 향후 연구 과제로 남겨둔다고 밝혔다.</p>
+<h2>시사점</h2>
+<p>WAM 학습 비용의 상당 부분이 비디오 생성에서 물려받은 '모든 토큰을 모든 층에서 동일하게 처리'하는 관행에서 비롯된다는 점을 보여주며, 토큰의 역할(관찰·행동 대 미래)에 따라 비대칭적으로 연산 깊이를 배분하는 것이 구조·목적함수 변경 없이도 큰 효율 이득을 줄 수 있음을 시사한다. 이는 더 큰 배치나 더 많은 학습 스텝으로 이어져 로봇 학습용 WAM의 접근성을 높이는 데 기여할 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.02077" target="_blank" rel="noopener">huggingface.co/papers/2612.02077</a> · 2026-12-03</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

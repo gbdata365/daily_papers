@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>EnvOpt</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-03</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 86</span>
+    </div>
+    <h1 class="article-title">EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training</h1>
+    <p class="article-title-ko">EnvOpt: 에이전트 후속학습을 위한 폐루프 환경 최적화</p>
+    <p class="article-sub">에이전트가 스스로 학습용 실행 환경(environment)을 설계·생성·개정하는 데이터 중심 재귀적 자기개선(data-centric RSI) 루프에서, "행동 이해 → 환경 구성 → 피드백 반영"의 세 단계를 서로 추적 가능하게 연결한 EnvOpt 프레임워크를 제안해 멀티라운드 온라인 RL 학습 성능을 지속적으로 향상시킨다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.41901" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.41901" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training</li>
+<li><strong>저자</strong>: Zisu Huang, Zicong Zhang, Jingwen Xu 외 (푸단대, Microsoft, 상하이교통대, 하버드대)</li>
+<li><strong>출처</strong>: arXiv:2611.41901v1 [cs.AI] (2026년 11월 30일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://microsoft.github.io/EnvOpt/">microsoft.github.io/EnvOpt</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.41901">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>에이전트가 스스로 학습용 실행 환경(environment)을 설계·생성·개정하는 데이터 중심 재귀적 자기개선(data-centric RSI) 루프에서, "행동 이해 → 환경 구성 → 피드백 반영"의 세 단계를 서로 추적 가능하게 연결한 EnvOpt 프레임워크를 제안해 멀티라운드 온라인 RL 학습 성능을 지속적으로 향상시킨다.</p>
+<h2>배경 및 문제의식</h2>
+<p>데이터 중심 RSI는 모델이 자신의 변화하는 행동을 새로운 학습 데이터로 바꿔 스스로를 개선하는 것을 목표로 하지만, 툴 사용 에이전트의 경우 학습 데이터가 "실행 가능한 환경" 그 자체이기 때문에 더 어렵다. 저자들은 Codex(GPT-6 Astra 기반)처럼 강력한 에이전트조차 매 라운드 데이터 생성에서 관찰된 모델 행동 → 학습 의도 → 실행 구현 → 학습 결과 사이의 일관된 연결을 쉽게 잃어버린다는 점을 실증적으로 보인다. 구체적으로 세 가지 실패 양상을 확인했다: (1) 모델 행동에 대한 불완전한 분석, (2) 의도한 학습 목표를 충실히 구현하지 못하는 환경 생성(불충실한 구현), (3) 라운드 간 피드백을 다음 데이터 생성에 효과적으로 반영하지 못함(단절된 피드백).</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>데이터 에이전트가 환경을 계속 진화시킬 때 반복적으로 나타나는 세 가지 실패 모드(불완전한 분석, 불충실한 구현, 단절된 피드백)를 실험적으로 규명.</li>
+<li>이를 해결하기 위해 추적 가능한 학습 목표(traceable training target)를 중심으로 환경 진화를 조직하는 EnvOpt 프레임워크를 제안: ① 추적 가능한 행동 지도(Traceable Behavioral Map, TBM), ② 반복적 환경 구성(Iterative Environment Construction, IEC), ③ 목표 조건부 컨텍스트 정제(Target-Conditioned Context Refinement, TCR).</li>
+<li>τ²-Bench, BFCL-v4, AppWorld 세 벤치마크에서 Qwen3-4B/8B/30B-A3B 세 모델 크기에 대해 EnvOpt가 평균 +16.22, +7.40, +6.36 퍼센트포인트(pp) 향상을 달성했으며, 바닐라 에이전트 기반선은 일관된 개선 추세를 보이지 못함을 입증.</li>
+</ul>
+<h2>방법론</h2>
+<p>EnvOpt는 데이터 에이전트–대상 모델 간 반복 루프를 세 요소로 구성한다. 먼저 TBM은 여러 궤적에서 추출한 환경 메커니즘·과제 요구사항·실패 양상을 소스(원본 궤적)로 연결해 압축된 "행동 지도"로 병합하고(추출→리뷰→계층적 병합→표본 검증 기반 수정/보완), 이를 연구 컨텍스트에 반영한다. IEC는 연구 컨텍스트를 바탕으로 데이터 에이전트가 각 환경의 목표·요구사항·기대 행동을 명시한 뒤, 전담 "Env Builder" 서브에이전트가 (환경, 과제, 검증기) 후보 삼중항을 구현하고, 독립적 리뷰 에이전트가 대상 모델의 프로브 롤아웃으로 구현 정확성·목표 정합성·난이도를 검토해 수용 또는 재수정을 결정한다. TCR은 학습 목표-실제 RL 학습 역학-평가 결과를 버전별로 연결해, 보상 변화와 평가 결과를 대조하며 다음 라운드에 반영할 컨텍스트를 갱신한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>τ²-Bench, BFCL-v4(멀티턴), AppWorld의 공개/비공개(private) 분할을 사용했고, 대상 모델은 Qwen3-4B-Instruct-2507, Qwen3-8B(추론 모드 활성화), Qwen3-30B-A3B-Instruct이며 GRPO로 온라인 RL 학습을 수행했다. 데이터 에이전트는 Codex(GPT-6 Astra 고추론 모드)로 구동했다. 비교 대상은 Codex를 자율 데이터 에이전트로 쓰는 Codex-Vanilla, 1회 생성 후 고정하는 Fixed-Env, 정적 환경 스케일링 기법인 AWM과 EnvScaler(3배 많은 3K 과제 예산 사용)였다. 비공개 평가 분할 기준, EnvOpt는 4B에서 38.30%(Codex-Vanilla 대비 +17.96pp), 8B에서 36.03%(+14.43pp), 30B에서 38.54%(+7.52pp)를 기록해 모든 크기·모든 벤치마크에서 바닐라 대비 일관된 개선을 보였다. 반면 Codex-Vanilla는 평균적으로 미학습 모델보다 낮은 성능(4B -1.74pp, 8B -7.03pp, 30B -1.16pp)을 보이며 라운드가 진행될수록 정체·퇴보했다. 추가 분석에서 EnvOpt는 과제·실패 커버리지를 평균 18.4pp/23.2pp 높였고, 학습 가능한(보상 변동이 있는) 과제 비율을 21.4%(Codex-Vanilla)에서 58.5%로 2.7배 높였다. 3요소 단독 어블레이션에서도 TBM-only, TCR-only, IEC-only 각각 Codex-Vanilla를 능가했고, 전체 EnvOpt가 최강 단일 요소보다 1.98~6.00pp 더 높아 상호보완성을 확인했다. ACEBench, API-Bank 같은 미학습(OOD) 벤치마크에서도 성능 향상이 이전되는 것을 확인했다.</p>
+<h2>한계점</h2>
+<p>저자들은 실험이 실행 가능한 환경과 자동 검증이 가능한 툴 사용 과제에 국한되어 있다고 명시하며, 더 넓은 과제 영역과 더 긴 진화 지평으로 확장하는 것, 환경 구성과 피드백 재사용의 효율을 개선하는 것을 향후 과제로 언급한다. 또한 인간 선호와 같은 더 풍부한 피드백을 반영해 환경 진화를 더 개방형 목표로 이끄는 방향도 제안한다.</p>
+<h2>시사점</h2>
+<p>단순히 많은 양의 학습 환경을 한 번에 생성하는 정적 스케일링(AWM, EnvScaler)보다, 모델의 변화하는 행동과 실제 학습 피드백을 추적 가능한 형태로 연결해 지속적으로 환경을 개정하는 폐루프 설계가 에이전트 후속학습 데이터 생성에 훨씬 효과적임을 보여준다. 이는 향후 에이전트 자기개선(RSI) 파이프라인에서 "한 번 만들고 끝"이 아니라 피드백 기반의 지속적 환경 리비전이 필수적임을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.41901" target="_blank" rel="noopener">huggingface.co/papers/2611.41901</a> · 2026-12-03</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>제너레이티브 렌더러로서의 비디오 모델</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-03</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 118</span>
+    </div>
+    <h1 class="article-title">Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</h1>
+    <p class="article-title-ko">제너레이티브 렌더러로서의 비디오 모델: 기초, 인터페이스, 시스템, 그리고 그 너머</p>
+    <p class="article-sub">비디오 생성 모델이 장면을 처음부터 끝까지 만들어내는 '발명가'에서, 외부에서 지정된 구조(텍스트·레퍼런스·3D 프록시 등)를 충실히 픽셀로 옮기는 '렌더러'로 역할이 바뀌고 있다는 관점에서 340여 편의 연구와 72개 시스템을 체계적으로 정리한 서베이 논문이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.02428" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.02428" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</li>
+<li><strong>저자</strong>: Xinye Li, Liuzhou Zhang, Te Sun 외 다수 (CUHK, HKUST(GZ), SJTU, CASIA, 푸단대, NUS 등 18개 기관 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.02428v1 [cs.CV] (2026년 12월 1일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://genrender-hub.github.io">genrender-hub.github.io</a> / <a href="https://github.com/GenRender-Hub/Awesome-Generative-Renderers">GitHub: Awesome-Generative-Renderers</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.02428">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>비디오 생성 모델이 장면을 처음부터 끝까지 만들어내는 '발명가'에서, 외부에서 지정된 구조(텍스트·레퍼런스·3D 프록시 등)를 충실히 픽셀로 옮기는 '렌더러'로 역할이 바뀌고 있다는 관점에서 340여 편의 연구와 72개 시스템을 체계적으로 정리한 서베이 논문이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>전통적인 컴퓨터 그래픽스는 장면 구성(누가 어디에 있고 어떻게 움직이는가)과 렌더링(그것을 픽셀로 바꾸는 과정)을 분리해 왔지만, 초기 텍스트-투-비디오 모델은 이 두 역할을 하나의 네트워크에 합쳐버렸다. 최근에는 '무엇이 화면에 나오고 어떻게 움직이는가'에 대한 결정이 점점 더 상류(upstream)로 이동하고 있다—처음에는 상세한 프롬프트로, 다음엔 레퍼런스 이미지·클립으로, 이제는 아티스트·프로그램·게임 엔진·시뮬레이터가 만든 명시적인 공간 프록시(spatial proxy)로. 저자들은 이렇게 사용되는 비디오 모델을 'generative renderer(생성형 렌더러)'라 부르고, 이러한 분리가 왜 지금 일어나고 있는지, 왜 유용한지, 2023년 파이프라인과 2026년 시스템이 어떻게 다른지를 분석한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>외부 입력을 커버리지·정밀도·권한(authority) 세 축으로 정리한 '사양 사다리(specification ladder)'를 제안: Tier 0(텍스트 프롬프트), Tier 1(피사체 레퍼런스), Tier 2(이미지·클립·오디오·타임드 텍스트의 조합), Tier 3(외부에서 구성된 구조, 생성 전 고정(3a) 또는 생성 중 스트리밍(3b)).</li>
+<li>왜 지금 외부 사양이 확산되는지(물리적 일관성, 장기 기억, 반복 비용)와 왜 2026년형 렌더러가 2023년형과 다른지(지속적 프로그램 상태, 상업 모델의 네이티브 클레이 레퍼런스, 실시간 스트리밍)를 분석.</li>
+<li>Tier 3를 중심으로 인터페이스·프록시 해석·학습·스트리밍·준수(adherence) 평가를 체계적으로 검토하고 검증된 참고문헌 목록 및 시스템 마스터 테이블(부록 B) 제공.</li>
+<li>암묵적(implicit) 엔드-투-엔드 비디오 월드 모델과의 비교(9장) 및 이 분업이 다시 엔드-투-엔드로 회귀할 수 있는 3가지 구체적 조건 제시.</li>
+</ul>
+<h2>방법론</h2>
+<p>저자들은 비디오 생성에서 결정해야 하는 8가지 콘텐츠 요소를 외형 사양(정체성·외형·음성·스타일)과 시공간 사양(레이아웃·모션·카메라·이벤트)으로 나누고, 어떤 요소가 모델 외부에서 명시적으로 결정되는지에 따라 모델이 '렌더러'로 작동하는 정도를 요소별로 정의한다. 또한 "조건이 과도하게 영향력을 행사하는(overreach)" 문제—레퍼런스가 의도하지 않은 요소(예: 포즈, 배경)까지 복제해버리는 현상—와 이를 완화하는 기법들, 그리고 월드 상태(world state, 외부가 관리하는 진짜 상태)와 시각적 메모리(video model이 유지하는 표면 일관성 캐시)를 구분하는 공식화(식 1~3)를 제시한다. 분석은 창작 제작(디렉터가 결정), 인터랙티브 월드(엔진이 결정), 물리·체화 시뮬레이션(시뮬레이터가 결정)의 세 가지 응용 영역을 교차 비교하는 방식으로 이루어진다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>이 논문은 실험을 직접 수행하는 연구가 아니라, 2026년 8월~11월 사이 발표된 Tier-3 시스템 54개를 포함해 총 340여 편의 작업과 72개의 대표 시스템을 비교·종합하는 서베이다. 모든 수치는 원 논문에서 인용한 그대로이며 저자들이 재측정하지 않았다고 명시한다. 주요 관찰로는: 감독되지 않은 세계 모델은 PhyGenBench에서 물리 정확도가 0.475에 그치는 반면 편집 가능한 Blender 장면을 먼저 생성하면 0.558로 향상되고, 15개 오픈 인터랙티브 월드 모델 중 14개가 정적 장면의 기하를 왜곡하거나 드리프트를 보이는 등, 암묵적 월드 모델의 한계를 뒷받침하는 벤치마크 결과를 다수 인용한다. 또한 Tier-3 렌더러 54개 중 14개가 MiniMax-H3의 레퍼런스 시퀀스를 그대로 활용하는 등 아키텍처 수렴 양상도 정리한다.</p>
+<h2>한계점</h2>
+<p>저자들은 이 분업(비디오 모델=렌더러, 외부 시스템=구조 제공자) 구도가 영구적인 것이 아니라 경험적으로 검증 가능한 질문이라고 명시한다. 암묵적 엔드-투-엔드 모델이 (1) 장기 인터랙티브 롤아웃에서도 물리적 일관성을 내부적으로 유지하거나, (2) 텍스트·레퍼런스만으로 과제에 필요한 준수 수준(adherence)에 도달하거나, (3) 프록시를 구축·갱신하는 비용이 더 강력한 생성기로 직접 샘플링하는 비용보다 커진다면, 이 분업은 다시 엔드-투-엔드 생성 쪽으로 돌아갈 수 있다고 본다. 세 번째 조건(비용)에 대해서는 아직 검증이 부족하다고 밝힌다. 또한 외부화(externalization)에는 레퍼런스/프록시 저작 비용, 조건 준비 지연, 프록시 유출(leakage), 불완전한 핸드오프 같은 추가 비용이 따른다는 점도 한계로 지적한다.</p>
+<h2>시사점</h2>
+<p>비디오 생성 연구와 제품을 설계할 때, 모델에 모든 것을 맡기기보다 외부 시스템(엔진·프로그램·시뮬레이터)이 레이아웃·모션·이벤트 같은 시공간 구조를 관리하고 비디오 모델은 표면적 사실성(재질·조명·머리카락 등)을 채우는 역할 분담이 실무적으로 유리할 수 있음을 시사한다. 이는 코딩 에이전트, 게임 엔진, 로보틱스 분야에서 비디오 생성 모델을 어떻게 통합할지에 대한 설계 지침(통합 인터페이스 계약, 엔티티 기반 장기 기억, 하이브리드 절차적-신경망 렌더링 등 6가지 향후 연구 방향)을 제시하며, 향후 벤치마크·거버넌스(동의, 워터마킹, 라이선스) 설계에도 실질적인 참고가 된다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.02428" target="_blank" rel="noopener">huggingface.co/papers/2612.02428</a> · 2026-12-03</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>MemRSI</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-04</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 33</span>
+    </div>
+    <h1 class="article-title">MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution</h1>
+    <p class="article-title-ko">MemRSI: 재귀적 정책-하네스 진화를 통한 자기개선형 메모리 에이전트 학습</p>
+    <p class="article-sub">개인화 에이전트의 메모리 관리 정책(policy)과 그 정책을 학습시키는 학습 틀(harness)을 재귀적으로 함께 진화시켜, 정책이 스스로 자신의 실패를 진단하고 학습 방식 자체를 개선하도록 하는 프레임워크 MemRSI를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.36706" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.36706" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: MemRSI: Learning Self-Improving Memory Agents via Recursive Policy–Harness Evolution</li>
+<li><strong>저자</strong>: Litong Liu, Tianxin Wei 등 (Meta AI, Georgia Tech, UIUC, Stanford, NUS 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2611.36706v1 [cs.CL] (2026-11-26)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.36706">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>개인화 에이전트의 메모리 관리 정책(policy)과 그 정책을 학습시키는 학습 틀(harness)을 재귀적으로 함께 진화시켜, 정책이 스스로 자신의 실패를 진단하고 학습 방식 자체를 개선하도록 하는 프레임워크 MemRSI를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>장기간에 걸쳐 상호작용하는 개인화 에이전트는 과거 대화에서 얻은 정보를 적절히 기억하고 갱신해야 한다. 최근에는 강화학습으로 메모리 관리 정책을 학습시키는 접근이 등장했지만, 이러한 학습·평가 루프는 보통 사전에 설계된 고정된 '하네스'(상호작용 방식, 피드백 구조, 정책 업데이트 방식 등을 결정하는 틀) 위에서 이루어진다. 문제는 정책이 개선될수록 남아있는 실패 양상과 학습상 필요가 달라지는데, 고정된 하네스는 이에 맞춰 조정되지 않아 학습이 정체되는 한계가 있다는 점이다. 특히 메모리 에이전트는 상태가 지속되고 연산들이 서로 의존적이기 때문에(예: 이전 기록을 나중에 업데이트가 덮어씀), 이런 재조정의 필요성이 더욱 크다.</p>
+<h2>핵심 기여</h2>
+<p>1) 구조화된 메모리 뱅크, 검증된 연산, 원본 근거(evidence), 결과 피드백을 통합한 '상태 유지형 멀티모달 메모리 환경'을 설계했다. 2) 정책과 학습 하네스가 함께 진화하는 '재귀적 정책-하네스 진화(Recursive Policy-Harness Evolution)' 메커니즘을 도입했다. 매니저(정책)가 자신의 경험을 바탕으로 하네스 수정안을 제안하고, 이를 적용해 추가 학습했을 때 실제로 메모리 품질이 개선될 때만 그 수정을 채택하는 구조다. 3) 4B~27B 규모의 다양한 메모리 매니저, GPT·Claude 등 다양한 답변 모델에 대한 광범위한 실험으로 효과를 검증했다.</p>
+<h2>방법론</h2>
+<p>Memory-R1과 유사하게 메모리 작성을 담당하는 학습 가능한 '매니저'와 메모리를 읽어 질문에 답하는 고정된 '답변 에이전트'를 분리한다. 메모리 뱅크는 현재 유효한 지식(State), 날짜별 사건 이력(History), 개별 근거 기록(Records) 세 계층으로 구성되며, 모든 항목은 원본 근거와 그 항목을 만든 연산에 연결되어 추적 가능하다. 학습은 세 단계로 이뤄진다: (1) 메모리 환경 구축, (2) SFT와 상태 조건부 GRPO(SC-GRPO)를 이용한 매니저 초기 학습, (3) 재귀적 정책-하네스 진화 — 매니저가 자신의 성공·실패를 반성(reflect)하고, 하네스 수정안을 제안(propose)하며, 추가 학습으로 유틸리티가 개선되는 경우에만 그 변경을 유지(evolve)하는 과정을 반복한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Mem-Gallery, MemEye, LoCoMo 세 가지 멀티모달 장기 대화 메모리 벤치마크와 5개의 추가 전이 평가 환경(MemLens, LongMemEval, LongMemEval-v2 Web/Enterprise, PersonaMem)에서 11개의 베이스라인(학습 불필요 방식 9개, 학습된 매니저 2개)과 비교했다. MemRSI는 세 주요 벤치마크에서 가장 강한 베이스라인(UniversalRAG)보다 평균 8.6점 높은 점수(77.5)를 기록했으며, 자체 모델로 메모리를 작성·답변하는 GPT-5.6 Luna, Claude Sonnet 5보다도 우수했다. 구성 요소별 분석(ablation)에서는 구조화된 메모리 뱅크(78.2→83.8), SFT(→85.6), SC-GRPO, 그리고 재귀적 진화(+2.4점, 85.6→88.0)가 각각 점진적으로 기여함을 확인했다. Mem-Gallery로만 학습한 정책이 별도 적응 없이 7개의 미학습 환경 전부에서 최대 11.3점까지 개선을 보였으며, 4B~27B의 다양한 모델 크기와 GPT·Claude 등 다양한 답변 모델에도 이득이 전이되었다. 특히 재귀적 하네스 진화는 고정 하네스로 학습이 포화된 이후에도 추가적인 개선(크레딧 구조를 세션 단위에서 개별 결정 단위로 세분화하는 방향)을 가능하게 했으며, 반대로 메모리 뱅크 구조 자체를 수정하는 시도는 오히려 성능을 저해했다(−4.6점).</p>
+<h2>한계점</h2>
+<p>MemRSI는 주로 멀티모달 대화 기반 개인 비서 시나리오를 위해 개발되었으며, 웹 에이전트 궤적으로의 전이만 평가되었을 뿐 임바디드(embodied) 에이전트나 다중 에이전트 시스템처럼 다른 형태의 상호작용·피드백이 필요한 환경은 다루지 않았다. 재귀적 진화 실험은 9B·27B 매니저와 Mem-Gallery 벤치마크를 기준으로 수행되었고, 하네스 중에서도 피드백/정책 업데이트 관련 수정만 효과가 있었으며 메모리 뱅크 구조 자체의 수정은 도움이 되지 않았다(다른 환경에서는 다를 수 있음).</p>
+<h2>시사점</h2>
+<p>메모리 관리 정책의 성능 향상이 정체되는 근본 원인이 '학습 하네스가 고정되어 있다는 것' 자체일 수 있음을 보여주며, 정책과 학습 틀을 함께 재귀적으로 진화시키는 접근이 단순히 더 오래 학습하는 것보다 효과적임을 입증한다. 특히 각 매니저가 자신의 실패로부터 스스로 제안한 수정이, 더 강력한 범용 모델(GPT)이 제안한 수정보다도 나은 결과를 낳았다는 점은, 자기 진단에 기반한 자기개선(self-improvement)이 단순한 모델 능력보다 중요할 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.36706" target="_blank" rel="noopener">huggingface.co/papers/2611.36706</a> · 2026-12-04</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

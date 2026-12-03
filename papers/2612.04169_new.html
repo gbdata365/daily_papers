@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>드라이브블록스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-04</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 40</span>
+    </div>
+    <h1 class="article-title">DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory</h1>
+    <p class="article-title-ko">드라이브블록스: 코드 정의 블록 월드와 인스턴스 메모리를 활용한 주행 영상 생성</p>
+    <p class="article-sub">실제 주행 장면을 코드로 정의된 '블록 월드'로 변환한 뒤 이를 조건으로 영상 디퓨전 모델을 구동하고, 인스턴스 단위 KV 캐싱으로 긴 롤아웃에서도 등장 객체의 일관성을 유지하는 주행 영상 생성 모델 DriveBlox를 제안했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.04169" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.04169" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory</li>
+<li><strong>저자</strong>: Min-Seop Kwak, Hyelin Nam, Yunhao Luo, Praveen Abbaraju, Subrata Kumar Kundu, Seungryong Kim, Jeong Joon Park (University of Michigan, Astemo Americas, KAIST)</li>
+<li><strong>출처</strong>: arXiv:2612.04169v1 [cs.CV] (2026년 12월 2일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://minseop-kwak.github.io/DriveBlox/">https://minseop-kwak.github.io/DriveBlox/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.04169">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실제 주행 장면을 코드로 정의된 '블록 월드'로 변환한 뒤 이를 조건으로 영상 디퓨전 모델을 구동하고, 인스턴스 단위 KV 캐싱으로 긴 롤아웃에서도 등장 객체의 일관성을 유지하는 주행 영상 생성 모델 DriveBlox를 제안했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>영상 생성 모델은 임의의 교통 시나리오를 렌더링할 수 있는 주행 시뮬레이터로서 큰 가능성을 지니지만, 정밀한 장면 제어와 긴 롤아웃에서의 일관성이라는 두 요건을 동시에 만족해야 한다. 기존 주행 영상 생성기들은 교통 참여자와 도로 구조에만 조건을 걸고 정적인 배경과 자차(ego) 움직임은 충분히 특정하지 못하며, 새 장면을 만들려면 수작업 주석이나 센서 데이터가 필요해 비용이 크다. 또한 프레임 단위로 KV 토큰을 캐싱하는 기존 방식은 캐시가 빠르게 커져 가지치기가 필요하고, 같은 범주(예: 차량)의 여러 인스턴스가 있을 때 어떤 토큰이 어느 객체에 속하는지 구분하지 못한다.</p>
+<h2>핵심 기여</h2>
+<p>(1) 단일 이미지나 영상으로부터 폐루프(closed-loop) 코딩 에이전트가 정적·동적 인스턴스를 각각 편집 가능한 3D 블록으로 표현하는 '코드 정의 블록 월드'를 구축하는 실→가상(real-to-sim) 파이프라인을 제안한다. (2) 이 블록 월드의 뷰-공간 렌더링을 조건으로 사용하는 영상 디퓨전 모델을 통해 가상→실(sim-to-real) 생성을 수행한다. (3) 각 블록이 명시적인 정체성과 포즈를 가지므로, 인스턴스별 토큰을 가장 완전한 관측 시점에서 캐싱하고 재등장 시 해당 블록이 투영되는 위치에 재임베딩하는 인스턴스 단위 KV 캐싱을 도입해, 프레임 단위 캐싱보다 약 24배 적은 토큰만 주의(attend)하도록 한다.</p>
+<h2>방법론</h2>
+<p>실→가상 단계에서는 LLM 에이전트가 지속적인 파이썬 커널 위에서 기성 인지 모델들을 도구로 사용하며 피드백 루프(예: "지붕 15개가 스카이라인 위로 솟아 있으니 낮춰야 한다")를 통해 코드로 블록 월드를 구성한다. 이는 3DGS 기반 신경 재구성과 달리 세밀한 기하·외형 복원을 목표로 하지 않고, 저비용으로 직관적으로 제어 가능하면서도 공간 정확도와 물리적 속성을 보존하는 추상 표현을 지향한다. 가상→실 단계에서는 Cosmos-Predict2.5-2B 비디오 디퓨전 모델의 DiT·VAE·텍스트 인코더는 고정한 채, 블록 월드 렌더링을 입력으로 받는 7개 블록의 제어 분기만 학습한다. 이후 KV 캐싱 단계에서는 제어 분기를 고정하고 기본 블록들을 미세조정한다. 인스턴스 단위 캐싱은 각 블록의 식별자와 포즈를 이용해 저장된 토큰을 재등장 위치로 워프(warp)된 RoPE와 함께 재배치함으로써 적은 토큰으로도 정체성을 유지한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Waymo Open, Argoverse 2, nuPlan, nuScenes, Human3.6M 등에서 수집한 약 1만 2천 개 장면으로 학습했으며, nuScenes 검증 세트에서 평가했다. 일반 주행 시나리오(111개 맑은 날 장면)에서 DriveBlox는 TrackDiffusion, Panacea, DreamForge, MagicDrive-V2 대비 대부분의 제어성 지표에서 우수했고(mIoU 0.705, R@0.5 84.9%), 시각적 품질도 경쟁력 있었다. 분포 밖의 반사실적(counterfactual) 시나리오(스핀아웃, 미끄러짐 등 20개 장면)에서는 명령된 위치에 차량을 98.1%의 프레임에서 정확히 배치했고, 29개 보류 장면에서의 장기 인스턴스 일관성 평가에서는 재등장 차량의 재식별 정확도를 기존 최대 11.0%에서 45.6%로 크게 끌어올렸다. 이 인스턴스 메모리 모듈을 다른 백본(Wan2.1-VACE)에 그대로 적용해 보행자·얼굴 재식별 실험에서도 효과가 확인되었으며, 55초 분량의 장기 주행 영상 생성에서 Epona·MAGI-1은 20초 내 붕괴하는 반면 DriveBlox는 일관성을 유지했다.</p>
+<h2>한계점</h2>
+<p>논문에서 명시적인 '한계점' 절은 따로 제시되지 않았다. 다만 본문에서 드러나는 제약으로, 실→가상 변환이 폐루프 코딩 에이전트와 기성 인지 도구(perception tools)의 정확도에 의존하며, 가상→실 생성은 고정된 사전학습 비디오 디퓨전 백본(Cosmos-Predict2.5-2B)의 표현력 범위 내에서 이루어진다는 점을 들 수 있다.</p>
+<h2>시사점</h2>
+<p>저자들은 블록 수준의 추상화만으로도 실제 주행 장면의 구조·정체성·모션을 충분히 보존하면서 사실적인 렌더링이 가능함을 보였으며, 이러한 코드 기반 블록 월드 조건화가 주행을 넘어 제어 가능하고 지속성 있는 범용 월드 모델로 나아가는 실용적인 경로가 될 수 있다고 제안한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.04169" target="_blank" rel="noopener">huggingface.co/papers/2612.04169</a> · 2026-12-04</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

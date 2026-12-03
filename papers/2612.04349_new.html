@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>올바른 관점에서 모션 보기</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-04</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 59</span>
+    </div>
+    <h1 class="article-title">Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</h1>
+    <p class="article-title-ko">올바른 관점에서 모션 보기: 질문 정렬 상대 궤적을 통한 MLLM의 4D 이해 능력 개선</p>
+    <p class="article-sub">멀티모달 대규모언어모델(MLLM)이 3D 궤적을 질문이 요구하는 관찰자 시점(기준 위치·방향)에 맞춰 "상대 궤적"으로 변환해 학습하면, 세계 좌표계 궤적을 그대로 주는 것보다 4D(3D+시간) 질의응답 성능이 크게 향상된다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.04349" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.04349" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</li>
+<li><strong>저자</strong>: KAIST AI 및 NAVER Cloud 공동 연구팀 (Woojeong Jin 외)</li>
+<li><strong>출처</strong>: arXiv:2612.04349v1 [cs.CV] (2026년 12월 2일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://cvlab-kaist.github.io/Quartet4D">https://cvlab-kaist.github.io/Quartet4D</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.04349">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>멀티모달 대규모언어모델(MLLM)이 3D 궤적을 질문이 요구하는 관찰자 시점(기준 위치·방향)에 맞춰 "상대 궤적"으로 변환해 학습하면, 세계 좌표계 궤적을 그대로 주는 것보다 4D(3D+시간) 질의응답 성능이 크게 향상된다.</p>
+<h2>배경 및 문제의식</h2>
+<p>동영상 속 객체·카메라의 3D 움직임을 이해하는 4D 이해는 MLLM에게 여전히 어려운 과제다. 3D 궤적은 명시적인 움직임 정보를 제공하지만, 동일한 3D 움직임도 "누구의 관점에서, 어떤 기준축으로" 보느냐에 따라 전혀 다르게 해석된다(예: 같은 자동차의 이동이 관찰자 A에게는 오른쪽, B에게는 왼쪽으로 보임). 기존 연구들은 질문에 맞춰 어떤 대상을 추적할지는 고려했지만, 질문이 요구하는 기준 위치·방향까지 궤적 표현에 반영하지는 않았다.</p>
+<h2>핵심 기여</h2>
+<p>(1) 통제된 실험을 통해, 세계 좌표계 궤적은 4D QA 성능 향상에 제한적이며 질문의 관점에 맞춘 "상대 궤적"이 훨씬 효과적임을 입증했다. (2) 질문이 요구하는 대상과 관점(기준 위치·방향)을 영상에서 접지(grounding)하고, 이를 바탕으로 상대 궤적을 구성·학습하는 프레임워크 Quartet4D를 제안했다. (3) DSI-Bench, VLM4D 등 외부 벤치마크에서 여러 MLLM 백본에 걸쳐 일관된 성능 향상을 보였다.</p>
+<h2>방법론</h2>
+<p>Quartet4D는 세 단계로 구성된다. ① Grounding 모듈이 질문과 영상으로부터 추적 대상(TARGET), 기준 원점(ORIGIN), 기준 방향(ORIENTATION) 등을 구조화된 필드로 예측하고, 필요한 경우 세그멘테이션 마스크와 회전행렬도 함께 생성한다. ② 외부 비디오 geometry 모델(D4RT)로 추출한 월드 좌표계 3D 궤적을 위 기준 원점·축을 이용해 좌표 변환하여 "질문에 맞춰진" 상대 궤적을 얻는다(식: xt = Cₜᵗ(pₜ − oₜ)). ③ 이 상대 궤적을 위치·모션·시간·유효성 등 16차원 특징으로 인코딩해 토큰화하고, Trajectory-QA MLLM이 영상·질문과 함께 처리해 답을 생성한다. 학습은 grounding 손실(역할 분류, 마스크, 회전, 시간적 일관성)과 QA 손실(정답 토큰 생성)로 구성된다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>BEDLAM2와 Koala-36M 기반으로 35,169개 질문(합성 48%, 실제 52%)을 담은 Quartet4D-Train을 구축했고, Qwen3.5(2B/4B/9B)와 Qwen3-VL-8B를 QA 백본으로 사용했다. DSI-Bench와 VLM4D에서 Quartet4D는 동일한 백본·학습 데이터 조건에서 GSM, GeoSR-4D 등 기존 4D 특화 모델을 능가했으며, Qwen3.5-9B 기준 DSI-G 51.9점으로 비독점(non-proprietary) 모델 중 최고 성능을 기록했다. 자체 검증셋(Quartet4D-Val)에서도 7개 범주 전반에서 SFT·GSM·GeoSR-4D 대비 우수했다. Ablation 결과, 궤적 정보를 제거하면(Zero Geometry) 성능이 떨어지고, grounding과 궤적 추정 정확도가 모두 높을 때(Ground Truth 조건) 성능이 가장 좋아 모델이 실제로 궤적 증거를 활용함을 확인했다.</p>
+<h2>한계점</h2>
+<p>논문에 구체적인 한계점 섹션(부록 A6)이 있으나 본문에서 상세 내용은 확인되지 않음. 다만 실험 결과로부터 유추하면, Quartet4D의 성능은 외부 geometry 모델(D4RT)이 추정한 3D 궤적의 정확도와 grounding 모듈의 예측 정확도에 크게 의존하며, 두 요소에 오차가 있으면 QA 성능이 함께 저하된다.</p>
+<h2>시사점</h2>
+<p>움직임을 표현하는 좌표계 자체를 질문의 관점에 맞추는 것이 MLLM의 4D 공간 추론 학습에 핵심적인 요소임을 보여준다. 이는 단순히 "어떤 정보를 더 주는가"보다 "정보를 어떤 기준틀로 표현하는가"가 모델 학습에 중요하다는 점을 시사하며, 로봇 내비게이션, 자율주행, 영상 기반 공간 추론 등 관점 의존적 동작 해석이 필요한 응용 분야로 확장될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.04349" target="_blank" rel="noopener">huggingface.co/papers/2612.04349</a> · 2026-12-04</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

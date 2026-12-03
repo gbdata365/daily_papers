@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>왬더러</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2026-12-04</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 40</span>
+    </div>
+    <h1 class="article-title">WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</h1>
+    <p class="article-title-ko">왬더러: 일관된 이동을 위한 공간 정합 월드-액션 모델</p>
+    <p class="article-sub">카메라 궤적(행동)과 시각 관측(영상)을 공간적으로 정렬된 토큰으로 함께 생성해, 목표 지점까지의 미지의 이동 경로를 영상-행동이 서로 일치하도록 상상해내는 월드-액션 모델 WAMderer를 제안했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.04359" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.04359" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</li>
+<li><strong>저자</strong>: Siyoon Jin, Dahyun Chung, Deokhwa Kim, Kwonyoung Kim, Seungryong Kim, Somi Jeong (KAIST AI, NAVER LABS)</li>
+<li><strong>출처</strong>: arXiv:2612.04359v1 [cs.CV] (2026년 12월 2일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://cvlab-kaist.github.io/WAMderer/">https://cvlab-kaist.github.io/WAMderer/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.04359">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>카메라 궤적(행동)과 시각 관측(영상)을 공간적으로 정렬된 토큰으로 함께 생성해, 목표 지점까지의 미지의 이동 경로를 영상-행동이 서로 일치하도록 상상해내는 월드-액션 모델 WAMderer를 제안했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>희소한 1인칭 관측과 목표 이미지만으로 미지의 공간을 가로지르는 이동을 상상하려면 "어디로 이동할지"와 "무엇이 보일지"를 동시에 예측해야 한다. 기존의 카메라 제어 영상 생성이나 월드 모델은 미리 정해진 카메라 궤적을 따라 영상을 생성하지만, 미지의 영역에서는 타당한 궤적 자체가 알려져 있지 않다. 또한 카메라 궤적과 영상을 함께(joint) 생성하는 최근 연구들도 영상상의 시점 변화와 예측된 카메라 이동이 서로 불일치하는 "영상-행동 불일치(video-action mismatch)" 문제를 겪는다. 즉 시각적으로는 그럴듯한 영상을 만들어도, 그 영상이 실제로는 모델이 예측한 궤적과 다른 움직임을 보여주는 경우가 많다.</p>
+<h2>핵심 기여</h2>
+<p>(1) 이미지에 정렬된 카메라-레이 토큰과 시각 토큰을 별도로 유지하면서 동일한 사전학습 비디오 VAE와 공유 시공간 위치 인코딩으로 결합하여, 두 모달리티가 공유 셀프 어텐션을 통해 공간적으로 상응하는 정보를 교환하도록 하는 공간 정합(spatially grounded) 월드-액션 생성 프레임워크 WAMderer를 제안한다. (2) 목표 지향적이고 기하학적으로 일관된 이동을 유도하기 위해 깊이 예측 보조 분기와 기하 기반 잔차 일관성(residual consistency) 손실을 결합한다. (3) RGB·깊이·카메라 포즈가 정렬된 CARLA 이동 데이터셋을 구축하고, 생성된 영상과 예측 궤적 간의 일치도를 평가하는 영상-행동 일관성(video-action coherence) 지표를 새로 제안한다.</p>
+<h2>방법론</h2>
+<p>카메라 모션은 이미지에 정렬된 조밀한 카메라-레이 토큰으로 표현되어 시각 토큰과 동일한 비디오 VAE로 인코딩되며, 사전학습된 비디오 디퓨전 트랜스포머(DiT) 내에서 함께 모델링된다. 두 모달리티는 채널 단위로 합치지 않고 별도 토큰으로 유지되어 공유 셀프 어텐션으로 선택적으로 정보를 교환하며, 공유 3D RoPE(회전 위치 인코딩)를 사용해 서로 다른 해상도에서도 공간적 대응 관계를 유지한다. 목표 지향성을 위해 카메라-레이 특징으로부터 목표까지의 상대 방향·거리를 예측하는 목표 인지(goal-aware) 감독을 추가하고, 외형 유사성에 의존하지 않도록 목표 이미지를 증강한다. 또한 DiT의 중간 특징에서 디스패리티(깊이)를 예측하는 보조 깊이 분기를 두어 장면 구조를 인식하게 하고, 정답 깊이와 카메라 포즈로 유도한 와핑(warping)을 이용해 서로 다른 시점 간 시각 잠재 표현의 재구성 잔차가 일관되도록 하는 기하 기반 잔차 일관성 손실을 적용한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>CARLA 합성 데이터셋 검증 분할과 미지의 실세계 1인칭 내비게이션 벤치마크(LookOut)에서 평가했다. 영상 전용 생성, 포즈 추정 후 생성, 계획 후 생성, 기존 결합 월드-액션 모델(Aether) 등 네 범주의 기법과 비교한 결과, WAMderer는 전반적인 지표에서 우수한 성능을 보였다. 특히 Aether 대비 행동 충실도(Action Faithfulness)와 영상 모션 정확도(Video Motion Accuracy)를 모두 개선했으며, 깊이 추정 정확도와 영상-행동 일관성 지표(AbsRel 0.175 대 0.506, RotErr 1.864 대 4.134 등)에서 큰 격차로 앞섰다. 제거 실험(ablation)에서는 공간 정합 액션 토큰, 목표 인지 감독, 깊이 예측, 잔차 일관성을 단계적으로 추가할 때마다 목표 도달 성공률과 영상-행동 일관성이 함께 개선됨을 확인했다.</p>
+<h2>한계점</h2>
+<p>현재 프레임워크는 예측 구간을 살짝 넘어선 지점에 목표 이미지가 주어지는 고정 길이의 목표 지향 이동에 초점을 맞추고 있어, 더 먼 목표나 다른 형태의 목표 지정 방식은 다루지 않았다. 개방형(open-ended) 영상 생성이 아니라 두 관측 사이의 경계가 있는 이동만을 모델링하며, 더 긴 경로로 확장하려면 계층적 하위 목표 계획과 구간 간 일관성 유지가 과제로 남는다. 또한 기하 기반 일관성 손실이 학습 시 깊이와 카메라 포즈에 의존하므로, 기하학적 주석이 없는 영상에는 직접 적용하기 어렵다.</p>
+<h2>시사점</h2>
+<p>이 연구는 월드-액션 모델이 단순히 시각적으로 그럴듯한 영상을 만드는 것만으로는 충분하지 않으며, 생성된 영상과 예측된 행동이 기하학적으로 서로 일치해야 한다는 점을 강조한다. 공간 정합적 토큰 설계와 기하 기반 보조 감독이 이러한 일관성을 확보하는 데 효과적임을 보이며, 향후 가상 탐방·목표 지향 시각 예측·내비게이션 등에 적용될 수 있는 기반을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.04359" target="_blank" rel="noopener">huggingface.co/papers/2612.04359</a> · 2026-12-04</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

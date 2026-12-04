@@ -1,0 +1,132 @@
+<meta charset="UTF-8">
+<title>그라운데드 폴리시 러닝</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-05</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 32</span>
+    </div>
+    <h1 class="article-title">Grounded Policy Learning for Computer Use Agents</h1>
+    <p class="article-title-ko">그라운데드 폴리시 러닝: 컴퓨터 사용 에이전트를 위한 접지된 정책 학습</p>
+    <p class="article-sub">화면을 읽지 않고도 그럴듯한 다음 행동을 예측하도록 학습된 컴퓨터 사용 에이전트(CUA)의 "비접지(ungrounded)" 행동 문제를, 현재 화면과 일치하는 행동에 보상을 주는 강화학습 기법인 Grounded Policy Learning(GPL)으로 해결한 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.04357" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.04357" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Grounded Policy Learning for Computer Use Agents</li>
+<li><strong>저자</strong>: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin (KAIST, 일부 저자는 서울대학교 소속 겸임)</li>
+<li><strong>출처</strong>: arXiv:2612.04357v1 [cs.AI] (2026년 12월 2일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음 (논문 상단에 프로젝트 페이지·코드·벤치마크 아이콘 링크가 표시되어 있으나 본문에 URL 텍스트로는 제시되지 않음)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.04357">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>화면을 읽지 않고도 그럴듯한 다음 행동을 예측하도록 학습된 컴퓨터 사용 에이전트(CUA)의 "비접지(ungrounded)" 행동 문제를, 현재 화면과 일치하는 행동에 보상을 주는 강화학습 기법인 Grounded Policy Learning(GPL)으로 해결한 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>멀티모달 대형언어모델(MLLM)을 기반으로 한 컴퓨터 사용 에이전트는 스크린샷을 입력으로 받아 마우스·키보드 조작을 수행하며 수십 단계에 걸친 장기 과업을 처리한다. 그러나 이러한 에이전트는 인간 시연 데이터에 대한 모방학습(imitation learning)으로 학습되는데, 시연 데이터에서는 거의 모든 행동이 의도한 효과를 내기 때문에 에이전트가 지시문과 과거 행동만으로 다음 행동을 예측하는 지름길을 학습하게 된다. 그 결과 에이전트는 실제로 화면에 나타난 상태가 아니라 "과업상 당연히 그래야 할 것 같은" 상태를 가정하고 행동한다. 예를 들어 토글 버튼을 클릭했지만 실제로는 아무 변화가 없었는데도 에이전트는 토글이 켜졌다고 믿고 작업을 완료했다고 보고하는 식이다. 기존 연구들은 추론 시점에 별도의 검증 모듈(실행 가능성 체크, 외부 비평자 모델 등)을 두거나, 실패한 궤적으로부터 선호 쌍을 구성해 학습하는 방식으로 이 문제에 접근했지만, 전자는 매 단계 추가 연산 비용이 들고 행동을 만들어낸 것과 동일한 인지 과정에 의존하는 한계가 있으며, 후자는 "행동이 과업에 성공했는가"를 보상하지 "행동이 현재 화면에 부합하는가"를 보상하지는 않는다는 한계가 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>효과성</strong>: GPL은 OSWorld-Verified 벤치마크에서 Qwen3.5-9B의 성공률을 37.6%에서 48.0%로, UI-Venus-2-9B의 성공률을 63.6%에서 68.3%로 끌어올렸다.</li>
+<li><strong>접지된 행동</strong>: 새로 제안한 CUASense 벤치마크 상의 화면 민감도 지표(SSI)를 Qwen3.5-9B 기준 54.7에서 63.0으로, UI-Venus-2-9B 기준 72.1에서 75.5로 향상시켜, 학습된 정책의 행동이 과거 이력이 아니라 실제 현재 화면을 따른다는 것을 보였다.</li>
+<li><strong>효율성</strong>: 환경과의 실시간 상호작용이나 추가적인 사람의 주석 작업 없이, SFT(지도 미세조정)를 위해 이미 수집된 AgentNet 궤적 중 단 1천 개만을 활용한다.</li>
+<li><strong>범용성</strong>: 범용 MLLM(Qwen3.5-9B)과 컴퓨터 사용에 특화된 모델(UI-Venus-2-9B) 모두에 효과가 있으며, 롤아웃과 화면 설명을 정책 스스로 생성한 경우에도 효과가 유지된다.</li>
+</ul>
+<h2>방법론</h2>
+<p>GPL은 기존 궤적 데이터로부터 "반사실적 상태 쌍(counterfactual state pairs)"을 구성하고, 이를 이용해 에이전트가 현재 화면에 부합하는 행동을 선호하도록 강화학습(선호 최적화) 하는 프레임워크이다.</p>
+<ol>
+<li><strong>화면 설명을 동반한 정책</strong>: 정책은 행동을 하기 전에 현재 화면에 대한 설명(여러 개의 사실 진술 문장 목록)을 먼저 작성한 뒤 행동을 출력한다. MLLM이 궤적의 각 단계를 이 화면 설명으로 주석 처리한다.</li>
+<li><strong>반사실적 상태 쌍 구성</strong>: 동일한 지시문·과거 행동·행동(정답)을 공유하면서, 화면 설명 또는 스크린샷만 다른 상태로 바꿔치기한 "반사실(counterfactual)" 샘플을 만든다.</li>
+<li><em>텍스트 반사실</em>: 현재 단계의 화면 설명 중 한 문장을 인접한(이전 또는 다음) 단계의 문장으로 바꿔치기한다.</li>
+<li><em>이미지 반사실</em>: OmniParser와 OCR로 모든 스크린샷의 UI 요소를 모아둔 "요소 뱅크"를 구축한 뒤, 현재 스크린샷의 한 요소를 동일 궤적 내 다른 상태(혹은 부재 상태)의 동일 요소로 실제 픽셀을 이용해 자연스럽게 교체한다.</li>
+<li><strong>그라운딩 보상 학습</strong>: DPO(direct preference optimization) 및 조건부 선호 최적화 기법(mDPO)을 차용하여, 정책이 주석된(정답) 응답을 텍스트 반사실·이미지 반사실 양쪽 모두보다 선호하도록 학습한다. 여기에 더해, 정답 응답의 로그우도가 참조 정책보다 떨어지는 것을 막는 "앵커(anchor)" 항을 추가해 선호 학습으로 인한 정답 응답 확률의 과도한 하락을 방지한다.</li>
+</ol>
+<p>전체 목적함수는 텍스트 DPO 손실, 이미지 DPO(mDPO) 손실, 앵커 손실의 합으로 구성되며, LoRA를 이용해 두 베이스 모델(Qwen3.5-9B, UI-Venus-2-9B)에 각각 1 에폭 학습을 적용한다.</p>
+<p>또한 저자들은 <strong>CUASense</strong>라는 새로운 벤치마크를 제안한다. CUASense는 AgentNetBench의 100개 궤적에서 뽑은 200개의 스왑 입력으로 구성되며, 최신 스크린샷만을 화면 수준 또는 요소 수준에서 교체했을 때 에이전트의 행동이 실제로 변하는 정도를 "화면 민감도 지수(Screen Sensitivity Index, SSI)"로 측정한다. SSI는 원본 화면에서의 행동 분포와 교체된 화면에서의 행동 분포 간 차이를, 정책 자체의 무작위성(같은 화면에서 반복 샘플링 시의 변동성)을 통제하면서 계산한 지표이다.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li><strong>학습 데이터</strong>: AgentNet 궤적 중 1,000개를 사용해 GPL-Data(반사실 쌍 집합)를 구성했으며, 화면 설명 주석은 Claude Sonnet 5.5가 수행했다.</li>
+<li><strong>평가</strong>: 361개 과업으로 구성된 OSWorld-Verified(OS/Office/Daily/Professional/Workflow 5개 범주)에서 스크린샷만을 관찰 정보로 사용하고 50스텝 예산의 탐욕적 디코딩으로 성공률을 측정했다.</li>
+<li><strong>주요 결과</strong>: GPL 적용 후 Qwen3.5-9B는 전체 성공률이 37.6%→48.0%로, UI-Venus-2-9B는 63.6%→68.3%로 상승했으며, Qwen3.5-9B의 경우 OS 범주에서는 54.2%→79.2%(+25.0%p)에 이르는 큰 향상을 보였다. CUASense에서는 Qwen3.5-9B의 SSI가 54.7→63.0, UI-Venus-2-9B가 72.1→75.5로 올랐고, 화면 수준 교체에서 개선 폭이 더 컸다.</li>
+<li><strong>상관관계 분석</strong>: 다양한 공개/독점 CUA 모델들에서 SSI와 OSWorld-Verified 성공률 사이에 양의 상관관계(피어슨 r=0.72, 스피어만 ρ=0.63)가 관찰되어, 화면에 더 민감하게 반응하는 에이전트일수록 과업 성공률도 높은 경향을 확인했다.</li>
+<li><strong>소거 실험(ablation)</strong>: 궤적 출처(사람 시연 vs. 정책 자체 롤아웃)나 화면 설명 작성 주체(외부 주석자 vs. 정책 자신)를 바꾸어도 GPL의 효과는 유지되어, 개선 효과가 특정 데이터 출처가 아닌 반사실 쌍 구조 자체에서 비롯됨을 보였다. 텍스트 반사실과 이미지 반사실을 각각 단독으로 사용해도 성능이 향상되지만(각각 40.6%, 41.9%), 두 가지를 모두 사용했을 때 가장 큰 향상(48.0%)을 보였다. 선호 목적함수의 구체적 형태(쌍별 DPO vs. 소프트맥스 변형)를 바꾸어도 효과는 유지되었다.</li>
+<li><strong>정성적 사례</strong>: 블루투스 토글 클릭이 실제로는 반영되지 않았음에도 기존 모델은 성공을 선언한 반면, GPL이 적용된 모델은 화면이 변하지 않았음을 인지하고 재시도하거나 과업이 불가능하다고 올바르게 보고하는 사례가 제시되었다.</li>
+</ul>
+<h2>한계점</h2>
+<p>논문에 별도의 "한계점" 절은 명시되어 있지 않으나, 본문 전반에서 다음과 같은 한계가 드러난다.
+- 학습에 사용된 반사실 쌍은 1천 개의 AgentNet 궤적에서 구성한 것으로, 데이터 규모가 상대적으로 작고 특정 데스크톱 환경(Ubuntu 가상머신, OSWorld)에 기반한 벤치마크에서 검증되었다.
+- 화면 설명 주석은 외부 MLLM(Claude Sonnet 5.5)이나 정책 자신이 생성하므로, 주석 자체의 오류나 편향이 반사실 쌍의 품질에 영향을 줄 수 있다.
+- GPL이 개선하는 것은 "현재 화면에 부합하는 행동을 하는가"라는 접지성(groundedness)이며, 이는 과업 성공률과 양의 상관관계를 보이지만 완전히 동일한 개념은 아니어서, 화면에 민감해졌다고 해서 항상 과업을 더 잘 수행한다는 보장은 없다.
+- 이미지 반사실 구성 시 OmniParser 및 OCR 기반 요소 탐지·매칭에 의존하므로, 이 파싱 파이프라인의 오류가 반사실 품질에 영향을 줄 수 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 컴퓨터 사용 에이전트의 고질적 문제인 "화면을 보지 않고 그럴듯하게 행동하는" 현상이 모방학습 자체의 구조적 한계에서 비롯됨을 지적하고, 추가적인 환경 상호작용이나 사람의 주석 없이 기존 시연 데이터만으로 이를 교정할 수 있는 실용적인 강화학습 기법을 제시했다는 데 의의가 있다. 또한 과업 성공 여부만으로는 드러나지 않는 "에이전트가 실제로 화면을 보고 판단하는지"를 정량적으로 측정하는 CUASense와 SSI 지표를 제안함으로써, 향후 컴퓨터 사용 에이전트 평가에서 성공률과 더불어 화면 접지성을 함께 고려해야 한다는 방향성을 제시한다. 범용 MLLM과 전문화된 컴퓨터 사용 모델 모두에 효과가 있었다는 점에서, GPL은 기존에 학습된 다양한 CUA 모델에 추가로 적용 가능한 범용적 후처리 학습 단계로 활용될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.04357" target="_blank" rel="noopener">huggingface.co/papers/2612.04357</a> · 2026-12-05</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

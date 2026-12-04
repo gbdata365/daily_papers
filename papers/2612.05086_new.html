@@ -1,0 +1,110 @@
+<meta charset="UTF-8">
+<title>서울월드모델2</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-05</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 83</span>
+    </div>
+    <h1 class="article-title">Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</h1>
+    <p class="article-title-ko">서울월드모델2: 실제 도시의 지상-상공 전역 에이전트형 시뮬레이션</p>
+    <p class="article-sub">자연어 질의 한 번으로 서울의 실제 지리·건물 데이터를 바탕으로 사건(홍수, 화재, 붕괴 등)의 위치·규모·관측 시점을 스스로 판단해, 지상부터 상공까지 한 모델로 일관된 시뮬레이션 영상을 생성하는 에이전트형 월드 모델(SWM2)을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.05086" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.05086" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</li>
+<li><strong>저자</strong>: Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim (KAIST AI, NAVER AI Lab, NAVER LABS, SNU AIIS 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.05086v1 [cs.CV] (2026년 12월 3일)</li>
+<li><strong>프로젝트 페이지</strong>: https://seoul-world-model-2.github.io</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.05086">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>자연어 질의 한 번으로 서울의 실제 지리·건물 데이터를 바탕으로 사건(홍수, 화재, 붕괴 등)의 위치·규모·관측 시점을 스스로 판단해, 지상부터 상공까지 한 모델로 일관된 시뮬레이션 영상을 생성하는 에이전트형 월드 모델(SWM2)을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존의 Seoul World Model(SWM1)은 거리뷰 사진과 기하학적 투영을 조건으로 자기회귀 방식의 영상을 생성해 서울 거리를 길게 탐험하듯 렌더링할 수 있었지만, 사용자가 카메라 경로와 텍스트 프롬프트를 일일이 지정해야 했고 관측 시점도 거리 수준(street level)에 머물렀다. 저자들은 이를 네 가지 한계로 정리한다. 첫째, "이 지역에 시간당 90mm 비가 오면?" 같은 질의는 지형 고도와 건물 기하 정보 없이는 답할 수 없다는 점(지리 공간적 근거 부족). 둘째, 태풍에 나무가 쓰러지는 등 국소적 사건은 검색된 참조 이미지가 평상시 모습만 담고 있어 텍스트 설명과 충돌하며 그럴듯하게 렌더링되지 않는다는 점(시나리오 제어 가능성 부족). 셋째, 사용자가 카메라 경로를 직접 지정하지 않고도 "서울의 어느 지역이 지진에 가장 취약한가" 같은 질문을 할 수 있어야 한다는 점(직관적 상호작용 부족). 넷째, 홍수처럼 지역 단위로 퍼지는 사건은 상공에서 보는 것이 가장 적합한데 SWM1은 거리 수준 관측에 머문다는 점(다중 스케일 커버리지 부족)이다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 세 가지 기여를 제시한다.
+1. 시나리오 제어 가능성과 정렬된 시뮬레이션 드래프트·캡션 생성을 개선하는 엔드투엔드 에이전트 워크플로를 제안했다.
+2. 이미지 검색증강생성(RAG)에서 한 걸음 나아가, 영상·도시 기록(지형·건물·도로망 등)·물리적 추론을 결합한 멀티모달 RAG로 전환해 실제 도시 조건에 시뮬레이션을 근거 짓는다.
+3. 기하 조건 데이터 합성과 통합 카메라 조건화를 적용해, 지상부터 상공까지 하나의 모델로 다루는 다중 스케일 비디오 월드 모델을 개발했다.</p>
+<h2>방법론</h2>
+<p>SWM2는 Cosmos 3 (Cosmos3-Nano 16B) 백본을 기반으로, 질의 이해 → 지리적 근거화 → 카메라 계획 → 시뮬레이션 드래프팅 → 영상 생성의 다섯 모듈로 구성된 에이전트 워크플로를 실행한다. 사용자의 자연어 질의(예: "남산에 시간당 100mm 폭우가 내리면?")를 모듈 I이 파싱하고, 모듈 II가 고도·건물 등 도시 기록 데이터베이스를 조회해 사건의 공간적 범위(예: 침수 영역)를 물리 계산으로 추정한다. 모듈 III은 이 증거를 바탕으로 랜드마크를 탐색하고 카메라 경로를 계획하거나 검증한다. 모듈 IV는 검색된 참조 이미지를 사건이 투영된 영역에 맞춰 편집해 "시뮬레이션 드래프트"(사건의 공간적 범위와 진행 단계를 보여주는 이미지)와 이를 설명하는 구조화된 JSON 형태의 "시뮬레이션 캡션"을 만든다. 마지막으로 모듈 V의 비디오 월드 모델이 이 드래프트와 캡션을 시각적 프롬프트 삼아 상태 간의 동역학을 합성한다. 핵심 설계로는 (1) 거리 수준과 항공 수준의 카메라 이동량(초당 미터 단위 변위)을 로그 스케일로 정규화하고 지상 고도(AGL) 기반 높이 채널을 추가하는 공동 카메라 정규화, (2) 참조 이미지를 픽셀 단위로 워핑하지 않고도 각 토큰이 목표 프레임과의 시간적 거리를 알도록 하는 GPS-band RoPE, (3) 항공 파노라마 사이를 기하학적으로 보간해 중간 프레임을 생성하는 기하 조건 보간기, (4) 4단계의 캐주얼 소수단계 증류(bidirectional teacher forcing → causal TF → TF-dCM → self-forcing DMD)를 통한 고속 추론(H100 한 대에서 4단계로 12프레임 청크를 초당 17프레임 속도로 생성) 등이 있다. 학습 데이터는 서울 시내 126만 장의 실세계 거리뷰·항공 파노라마와 CARLA-AIR 시뮬레이션, 재구성된 실제 도시 3D 데이터의 렌더링을 결합해 구성했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Cosmos3-Nano 16B를 24개의 H100 GPU에서 미세조정했으며, 거리 영상 벤치마크로 Busan-Bench와 Ann-Arbor-City-Bench(SWM1에서 가져옴)를, 항공 영상 벤치마크로는 20개의 다양한 고도·카메라 움직임 궤적을 담은 새 벤치마크를 구축했다. 시뮬레이션 평가에는 붕괴·산사태·폭발 등 점진적 사건을 포함한 66개 시나리오로 구성된 새 벤치마크를 사용했으며, FID, FVD, VBench 화질, 카메라 오차, DINO 유사도 등을 지표로 삼았다. 주요 결과로 SWM2는 SWM1 대비 거리 영상 FVD를 27.3%, 항공 카메라 오차를 65.9% 각각 개선했고(teacher-forcing 설정 기준), self-forcing 설정에서도 각각 24.7%, 72.0% 개선을 보였다. 평가된 비디오 월드/영상편집 모델들(Yume 1.5, Aether, DeepVerse, Lingbot, FantasyWorld, Lyra 2.0, SANA-WM, AlayaWorld 등) 중 FID·FVD 기준 최고 성능을 기록했다. 시뮬레이션 성공률은 SWM1의 텍스트만 조건화 시 31.8%에서 SWM2의 드래프트+캡션 결합 조건화 시 83.3%로 상승했으며, 이는 월드 모델 자체가 시뮬레이션 영상으로 직접 학습되지 않았음에도 얻은 결과다. 소거 실험에서는 공동 카메라 정규화, 기하학적 워핑, 모션-뷰 분리(motion-view decoupling), GPS-band RoPE 각각이 FVD와 카메라 오차 개선에 기여함을 확인했다.</p>
+<h2>한계점</h2>
+<p>논문은 결론에서 시나리오 충실도(fidelity)를 더 개선하기 위해 향후 강화학습(RL)을 활용할 필요가 있다고 언급하며, 이는 현재 시뮬레이션 영상 데이터가 희소하기 때문이라고 밝힌다. 즉 월드 모델 자체는 실제 시뮬레이션 영상으로 직접 학습되지 않고 드래프트·캡션을 통한 간접적 조건화에 의존하므로, 사건의 물리적 사실성이나 디테일 재현에는 추가 개선 여지가 있다. 또한 항공 파노라마 데이터가 거리뷰에 비해 상대적으로 희소하여 보간기 학습에 합성 데이터(CARLA-AIR, 3D 재구성 렌더링)에 의존해야 했다는 점도 모델 구축상의 제약으로 서술된다.</p>
+<h2>시사점</h2>
+<p>SWM2는 자연어 질의만으로 지리적 근거를 갖춘 시나리오 시뮬레이션 영상을 지상부터 상공까지 생성할 수 있음을 보여줌으로써, 도시 계획, 재난 시뮬레이션(홍수·화재·지진 등), 자율주행 실험을 위한 합성 데이터 생성 등 다양한 응용 가능성을 제시한다. 특히 멀티모달 RAG와 에이전트 워크플로를 결합해 텍스트 프롬프트와 검색된 실제 참조 이미지 간의 충돌을 해소하는 "시뮬레이션 드래프트" 개념은, 실제 환경에 기반한 월드 모델이 단순 렌더러를 넘어 가설적 시나리오를 추론하고 계획하는 디지털 트윈으로 발전할 수 있는 방향을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.05086" target="_blank" rel="noopener">huggingface.co/papers/2612.05086</a> · 2026-12-05</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

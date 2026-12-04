@@ -1,0 +1,115 @@
+<meta charset="UTF-8">
+<title>타임투그라운드</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-05</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 243</span>
+    </div>
+    <h1 class="article-title">Time to Ground: Can GUI Grounding Match Human Efficiency?</h1>
+    <p class="article-title-ko">타임투그라운드: GUI 그라운딩은 인간의 효율을 따라갈 수 있는가?</p>
+    <p class="article-sub">실제 화면 녹화 9,160개 과제와 11명의 숙련된 인간 전문가 완료 시간을 기준으로, GUI 그라운딩(화면 내 요소 위치 지정) 모델의 정확도와 응답 속도를 동시에 평가하는 벤치마크 ScreenSpot-Efficiency(SS-E)와 지표 H-GATE를 제안하여, 현재 최고 수준의 GUI 에이전트들도 복잡하고 시간에 민감한 상황에서는 인간 전문가의 효율을 따라가지 못함을 보인 연구.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.41659" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.41659" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Time to Ground: Can GUI Grounding Match Human Efficiency?</li>
+<li><strong>저자</strong>: Chenhao Dang, Jiahe Song, Tonghan Wang 등 총 11명 공동 저자. 상하이교통대학(Shanghai Jiao Tong University)과 상하이 인공지능 연구소(Shanghai Artificial Intelligence Laboratory)를 중심으로, 칭화대학 선전국제대학원, 쓰촨농업대학, 중산대학(Sun Yat-sen University) 등이 공동 참여했으며 교신저자는 Weijia Li.</li>
+<li><strong>출처</strong>: arXiv:2611.41659v2 [cs.CV] (2026년 12월 3일)</li>
+<li><strong>프로젝트 페이지</strong>: https://dang-ai.github.io/ScreenSpot-Efficiency</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.41659">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실제 화면 녹화 9,160개 과제와 11명의 숙련된 인간 전문가 완료 시간을 기준으로, GUI 그라운딩(화면 내 요소 위치 지정) 모델의 정확도와 응답 속도를 동시에 평가하는 벤치마크 ScreenSpot-Efficiency(SS-E)와 지표 H-GATE를 제안하여, 현재 최고 수준의 GUI 에이전트들도 복잡하고 시간에 민감한 상황에서는 인간 전문가의 효율을 따라가지 못함을 보인 연구.</p>
+<h2>배경 및 문제의식</h2>
+<p>GUI 에이전트가 화면 속 요소를 찾아 클릭·드래그 등을 수행하는 "그라운딩"은 작업 중 반복적으로 일어나는 기본 동작이며, 이 과정이 느리면 지연이 누적되고 오류가 재시도와 작업 지연을 유발한다. 최근 에이전트들은 긴 추론(reasoning)이나 화면 확대/크롭(zooming) 같은 기법으로 정확도를 높이지만, 이는 상당한 지연 비용을 수반한다. 그럼에도 기존 연구들은 정확도-지연 트레이드오프를 개별적으로 다루거나 정적인 화면 기준으로만 평가했을 뿐, 다양한 과제·모델·하드웨어에 걸쳐 인간을 기준으로 한 체계적인 효율 평가는 부재했다. 특히 기존 벤치마크들은 캐러셀(carousel)처럼 대상이 나타났다 사라지거나, 다른 참여자의 조작으로 대상 위치가 바뀌는 등 "시간에 민감한(time-sensitive)" 실제 환경의 특성을 반영하지 못했다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>ScreenSpot-Efficiency(SS-E): 실제 화면 녹화에서 수집한 9,160개 과제로 구성된, 지금까지 가장 포괄적인 GUI 그라운딩 효율 벤치마크. Windows, macOS, Ubuntu, iOS, iPadOS, Android 등 6개 플랫폼과 36개 일상·업무 시나리오 유형을 포괄하며, 응답 시간 제약이 없는 "루틴(routine) 그라운딩"과 인터페이스 변화·타인의 조작에 제때 대응해야 하는 "시간 민감(time-sensitive) 그라운딩"을 모두 다룬다.</li>
+<li>SS-E와 기존 4개 벤치마크(ScreenSpot-Pro, ScreenSpot-v2, OSWorld-G, VisualWebBench)의 모든 과제에 대해 11명의 숙련 전문가가 측정한 평균 완료 시간을 주석으로 추가, 인간 기준 효율 평가 틀을 마련.</li>
+<li>H-GATE(Human-referenced Grounding Accuracy–Time Efficiency): 정확도와 (전문가 대비) 지연을 과제 단위로 결합해 0~100점으로 환산하고, 실패한 시도까지 포함해 전체 과제에 대해 평균을 내는 지표를 제안.</li>
+<li>5개 벤치마크, 7종 GPU, 14개 모델 계열, 38개 모델, 87개 추론 구성에 걸친 대규모 평가를 수행하고, 인간-에이전트 격차, 추론/줌 트레이드오프, 과제 수준 효율, 하드웨어 의존적 모델 선택, MoE(전문가 혼합) 모델의 효율 잠재력 등 네 가지 핵심 발견을 제시.</li>
+</ul>
+<h2>방법론</h2>
+<p>7명의 숙련된 GUI 사용자가 36개 시나리오 유형(검색·선택, 편집·드래그, 순차 작업, 시각적 확인 등 루틴 4종과 이벤트 기반 상호작용, 협업·경쟁, 실시간 게임플레이 등 시간 민감 3종)을 정의하고, 5명의 수집자가 실제 기기에서 자연스러운 작업/일상 활동을 녹화했다. 주석자는 각 클립에 과제 지시문, 정답 대상 영역(점 또는 박스), 그리고 정답이 유효한 시간 구간(temporal validity)을 표기한다. 품질 관리는 동료 1차 검토, 추가 2차 검토, AI(예: GPT-6 Astra High 유사 모델) 기반 전수 점검, 최종 인간 검증의 4단계로 이루어진다.</p>
+<p>H-GATE 산출 방식은, 각 과제에 대해 정확 여부 c_i∈{0,1}, 모델 완료 시간 t_i, 전문가 기준 시간 h_i를 바탕으로 완료 비중과 시간 비중을 비례 배분하는 정규화된 "시간 밸런스" B_i를 계산하고, 이를 정확도 항과 결합한 효용 점수 u_i를 만든 뒤 0~100 범위로 선형 변환해 전체 과제에 대해 평균한다. 이 설계는 모델이 틀렸을 때 걸린 시간까지 비용으로 반영하며, 정답을 전문가와 똑같은 시간에 맞혔을 때 중립 기준점(33.33)에, 모든 과제를 전문가 시간 내에 정확히 끝냈을 때 인간 기준점(66.67)에 도달하도록 정규화되어 있다.</p>
+<p>평가는 vLLM 프레임워크를 사용해 H200, A100, 910C, RTX 3090/4090/5090, C550 등 다양한 GPU에서 38개 오픈웨이트 모델(사고형/비사고형 모드, 다양한 시각 토큰 예산 축소, 줌인 설정 포함 87개 구성)을 1건의 동시 요청 환경에서 5회씩 반복 측정해 정확도(Acc), 공간 정확도(Acc-S, 시간 제약 무시), 지연(Time), H-GATE를 산출했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>전체 9,160개 과제 중 루틴 그라운딩이 5,149개(56.2%), 시간 민감 그라운딩이 4,011개(43.8%)를 차지한다. 대표 결과(H200 기준)에서 인간 전문가는 SS-E에서 Acc-S 100.0%, Acc 99.0%, H-GATE 66.2를 기록한 반면, 평가된 모델 중 가장 높은 수치를 보인 Qwen3.5-397B-A17B(MoE)도 Acc 42.2%, H-GATE 43.0에 그쳐 인간과 큰 격차를 보였다. 모든 모델에서 공간 정확도(Acc-S) 대비 시간 제약까지 반영한 정확도(Acc)가 5.5~14.3점 하락해, 정답 위치를 찾고도 유효 시간 구간을 놓치는 경우가 흔함을 보였다. 실패 원인 분석 결과 위치 추정 오류(localization error)가 33.87~67.45%로 가장 큰 비중을 차지했고, 사고형(thinking) 모드를 켜면 "답변 지연으로 유효 구간을 놓치는" 실패가 늘어나는 경향이 나타났다.</p>
+<p>긴 추론과 고해상도 줌인은 공간 정확도를 소폭 높이지만 지연을 크게 늘려 시간 민감 과제에서는 오히려 H-GATE를 떨어뜨리는 경우가 대부분이었다. 시각 토큰 예산을 기본값의 25~50% 수준으로 중간 정도 줄이면 일부 모델에서 H-GATE가 개선되지만, 과도하게(예: 1/8 수준) 줄이면 지연이 역설적으로 늘거나 정확도가 급격히 떨어지는 비단조적 패턴이 관찰되었다. 하드웨어 세대가 높아질수록(A100→H200 등) 효율과 정확도 모두에서 유리한 모델 크기 구간이 넓어졌고, 동일 계열 내에서는 모델 크기를 키울수록 정확도는 꾸준히 향상되는 반면 효율(H-GATE)은 반드시 함께 향상되지는 않았다. 반면 Qwen3.5-397B-A17B 같은 MoE 모델은 H200에서 1.45초의 평균 지연과 42.2% 정확도로, 비슷한 활성 파라미터 규모의 Dense 모델(Qwen3.5-27B 등)보다 정확도와 지연 모두에서 앞서는 강한 효율 잠재력을 보였다.</p>
+<h2>한계점</h2>
+<p>논문이 스스로 명시한 범위상의 한계는 다음과 같다. 첫째, SS-E는 사전에 녹화된 클립을 "오픈루프(open-loop)"로 재생하는 방식이어서, 에이전트의 응답이 실제로 인터페이스 상태를 바꾸지는 않으며, 따라서 연속적인 다단계 상호작용·오류 복구·전체 과제 완수 평가에는 적합하지 않고 "언제, 어디를 클릭할지"를 측정하는 데 한정된다. 둘째, 지연은 응답 프로토콜에 영향을 받는데, 유효 구간이 늦게 열리는 과제에서는 지연이 길수록 오히려 정확도가 높아지고 구간이 일찍 닫히는 과제에서는 그 반대가 되므로, Acc와 Acc-S의 차이를 단순히 "지연 비용"으로만 해석해서는 안 된다. 셋째, 시나리오 구성은 사용량 통계가 아니라 전문가들의 주관적 선정에 따른 것이며(Windows 비중 82.14%, 중국어 인터페이스 44.68% 등 편중 존재), 인간 기준 시간은 매우 숙련된 전문가의 수행 시간이라는 "의도적으로 까다로운" 목표치여서 일반 사용자 대비 격차는 이보다 작을 수 있다. 넷째, H-GATE는 실패 시도에 대해 경과 시간만을 비용으로 반영하며 하드웨어 비용 차이는 정규화하지 않고, 평가는 기본적으로 단일 동시 요청(1건) 조건에서 이루어져 공유 서빙(shared serving) 환경에서는 결과가 달라질 수 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 GUI 에이전트의 발전 방향이 "더 많이 생각하고 더 자세히 들여다보는" 식의 정확도 지상주의에서, 인간 전문가 수준의 반응 속도까지 함께 고려하는 방향으로 옮겨가야 함을 보여준다. 특히 긴 추론이나 줌인 같은 정확도 향상 기법이 실시간성이 중요한 실제 상호작용 인터페이스(캐러셀, 협업 편집, 실시간 게임 등)에서는 오히려 효율을 해칠 수 있다는 점은, 에이전트 설계 시 과제의 시간적 구조(target이 언제 나타나고 사라지는지)를 고려한 적응적 추론/줌 전략이 필요함을 시사한다. 또한 MoE 아키텍처가 정확도와 지연을 동시에 개선할 잠재력을 보인 점은 향후 응답성이 중요한 GUI 에이전트 개발에서 희소 모델링이 유망한 방향이 될 수 있음을 시사하며, SS-E와 H-GATE는 이러한 발전을 인간 효율 대비로 추적할 수 있는 정량적 평가 도구를 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.41659" target="_blank" rel="noopener">huggingface.co/papers/2611.41659</a> · 2026-12-05</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

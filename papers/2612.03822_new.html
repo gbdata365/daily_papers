@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>인버스 VFX</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-08</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 24</span>
+    </div>
+    <h1 class="article-title">Inverse VFX: Recovering Executable Effect Trees from Text and Video</h1>
+    <p class="article-title-ko">인버스 VFX: 텍스트와 비디오로부터 실행 가능한 이펙트 트리 복원하기</p>
+    <p class="article-sub">게임·영화에서 쓰이는 실시간 시각 효과(VFX)를 편집 불가능한 픽셀이나 방대한 엔진 코드가 아니라, 폐쇄형 어휘로 구성된 "이펙트 트리(effect tree)"라는 실행 가능한 프로그램으로 복원하는 역문제로 재정의하고, 이를 학습·평가할 수 있는 데이터 엔진과 벤치마크, 파인튜닝된 모델을 제시한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.03822" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.03822" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Inverse VFX: Recovering Executable Effect Trees from Text and Video</li>
+<li><strong>저자</strong>: Dongge Yu, Yuran Wang, Bohan Zeng 등 (베이징대학교, 난양공과대학교, 동북대학교, 상하이교통대학교, 중국과학원 자동화연구소, 난징대학교, Unity China, 콰이쇼우 테크놀로지 등 공동 참여)</li>
+<li><strong>출처</strong>: arXiv:2612.03822v2 [cs.CV] (2026년 12월 3일)</li>
+<li><strong>프로젝트 페이지</strong>: 코드 공개 <a href="https://github.com/OpenDCAI/GameFactory-3A">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.03822">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>게임·영화에서 쓰이는 실시간 시각 효과(VFX)를 편집 불가능한 픽셀이나 방대한 엔진 코드가 아니라, 폐쇄형 어휘로 구성된 "이펙트 트리(effect tree)"라는 실행 가능한 프로그램으로 복원하는 역문제로 재정의하고, 이를 학습·평가할 수 있는 데이터 엔진과 벤치마크, 파인튜닝된 모델을 제시한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>생성 모델은 3D 에셋과 4D 동역학에서는 빠르게 발전했지만, 파티클 이미터·메시·머티리얼·타이밍 커브·화면 후처리가 실시간 엔진(UE Niagara, Unity VFX Graph 등) 안에서 작동해야 하는 VFX는 거의 다루지 못했다. 비디오 생성 모델은 그럴듯한 영상을 만들지만 결과가 편집 불가능한 픽셀이고 엔진에 가져올 수 없다. LLM에게 엔진 코드를 직접 작성하게 하면 편집 가능한 네이티브 효과를 얻을 수 있지만, 엔진 인터페이스가 방대해 오류가 조용히 넘어가는 경우가 많다. ParticleGen, SpeLL 같은 기존 LLM 기반 저작 시스템도 고정된 범용 모델에 텍스트만 입력하는 방식이어서 학습 데이터로 축적되지 않고 참조 비디오도 활용하지 못한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>실시간 효과 생성을 "이펙트 트리" 복원이라는 역문제로 정식화하고, UE·Unity·Godot 세 엔진에 대해 실현할 수 없는 필드를 명시적으로 보고하는 결정론적 실행기(executor)를 포함한 폐쇄형 어휘 표현을 설계.</li>
+<li>수백 개의 튜토리얼 효과를 대규모 트리·비디오·설명 쌍 코퍼스로 재조합하는 render-in-the-loop 데이터 엔진을 구축하고, 렌더링된 비디오만을 프롬프트별 체크리스트로 판정하는 벤치마크 VFX-Bench를 제안.</li>
+<li>오픈 LLM을 문법 제약 하에 이펙트 트리를 작성하도록 파인튜닝해, 프런티어 에이전트·네이티브 에이전트 제품·검색 기반 방법과 동일한 기준에서 비교.</li>
+</ul>
+<h2>방법론</h2>
+<p>텍스트 설명과 선택적으로 참조 비디오에서 추출한 8개의 프레임을 조건으로 받아, 파인튜닝된 LLM이 노드 골격(node skeleton)을 작성하면 고정된 코드가 이를 완전한 이펙트 트리로 채우고, 엔진별 결정론적 실행기가 이 트리를 네이티브 효과로 컴파일해 비디오를 렌더링하고 실현하지 못한 필드를 보고한다. 트리의 루트는 전역 속성을 가지며, 각 요소는 역할·시간적 포함범위(temporal envelope)·생성 패턴(spawn pattern)·움직임·외형 운반자를 가지고, 잎은 폐쇄형 어휘에서 가져온 엔진 기본 요소와 에셋 참조로 구성된다. 이 트리가 지도학습 타깃이 되므로, 데이터 엔진이 소수의 튜토리얼 효과를 재조합해 트리·비디오·설명이 쌍을 이룬 대규모 코퍼스를 만들고, 이를 바탕으로 Qwen3.5-9B를 LoRA로 파인튜닝한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>VFX-Bench에서 Claude Opus 5.5, gpt-6.1-sol, gpt-6-astra 같은 프런티어 모델이 이펙트 트리를 작성하는 방식은, 같은 모델이 UE 코드를 직접 작성하거나 네이티브 에이전트로 동작하는 것과 비슷하거나 더 나은 점수를 기록했으며, 모델 작업 시간은 약 4분의 1로 줄고 모든 프롬프트를 성공적으로 산출했다(Opus 5.5 기준 트리 작성 중간값 3.5분 대 UE 코드 12분, 네이티브 에이전트 13분). 반면 저자들이 파인튜닝한 9B 모델(Qwen3.5-9B+LoRA)은 전체 점수 0.17로 프런티어 에이전트(0.68~0.77)에는 크게 못 미쳤지만, 파인튜닝 없는 동일 백본(0.03)이나 가장 가까운 학습 트리를 검색하는 방법(0.08)보다는 분명히 우수했다. 600개의 held-out 트리에 대한 구조적 평가에서는 파인튜닝이 element F1을 0.15에서 0.67로 끌어올렸고, 참조 프레임을 추가하면 F1이 0.08 추가 상승했다(프레임을 뒤섞으면 0.16 하락). 동일한 트리를 Unity(143/144 트리 컴파일), Godot(144/144 컴파일) 등 다른 엔진에서도 모델이나 학습 데이터 변경 없이 새 실행기만으로 재생할 수 있음을 확인했다.</p>
+<h2>한계점</h2>
+<p>현재 모델은 트리를 한 번에 작성(single pass)하는 반면, 비교 대상 에이전트들은 렌더링된 프레임을 본 뒤 트리를 수정할 수 있어, 렌더-수정 루프를 모델에 추가하는 것이 유망한 다음 단계로 남아있다. 또한 요소 간 관계와 머티리얼 파라미터는 현재 학습 데이터의 요소에서 그대로 상속받을 뿐 직접 예측하지 못한다.</p>
+<h2>시사점</h2>
+<p>실시간 효과를 픽셀이 아닌 프로그램(트리)으로 생성하도록 재정의하면, 결과물이 엔진 안에서 직접 편집 가능하고 여러 엔진에 재사용 가능해지며, 작은 공개 모델도 지도학습 타깃을 통해 명확히 성능을 향상시킬 수 있다는 점에서 게임·영화 VFX 파이프라인에 학습 가능한 생성 모델을 도입할 수 있는 실용적인 경로를 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.03822" target="_blank" rel="noopener">huggingface.co/papers/2612.03822</a> · 2026-12-08</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

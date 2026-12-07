@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>로봇은 매번 처음부터 시작할 필요가 없다</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-08</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 16</span>
+    </div>
+    <h1 class="article-title">Robots Should Not Start Over</h1>
+    <p class="article-title-ko">로봇은 매번 처음부터 시작할 필요가 없다</p>
+    <p class="article-sub">로봇이 매 과업마다 처음부터 다시 시작하지 않도록, 과거 실행에서 쌓인 성공과 실패의 경험을 적용 조건이 명시된 재사용 가능한 지식으로 정리해 고정된(frozen) 비전-언어 모델(VLM)의 제어에 활용하는 프레임워크 SNOWBALL을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.05284" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.05284" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Robots Should Not Start Over</li>
+<li><strong>저자</strong>: Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang, Ken Li, Jiazhe Wei, Wende Tan, Yujun Shen, Yukang Cao, Chenyang Si (난징대학교, Ant Group, 저장대학교, 임페리얼 칼리지 런던, 난양공과대학교 공동 참여)</li>
+<li><strong>출처</strong>: arXiv:2612.05284v1 [cs.RO] (2026년 12월 3일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://robbyant-research.github.io/Agentic-SnowBall/">SNOWBALL(Agentic SnowBall) 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.05284">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>로봇이 매 과업마다 처음부터 다시 시작하지 않도록, 과거 실행에서 쌓인 성공과 실패의 경험을 적용 조건이 명시된 재사용 가능한 지식으로 정리해 고정된(frozen) 비전-언어 모델(VLM)의 제어에 활용하는 프레임워크 SNOWBALL을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>새로운 과업 에피소드가 매번 완전히 새로운 문제인 것은 아니다. 과거의 시도는 이미 다음 성공의 열쇠를 쥐고 있을 수 있다. 그러나 경험을 단순히 누적하는 것만으로는 어떤 경험이 새로운 조건에서도 적용 가능한지 알 수 없다. 이전에 성공한 행동도 파지 구성, 접촉 기하, 과업 맥락이 바뀌면 다른 결과를 낼 수 있어, 이런 의존성을 고려하지 않으면 메모리 재사용이 오히려 부적절한 행동을 끌어들일 수 있다. 저자들은 경험의 재사용과 정제(refinement)를 명시적인 "적용 조건(applicability conditions)"으로 결합하는 것이 핵심이라고 본다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>고정된 실행 VLM을 중심으로 조건부 경험 재사용과 재귀적 메모리 정제를 통합하는 액션 네이티브 하네스 SNOWBALL을 제안.</li>
+<li>실행 기록을 각 상호작용의 행동·관찰된 반응·맥락을 보존한 "조건부 사례(conditional cases)"로 해석하고, 명시적 적용 조건과 근거 증거를 가진 "재사용 가능한 지식"으로 정제하는 메모리 에이전트를 개발.</li>
+<li>시뮬레이션과 실제 로봇 모두에서 라이브러리 조건을 비교하고, 장면·과업·로봇 형태(embodiment)에 걸친 경험 재사용을 평가.</li>
+</ul>
+<h2>방법론</h2>
+<p>SNOWBALL에서 메모리 에이전트는 실행 기록을 조건부 사례로 변환해 행동, 관찰된 반응, 상호작용 맥락을 보존하고, 여기서 명시적 적용 조건과 근거 증거 링크를 가진 재사용 가능한 지식을 추출한다. 실행 VLM은 검색된 지식 항목의 조건을 현재 상황과 비교하고, 필요하면 추가 측정(예: 깊이, 카메라 캘리브레이션)을 요청해 행동을 조정한다. 실행된 행동의 피드백은 다시 메모리 에이전트로 돌아가 해당 항목의 내용과 적용 조건을 수정하는 데 쓰이며, 반대 증거(counterevidence)도 함께 보존된다. 수정된 지식이 이후 시도를 안내하고 그 결과가 다시 정제를 위한 새로운 증거가 되는 재귀적 순환 구조를 이룬다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>RoboDojo 네 과업에서 과업·시드당 20개 설정으로 구축한 라이브러리는 held-out 설정에서 과업 평균 성공률을 27.3%(빈 라이브러리)에서 35.5%로 끌어올렸다. Piper에서 구축한 고정 라이브러리는 생산물 분류 과업에서 UR의 성공을 11/20에서 14/20으로, ARX에서는 7/20에서 9/20으로 높여 다른 로봇 형태로도 경험이 전이됨을 보였다. 42개 RoboDojo 과업에 걸친 2라운드 실행에서는 라운드 2의 행동이 19개 과업에 걸쳐 27개의 지식-과업 쌍에서 계승된 지식을 인용했으며, 그중 2쌍은 다른 과업의 경험을 가져온 것이었다. 통제 인터페이스 ablation에서는 기하 도구(깊이·카메라 캘리브레이션 등)를 제거하면 성공률이 52.4%에서 29.4%로, 단계별 계획·프리뷰를 단일 이동으로 제한하면 48.4%로 떨어졌다. 경험 표현 ablation에서는 조건부 사례를 생략한 2계층 구조(32.3%)나 수정 없이 추가만 하는 append-only 구조(31.3%)보다 완전한 3계층 라이브러리(34.7%)가 더 우수했다. 실제 Franka 로봇 실험(오리 담기, 사과 밀기, 숫자 쓰기, 물 따르기)에서 SNOWBALL은 빈 라이브러리로 시작해 시도 간 경험을 누적하며 30/40(75%) 성공을 거둬, 기본 히스토리 관리를 쓰는 Native Codex의 17/40(42.5%)을 크게 앞질렀다. 또한 같은 과업을 반복할수록 VLM 제어 결정 수가 줄어드는 경향(예: 오리 담기 16회→9회, 물 따르기 67회→39회)과 토큰 사용량이 52~63% 줄어드는 효율성 개선도 확인했다.</p>
+<h2>한계점</h2>
+<p>논문에 별도의 한계점 섹션은 명시되어 있지 않다.</p>
+<h2>시사점</h2>
+<p>모델 가중치를 바꾸지 않고도 과거의 시도가 이후 행동에 정보를 제공할 수 있음을 보여줘, VLM 기반 로봇 제어에서 파인튜닝 없이 배포 중 지속적으로 경험을 쌓고 재사용하는 실용적인 경로를 제시한다. 특히 서로 다른 과업과 로봇 형태 사이에서도 경험이 전이된다는 결과는, 실제 로봇 배치 환경에서 하나의 경험 라이브러리가 여러 작업·플랫폼에 걸쳐 재사용될 수 있는 자산이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.05284" target="_blank" rel="noopener">huggingface.co/papers/2612.05284</a> · 2026-12-08</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

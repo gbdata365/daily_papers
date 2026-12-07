@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>이지스위치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-08</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 18</span>
+    </div>
+    <h1 class="article-title">EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars</h1>
+    <p class="article-title-ko">이지스위치: 장시간 일관성 있는 스트리밍 아바타를 위한 유연한 참조 전환</p>
+    <p class="article-sub">전자상거래 라이브 방송처럼 스트리밍 아바타가 여러 참조 상품을 반복적으로 전환하고 다시 보여줘야 하는 상황에서, 참조 정보의 영구 저장과 그 사용 방식을 분리해 긴 시간 동안 참조 충실도와 아바타·배경 일관성을 함께 유지하는 EasySwitch를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.05000" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.05000" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars</li>
+<li><strong>저자</strong>: Guangyuan Li, Shuolin Xu, Xiaoda Yang, Lei Zhao, Wei Xing, Xiaobin Hu, Shuicheng Yan (저장대학교, 본머스대학교, 싱가포르국립대학교 공동 참여)</li>
+<li><strong>출처</strong>: arXiv:2612.05000v1 [cs.CV] (2026년 12월 3일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://guangyuankk.github.io/easyswitch/">EasySwitch 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.05000">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>전자상거래 라이브 방송처럼 스트리밍 아바타가 여러 참조 상품을 반복적으로 전환하고 다시 보여줘야 하는 상황에서, 참조 정보의 영구 저장과 그 사용 방식을 분리해 긴 시간 동안 참조 충실도와 아바타·배경 일관성을 함께 유지하는 EasySwitch를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>전자상거래 광고 같은 응용에서 스트리밍 아바타는 한 상품을 보여주다가 다른 상품으로 전환하고, 이후 처음 상품을 다시 보여줘야 한다. 이때 다시 등장한 상품은 원래 외형을 유지해야 하고, 아바타와 주변 장면도 그동안 바뀌지 않아야 한다. 그러나 참조 상품 정보는 시간이 지나며 맥락이 변하면서 소실되기 쉽고, 생성 과정에서 참조 정보를 사용하는 것이 의도치 않게 아바타나 배경을 바꿔버릴 수 있어 장시간에 걸친 일관성이 깨지기 쉽다. 저자들은 참조 대상의 정체성·외형은 상호작용과 무관하게 지속되어야 하지만, 그것이 보이는지·어떤 자세인지·아바타와의 관계는 현재 지시에 따라 달라져야 한다는 두 요구사항을 구분하는 것이 핵심이라고 본다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>참조 정보의 "영구적 저장"과 "내용 의존적 사용"을 분리한다는 원칙 위에 스트리밍 아바타 생성 프레임워크 EasySwitch를 제안.</li>
+<li>각 참조를 고유 ID로 등록해 의미적·외형적 특징을 영상 청크 전체에 걸쳐 고정된 채로 보존하는 Persistent Reference Memory를 도입.</li>
+<li>현재 영상 특징이 선택된 참조 특징에 어텐션하고 내용 의존적 게이트로 그 기여도를 조절하는 Content-Adaptive Reference Modulator를 설계해, 참조 충실도를 유지하면서 아바타·배경에 대한 의도치 않은 변화를 억제.</li>
+<li>참조 전환과 재방문을 평가하기 위한 벤치마크 EasySwitch-bench를 구축.</li>
+</ul>
+<h2>방법론</h2>
+<p>EasySwitch는 각 상호작용에서 요청된 참조, 동작 프롬프트, 음성 텍스트를 조건으로 다음 영상 청크를 생성하며, 이전 청크의 마지막 프레임과 오디오 테일이 연속성을 유지하게 한다. Persistent Reference Memory는 참조가 처음 등록될 때 Qwen과 VAE로 인코딩한 상보적인 의미·지역 외형 특징을 고유 ID 아래 저장하며, 새 참조가 추가돼도 이전 항목을 덮어쓰지 않아 이전에 등장한 상품을 재인코딩 없이 ID로 즉시 불러올 수 있다. Content-Adaptive Reference Modulator는 현재 영상 특징의 쿼리가 선택된 참조 특징에 어텐션하고, 내용 의존적 게이트가 각 생성 토큰에 대한 참조의 기여도를 조절하며, 참조 정제(reference refinement)와 헤드별 게인(head-wise gain)으로 통합을 추가로 규제해 참조 신호가 요청된 상품과 그 상호작용은 지원하되 아바타·배경에는 의도치 않은 변화를 주지 않도록 한다. 효율적인 스트리밍을 위해 나머지 모델 파라미터는 고정한 채 모듈레이터만 Teacher-Guided Endpoint Distillation으로 3단계 비디오 샘플링에 맞춰 학습시킨다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>EasySwitch-bench, HOIVG-Bench, AnchorCrafter-test 세 데이터셋에서 AnchorCrafter, TaoMate-R1, FastH3 Omni(8단계), JoyAI-Video-Edit, LiveAvatar, MiniMax-H3 Ref2VA와 비교했다. EasySwitch는 세 데이터셋 모두에서 참조 일관성, 아바타 유사도, 텍스트 정합성, 영상 품질에서 더 우수한 결과를 보였다. 45초짜리 A→B→A 전환 시퀀스에서 AnchorCrafter는 A를 다시 요청해도 B를 계속 보여주고, LiveAvatar는 두 참조의 특징을 혼합해버렸으며, FastH3 Omni·MiniMax-H3 Ref2VA·TaoMate-R1은 전환은 하지만 인형의 형태나 마우스의 버튼·로고 같은 세부에서 불일치를 보였다. EasySwitch-bench에서의 A→B→C→D→A 시퀀스를 이용한 ablation에서는 Persistent Reference Memory를 제거하면 CLIP·DINO 점수와 텍스트 정합성·시각 품질이 모두 낮아졌고, Native Conditioning이나 표준 Cross-Attention 기반 어댑터보다 전체 모델이 참조 일관성과 아바타 유사도에서 더 우수했다. 모듈레이터, 참조 정제, 헤드별 게인을 각각 제거하는 실험에서도 모두 성능 저하가 확인되어 설계 요소들의 기여가 입증되었다.</p>
+<h2>한계점</h2>
+<p>논문에 별도의 한계점 섹션은 명시되어 있지 않다.</p>
+<h2>시사점</h2>
+<p>참조 정보를 "저장"과 "활용"으로 분리하는 설계 원칙은, 전자상거래 라이브 방송처럼 여러 상품을 반복적으로 전환하며 소개해야 하는 실제 스트리밍 응용에서 아바타와 배경의 일관성을 깨지 않으면서도 각 상품을 원래 모습대로 재현할 수 있게 한다는 점에서, 상업적 라이브 커머스나 인터랙티브 콘텐츠 제작 도구에 실질적으로 적용될 수 있는 접근이다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.05000" target="_blank" rel="noopener">huggingface.co/papers/2612.05000</a> · 2026-12-08</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

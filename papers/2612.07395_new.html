@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>미니맥스 스파스 어텐션 2</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-08</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 46</span>
+    </div>
+    <h1 class="article-title">MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale</h1>
+    <p class="article-title-ko">미니맥스 스파스 어텐션 2: 프런티어 규모의 하드웨어 효율적 장문맥 모델링</p>
+    <p class="article-sub">이론적 FLOPs 감소가 실제 GPU 속도 향상으로 바로 이어지지 않는다는 문제의식에서, 하드웨어 제약에 맞춰 두 브랜치 구조를 재설계한 스파스 어텐션 MSA2를 제안하고, 2.74조 파라미터 MoE 모델 MiniMax-M4의 모든 어텐션 레이어에 실제로 배치했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.07395" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.07395" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale</li>
+<li><strong>저자</strong>: Xunhao Lai 등 MiniMax 연구팀 (베이징대학교, 저장대학교, 칭화대학교, 항저우 디안즈대학교 공동 참여)</li>
+<li><strong>출처</strong>: arXiv:2612.07395v1 [cs.LG] (2026년 12월 4일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.07395">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>이론적 FLOPs 감소가 실제 GPU 속도 향상으로 바로 이어지지 않는다는 문제의식에서, 하드웨어 제약에 맞춰 두 브랜치 구조를 재설계한 스파스 어텐션 MSA2를 제안하고, 2.74조 파라미터 MoE 모델 MiniMax-M4의 모든 어텐션 레이어에 실제로 배치했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LLM이 수백~수백만 토큰에 달하는 긴 컨텍스트를 다루는 장기 자율 에이전트로 쓰이면서 소프트맥스 어텐션이 학습·서빙 비용의 핵심 병목이 되고 있다. 이전 연구 MSA(v1)는 그룹 쿼리 어텐션(GQA) 기반의 2-브랜치 블록 스파스 구조로 이 문제를 완화했지만, 이론적 FLOPs 감소가 실제 GPU에서의 속도 향상으로 자동 연결되지는 않는다. 현대 GPU에서 실질적 효율은 (1) 행렬 연산 유닛의 연산 집약도, (2) 저정밀 연산 시 특수 함수 유닛(SFU, 지수 연산 등)의 처리량, (3) 연산·통신·메모리 접근의 orchestration이라는 세 가지 하드웨어 요인에 좌우되는데, 기존 MSA는 이 요인들에 최적화되어 있지 않았다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>Main Branch에 공유 KV를 사용하는 MQA(Multi-Query Attention) 구조를 도입해 연산 집약도를 높이고 세밀한 16토큰 단위 블록 선택이 가능하게 한 MSA2를 제안.</li>
+<li>Index Branch를 멀티헤드 로짓에 대한 단순 최대값 연산과 저정밀 행렬곱만으로 블록 점수를 계산하도록 간소화하고, 학습된 소프트맥스 풀링으로 키를 압축해 지수 연산(SFU) 병목을 제거.</li>
+<li>2-레이어 lookahead 기법으로 인덱스 스코어링과 KV 로딩을 critical path에서 제외시켜, 디코딩 시 KV 캐시를 완전히 오프로딩할 수 있게 함.</li>
+<li>스파스 어텐션, Top-k 선택, KL 손실을 위한 고효율 커널과, 컨텍스트 병렬 학습 시스템 MagiSparse를 함께 개발.</li>
+</ul>
+<h2>방법론</h2>
+<p>MSA2는 MSA의 2-브랜치 구조(인덱스 브랜치가 블록을 선택하고 메인 브랜치가 선택된 블록에 대해 정확한 어텐션을 계산)를 유지하되, 메인 브랜치는 128개의 쿼리 헤드가 하나의 캐시된 벡터를 키와 값으로 함께 사용하는 shared-KV MQA로 바꾸고 헤드 차원을 256으로 확대해 소프트맥스 지수 연산 비용을 분산시킨다. 회전 없는(rotary-free) 값으로 FP8 KV 캐시의 수치 안정성도 확보한다. 인덱스 브랜치는 16개의 인덱스 헤드 로짓에 대한 최대 풀링으로 블록 점수를 계산해 저정밀 행렬곱과 최댓값 연산만 사용하며, 헤드 간 공유 정규화기로 대규모 학습 시 KL 손실 정렬을 안정화한다. 학습된 소프트맥스 풀로 4개의 인덱스 키를 1개로 압축해 캐시와 연산 비용을 4배 줄인다. 2-레이어 lookahead는 각 레이어의 인덱스 브랜치가 두 레이어 앞선 은닉 상태를 읽도록 해, 인덱스 스코어링이 이전 레이어의 MoE 및 전문가 병렬 통신과 겹쳐 수행되게 하고 선택된 KV 블록을 병렬로 미리 로드(prefetch)할 수 있게 한다. lookahead와 인덱스 키 압축 모두 학습 중간에 도입해 짧은 추가 사전학습만으로 장문맥 성능을 회복할 수 있다. 학습 시스템 측면에서는 MagiSparse가 인과적 워크로드의 균형을 맞추고 마스크 인식 계층적 KV 통신을 연산과 겹쳐 수행한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>MSA2는 MiniMax-M4(2.74조 파라미터 MoE 모델)의 모든 어텐션 레이어에 실제로 배치되어 검증되었다. MSA(v1) 대비 토큰당·레이어당 KV 캐시를 4배 줄였고, FP8 프리필과 디코딩에서 각각 4.48배, 8.00배의 스파스 어텐션 TFLOP/s를 달성했으며 BF16 forward/backward에서는 각각 3.98배, 1.54배를 기록했다. 512K 토큰 사전학습 배치에서 레이어당 전체 KV 통신량을 68.7% 줄였고, 노드 간 잔여 트래픽을 추가로 77.2% 더 감소시켰다. 부록에서는 공유 KV로 인한 쿼리-출력 정렬(query-output alignment) 문제를 다양한 보정 기법(하드 프로젝션, 학습된 프로젝션, β-shift)으로 완화하려 했으나, 헤드 차원을 256으로 늘리는 것이 보정 없이도 성능 격차를 없애는 가장 효과적인 방법이었음을 확인했다.</p>
+<h2>한계점</h2>
+<p>고정 윈도우 방식의 인덱스-키 압축은 단일 토큰 검색 목표의 정확한 위치에 민감하다는 한계가 있어, 경계에 강건하거나 내용에 적응적인 압축 기법이 추가로 필요하다고 저자들은 지적한다.</p>
+<h2>시사점</h2>
+<p>행렬 연산 유닛의 처리량이 특수 함수 유닛이나 메모리 대역폭보다 훨씬 빠르게 발전하는 하드웨어 추세를 고려하면, 알고리즘을 하드웨어 제약과 함께 공동 설계(co-design)하는 접근이 향후 장문맥 파운데이션 모델 개발에서 점점 더 중요해질 것이라는 점을 실제 프런티어 규모 모델 배치로 보여준다. 또한 lookahead 구조가 HBM 상주 메모리와 컨텍스트 길이를 분리시켜, SSD 기반 KV 저장 등 더 깊은 메모리 계층 구조로 나아갈 수 있는 길을 열어준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.07395" target="_blank" rel="noopener">huggingface.co/papers/2612.07395</a> · 2026-12-08</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

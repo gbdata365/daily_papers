@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>멀티모달 모델링을 위한 통합 연속 확산</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2026-12-09</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 32</span>
+    </div>
+    <h1 class="article-title">Unified Continuous Diffusion for Multimodal Modeling</h1>
+    <p class="article-title-ko">멀티모달 모델링을 위한 통합 연속 확산</p>
+    <p class="article-sub">언어는 오토리그레시브(autoregressive)로, 비전은 연속 확산(continuous diffusion)으로 따로 생성하던 기존 통합 멀티모달 모델(UMM)과 달리, 텍스트와 이미지를 모두 연속 확산 하나로 생성하는 "Unified Continuous Diffusion"을 제안하고, 이것이 모달리티 간 학습 경쟁을 완화하면서 시각 생성·VQA 성능을 끌어올린다는 것을 체계적으로 보여준 연구다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.06732" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.06732" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Unified Continuous Diffusion for Multimodal Modeling</li>
+<li><strong>저자</strong>: Jiho Park, Sanghyun Lee 등 8인 (KAIST, New York University, Hanyang University, University of Pennsylvania, Carnegie Mellon University 소속, Deva Ramanan·Seungryong Kim 공동 지도)</li>
+<li><strong>출처</strong>: arXiv:2612.06732v1 [cs.AI] (2026-12-04)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://cvlab-kaist.github.io/Unified-Continuous-Diffusion">cvlab-kaist.github.io/Unified-Continuous-Diffusion</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.06732">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>언어는 오토리그레시브(autoregressive)로, 비전은 연속 확산(continuous diffusion)으로 따로 생성하던 기존 통합 멀티모달 모델(UMM)과 달리, 텍스트와 이미지를 모두 연속 확산 하나로 생성하는 "Unified Continuous Diffusion"을 제안하고, 이것이 모달리티 간 학습 경쟁을 완화하면서 시각 생성·VQA 성능을 끌어올린다는 것을 체계적으로 보여준 연구다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 통합 멀티모달 모델들은 언어를 오토리그레시브 다음 토큰 예측으로, 이미지를 연속 확산으로 각각 모델링하는 "하이브리드(Hybrid)" 방식을 주로 쓴다. 그러나 서로 다른 두 생성 목적함수(이산적 다음 토큰 예측 vs. 연속 디노이징)를 하나의 공유 파라미터로 동시에 학습시키면 "모달리티 경쟁(modality competition)"이 발생해 학습 신호가 서로 간섭할 수 있다. 일부 모델은 이미지를 이산 토큰으로 양자화해 양쪽을 토큰 예측으로 통일하기도 하지만, 이 경우 시각 생성에서 입증된 성능을 보여온 연속 확산 방식을 포기하게 된다. 저자들은 "연속 확산을 유지한 채 언어도 함께 연속 확산으로 모델링하면 이 경쟁이 완화되는가?"라는 질문을 던진다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>텍스트와 이미지를 모두 연속 잠재공간에서 확산으로 생성하는 단일 UMM인 Unified Continuous Diffusion을 제안했다.</li>
+<li>동일한 1.3B 파라미터 백본·학습 데이터·토큰 예산(30B) 조건에서 오토리그레시브, 이산 확산(discrete diffusion) 언어 모델링과 처음부터(from scratch) 엄밀히 통제된 비교 실험을 수행했다.</li>
+<li>그래디언트 코사인 유사도, 그래디언트 충돌, 태스크 간 전이성(inter-task affinity) 등 정량 지표로 "생성 방식을 통일하면 모달리티 간 최적화가 더 쉬워진다"는 것을 입증했다.</li>
+<li>연속 확산 언어 모델링이 VQA(특히 비전 중심 벤치마크)와 긴 캡션 생성에서 강점을 가지는 반면, 오토리그레시브는 언어 생성·짧은 캡션·OCR에서 더 우수하다는 과제별 트레이드오프를 규명했다.</li>
+<li>추론 시 디노이징 스텝 수, classifier-free guidance 강도, 목표 길이 제어, 언어 잠재공간 선택(T5 인코더 vs. T5 어휘 임베딩 vs. SigLIP2 vs. Cola VAE) 등을 폭넓게 분석했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>비전은 고정된 SigLIP2 인코더 기반의 표현 오토인코더(RAE)로 이미지를 연속 잠재값으로 인코딩하고, 생성 시 학습된 디코더로 복원한다. 언어는 ELF라는 플로우 매칭(flow matching) 기반 연속 확산 언어모델을 채택해, 고정된 T5 인코더가 각 텍스트 토큰을 연속 잠재값으로 매핑하면 동일한 네트워크가 디노이저이자 디코더 역할을 겸한다. 블록 단위로 순차 생성하는 기존 확산 언어모델과 달리, 목표 텍스트 시퀀스 전체를 양방향 어텐션으로 한 번에 병렬 디노이징하며, 사전에 목표 길이를 알고 있어 EOS나 패딩 토큰 없이 가변 길이 생성이 가능하다(길이 인식 생성). 비전·언어 잠재 토큰들은 하나의 시퀀스로 패킹되어 세그먼트 내부는 양방향, 세그먼트 간에는 인과적(causal) 어텐션 구조를 가지며, x-예측 방식의 플로우 매칭 손실을 비전·언어 각각에 동일 가중치(λ=1.0)로 적용해 학습한다. Qwen2.5-1.5B 아키텍처를 백본으로 쓰되 모달리티별 전문가(MoE/MoT) 파라미터 없이 완전히 공유되는 밀집(dense) 구조를 유지해 통합의 순수 효과만 측정했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>언어(DCLM 서브셋), 시각 이해(DCVLM 캡션·VQA), 시각 생성(10개 데이터셋 혼합) 세 데이터 소스에서 배치당 0.5M 토큰씩 균등 샘플링해 동일 조건으로 처음부터 학습했다. 30B 토큰 학습 기준으로 Unified Continuous Diffusion은 시각 생성(DPG-Bench 74.0 vs. 오토리그레시브 65.2, FID·CLIPScore도 우수)과 VQA 평균(24.60 vs. 21.92, 특히 비전 중심 벤치마크에서 34.05 vs. 20.84)에서 가장 높은 성능을 보였다. 또한 긴 캡션 생성에서 캡션 길이가 늘어날수록(128→256 토큰) 오토리그레시브는 품질이 정체되고 반복(4-gram 반복률 47.0%)이 급증하는 반면, 제안 모델은 품질(CAPTURE +1.9)이 계속 개선되면서 반복률은 0.4%에 그쳤다. 반면 언어 생성 퍼플렉서티, 짧은 캡션(COCO CIDEr), OCR&amp;차트 벤치마크에서는 오토리그레시브가 더 우수했다. 그래디언트 분석에서도 제안 모델은 언어·비전 목적함수 간 코사인 유사도가 가장 높고 그래디언트 충돌이 가장 낮았으며, 태스크 간 전이성이 오토리그레시브 대비 약 6~7배 더 긍정적으로 나타나 모달리티 경쟁이 완화됨을 뒷받침했다. T5 인코더 대신 단순 T5 어휘 임베딩을 쓴 변형에서도 시각 생성 이점이 유지되어, 이 효과가 강력한 사전학습 T5 인코더 때문만은 아님을 확인했다.</p>
+<h2>한계점</h2>
+<p>논문은 1.3B 파라미터 규모, 30B 토큰이라는 단일 스케일·고정 데이터 구성에서만 실험했기에 더 큰 모델이나 다른 데이터 구성에서도 같은 경향이 유지될지는 불확실하다고 명시한다. 또한 각 언어 모델링 패러다임(오토리그레시브, 이산 확산, 연속 확산)을 각각 하나의 대표 방법으로만 비교했고, 블록 단위 확산 등 다른 변형이나 모달리티별 전문가 파라미터, 손실 가중치 조정 등은 다루지 않아 비교 범위가 제한적이다. 마지막으로, EOS나 패딩 토큰 없이 학습되어 목표 길이를 추론 전에 미리 지정해야 하므로, 모델 스스로 적절한 출력 길이를 결정하지 못한다는 구조적 한계가 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 통합 멀티모달 모델을 설계할 때 생성 방식(오토리그레시브 vs. 확산)을 양쪽 모달리티에서 통일하는 것이 모달리티 간 최적화 경쟁을 줄이고 시각 생성 품질을 높일 수 있는 유효한 설계 축임을 보여준다. 동시에 과제별 강점이 뚜렷이 갈린다는 점(연속 확산은 VQA·긴 서술형 생성에 강하고, 오토리그레시브는 정밀한 텍스트 출력이 필요한 OCR·짧은 캡션에 강함)은 향후 멀티모달 모델이 단일 생성 패러다임에 국한되지 않고 과제 특성에 맞는 다양한 생성 방법을 모색할 필요가 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.06732" target="_blank" rel="noopener">huggingface.co/papers/2612.06732</a> · 2026-12-09</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

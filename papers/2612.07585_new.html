@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>유니가우시안지피티</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-09</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 35</span>
+    </div>
+    <h1 class="article-title">UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes</h1>
+    <p class="article-title-ko">유니가우시안지피티: 구성 가능한 3D 가우시안 장면의 통합 자기회귀 이해 및 생성</p>
+    <p class="article-sub">하나의 자기회귀(autoregressive) 트랜스포머가 3D 가우시안 장면을 생성하는 동시에, 생성 중인 각 셀의 의미 범주(semantic category)까지 함께 예측하도록 만들어 "보기엔 그럴듯하지만 속은 비어있는" 기존 생성 장면의 한계를 극복한 모델.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.07585" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.07585" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes</li>
+<li><strong>저자</strong>: Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jia-Wang Bian (난양이공대학교, 저장대학교, 모나시대학교 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.07585v1 [cs.CV] (2026-12-04)</li>
+<li><strong>프로젝트 페이지</strong>: https://aresxie.top/unigaussiangpt/</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.07585">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>하나의 자기회귀(autoregressive) 트랜스포머가 3D 가우시안 장면을 생성하는 동시에, 생성 중인 각 셀의 의미 범주(semantic category)까지 함께 예측하도록 만들어 "보기엔 그럴듯하지만 속은 비어있는" 기존 생성 장면의 한계를 극복한 모델.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 3D 장면 생성은 대부분 디퓨전(diffusion) 기반으로 장면 전체를 반복적으로 정제하는 방식이며, 자기회귀 모델(예: GaussianGPT)은 이미 만들어진 내용 위에 한 조각씩 장면을 이어 붙이는 상호보완적 방식을 제공한다. 그러나 기존 자기회귀 방식은 생성된 가우시안 장면이 어떤 물체인지 식별할 수 있는 의미 정보(semantics)를 전혀 담지 못하고, 렌더링 손실만으로 가우시안을 압축(tokenize)하다 보니 카메라에 보이지 않는 바닥, 가구 뒷면·밑면 같은 가려진 표면이 비어버리는 "표면 수프(surface soup)" 문제가 발생한다. 즉 생성된 장면은 인식도 안 되고(비식별) 기하학적으로도 불완전하다(비완결)는 두 가지 문제의식에서 출발한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>하나의 공유된 인과적(causal) 트랜스포머 상태 안에서 3D 가우시안 장면의 <strong>생성</strong>과 <strong>의미 인식(semantic recognition)</strong>을 함께 학습하는 통합 프레임워크 UniGaussianGPT를 제안.</li>
+<li>각 셀의 특징 토큰(feature token) 직후에, 추가 토큰이나 시퀀스 길이 증가 없이 20개 실내 범주 중 하나를 예측하는 가벼운 셀 단위(per-cell) 읽기 헤드(readout)를 도입해, 장면을 이어가는 상태가 곧 장면 내용을 인식하는 상태가 되도록 결합.</li>
+<li>완전한 가구 메쉬를 빈 방에 개별적으로 배치해 장면을 조립하고, 3D 속성(불투명도·스케일·색상) 매칭 손실을 추가하여 가려진 표면까지 보존하는 "구성 가능한(composable)" 장면 토큰화 기법을 제안, 가구 단위로 선택·제거·회전·복제가 가능한 장면 생성을 구현.</li>
+</ul>
+<h2>방법론</h2>
+<p>기존 GaussianGPT의 희소 합성곱 오토인코더(VQ 기반)로 가우시안 장면을 위치 토큰과 특징 토큰의 시퀀스로 직렬화하고, 인과적 트랜스포머가 다음 토큰을 예측하도록 학습한다(Eq. 1). UniGaussianGPT는 여기에 두 가지를 더한다. 첫째, 특징 토큰 직후의 트랜스포머 은닉 상태를 공유한 채 포인트와이즈(point-wise) 투영으로 범주 로짓을 뽑아내는 의미 헤드를 추가하고, 토큰 예측 손실과 셀별 교차 엔트로피 손실(다수결 투표로 정한 정답 범주 사용)을 함께 최적화한다(Eq. 4, 5). 이렇게 하면 별도 토큰 삽입 없이 "방금 배치한 조각이 무엇인가"를 판단하는 문맥이 곧 "다음에 무엇을 둘 것인가"를 결정하는 문맥과 같아진다. 둘째, 가려진 표면을 보존하기 위해 3D-FUTURE의 완전한 가구 메쉬를 가구가 제거된 빈 방 렌더링과 합성하여 "조립된" 학습 장면을 만들고(Eq. 8), 복셀 단위로 입력-복원 가우시안의 불투명도·로그 스케일·색상 차이를 직접 매칭하는 속성 손실(Eq. 9)을 렌더링 손실에 더해 토크나이저를 학습시킨다. 디코딩 시에는 렌더링된 화면이 아니라 잠재 공간(latent space)에서 레이블을 부여해, 보이는 가우시안과 가려진 가우시안이 동등하게 레이블링되도록 한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>3D-FRONT 데이터셋(실내 가구 배치 벤치마크)에서 GaussianGPT와 동일한 하우스 단위 분할·4m 장면 청크 샘플링 프로토콜을 따라 학습 및 평가했다. 의미 이해 과제에서 UniGaussianGPT는 LSeg, SegVGGT, IGGT, 3DGS-GBP, SceneSplat 등 전용 분할 모델들을 모두 능가해 3D mIoU 0.578(2위 대비 약 20%p 우위), 전경(fg) mAcc 0.685로 최고 성능을 기록했다. 무조건부 생성과 완성(completion) 과제에서도 외형 FID/KID, 레이아웃 FID/KID, CLIP 정합도 등 전 지표에서 WorldGrow 및 GaussianGPT(동일 데이터로 재학습한 버전 포함)를 앞섰다(예: 무조건부 레이아웃 FID 68.36, GaussianGPT 대비 약 10분의 1 수준 개선). 가려진 표면 보존 실험에서는 렌더링 손실만 쓴 경우 가려진 가우시안 복원율(hidden recall)이 81.68%에 그쳤지만, 제안한 속성 손실을 추가하자 92.96%까지 상승했다. Replica 데이터셋에 대한 제로샷(fine-tuning 없이) 정성 평가에서도 소파·안락의자·테이블 등을 비교적 잘 구분했다. 소거 실험에서는 의미 지도학습(L_sem)을 추가하면 생성 레이아웃 품질(FID/KID)이 일관되게 개선됨을 확인했고, 가벼운 포인트와이즈 헤드가 더 큰 트랜스포머 헤드나 CLIP 텍스트 기반 헤드보다 인식·생성 지표와 처리 속도 모두에서 우수함을 보였다.</p>
+<h2>한계점</h2>
+<p>논문 본문에 별도의 "한계점" 절은 없으나, 본문 서술에서 유추 가능한 한계로는 다음이 있다. (1) 학습 데이터가 3D-FRONT 기반의 합성 실내 장면에 국한되어 있어, Replica 같은 실제 스캔 장면에 적용할 때 형태·질감의 도메인 차이로 인식 오류(예: 소파와 침대 혼동)가 일부 베이스라인뿐 아니라 제안 모델에도 영향을 줄 수 있음을 시사한다. (2) 범주 체계가 20개의 실내 가구/구조 범주로 제한되며, 뚜렷한 범주가 없는 잔여(residual) 내용은 지도학습 대상에서 제외된다. (3) 의미 손실 가중치(λ)를 과도하게 높이면(예: λ=3에서 인식 성능은 오르지만) 토큰 예측의 검증 교차 엔트로피(Val CE)와 생성 FID가 다소 악화되는 트레이드오프가 존재한다. 그 외 구체적 실패 사례나 계산 비용·추론 속도에 대한 상세 논의는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>생성 모델의 인과적 상태(causal state) 자체에 의미 인식을 내장시킴으로써, 별도의 분할 모델 없이도 "생성하면서 이해하는" 단일 모델이 가능함을 보여준다. 이는 인터랙티브한 가상 세계 모델링(예: 특정 가구만 선택해 이동·제거·복제)이나 로봇 학습을 위한 시뮬레이션 환경 구축 등에서, 장면을 생성과 동시에 객체 단위로 조작 가능한 자산으로 다룰 수 있게 해준다는 점에서 실용적 함의가 크다. 또한 가려진 표면까지 보존하는 토큰화 설계는 향후 3D 생성 모델들이 "보이는 것만 그럴듯한" 장면이 아니라 물리적으로 완결된 3D 콘텐츠를 생성하도록 하는 데 참고할 만한 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.07585" target="_blank" rel="noopener">huggingface.co/papers/2612.07585</a> · 2026-12-09</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

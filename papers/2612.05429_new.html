@@ -1,0 +1,131 @@
+<meta charset="UTF-8">
+<title>비두 S3</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-09</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 153</span>
+    </div>
+    <h1 class="article-title">Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</h1>
+    <p class="article-title-ko">비두 S3: 실시간 상호작용, 편집, 코드 기반 게임 생성</p>
+    <p class="article-sub">130B+ 규모의 Mixture-of-Experts(MoE) 백본 하나로 실시간 캐릭터 상호작용(아바타), 실시간 비디오 편집, 코드 기반 게임 생성을 동시에 지원하며 소비자용 GPU에서 1080p 영상을 실시간으로 생성하는 비디오 생성 모델 패밀리를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.05429" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.05429" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</li>
+<li><strong>저자</strong>: Jintao Zhang, Kai Jiang 등 Tsinghua University(칭화대학교) 및 Shengshu Technology(生数科技) 소속 다수 저자 (공동 1저자 다수, 교신저자 Jianfei Chen, Jun Zhu 등)</li>
+<li><strong>출처</strong>: arXiv:2612.05429v1 [cs.CV] (2026년 12월 7일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시된 전용 프로젝트 페이지는 없으나, 체험 데모(Try it): https://vidu.com/vidu-stream, 코드(GitHub)와 가중치(Hugging Face) 공개 예정이라고 언급됨</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.05429">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>130B+ 규모의 Mixture-of-Experts(MoE) 백본 하나로 실시간 캐릭터 상호작용(아바타), 실시간 비디오 편집, 코드 기반 게임 생성을 동시에 지원하며 소비자용 GPU에서 1080p 영상을 실시간으로 생성하는 비디오 생성 모델 패밀리를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 Sora, Veo, Wan, Seedance 같은 최신 비디오 생성 모델들은 고품질 영상을 만들지만, 사용자가 프롬프트를 입력한 뒤 수분~수십 분을 기다려야 완성된 영상을 받는 오프라인·일회성(one-shot) 생성 방식에 머물러 있다. 저자들은 실시간 상호작용이 필요한 영상 콘텐츠(라이브 스트리밍, 대화, 게임 등)의 수요가 재생 가능한 오프라인 생성 콘텐츠의 수요보다 훨씬 크다고 주장하며, "실시간 상호작용형 멀티모달 생성"을 산업의 핵심 과제로 제시한다. 전작인 Vidu S1(음성 기반 아바타), Vidu S2(720p 아바타+편집)를 잇는 후속 모델로서, Vidu S3는 여기에 코드로 구동되는 게임 생성 기능을 추가한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>음성·텍스트·시각적 참조로 실시간 캐릭터 상호작용을 제어하는 <strong>Vidu S3-Avatar</strong> 제안.</li>
+<li>의상 교체, 스타일 변환, 배경 교체, 주체 교체, 로컬 편집, 시각효과까지 포괄하는 실시간 스트리밍 비디오 편집 모델 <strong>Vidu S3-Editing</strong> 제안.</li>
+<li>코딩 에이전트가 게임 로직을 생성·갱신하고 비디오 모델이 저해상도 게임플레이를 실시간 렌더링하는 <strong>Vidu S3-Game</strong> 제안.</li>
+<li>추론 인프라 최적화(효율적 어텐션, 선형층 양자화, 커널 퓨전, 다중 GPU 병렬화)를 통해 130B+ 파라미터 MoE 모델로도 소비자용 GPU에서 1080p 실시간 추론을 달성.</li>
+<li>Vidu S2의 스테레오 비디오(VR) 파이프라인을 세 모델 모두로 확장해 좌우 눈 동기화 출력을 지원.</li>
+<li>자체 벤치마크 S3-Bench를 공개해 아바타(147건), 편집(229건), 게임(124건) 전 영역에서 기존 베이스라인 대비 우수한 성능을 입증.</li>
+</ol>
+<h2>방법론</h2>
+<p>세 모델 모두 Diffusion Transformer(DiT) 기반 백본을 공유하며, 비디오·음성·텍스트 토큰을 각각 투영한 뒤 블록-코절(block-causal) 조인트 어텐션으로 결합한다. 비디오 스트림은 첫 블록에서 Dense FFN, 이후 블록에서는 희소 MoE FFN을 사용한다.</p>
+<ul>
+<li><strong>Vidu S3-Avatar</strong>: 약 0.5초 단위의 청크(chunk) 단위로 스트리밍 생성하며, Wav2Vec2 음성 인코더와 Descript Audio Codec(DAC) 잠재표현을 결합해 입력 음성에 조건화한다. 양방향(bidirectional) 모델을 먼저 학습한 뒤, Hybrid Forcing과 Self-Replay Forcing(SRF)을 통해 블록-코절 자기회귀 모델로 증류한다. SRF는 자기회귀 롤아웃을 그래디언트 없이 생성한 뒤 일부 구간만 다시 노이즈를 추가해 미분 가능한 한 번의 패스로 재현해 학습을 안정화한다. 이후 FastVS²R-Avatar라는 1-step 초해상도 모듈로 저해상도 잠재값을 고해상도로 정제한다. VLM(비전-언어 모델) 에이전트와 대화 모델, 상태 머신이 함께 작동해 사용자의 음성/텍스트 지시를 해석하고 장기적인(long-horizon) 행동 계획을 세운다.</li>
+<li><strong>Vidu S3-Editing</strong>: Vidu S3-Avatar와 동일한 DiT 백본을 쓰되 오디오 조건은 제외하고, 소스 비디오와 참조 이미지를 비디오 토큰과 같은 컨텍스트에 주입하는 in-context 방식을 사용한다. "프레임 정렬 어텐션(frame-aligned attention)"으로 각 타깃 프레임이 동일 시점의 소스 프레임에 집중하도록 해 원본 모션과 타이밍을 유지하면서 지시된 수정만 반영한다.</li>
+<li><strong>Vidu S3-Game</strong>: 코딩 에이전트가 자연어 설명으로부터 게임 장면과 규칙을 생성·갱신하고, 3D 게임 엔진이 저해상도(low-fidelity) RGB 게임플레이 프록시를 렌더링하면, Vidu S3-Editing과 동일한 아키텍처의 스트리밍 비디오 렌더러가 별도의 스타일 참조 이미지를 활용해 최종 고품질 영상으로 변환한다. 즉 코드가 "게임이 어떻게 동작하는지"를, 비디오 모델이 "어떻게 보이는지"를 각각 담당하는 구조다.</li>
+<li><strong>추론 최적화</strong>: SageAttention 계열 등 레이어별 하이브리드 어텐션, W4A8(4비트 가중치·8비트 활성화) 양자화, Triton/CUDA 커널 퓨전 및 CUDA Graph 캡처, 텐서-병렬+토큰 샤딩 기반 다중 GPU 병렬화를 결합해 130B+ MoE 모델의 실시간 1080p 추론을 가능케 했다.</li>
+</ul>
+<h2>실험 설정 및 결과</h2>
+<p>자체 제작한 500케이스 벤치마크 S3-Bench(아바타 147, 편집 229, 게임 124)와 다수의 공개 벤치마크(MoChaBench, HOIVG-Bench, GroundedInter, RefVIE-Bench, TryAny-Bench, Sparkle)에서 gemini 기반 자동 평가 및 전문 평가자의 쌍별(pairwise) 인간 평가를 수행했다.</p>
+<ul>
+<li><strong>아바타</strong>: S3-Bench-Avatar 7개 과제 전부에서 최고 Overall 점수를 기록(예: Speech-Driven Generation 4.601, Vidu S2-Avatar 대비 +0.123). 공개 벤치마크에서도 MoChaBench의 Sync-C/Sync-D, HOIVG의 시각 품질·identity 일관성, GroundedInter의 완료율 등 대부분 지표에서 TaoMate-R1, LongCat-Video-Avatar 1.6, AptAvatar 등을 능가.</li>
+<li><strong>편집</strong>: S3-Bench-Editing 전체 229케이스에서 Overall 3.53으로 XMAX X2.1(3.13), SANA-Streaming(2.25), EdenLive(2.24)를 앞섬. RefVIE-Bench, TryAny-Bench, Sparkle 등 공개 벤치마크에서도 대부분 지표에서 1위 또는 2위.</li>
+<li><strong>게임</strong>: 사람 평가 기준 렌더링 트랙(5초)에서 SolarRenderer·StreamRender-H3·Invoker-Render 대비, 월드모델 트랙(10초)에서 Happy Oyster·Genie 4·Hy-Nomas·LingBot World 2.0 대비 모든 경우 Vidu S3-Game이 우위(tie-adjusted 선호율 0.57~0.94)를 보임.</li>
+<li>스테레오(VR) 좌우 눈 동기화 출력과 1080p 실시간 생성이 소비자용 GPU에서 가능함을 정성적으로 시연.</li>
+</ul>
+<h2>한계점</h2>
+<p>논문은 별도의 "한계점" 절을 두고 있지 않으나, 본문 곳곳에서 다음과 같은 약점이 드러난다.
+- 아바타 과제 중 "새로운 배경으로 걸어 들어가기(walking into a new background)"와 "스트리밍 중 의상 변경(mid-stream clothing changes)"은 타 과제 대비 Overall 점수(각각 3.382, 3.215)와 지시 추종(Follow.)·연속성(Cont.) 지표가 가장 낮아, 장시간 전환 및 점진적 변화 처리에 개선 여지가 있음.
+- 게임 렌더링 트랙에서 시간적 일관성(temporal consistency)은 베이스라인과 거의 무승부(약 0.50)로, 완전한 우위를 보이지 못함.
+- S3-Bench-Game 평가는 렌더링된 게임플레이 클립의 품질만 다루며, 런타임 코드 업데이트의 정확성, 상호작용 규칙의 적절성, 장면 간 실행 상태(state) 지속성 등은 검증하지 않는다고 저자 스스로 명시.
+- 음성 기반 아바타, 코딩 에이전트, 비디오 렌더러 등 여러 서브시스템을 조합한 복합 파이프라인이므로, 각 구성요소(특히 VLM 플래너와 코딩 에이전트)의 오류가 누적될 가능성에 대한 정량적 분석은 제한적.
+- 130B+ 파라미터 MoE 모델의 실시간 구동을 위해 상당한 추론 최적화(양자화, 다중 GPU 등)가 필요하여, 일반 사용자의 접근성에는 여전히 하드웨어 제약이 따를 수 있음.</p>
+<h2>시사점</h2>
+<p>Vidu S3는 "오프라인 일회성 생성"에서 "실시간 스트리밍·상호작용 생성"으로 비디오 생성 패러다임이 이동하고 있음을 보여주는 사례로, 캐릭터 대화형 콘텐츠, 라이브 영상 편집, 그리고 코드(게임 로직)와 비디오 생성 모델을 분리해 결합하는 "코드가 동작을 정의하고 비디오 모델이 외형을 정의한다"는 설계 철학은 향후 생성형 게임·월드모델 연구에 유의미한 방향을 제시한다. 또한 하드웨어 효율화 기법들을 통해 초대형 MoE 모델도 소비자 GPU에서 실시간 구동이 가능함을 입증함으로써, 실시간 생성형 AI 서비스의 상업적 적용 가능성을 넓혔다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.05429" target="_blank" rel="noopener">huggingface.co/papers/2612.05429</a> · 2026-12-09</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

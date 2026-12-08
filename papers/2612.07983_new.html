@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>리직</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-09</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 21</span>
+    </div>
+    <h1 class="article-title">ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction</h1>
+    <p class="article-title-ko">리직: 물리적으로 안정적인 단일 이미지 아모달 장면 재구성을 위한 이미지 레이어 결합 기반 상호 기하 안내</p>
+    <p class="article-sub">단일 이미지에서 가려진 객체와 장면을 함께 복원할 때, 사전 학습된 3D 객체 생성 모델과 단안(monocular) 기하 추정 모델의 장점을 "상호 기하 안내(Reciprocal Geometry Guidance)"로 결합해, 추가 학습 없이도 물리적으로 안정적인 아모달(amodal) 3D 장면을 재구성하는 프레임워크 ReGIC를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.07983" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.07983" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction</li>
+<li><strong>저자</strong>: Jaehyok Kim, Dan Xu (홍콩과학기술대학교, HKUST)</li>
+<li><strong>출처</strong>: arXiv:2612.07983v1 [cs.CV] (2026년 12월 4일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://stevejaehyeok.github.io/ReGIC_page">stevejaehyeok.github.io/ReGIC_page</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.07983">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>단일 이미지에서 가려진 객체와 장면을 함께 복원할 때, 사전 학습된 3D 객체 생성 모델과 단안(monocular) 기하 추정 모델의 장점을 "상호 기하 안내(Reciprocal Geometry Guidance)"로 결합해, 추가 학습 없이도 물리적으로 안정적인 아모달(amodal) 3D 장면을 재구성하는 프레임워크 ReGIC를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>하나의 RGB 이미지로부터 완전한 3D 장면을 복원하려면 가려진 객체의 보이지 않는 부분과 숨겨진 장면 표면까지 채워 넣어야 하며, 이때 복원된 형태가 관찰된 외형 및 주변 공간 배치와도 들어맞아야 한다. 예를 들어 의자 하나가 입력 시점에서는 정상적으로 보여도, 3D로 복원했을 때 바닥에 떠 있거나 파묻히는 등 기하학적으로 모순될 수 있다. 기존 방식들은 사전 학습된 3D 객체 생성 모델(완전한 형태 생성)과 단안 기하 추정 모델(장면 기하 및 배치 복원)을 각각 독립적으로 쓴 뒤 스케일/포즈만 정합시키는 합성(compositional) 전략을 취하는데, 객체 부분 간 상대 기하가 주변 지지면과 맞지 않을 경우 단순한 자세·스케일 변환만으로는 이 불일치를 해소할 수 없다. 또한 장면 기하 자체도 불완전해서, 부분적으로 가려진 객체의 보이는 부분들 사이 상대 깊이가 서로 어긋나는 경우가 관찰되며, 이런 추정치를 고정된 제약으로 사용하면 오차가 생성 결과에 그대로 전파된다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 세 가지 기여를 제시한다. 첫째, 객체 형태에 대한 완전성 prior가 장면 기하 정제를 이끌고, 정제된 기하가 다시 객체 재생성을 제약하는 학습이 필요 없는(training-free) 상호 보완 프레임워크 ReGIC을 제안한다. 둘째, 객체를 순차적으로 지우고 인페인팅하여 만든 동일 시점의 여러 "이미지 레이어" 사이에서, 동결된(frozen) 단안 기하 인코더 내부의 대응 패치 토큰만 교환하여 공유 표면 상의 기하 불일치를 줄이는 경량 메커니즘인 TRIC(Token Routing for Image-Layer Coupling)을 도입한다. 셋째, 장면 조건부 객체 생성에서 호모그래피 기반 보정(H-Rect)과 적응형 프레이밍(Adaptive Framing)을 결합해, 이미지-기하 대응 관계를 유지하면서 카메라 일관성 있는 객체 생성을 가능하게 하는 적응 전략을 제시한다.</p>
+<h2>방법론</h2>
+<p>전체 파이프라인은 입력 이미지로부터 객체를 하나씩 제거·인페인팅해 만든 "이미지 레이어" 스택을 바탕으로 동작한다. (1) TRIC: 동결된 ViT 인코더의 24개 블록 전체에서, 제거 마스크로 인해 바뀌지 않은 패치들에 한해 레이어 간 순환적(token cyclic) 토큰 라우팅을 적용해, 자기주의(self-attention) 연산 전 대응 패치들의 특징을 결합한다. 이는 레이어별로 독립적으로 추정되던 기하가 공유 표면에서 서로 어긋나는 문제(최대 FoV 불일치, 공유 표면 상대 오차)를 줄인다. (2) RGG(상호 기하 안내): 먼저 픽셀 정렬 객체 생성기(Pixel3D)로 외형 조건부 메시를 생성하고 카메라 공간 깊이를 렌더링한 뒤, 이 객체별 상대 깊이 구조를 손실 함수(L_rel, L_obj, L_ctx 등)로 사용해 동결된 단안 기하 정제기(MoGe-3의 Self-Guided Sparse Refiner)에 입력되는 이미지 특징을 최적화한다. 정제된 포인트맵은 레이어를 뒤에서 앞으로 순차 정렬해 장면 기하를 갱신하고, 다시 객체를 재생성할 때 장면이 제공하는 기하학적 목표와 배경 인지 공간 제약(노출 가이던스 등)으로 활용된다. (3) 카메라 적응: 객체 중심으로 잘라낸(crop) 이미지가 생성기의 중심 카메라 설정과 어긋나는 문제를 해결하기 위해, 호모그래피 기반으로 크롭을 가상 카메라 시점으로 보정(H-Rect)하고, 관찰된 3D 범위가 생성 볼륨에 맞지 않을 때 크롭을 확장하는 적응형 프레이밍을 함께 사용한다. 전 과정에서 사전 학습된 모델 가중치는 모두 고정(freeze)되어 추가 학습이 필요 없다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>3D-FRONT 데이터셋의 80개 장면(MIDI 전처리)과, OpenAI ChatGPT로 생성한 포토리얼리스틱 이미지 3장(Custom Dataset: Library, Mountain, Street), 그리고 SPIn-NeRF에서 캡처한 실제 이미지 2장을 사용해 평가했다. 비교 대상은 SAM 3D, Pixel3D, I-Scene, REST3D, 3D-RE-GEN, Mira-Scene, MIDI, DepR, 3D-Fixer 등 최대 9개 베이스라인이다. 평가 지표는 기하 정확도(소스 뷰 마스크 IoU, Chamfer Distance, F@5cm, 바운딩박스 IoU)와 물리 안정성(충돌률, 중력 시뮬레이션 후 안정 비율, 이동 거리 drift)이다. 3D-FRONT에서 ReGIC은 소스 뷰 IoU 97.31%, F@5cm 74.38%를 달성해 모든 베이스라인을 능가했으며(동일 입력에서 adapted Pixel3D의 88.56% IoU 대비 크게 향상), 시뮬레이션 후 안정 비율도 84.48%로 가장 높았다(REST3D 27.92~25.67%, I-Scene 49.83%대 비교). 커스텀 데이터셋과 SPIn-NeRF 두 장면을 포함한 세 가지 AI 생성 장면 및 두 실촬영 장면에서도 ReGIC이 7개 방법 중 평균 소스 뷰 IoU와 물리 안정성 모두 최고치를 기록했다. Ablation 결과, TRIC은 레이어 간 FoV 불일치를 2.585도에서 0.250도로, 공유 표면 상대 오차를 약 81% 줄였고, RGG는 상호 안내(reciprocal) 방식이 일방향(one-way) 안내보다 F@5cm 및 충돌률(2.71%→0.63%)에서 더 우수했다. H-Rect와 적응형 프레이밍 적용 시 Pixel3D 단독 대비 소스 IoU가 88.57%에서 95.73%로 향상되었다.</p>
+<h2>한계점</h2>
+<p>논문은 ReGIC이 객체 마스크 오류, 인페인팅된 레이어의 품질, 그리고 사전 학습된 기하 prior 자체의 오차에 민감하다는 점을 한계로 명시한다. 즉 입력 전처리 단계(마스크 생성, 인페인팅)나 기반 모델(Pixel3D, MoGe-3)의 결함이 전체 파이프라인의 성능에 직접적인 영향을 미칠 수 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 객체 생성 모델과 장면 기하 추정 모델이 서로의 약점을 보완하도록 "상호(reciprocal)" 방향으로 정보를 주고받는 설계가, 추가 학습 없이도 단일 이미지 기반 3D 장면 복원의 기하 정확도와 물리적 안정성을 동시에 개선할 수 있음을 보여준다. 특히 동일 장면의 여러 인페인팅 레이어 간 기하 불일치를 동결된 인코더 내부에서 토큰 라우팅만으로 줄이는 TRIC과, 카메라 조건을 가상 뷰로 재정렬하는 H-Rect/적응형 프레이밍 기법은 다른 합성적(compositional) 3D 생성 파이프라인에도 적용 가능한 범용적인 아이디어로, 로봇 조작이나 인터랙티브 3D 편집, 시뮬레이션 준비가 된(simulation-ready) 장면 생성 등에 실용적으로 기여할 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.07983" target="_blank" rel="noopener">huggingface.co/papers/2612.07983</a> · 2026-12-09</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

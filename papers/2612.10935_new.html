@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>매니업</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-09</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 45</span>
+    </div>
+    <h1 class="article-title">ManyUp: Multi-View Any Feature Upsampling</h1>
+    <p class="article-title-ko">매니업: 멀티뷰 애니 피처 업샘플링</p>
+    <p class="article-sub">사전학습된 2D 비전 파운데이션 모델(VFM)의 저해상도 특징을, 3D 포인트맵을 기하학적 다리로 활용해 여러 시점에서 동시에 업샘플링·정합함으로써 고해상도이면서도 시점 간 일관된(view-consistent) 특징 맵을 한 번의 피드포워드 연산으로 얻는 경량 프레임워크를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.10935" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.10935" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: ManyUp: Multi-View Any Feature Upsampling</li>
+<li><strong>저자</strong>: Hyeonseo Yu, Hyunah Ko, Mungyeom Kim 외 7인 (KAIST AI, Seungryong Kim 교신저자)</li>
+<li><strong>출처</strong>: arXiv:2612.10935v1 [cs.CV] (2026-12-04)</li>
+<li><strong>프로젝트 페이지</strong>: https://cvlab-kaist.github.io/ManyUp</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.10935">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>사전학습된 2D 비전 파운데이션 모델(VFM)의 저해상도 특징을, 3D 포인트맵을 기하학적 다리로 활용해 여러 시점에서 동시에 업샘플링·정합함으로써 고해상도이면서도 시점 간 일관된(view-consistent) 특징 맵을 한 번의 피드포워드 연산으로 얻는 경량 프레임워크를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>CLIP, SigLIP, DINOv2/v3 같은 2D VFM의 특징을 3D 장면 이해에 활용하려면 복원된 3D 포인트에 2D 특징을 입히는 "특징 리프팅(feature lifting)"이 널리 쓰이지만, 여기엔 두 가지 얽혀 있는 문제가 있다. 첫째, VFM은 패치 단위(예: 14×14, 16×16 픽셀)로 특징을 뽑기 때문에 해상도가 거칠어 객체 경계 근처에서 서로 다른 물체의 특징이 뒤섞인다(공간 해상도 부족). 둘째, 각 이미지를 독립적으로 처리하다 보니 동일한 3D 표면이라도 시점·가림·조명에 따라 특징이 달라지는 시점 비일관성 문제가 생긴다. 기존 연구는 이 두 문제를 따로 풀었는데, 시점별 업샘플러(AnyUp, NAF 등)는 세부는 살리지만 시점 간 일관성이 깨지고, 3D-인지 인코더(FiT3D, MVFM 등)는 시점 간 유사도는 높이지만 경계가 흐려지는 trade-off가 있었다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>공간 업샘플링과 교차 시점 특징 집계(cross-view aggregation)를 하나의 피드포워드 과정에서 동시에 해결하는 ManyUp 프레임워크 제안.</li>
+<li>VGGT-Ω 등 기성 기하 파운데이션 모델(GFM)이 예측한 3D 포인트맵을 명시적 기하학적 다리로 사용해, 값비싼 전면적(all-to-all) 교차 시점 어텐션 없이도 각 고해상도 픽셀 쿼리가 3D 공간상 K-최근접 패치들에만 주의를 기울이도록 설계.</li>
+<li>3D 회전 위치 임베딩(3D RoPE)과 패치 내 3D 점 분포의 공분산(패치 범위, patch extent)이라는 두 가지 기하학적 단서를 어텐션 로짓에 주입해 객체 경계에서의 모호성을 해소.</li>
+<li>백본에 무관한(feature-agnostic) 단일 모델로 한 번만 학습하면 학습 때 보지 못한 VFM에도 제로샷으로 일반화.</li>
+</ol>
+<h2>방법론</h2>
+<p>ManyUp은 각 시점 이미지에서 고해상도 픽셀 쿼리(Q)를, 저해상도 VFM 특징과 RGB를 결합해 패치 수준의 키(K)를 생성한다(값(V)은 원본 VFM 토큰 그대로 사용해 특징 공간을 보존). 3D 포인트맵으로 모든 시점의 패치를 공통 3D 좌표계에 정렬한 뒤, 각 고해상도 쿼리 픽셀에 대해 3D 중심 거리 기준으로 가장 가까운 K개(기본 2048개) 패치를 전 시점에서 선택해 "다중 시점 3D 이웃"을 구성한다. 이 이웃 내에서 소프트맥스 가중 평균으로 업샘플링 특징을 계산하며, 어텐션 로짓은 (i) 쿼리-키의 상대적 3D 위치를 인코딩하는 3D RoPE와 (ii) 각 키 패치의 3D 점들을 가우시안으로 모델링한 공분산 기반 "패치 범위" 바이어스로 구성된다. 학습 목표는 두 가지다: 서로 다른 시점에서 관측된 동일 3D 표면의 특징이 비슷해지도록 하는 교차 시점 일관성 손실(cross-view consistency loss)과, 업샘플링 결과가 VFM의 원래 의미 공간에서 벗어나지 않도록 고해상도 이미지 크롭에 VFM을 직접 적용한 결과를 타깃으로 삼는 지역 크롭 지도(local-crop supervision) 손실이다. 모델은 ScanNet++, Hypersim, CO3Dv2, DL3DV, BlendedMVS, Objaverse 등 약 1.3만 개의 다중 시점 장면으로 학습되며, 학습 중 DINOv3, DINOv2, CLIP, SigLIP2, PixelCLIP 등 5개 VFM 백본 중 하나를 매 반복마다 무작위로 선택해 사용한다. 전체 파라미터 수는 약 0.88M으로 매우 경량이다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>ScanNet·Replica에서의 2D 개방어휘(open-vocabulary) 의미 분할, SPIn-NeRF에서의 다중 시점 마스크 전이, ScanNet200·ScanNet++·ShapeNetPart·PartNetE에서의 3D 선형 프로빙(의미/부품 분할), PartNet-Mobility 기반 부품 인지 그래스핑, LIBERO-10에서의 로봇 조작 정책 학습 등 폭넓은 2D/3D 과제에서 검증했다. ManyUp은 시점별 업샘플러(AnyUp, NAF), 3D-인지 인코더(FiT3D, MVFM), 장면 최적화 3D 특징장(NeRF-DFF, Feature-3DGS), 피드포워드 3D 방법(C3G, IGGT) 대비 일관되게 더 높은 mIoU·정확도를 보였고, 입력 시점 수가 늘어날수록(4뷰→16뷰) 성능이 오히려 향상되는 경향을 보였다(경쟁 기법들은 시점이 늘면 성능이 저하되는 경우가 많았음). 3D 선형 프로빙에서는 Sonata, Concerto, Utonia 같은 자기지도 3D 포인트 클라우드 파운데이션 모델과 경쟁적이거나 이를 능가하는 결과를 보였다. 로봇 정책 학습(Adapt3R+LIBERO-10)에서는 미지의 CLIP RN50 백본에 ManyUp을 적용했을 때 성공률이 기존 78.0%(저해상도)에서 80.0%로 향상된 반면, 단순 양선형 보간이나 AnyUp 적용 시에는 오히려 65~73%로 하락했다. 어블레이션 결과 교차 시점 일관성 손실을 "픽셀 수준"에서 적용하는 것이 "패치 수준"이나 미적용보다 모든 지표에서 우수했고, 3D RoPE와 패치 범위 바이어스를 각각 제거하면 성능이 떨어져 두 기하학적 단서 모두가 필요함을 확인했다.</p>
+<h2>한계점</h2>
+<p>논문 본문에서 명시적인 한계점 섹션은 따로 두지 않았다. 다만 본문 내용으로 미루어 볼 때, ManyUp의 성능은 입력으로 사용하는 기성 기하 파운데이션 모델(VGGT-Ω 등)이 예측한 3D 포인트맵의 정확도에 의존하며(포인트맵 단독만으로는 정렬이 충분하지 않음을 어블레이션에서 확인), 또한 K-최근접 패치로 어텐션 범위를 제한하는 설계이므로 매우 드문 각도 차이나 포인트맵 오차가 큰 극단적 환경에서의 강건성은 논문에 명시되지 않음. 학습 데이터는 약 1.3만 개 장면 규모로, 초대규모 3D 스캔 데이터 없이 2D VFM 지식을 전이하는 것이 핵심 동기이지만 이 학습 규모 자체의 스케일링 한계는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>ManyUp은 3D 데이터로 처음부터 학습하는 네이티브 3D 인코더 없이도, 이미 풍부한 의미 지식을 가진 2D VFM의 특징을 기하학적 구조(포인트맵)를 매개로 고해상도·다중 시점 일관성을 갖춘 형태로 "끌어올릴" 수 있음을 보여준다. 백본 독립적인 단일 경량 모델이 제로샷으로 다양한 VFM에 적용 가능하다는 점은, 특정 인코더에 맞춰 재학습이 필요했던 기존 3D-인지 인코더 방식 대비 실용성과 확장성이 크다는 것을 시사하며, 개방어휘 3D 장면 이해, 부품 분할, 로봇 조작 등 폭넓은 다운스트림 응용에 2D 파운데이션 모델의 자산을 저비용으로 재활용할 수 있는 길을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.10935" target="_blank" rel="noopener">huggingface.co/papers/2612.10935</a> · 2026-12-09</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,125 @@
+<meta charset="UTF-8">
+<title>리임바디</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-09</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 32</span>
+    </div>
+    <h1 class="article-title">ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer</h1>
+    <p class="article-title-ko">리임바디: 제로샷 데이터 전이를 통한 교차-구현 로봇 학습</p>
+    <p class="article-sub">서로 다른 로봇(embodiment) 간 기구학·카메라 차이로 인해 재사용이 어려웠던 시연(demonstration) 데이터를, 목표 로봇에 대한 실제 시연 수집 없이 "제로샷"으로 변환해 정책 학습용 학습 데이터로 재탄생시키는 프레임워크 ReEmbody를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.11007" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.11007" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer</li>
+<li><strong>저자</strong>: Yichen Liu, Guodong Lv, Yintianrun Zhang 외 9인 (베이징대학교, Peking University)</li>
+<li><strong>출처</strong>: arXiv:2612.11007v1 [cs.RO] (2026년 12월 7일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://dagroup-pku.github.io/ReEmbody.github.io/">ReEmbody 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.11007">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>서로 다른 로봇(embodiment) 간 기구학·카메라 차이로 인해 재사용이 어려웠던 시연(demonstration) 데이터를, 목표 로봇에 대한 실제 시연 수집 없이 "제로샷"으로 변환해 정책 학습용 학습 데이터로 재탄생시키는 프레임워크 ReEmbody를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 학습용 데이터셋은 계속 커지고 있지만, 새로운 로봇(embodiment)이 도입되면 이미 다른 로봇에서 똑같은 과제가 시연되어 있어도 그 데이터를 바로 쓸 수 없다는 문제가 있다. 로봇마다 기구학(mechanics), 액션 인터페이스, 카메라 관측이 다르기 때문이다. 기존의 교차-구현(cross-embodiment) 전이 기법들은 ①쌍을 이룬 시연 데이터를 직접 지도 신호로 쓰거나, ②말단 장치(end-effector) 동작이나 상호작용 기하 구조만 옮기거나, ③객체 궤적이나 정책 자체를 전이하는 등 다양한 수준에서 접근해왔지만, 각각 한계가 있었다. 저자들은 이 문제를 "원본 로봇의 시연만으로 목표 로봇 과제 데이터를 수집 없이 만들어내는" 제로샷 데이터 전이 문제로 재정의한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>사전 정의된 과제-패밀리 관계 계약(task-family relation contract, 예: 서랍 열기-넣기-닫기 같은 과제가 지켜야 할 물체 간 관계·순서·시간창)을 복원된 소스 장면(object)에 결합(bind)하여 과제의 본질적 요구사항을 보존.</li>
+<li>소스 로봇의 시연을 재생(replay)하여 접촉(contact), 잡기(grasp), 타이밍 등 "어떻게 수행했는지"에 대한 증거(evidence)를 추출.</li>
+<li>이 두 가지(무엇을 해야 하는가 + 어떻게 했었는가)를 LLM 에이전트에 제공하여 목표 로봇 전용 컨트롤러(제어기)를 생성하고, 물리 시뮬레이션 피드백(접촉, 팔 간 간격, 관절 한계 여유 등)으로 반복 개선.</li>
+<li>승인된 실행 결과를 목표 작업공간 3D 모델(Blender Cycles 렌더링)로 재현해, 움직이는 카메라를 포함한 동기화된 목표-카메라 관측과 행동 레이블 쌍을 생성, 정책 파인튜닝에 바로 사용.</li>
+</ol>
+<h2>방법론</h2>
+<p>ReEmbody는 Algorithm 1로 요약되는 3단계 파이프라인이다.
+- <strong>소스 상호작용 그라운딩(Grounding)</strong>: 소스 에피소드별로 장면을 재구성하고, 소스 로봇으로 행동을 재생하여 물체 역할(role)에 기반한 과제-패밀리 템플릿을 장면에 결합(Φ_j = Bind(Φ_0, S_j))하고, 접촉·잡기·상대적 타이밍 증거(E_j)를 기록한다.
+- <strong>재사용 가능한 목표 컨트롤러 개발</strong>: LLM 에이전트(GPT-6-Luna 사용)가 목표 로봇의 역기구학(IK) 및 실행 API를 바탕으로 컨트롤러를 생성하고 실행한 뒤, 관계 충족 여부·접촉·간격·관절 한계·추적 오차 등 측정된 피드백을 받아 수정하는 과정을 최대 R(최대 12)회 반복한다.
+- <strong>실행·검증·렌더링</strong>: 선택된 컨트롤러를 다양한 장면·배치·초기 자세 변형에서 실행하고, 관계 계약 충족, 물리적 제약, 독립 재생(independent replay), 궤적 필터를 모두 통과한 경우에만 데이터로 채택(admission)한다. 채택된 실행은 각 카메라 시점에서 렌더링되어 (관측, 행동) 쌍의 학습 데이터로 저장된다.</p>
+<p>평가는 두 갈래로 수행된다: (1) 실제 로봇 2종(Astribot S1, Franka)에 대해 AgileX COBOT-Magic에서 수집한 150개 시연(컵 쌓기/블록 적층/서랍 개폐)을 전이하는 실환경(real-to-real) 실험과, (2) 시뮬레이션 벤치마크인 RoboTwin 2.0에서 aloha-agilex 소스를 ARX-X5, Franka, UR5-WSG, Piper 등 4종 로봇으로 전이하는 16개 과제-로봇 조합 실험.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>실제 로봇 실험: ReEmbody로만 생성된 데이터로 파인튜닝한 π_0.5 정책이 Astribot S1에서 78.3%, Franka에서 85.0%의 평균 성공률(추가적인 실환경 학습 없이)을 기록했다. 서랍 과제는 Franka 19/20, Astribot S1 18/20의 완전한 개폐-삽입-폐쇄 시퀀스 성공률을 보였다.</li>
+<li>RoboTwin 2.0 시뮬레이션: 16개 과제-로봇 조합에서 ReEmbody는 평균 컨트롤러 성공률 67.7%, 학습된 정책 성공률 51.8%를 달성했다. 이는 자체 구현한 RoboTwin 코드 생성(RT) 베이스라인의 50.9%(컨트롤러), 33.3%(정책)와 MimicGen 스타일 전이의 15.1%를 크게 상회한다.</li>
+<li>구성요소 제거(ablation) 실험(관계 계약 C, 물리 진단 피드백 D 제거)을 통해, 관계 계약이 과제 단계 누락을 방지하고 물리 진단이 기구학적으로 실현 불가능한 실행(예: 관절 한계 초과)을 걸러낸다는 점을 질적으로 확인했다.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>논문은 새로운 과제에는 새로운 템플릿·물체 결합·소스 재구성이 필요하고, 새로운 로봇 몸체에는 새로운 로봇 모델·제어 인터페이스·카메라·컨트롤러 개발이 각각 필요하다고 밝혀, 완전 자동화된 범용 전이는 아니며 사람이 정의하는 과제-패밀리 템플릿에 의존한다는 점이 한계로 지적된다.</li>
+<li>작업공간(workspace) 자체가 바뀌면 기하학적 형상·외형·카메라 피팅을 다시 해야 하므로 작업공간 전이 비용이 남아있다.</li>
+<li>컨트롤러 생성은 LLM 에이전트와 반복적 물리 피드백에 의존하는데, 개발 라운드 예산(최대 12회)과 레이아웃 수에 제약되어 있어 복잡도가 높은 과제에서는 수렴이 어려울 수 있음이 시사된다(논문에 정량적 실패율 한계는 명시되지 않음).</li>
+<li>실제 로봇 실험은 두 가지 몸체(Astribot S1, Franka)와 세 가지 과제에 국한되어 있어, 보다 다양한 로봇·과제에 대한 일반화는 추가 검증이 필요하다(논문에 명시되지 않음).</li>
+</ul>
+<h2>시사점</h2>
+<p>ReEmbody는 "하나의 소스 시연으로 여러 로봇에 적용 가능한(one source for all)" 접근을 통해, 로봇마다 별도로 고비용의 실환경 시연을 모아야 했던 기존 관행을 줄일 잠재력을 보여준다. 특히 과제의 의미적 요구사항(관계 계약)과 물리적 실현 가능성(측정 피드백)을 분리해 다루는 설계는, 이종 로봇 플랫폼 간 데이터 재사용성을 높이는 일반적인 틀로 향후 다른 LLM 기반 로봇 데이터 생성 연구에도 참고가 될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.11007" target="_blank" rel="noopener">huggingface.co/papers/2612.11007</a> · 2026-12-09</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

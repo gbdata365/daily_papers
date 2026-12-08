@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>기가에보-로보틱스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-09</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 30</span>
+    </div>
+    <h1 class="article-title">GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</h1>
+    <p class="article-title-ko">기가에보-로보틱스: 실패한 롤아웃에서 재사용 가능한 스킬로 — 시뮬레이션과 실제 로봇에서의 장기 과제 수행</p>
+    <p class="article-sub">코딩 에이전트가 로봇 제어 프로그램을 롤아웃 결과에 기반해 반복적으로 수정·진화시키고, 그 과정에서 쌓인 스킬·통찰·완성된 플래너를 재사용함으로써 장기 과제(long-horizon task)용 로봇 컨트롤러를 자동으로 개발·개선하는 에이전틱 진화 프레임워크를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.02290" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.02290" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</li>
+<li><strong>저자</strong>: Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov 외 다수 (AIRI, MIRAI, NUST MISIS, 모스크바 국립대학교 소속 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.02290v1 [cs.RO] (2026년 12월 7일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://gigaevo-robotics.com/">GigaEvo-Robotics</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.02290">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코딩 에이전트가 로봇 제어 프로그램을 롤아웃 결과에 기반해 반복적으로 수정·진화시키고, 그 과정에서 쌓인 스킬·통찰·완성된 플래너를 재사용함으로써 장기 과제(long-horizon task)용 로봇 컨트롤러를 자동으로 개발·개선하는 에이전틱 진화 프레임워크를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>가정용 로봇 조작처럼 지각·내비게이션·모션 플래닝·물체 상호작용을 길게 이어가야 하는 과제는 많은 성공적 실행 끝에도 실패가 발생하며, 이를 고치려면 기존 능력은 보존한 채 표적화된 수정이 필요하다. Diffusion Policy, OpenVLA, GR00T 같은 학습 기반 정책은 부분관측 환경에서의 안정적인 장기 수행이 여전히 어렵고, Code as Policies·Voyager 같은 코드 기반 접근은 가능성을 보였지만 실패 교정과 과제 간 경험 재사용을 체계화하지 못했다. 저자들은 "로봇 컨트롤러 개발을 자동화하면서 이후 과제에 쓸 경험을 어떻게 누적할 것인가"를 핵심 연구 문제로 삼는다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>코딩 에이전트, 롤아웃 기반 프로그램 개선, 퀄리티-다양성(quality-diversity) 탐색, 부모-자식 쌍대 평가를 결합한 에이전틱 진화형 로봇 프로그래밍 프레임워크 제시.</li>
+<li>과제 내부의 진화 메모리와, 과제를 넘나드는 텍스트 통찰·실행 가능 스킬·완성 플래너 라이브러리를 결합한 다단계 경험 누적·재사용 체계 구축.</li>
+<li>시뮬레이션에서 진화시킨 컨트롤러를 테이블탑 조작 및 장기 모바일 조작 과제의 실제 로봇(세 가지 플랫폼)으로 전이하는 real-to-sim-to-real 워크플로 실증.</li>
+<li>MIKASA-Robo-VLA(98.36%), RoboMME(99.63%) 등 메모리 집약적 벤치마크에서 최고 성능 달성 및 BEHAVIOR-1K, RoboCasa365 등 광범위한 실험 평가 수행.</li>
+</ol>
+<h2>방법론</h2>
+<p>완전한 클로즈드루프 로봇 컨트롤러(다중 파일 Python 패키지)를 진화 최적화의 단위로 삼는다. 초기 "시드" 프로그램은 템플릿 부트스트랩 또는 기존 패키지 로드로 만들어지고, 코딩 에이전트가 부모 패키지를 롤아웃 증거(개발 에피소드 기록), 변이 이력, 라이브러리에서 가져온 경험(스킬·통찰·플래너)을 조건으로 소스 코드를 수정해 "자식" 패키지를 생성한다. 각 자식은 부모와 동일한 과제 배치(동일 시드·레이아웃)에서 평가되어 개선/회귀를 쌍으로 비교하는 "회귀 인지 쌍대 승인(regression-aware paired admission)" 절차를 거치며, MAP-Elites 방식의 행동 조건부 아카이브(주 아카이브·novelty 아카이브)에 등록되어 이후 변이의 부모 후보가 된다. 과제 내에서는 변이 이력과 성공/실패 카드 뱅크(Memory V2)가 다음 변이를 안내하고, 과제 간에는 검증된 중간 하위목표로부터 재사용 가능한 스킬을 추출하고 완성된 플래너 패키지를 "과제 도시에"로 저장해 이후 검색의 시드나 참고 자료로 활용한다. 탐색은 자식 예산 소진, 목표 달성, 연속 무성과 한도 중 하나에 도달하면 종료되고, 검증셋에서 최고 성공률의 플래너를 최종 후보로 동결한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>BEHAVIOR-1K의 20개 가정 활동 과제 중 13개에서 양(+)의 평균 Q-score를 보이는 플래너를 얻었으며, 모뎀 설치·연기감지기 설치·꿀 보관·삼각대 카메라 부착 등 4개 과제는 10/10 완전 성공을 달성했다(14개 보고 과제 평균 Q-score 0.689). RoboCasa365에서는 동결된 컨트롤러가 개발 환경에서 86/90(95.6%) 성공률을 보였으나, 낯선 주방에서는 43/90(47.8%)으로 하락해 일반화의 한계를 드러냈다. 실제 Cobot Magic 로봇의 주스 운반(9/10)·테이블 정리(4/10) 과제, RoboChemist의 실험실 튜브 이송(7/10) 등 물리 로봇 전이 실험도 수행했다. 메모리 집약적 조작에서는 MIKASA-Robo-VLA 90개 과제에서 98.36%, RoboMME Original 16개 과제에서 99.63%(인간 기준 90.50%, 기존 최고 에이전틱 기법 99.38% 상회)로 비교 대상 중 최고 성능을 기록했다. 다만 시연만 제공되는 RoboMME-Plus의 "Demo-only" 트랙에서는 성공률이 14.00%에 그쳐 ASPIRE(17.50%)·RAX(17.38%)보다 낮았다. SO-101 로봇으로는 사람이 컵을 섞는 "셸 게임" 과제에서 시뮬레이션에서 진화된 시각 추적 전략을 실제 로봇에 전이하는 정성적 시연도 제시했다.</p>
+<h2>한계점</h2>
+<p>진화된 컨트롤러는 물체 외형·형태·물리적 속성·환경 구성 변화에 민감해 추가 수정 없이는 미지 상황으로의 일반화가 어렵다(RoboCasa365, RoboMME-Plus 실험에서 확인). 현재 프레임워크는 전략 다양성 탐색에 치우쳐 있어, 유망한 컨트롤러를 찾은 뒤 남은 실패 모드를 체계적으로 제거하는 표적화된 정제(exploitation) 단계가 부족하다. 또한 경험 라이브러리의 재사용 효과는 대상 과제와의 호환성 및 코딩 에이전트가 관련 지식을 식별·적용하는 능력에 의존하며, 라이브러리 자체를 유용성 기준으로 최적화하는 메커니즘은 아직 마련되지 않았다.</p>
+<h2>시사점</h2>
+<p>이 연구는 학습된 정책 대신 실행 가능한 프로그램을 진화 탐색의 단위로 삼아, 실패한 롤아웃에서 얻은 구체적 피드백을 코드 수정으로 직접 연결하고 그 경험을 과제 간에 누적·재사용할 수 있음을 보여준다. 이는 로봇 능력 습득을 일회성 문제 해결이 아니라, 이전 과제에서 축적된 경험이 이후의 더 복잡한 행동 개발을 가속하는 누적적 과정으로 재구성할 수 있는 가능성을 제시하며, 코딩 에이전트 기반 로봇 개발과 real-to-sim-to-real 전이 연구에 실용적인 토대를 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.02290" target="_blank" rel="noopener">huggingface.co/papers/2612.02290</a> · 2026-12-09</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

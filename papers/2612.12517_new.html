@@ -1,0 +1,122 @@
+<meta charset="UTF-8">
+<title>먼저 말하고 나중에 확정하기</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-10</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 50</span>
+    </div>
+    <h1 class="article-title">Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model</h1>
+    <p class="article-title-ko">먼저 말하고 나중에 확정하기: 전이중 음성 모델의 말하며 생각하기를 위한 앵커-프로듀서 구조</p>
+    <p class="article-sub">하나의 27B 오디오-언어 모델이 즉시 말을 거는 "앵커(anchor)"와 속으로 조용히 추론하는 "책임 프로듀서(EP, Executive Producer)" 역할을 동시에 수행하도록 하고, EP의 추론이 끝나기 전에는 앵커가 결론·숫자를 말하지 못하게 막는 "커밋먼트(commitment) 정책"과 음성 속도에 맞춰 다음 문장만 미리 쓰는 "페이싱(pacing)"을 더해, 전이중(full-duplex) 음성 모델의 정답률을 크게 끌어올리면서도 응답 시작은 1초 남짝으로 유지한 연구다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.12517" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.12517" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model (Sophon-Realtime v2 Technical Report)</li>
+<li><strong>저자</strong>: Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao (Adventists AI, Zhejiang University 컴퓨터공학과 및 Future Design Lab, University of Virginia, University of Sydney 소속)</li>
+<li><strong>출처</strong>: arXiv:2612.12517v1 [cs.CL] (2026년 12월 8일)</li>
+<li><strong>프로젝트 페이지</strong>: 코드는 <a href="https://github.com/adventists-ai/sophon-realtime">GitHub (adventists-ai/sophon-realtime)</a>에, 가중치는 HuggingFace/ModelScope(DuplexJev-27B, Sophon-Realtime-v2-29B)에 Apache-2.0 라이선스로 공개됨</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.12517">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>하나의 27B 오디오-언어 모델이 즉시 말을 거는 "앵커(anchor)"와 속으로 조용히 추론하는 "책임 프로듀서(EP, Executive Producer)" 역할을 동시에 수행하도록 하고, EP의 추론이 끝나기 전에는 앵커가 결론·숫자를 말하지 못하게 막는 "커밋먼트(commitment) 정책"과 음성 속도에 맞춰 다음 문장만 미리 쓰는 "페이싱(pacing)"을 더해, 전이중(full-duplex) 음성 모델의 정답률을 크게 끌어올리면서도 응답 시작은 1초 남짝으로 유지한 연구다.</p>
+<h2>배경 및 문제의식</h2>
+<p>음성 비서는 사용자가 질문을 마치면 1초 내에 응답을 시작해야 한다는 기대를 받지만, 정답을 구하려면 몇 초의 추론이 필요한 경우가 많다. 기존 방식은 두 갈래로 나뉜다. 하나는 즉시 답하는 방식인데, 저자들이 측정한 음성 추론 벤치마크(Big Bench Audio)에서 정확도가 거의 무작위 수준(52.7%)에 그쳤다. 다른 하나는 먼저 조용히 다 생각한 뒤 답하는 방식으로, 정확도는 높지만 사용자는 그동안 침묵을 견뎌야 한다. 저자들은 생방송 뉴스에서 앵커가 귀에 꽂은 이어피스로 책임 프로듀서(EP)의 지시를 받으며 방송을 끊김 없이 진행하는 역할 분담에서 해법의 영감을 얻었다. 앵커는 이미 아는 내용(상황 설명, 질문 재진술, 확인 중인 사항)으로 시간을 채우고, EP가 수치나 결론을 확정해 주었을 때만 그것을 말한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>"언제 결론을 말해도 되는가"를 음성으로 들리는 결과 기준으로 측정하는 <strong>커밋먼트 정책</strong>을 제시하고, 이 정책 하나만으로 발화된 정답률이 83.1%→97.6%, 첫 발화 정답률이 81.2%→97.0%로 오르고 번복(retraction)이 11.6%→2.2%로 줄어듦을 보였다(159문항 개선, 14문항 손실; 추가 지연은 0.34초).</li>
+<li>앵커-EP 구조 전체를 더하면 같은 가중치로 Big Bench Audio가 52.7%→97.6%, VoiceBench BBH가 68.0→88.5, MMSU가 59.2→82.3으로 오르며, 공개된 29B 시스템은 Big Bench Audio에서 97.1%로 모든 OpenAI 리얼타임 모델을 앞선다.</li>
+<li>언제 말하고 언제 확정할지를 규정하는 <strong>6가지 규칙</strong>으로 구성된 앵커-EP 아키텍처(선추론 시작, 즉시 발화 시작, 음성 속도에 맞춘 페이싱, 도착한 추론만큼만 말하기, EP 이후에만 확정, 들리는 결과로만 평가)를 설계했다.</li>
+<li>앵커와 EP가 같은 가중치를 공유하면서도 협력하도록 만드는 학습법(문장 단위 교사 롤아웃, EP를 위한 group-relative 간결화 학습)을 제시했다.</li>
+<li>직접 답변, 선추론, 커밋먼트 정책 없는 "말하며 생각하기", 전체 시스템을 동일 가중치·GPU에서 비교하는 통제 실험과 페이싱에 대한 별도 분석(ablation)을 수행했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>시스템은 DuplexJev-27B라는 하나의 27B 오디오-언어 모델(기반 모델 Qwen3.8-27B에 고정된 음성 인코더와 MLP 커넥터를 추가)이 턴 판단(turn judge), EP, 앵커라는 세 역할을 서로 다른 프롬프트로 수행하며, 80GB GPU 한 대에서 2B 규모의 음성 합성 모델(Sophon-TTS-Flash)과 함께 구동되어 총 29B 파라미터로 동작한다.</p>
+<p>핵심 메커니즘은 다음과 같다.
+- <strong>EP는 턴이 끝나기 전에 선제적으로 시작</strong>한다. 사용자의 짧은 침묵(0.2초, 짧은 발화는 0.05초)만으로 추론을 투기적으로 시작하고, 사용자가 말을 이으면 버린다.
+- <strong>앵커는 기다리지 않고 바로 말을 건다.</strong> 추론 서두 없이 턴이 넘어오는 즉시 발화를 시작한다.
+- <strong>페이싱</strong>: 앵커는 이미 음성 합성 대기열에 쌓인(아직 소리로 나오지 않은 텍스트 포함) 발화 분량이 임계값(약 1.2초 분량) 이하로 떨어졌을 때만 다음 문장을 쓴다. 이렇게 하면 앵커가 쓸 수 있는 속도와 상관없이 실제 말하는 속도에 맞춰지고, 남는 GPU 연산을 EP에게 양보하게 된다. 초기 버전에서는 "이미 반환된 오디오"만 기준으로 삼아 효과가 없었는데, "아직 음성으로 나오지 않은 텍스트"까지 포함해 셈하고, 대기 중일 때 합성을 명시적으로 닫아야 비로소 효과가 나타났다(§4, Table 3).
+- <strong>커밋먼트 정책</strong>: 추론이 끝나지 않은 동안에는 (a) 긍/부정 단정어나 수치를 포함한 문장은 바로 말하지 않고, 짧은 시간 벌기용 문구(최대 두 번)로 대체한 뒤 최대 3초를 기다려 다시 쓰고, (b) 답을 맺으려 할 때도 추론이 끝날 때까지(최대 8초) 이어서 말한다.
+- <strong>글자 단위 스트리밍</strong>: 앵커가 쓰는 텍스트를 글자 단위로 음성 합성 모델에 바로 흘려보내 하나의 연속된 합성으로 처리하되, 커밋먼트 정책에 따른 의도적 대기 시점에는 합성을 닫아 음성 모델이 텍스트 고갈 상태에서 말을 서둘러 맺는 현상을 막는다.</p>
+<p>학습 단계에서는, 앵커가 "그 순간까지 도착한 추론과 이미 말한 내용"만 보고 다음 문장을 쓰도록 하는 <strong>문장 단위(clause-level) 교사 롤아웃</strong> 데이터를 만든다. 교사(기반 모델 자신)의 추론 트레이스를 실제 속도(초당 35~51 토큰)로 재생하면서, 각 문장 경계에서 "결론이 아직 없으면 단정하지 않고 재진술·접근법 설명만, 도착하면 한두 문장으로 답하고 종료"라는 숨은 지시로 학습 데이터를 생성하고, 정답이 틀리거나 결론 도달 전에 답한 사례는 제거한다. EP는 질문마다 8개의 추론 트레이스를 샘플링해 400토큰 내에 정답에 도달하고 짧을수록 보상을 주는 간이 group-relative 방식으로 "짧고 정확한 추론"을 학습시키며, 체크포인트 선정 기준은 EP 단독이 아니라 앵커+EP가 함께 작동했을 때의 점수다. 세 역할이 가중치를 공유하므로, 이전 단계의 리플레이(replay)—특히 앵커 자신의 문장 단위 트레이스—를 섞어야 협력 능력이 손상되지 않음을 확인했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>평가는 질문 음성을 실제 속도로 재생하고 시스템이 스스로 발화 시점을 정하게 한 뒤, 녹음된 응답을 whisper-large-v3-turbo로 전사하고 GPT-4.1(temperature 0)이 엄격한 기준으로 채점하는 방식이다. 벤치마크는 Big Bench Audio(1,000문항, 4개 유형), Full-Duplex-Bench v1.0(727항목), VoiceBench(BBH, MMSU, OpenBookQA, SD-QA, AlpacaEval/CommonEval/WildVoice, IFEval), AdvBench(안전성)다.</p>
+<p>같은 가중치를 세 가지 방식(직접 답변/앵커-EP/선추론)으로 비교한 결과(Table 1), Big Bench Audio는 52.7%→97.6%(선추론 98.1%)로, VoiceBench BBH는 68.0→88.5로, MMSU는 59.2→82.3으로 올랐고, 응답 시작까지 걸리는 시간(첫 소리)은 직접 답변 0.93초, 앵커-EP 1.22초, 선추론 5.58초였다. 다만 IFEval(서면 형식 지시 따르기)은 66.9→50.1로 16.8점 하락했고, 단답형 사실 회상(SD-QA)의 개선은 미미했다(43.7→47.0, 선추론은 63.5).</p>
+<p>커밋먼트 정책만 따로 떼어 본 통제 실험(Table 6)에서는 직접 답변 52.7%, EP 없이 "말하며 생각하기"만 적용(TWS) 83.1%(번복률 11.6%), 전체 시스템(Full) 97.6%(번복률 2.2%)로, 커밋먼트 정책이 기여한 정확도 상승분은 +14.5점(95% 구간 [12.0, 16.9])이었다. 유형별로는 공식적 오류(formal fallacies) +40.0점, 내비게이션 +39.6점, 사물 세기 +49.2점, 거짓말 사슬(web of lies) +50.8점의 개선을 보였다(Table 7). 공개 리더보드 비교(Table 2)에서는 29B 공개 모델이 Big Bench Audio 97.1%로 모든 OpenAI 리얼타임 모델보다 높고, 최고 성능 시스템과는 2.1점 차이였다. 페이싱을 올바르게 구현(아직 말해지지 않은 텍스트까지 포함해 셈하고, 대기 시 합성을 닫음)했을 때 정확도는 유지되면서 응답 길이가 1/4 짧아지고 정답이 1.9초 더 빨리 발화되었다(Table 3). Full-Duplex-Bench(Table 5)에서는 침묵 구간이나 백채널 중 잘못 턴을 가져가는 비율이 이전 버전보다 크게 줄었으나(3.2%, 0%), 실제로 턴이 끝났을 때 응답까지는 다소 느려졌다(2.3초). 또한 신원(identity) 파인튜닝 실험(§10)에서는, 앵커의 답이 EP의 추론 내용과 어긋나는 데이터로 학습하면 정확도가 79~85%까지 떨어지고, 앵커 자신의 문장 단위 트레이스를 리플레이에 섞어야 이런 손상을 막을 수 있음을 확인했다.</p>
+<h2>한계점</h2>
+<p>모든 결과는 영어 공개 벤치마크로만 측정되었으며, 답이 고유명사·행동·추천인 경우로 커밋먼트 정책이 얼마나 잘 전이되는지는 아직 검증되지 않았다. 문제를 말로 풀어가며 듣는 것과 조용히 기다리는 것 중 사용자가 어느 쪽을 선호하는지에 대한 청취자 연구도 수행되지 않았다. 커밋먼트 정책은 영어·중국어의 단정어와 수치에만 적용되며, 고유명사 등 개체명으로의 확장은 향후 과제로 남아 있다. 서면 형식을 요구하는 지시 따르기(IFEval)에서는 16.8점의 손실이 있었고, 짧은 사실 회상에는 구조의 도움이 작았다. 보정된 페이싱은 200문항에서만 평가되었고, EP의 간결화 학습은 단순화된 group-relative 방식에 그쳤으며 두 역할을 발화된 결과 기준으로 공동 보상하는 학습은 아직 이루어지지 않았다. 평가에 사용된 LLM 판정자와 음성 인식(ASR) 시스템 자체의 오차는 별도로 추정되지 않았다.</p>
+<h2>시사점</h2>
+<p>이 구조는 가격 계산, 일정·자격 확인, 옵션 비교, 길 안내, 튜터링처럼 여러 사실을 조합해 결론을 내려야 하는 음성 상호작용에서 가장 큰 효과를 보이며, 잡담이나 단답형 사실 회상처럼 즉답이 이미 충분히 정확하고 빠른 경우에는 이득이 적다. 저자들은 역할마다 별도의 어댑터를 공유 백본 위에 두어 서로 간섭 없이 학습·갱신하는 방향, 그리고 앵커와 EP를 발화된 최종 결과 기준으로 함께 보상하는 학습을 다음 단계로 제시한다. 가중치와 서빙 코드, 평가 스크립트를 Apache-2.0으로 공개해 재현성과 실무 적용 가능성을 높인 점도 음성 에이전트 연구 커뮤니티에 실질적인 기여로 보인다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.12517" target="_blank" rel="noopener">huggingface.co/papers/2612.12517</a> · 2026-12-10</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

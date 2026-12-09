@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>드림라이트2</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-10</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 20</span>
+    </div>
+    <h1 class="article-title">DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer</h1>
+    <p class="article-title-ko">드림라이트2: 하이브리드 디퓨전 트랜스포머를 활용한 효율적인 온디바이스 이미지 생성 및 편집</p>
+    <p class="article-sub">0.39B 파라미터의 하이브리드 Diffusion Transformer(DiT)로, 텍스트-이미지 생성과 단일·다중 이미지 지시 기반 편집을 하나의 모바일 모델로 통합하고, iPhone 17 Pro에서 4-step으로 1024×1024 해상도를 3초 이내에 처리한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.12225" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.12225" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer</li>
+<li><strong>저자</strong>: Haoxiang Rao, Kailai Feng(공동 1저자), Yuxiang Wei, Bo Chen 등 (ByteDance, Nanjing University, University College London 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.12225v1 [cs.CV] (2026년 12월 8일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://echrao.github.io/DreamLite2/">https://echrao.github.io/DreamLite2/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.12225">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>0.39B 파라미터의 하이브리드 Diffusion Transformer(DiT)로, 텍스트-이미지 생성과 단일·다중 이미지 지시 기반 편집을 하나의 모바일 모델로 통합하고, iPhone 17 Pro에서 4-step으로 1024×1024 해상도를 3초 이내에 처리한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>온디바이스 이미지 생성 모델(SnapGen, DreamLite, Mobile-O, SnapGen++ 등)은 최근 발전했지만, 과제 다양성과 품질-효율성 트레이드오프에서 한계가 있다. 예를 들어 SnapGen 계열은 텍스트-이미지 생성에만 특화되어 있고, 선행 모델인 DreamLite는 편집 기능을 지원하지만 단일 입력 이미지와 고정 해상도로 제한된다. 또한 제한된 연산·메모리 자원 하에서 시각적 품질(특히 얼굴의 자연스러움)과 지시 순응도를 함께 확보하기가 어렵다는 문제가 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>텍스트-이미지 생성과 단일/다중 이미지 지시 기반 편집을 하나의 모델로 통합하면서 1024×1024 해상도의 생성·편집을 모바일 기기에서 3초 이내에 수행하는 DreamLite2를 제안.</li>
+<li>다운샘플링/업샘플링 윙(wing)과 full attention·linear attention(선형 어텐션)을 결합한 0.39B 파라미터 하이브리드 DiT 백본 설계로 연산량을 줄이면서 시각적 모델링 능력을 보존.</li>
+<li>생성(On-Policy Distillation, OPD)과 편집(강화학습) 전문가(Expert)를 각각 특화 학습시킨 뒤, 멀티 티처(multi-teacher) OPD로 하나의 모델에 통합하는 과제-특화 학습 전략과, 2단계 스텝 증류(step distillation)를 통한 고품질 4-step 추론을 제시.</li>
+</ul>
+<h2>방법론</h2>
+<p>DreamLite2는 (1) FLUX.2 VAE에서 증류된 경량 오토인코더 TAEF2(2.68M 파라미터, 8배 공간 다운샘플링), (2) 텍스트 인코더 Qwen3.5-0.8B, (3) 0.39B 파라미터 하이브리드 DiT로 구성된다. DiT 앞단에 ConvNeXt 블록 기반 다운샘플링 윙을 추가해 잠재(latent)를 추가로 4배 더 압축, 입력 이미지 대비 총 32배 공간 다운샘플링을 달성해 연산량을 줄인다. 20개 블록 중 중간 16개는 linear attention(ReLU/ELU 기반 커널 유사도 사용), 처음·마지막 2개씩은 full attention을 사용하는 하이브리드 어텐션 레이아웃을 적용하며, 텍스트 조건은 별도의 cross-attention으로 주입한다. 타깃과 참조 이미지(최대 4장)를 하나의 토큰 시퀀스로 결합(packing)하고, source-aware 3D-RoPE로 이미지 소스와 공간 위치를 함께 인코딩한다.</p>
+<p>학습은 (1) 256px→512px→1024px로 해상도를 늘리며 T2I와 단일/다중 이미지 편집을 점진적으로 도입하는 omni pretraining, (2) 고품질 데이터로 SFT, (3) 서버사이드 강한 teacher로부터 velocity-matching 기반 OPD와 VGG perceptual/style loss, flow-matching loss를 결합해 생성 전문가를 학습(식 LT2I-OPD), 동시에 EditReward 모델 기반 강화학습(ReFL)으로 편집 전문가를 학습, (4) 두 전문가의 능력을 과제-라우팅 멀티티처 OPD로 하나의 학생 모델에 통합하는 4단계로 진행된다. 추론 가속을 위해 20-step teacher를 4-step으로 압축하는 on-policy step distillation과, 이어서 DMD2(Distribution Matching Distillation)로 구조적 일관성과 디테일을 보정하는 2단계 스텝 증류를 적용한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>GenEval, GenEval2, DPG-Bench, Qwen-Image-Bench(생성)와 ImgEdit-Bench, GEdit-Bench, REDEdit-Bench, 자체 제안 MoI-Bench(편집·모바일 특화)를 포함한 8개 벤치마크로 평가했다. 0.39B 파라미터만으로 FLUX.2-klein, BAGEL, OmniGen2 등 수억~수십억 파라미터의 서버사이드 모델과 경쟁력 있는 성능을 보였으며, 1B 미만 파라미터 모델군에서 상위권 점수를 기록했다. Looped-DiT가 생성 벤치마크에서 더 높은 점수를 얻었으나 추론 latency가 DreamLite2 대비 약 9배 높았다. 아키텍처 ablation에서는 하이브리드(2 full-16 linear-2 full) 어텐션 + 다운/업샘플링 윙 구성이 품질과 latency의 균형이 가장 좋았고, TAEF2 오토인코더가 TAESana·TAESDXL보다 얼굴 재구성 품질이 우수했다. OPD 손실 구성에서는 OPD+VGG+FM 조합이 최상이었고, query-step 범위는 10-15 구간이 가장 좋은 결과를 보였다. 2단계 스텝 증류는 DMD2 단독 적용이나 OPD 단독 적용보다 생성·편집 전 영역에서 더 나은 성능을 보였다. 실제 기기 배포(iPhone 17 Pro, Xiaomi 15 Pro) 결과, T2I는 약 2초, 4장 참조 이미지를 사용하는 편집도 iOS에서 6초 이내에 처리되었다(Android는 참조 이미지 수가 늘수록 latency가 급증).</p>
+<h2>한계점</h2>
+<p>정확한 텍스트 렌더링이 주요 한계로, "Hello" 같은 짧은 단어는 생성 가능하지만 여러 텍스트 영역이나 복잡한 타이포그래피가 있는 긴 문구는 문자가 누락·대체·왜곡되는 경우가 많다. 또한 현재 모델은 인물 사진 생성과 로컬 이미지 편집에 초점을 두고 있어 다른 응용에 대한 검증은 제한적이며, Android에서는 다중 참조 이미지 편집 시 latency가 크게 증가하는 등 추가적인 추론 최적화가 필요하다.</p>
+<h2>시사점</h2>
+<p>0.39B 규모의 소형 모델도 과제-특화 증류(생성: OPD, 편집: RL)와 멀티티처 통합 학습, 2단계 스텝 증류를 결합하면 대형 서버사이드 모델에 준하는 품질로 생성과 편집을 동시에 지원할 수 있음을 보여준다. 이는 온디바이스 멀티모달 생성 모델이 단일 과제에서 벗어나 다중 과제·다중 이미지 입력까지 실시간으로 처리할 수 있는 방향으로 발전하고 있음을 시사하며, 추후 텍스트 렌더링 정확도 개선과 플랫폼별(Android) 추론 최적화가 후속 과제로 제시된다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.12225" target="_blank" rel="noopener">huggingface.co/papers/2612.12225</a> · 2026-12-10</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

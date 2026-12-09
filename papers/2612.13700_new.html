@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>위어액트</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-10</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 24</span>
+    </div>
+    <h1 class="article-title">WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</h1>
+    <p class="article-title-ko">위어액트: 스트리밍·고품질·인터랙티브 비디오 가상 피팅</p>
+    <p class="article-sub">실시간 스트리밍으로 동작하면서도 사용자가 재킷을 열거나 후드를 올리는 등 '존재하지 않는' 가상 의상과 실제로 상호작용(interaction)할 수 있게 하는 고품질 비디오 가상 피팅(virtual try-on) 프레임워크 WearAct를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.13700" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.13700" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</li>
+<li><strong>저자</strong>: Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan 등(공동 1저자, 알파벳순) 외 다수, Alibaba Group 소속</li>
+<li><strong>출처</strong>: arXiv:2612.13700v1 [cs.CV] (2026년 12월 8일)</li>
+<li><strong>프로젝트 페이지</strong>: taobaotmall-algorithmproducts.github.io/wearact (코드·모델 가중치·WearAct-Bench는 GitHub(TaobaoTmall-AlgorithmProducts/WearAct), Hugging Face/ModelScope로 함께 공개)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.13700">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실시간 스트리밍으로 동작하면서도 사용자가 재킷을 열거나 후드를 올리는 등 '존재하지 않는' 가상 의상과 실제로 상호작용(interaction)할 수 있게 하는 고품질 비디오 가상 피팅(virtual try-on) 프레임워크 WearAct를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 비디오 가상 피팅 연구는 (1) 실시간 스트리밍 처리, (2) 의상 디테일을 보존하는 고품질 렌더링, (3) 사용자와 의상 간 상호작용 반영이라는 세 가지 요구를 동시에 만족시키지 못했다. 양방향(bidirectional) 비디오 디퓨전 모델은 클립 전체를 한 번에 디노이징해야 하므로 실시간 입력에 대응할 수 없고, Diffusion Forcing·CausVid·Self Forcing 등으로 인과적(causal) 소수 스텝 생성이 가능해졌지만 이를 적용한 FashionChameleon·LiveVVT 같은 스트리밍 피팅 모델들은 의상이 사용자의 동작(예: 지퍼를 올리거나 후드를 당기는 미메틱 동작)에 반응하는 것을 전혀 모델링하지 못한다. 반면 iTryOn은 손-의상 상호작용을 다루지만 오프라인(클립 단위) 설정에 한정된다. 더 근본적인 어려움은, 사용자가 취하는 동작의 물리적 대상(예: 소스 비디오에는 없는 가상 후드)이 입력 비디오에는 존재하지 않기 때문에, 모델이 모션만으로 의도를 추론하고 목표 의상이 그 동작을 지원하는지 판단해야 한다는 점이다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>상호작용 학습 데이터 구축 파이프라인</strong>: 실제 상호작용 비디오에서 상호작용을 지지하는 의상 구조(후드, 주머니 등)를 제거한 영상을 만들어, 같은 모션 쌍을 "실행(execution)"과 "거부(rejection)" 양방향 학습 샘플로 활용한다.</li>
+<li><strong>멀티태스크 학습과 WearAlign</strong>: 이미지 피팅·일반 비디오 편집·텍스트-이미지/비디오 생성을 함께 학습시키고, 이미지 피팅 결과로 비디오 피팅의 첫 프레임 예측을 정렬(KL + Pearson 상관)하는 WearAlign을 제안해 이미지 쪽의 풍부한 의상 다양성을 비디오로 전이한다.</li>
+<li><strong>이벤트 가이드 스트리밍 강화학습(event-guided streaming RL)</strong>: 상호작용이 발생하는 지점(pivot) 근처에서 포크된 롤아웃을 샘플링하고, 현재 청크뿐 아니라 미래 청크까지 포함한 윈도우 보상으로 학습해 희소한 상호작용 이벤트를 효율적으로 최적화한다.</li>
+<li><strong>WearAct-Bench</strong>: 일반 피팅, 장시간(분 단위) 스트리밍, 상호작용 실행/거부를 포괄하는 새로운 평가 벤치마크를 구축했다.</li>
+</ol>
+<h2>방법론</h2>
+<p>베이스 모델은 Wan2.2-5B(플로우 매칭 기반 비디오 디퓨전 트랜스포머)이며, 비디오를 2개 잠재 프레임 단위의 청크로 나눠 인과적으로 생성한다. 각 청크는 소스 비디오 청크, 노이즈가 섞인 타겟, 그리고 의상 레퍼런스·첫 생성 청크(sink token)·직전 청크로 구성된 캐시된 컨텍스트를 참조해 일정한 메모리/연산량으로 스트림을 이어간다. 절대 시간 위치 대신 Infinity-RoPE 방식으로 상대적 시간 인덱스를 사용해 임의 길이의 스트림을 지원한다.</p>
+<p>학습은 4단계로 진행된다. 먼저 약 490만 개 이미지 피팅 쌍, 84만 개 네이티브 비디오 피팅 쌍, 6.7만 개 구축된 상호작용 쌍으로 양방향(bidirectional) 모델을 멀티태스크 SFT와 WearAlign으로 학습하고, DiffusionNFT 기반 보상 미세조정으로 "양방향 teacher"를 얻는다. 이후 (1) teacher forcing으로 인과적 어텐션 구조로 전환, (2) 인과적 teacher에 대한 2-스텝 Distribution Matching Distillation(DMD)으로 causal student 생성, (3) 분 단위 롤아웃을 양방향 teacher에 비대칭적으로 재증류해 장기 드리프트 보정, (4) 이벤트 가이드 스트리밍 RL로 상호작용 응답을 직접 최적화하는 순서로 causal 2-스텝 생성기를 만든다. 보상은 시간적 일관성·키프레임 품질을 보는 피팅 충실도 보상과, VLM(Qwen 계열)이 예상되는 상호작용 상태와 실제 반응의 완성도·물리적 타당성을 평가하는 상호작용(GI) 보상으로 구성되며, 상호작용 이벤트 주변에 포크 지점을 집중 배치하고 미래 청크까지 포함한 윈도우로 크레딧을 부여하는 DiffusionART 방식 업데이트를 사용한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>WearAct-Bench(일반 피팅 182개, 장시간 피팅 34개, 상호작용 70개/98개 이벤트)와 공개 ViViD 벤치마크에서 JoyAI-Video-Edit, MiniMax H3, 그리고 상업용 스트리밍 시스템 XMax-X2.1, Decart Lucy VTON3.6, Vidu S2-Editing과 비교했다. WearAct(720p)는 WearAct-Bench Overall 91.12점을 기록해 최강 상업 시스템(Decart Lucy VTON3.6, 84.84점)을 앞섰고, 상호작용 응답 점수는 3.57로 다른 베이스라인(최대 2.85)을 크게 웃돌았다. ViViD에서는 비지도(unpaired) VFID 기준 I3D 8.41, ResNeXt 0.177로 가장 낮은(좋은) 거리를 달성했다. 21명이 참여한 블라인드 Good/Same/Bad 인간 평가에서도 네 개 베이스라인 전체에 대해 50.0~71.5%의 선호를 받았다. 정성적으로는, 소스 비디오에 없는 드로스트링을 당기는 동작이나 존재하지 않는 후드를 벗는 동작에 대해 다른 모델들이 반응을 못 하거나 왜곡된 결과를 내는 반면 WearAct는 자연스러운 반응(또는 적절한 무반응)을 보였다. 데이터·SFT 전략·RL 전략에 대한 ablation에서는 멀티태스크 학습과 WearAlign(특히 KL+Pearson 결합)이 피팅 품질과 상호작용 점수를 함께 끌어올렸고, 이벤트 중심의 Dense Pivot RL이 Full Video RL이나 Sparse Pivot RL보다 안정적인 보상 증가를 보였으며, 보상 구성(TP+KF+GI)과 과거+현재+미래를 포함한 스코어링 윈도우가 넓을수록 성능이 개선됨을 확인했다. 엔드투엔드 분석에서 프레임당 지연은 537ms로 보고된다.</p>
+<h2>한계점</h2>
+<p>논문에 별도의 "한계점" 절은 명시되어 있지 않다. 다만 본문에서 드러나는 한계로는, (1) 상호작용 학습 데이터 구축이 오프라인 비디오/이미지 편집기의 품질에 의존하는데, 프롬프트만으로는 편집 통과율이 45.0%에 불과해 손 상태 보정을 위한 추가 이미지 편집 단계가 필요했다는 점, (2) 양방향 teacher 성능이 causal 모델 품질의 상한으로 작용해 teacher 자체의 한계가 스트리밍 모델에 전이될 수 있다는 점, (3) 평가가 VLM(Qwen, Gemini 계열) 기반 자동 채점에 크게 의존해 평가자 편향 가능성이 있다는 점, (4) 비교 대상 상업용 시스템들의 학습 방식이 공개되지 않아 공정한 비교에 한계가 있다는 점(논문도 명시) 등을 들 수 있다. 그 외 세부 실패 사례나 일반화 한계에 대한 구체적 논의는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>사용자-의상 상호작용을 "실행 vs 거부"라는 대조적 쌍으로 재구성해 학습 신호를 만드는 아이디어는, 대상이 입력에 없는 가상의 상태 변화를 다뤄야 하는 다른 생성·편집 과제(예: 가상 피팅 외의 상호작용 가능한 월드 모델)에도 응용될 수 있다. 또한 이미지 도메인의 풍부한 편집 데이터를 비디오로 전이하는 WearAlign과, 희소한 이벤트에 보상을 집중시키는 이벤트 가이드 스트리밍 RL은 스트리밍 비디오 생성 전반에서 "드문 중요 사건"을 다루는 범용적인 학습 기법으로 확장될 가능성이 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.13700" target="_blank" rel="noopener">huggingface.co/papers/2612.13700</a> · 2026-12-10</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

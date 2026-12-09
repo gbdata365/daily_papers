@@ -1,0 +1,120 @@
+<meta charset="UTF-8">
+<title>DexWAM</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-10</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 27</span>
+    </div>
+    <h1 class="article-title">DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data</h1>
+    <p class="article-title-ko">DexWAM: 에고센트릭 인간 데이터로부터 범용 덱스터러스 월드-액션 모델 학습</p>
+    <p class="article-sub">5만 시간 규모의 1인칭(에고센트릭) 인간 조작 영상을 정제·정렬하여 사람의 손동작 경험을 로봇의 다지(多指) 손 제어로 전이시키는 범용 월드-액션 모델(World Action Model, WAM) "DexWAM"을 제안하고, 실제 양손 덱스터러스 로봇 실험에서 기존 VLA·WAM 베이스라인 대비 큰 성능 향상을 보인다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.09718" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.09718" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data</li>
+<li><strong>저자</strong>: Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu 등 (Tsinghua University, ShengShu 소속 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.09718v1 [cs.RO] (2026년 12월 6일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://zhaorw02.github.io/DexWAM">https://zhaorw02.github.io/DexWAM</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.09718">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>5만 시간 규모의 1인칭(에고센트릭) 인간 조작 영상을 정제·정렬하여 사람의 손동작 경험을 로봇의 다지(多指) 손 제어로 전이시키는 범용 월드-액션 모델(World Action Model, WAM) "DexWAM"을 제안하고, 실제 양손 덱스터러스 로봇 실험에서 기존 VLA·WAM 베이스라인 대비 큰 성능 향상을 보인다.</p>
+<h2>배경 및 문제의식</h2>
+<p>정밀 그리퍼를 넘어서는 다지 로봇손(dexterous hand) 조작은 접촉이 많고 미세한 손가락 협응이 필요하지만, 이런 범용 조작 능력을 학습하려면 대규모·다양한 로봇 시연 데이터가 필요하다. 그러나 실제 로봇으로 teleoperation 데이터를 모으는 것은 비용이 크고 하드웨어 신뢰성 문제로 확장이 어렵다. 반면 유튜브형 1인칭 인간 조작 영상은 저비용으로 대규모 확보가 가능하지만, (1) 품질이 일정하지 않고 언어·행동 주석이 부실하며, (2) 사람의 머리(카메라) 움직임이 손 조작과 뒤섞여 시각적 동역학이 로봇의 고정 카메라보다 불안정하고, (3) 로봇 학습 단계에서는 손목(wrist) 카메라 뷰가 추가되는데 이는 인간 사전학습 데이터에는 없어 관측 불일치(multi-view mismatch)가 발생한다는 세 가지 난제가 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>원시 에고센트릭 인간 영상을 필터링, 로봇 손 기구학으로의 리타겟팅(retargeting), 정렬, 계층적 언어 주석화를 거쳐 약 5만 시간 규모의 고품질 사전학습 데이터셋으로 변환하는 데이터 파이프라인을 구축했다.</li>
+<li>통합된 행동 표현 공간(카메라 좌표계 기준 손목 델타 포즈 + 손가락 관절 절대각)에서 사전학습된 범용 덱스터러스 월드-액션 모델 DexWAM을 제안하고, 인간 영상만으로 사전학습 → 인간 영상+행동 공동학습 → 로봇 데이터로 후속학습(post-training)하는 3단계 점진적 human-to-robot 학습 스킴을 설계했다.</li>
+<li>다양한 실제 조작 과제에서 인간 사전학습이 소량의 로봇 데이터만으로도 빠른 적응(few-shot adaptation)을 가능케 함을 입증하고, 행동 표현 및 후속학습 설계 선택들의 효과를 검증했다.</li>
+</ul>
+<h2>방법론</h2>
+<p><strong>데이터 파이프라인</strong>: 완전성 검증(손 포즈·카메라 캘리브레이션·시간 정렬) → 손-물체 상호작용이 없는 영상 제외 → 손목·카메라 포즈의 급격한 변화(이동 0.1m 초과, 회전 45도 초과 등 임계값 기반), 손 가시성(손바닥이 화면 밖으로 나가는 프레임), 과도한 카메라 이동(초기 위치 대비 3m 이상)을 기준으로 궤적 단위 품질 필터링을 수행한다. 이후 21개 인간 손 키포인트를 20-DoF Wuji2 로봇손 관절 공간으로 최적화 기반 리타겟팅하며, 관절각 변화·손끝 위치/방향 오차 기준으로 2차 필터링을 거친다. 마지막으로 Qwen3.7-plus를 이용해 영상을 스킬 전환 지점에서 분절하고 상위(목표)-중위-하위(세부 손동작) 수준의 계층적 언어 주석을 자동 생성한다.</p>
+<p><strong>모델 구조</strong>: 사전학습된 Wan2.2-5B 비디오 백본과 경량 디퓨전 트랜스포머(DiT) 행동 전문가(action expert)를 결합한 Mixture-of-Transformers(MoT) 구조를 사용한다. T5 텍스트 인코더가 언어 지시를 조건화하고, 비디오 VAE가 관측을 잠재 토큰으로 압축하며, 학습 가능한 뷰 임베딩을 더해 단일/다중 뷰 관측을 모두 지원한다. 비대칭 어텐션 마스크를 두어 행동 토큰이 미래 비디오 잠재 토큰을 양방향으로 참조할 수 있게 함으로써 시각적 예측이 행동 생성을 안내하도록 한다. 행동 표현은 양 손목의 카메라 프레임 기준 델타 포즈(위치 3D + 6D 회전) + 양손 각 20개 손가락 관절 절대각 + 카메라 외부 파라미터 증분(헤드 모션)을 포함한 67차원 공간으로 통일된다.</p>
+<p><strong>3단계 학습</strong>: (1) 인간 영상만으로 플로우 매칭 기반 미래 비디오 예측을 학습(행동 감독 없음), (2) 인간 영상-행동 페어로 비디오·행동 전문가를 공동학습(비디오 손실 + 행동 손실의 가중합), (3) 소량의 로봇 데이터로 전체 모델을 미세조정. 후속학습 단계에서는 머리 뷰와 손목 뷰를 별도로 인코딩하는 멀티뷰 전략, 50% 확률로 손목 뷰를 무작위 드롭아웃하는 기법(인간-로봇 관측 격차 완화), 추론 지연을 모사해 이전에 확정된 행동 청크에 조건화하는 학습 시점 실시간 청킹(training-time RTC)을 추가로 적용해 매끄러운 실시간 실행을 지원한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Tianji Gento Luna 양팔 플랫폼(20-DoF Wuji2 손 2개, 헤드 카메라 1대 + 손목 카메라 2대)에서 접촉이 많은(contact-rich), 다지 협응(multi-finger coordination), 정밀 제어(fine-grained), 장기 과제(long-horizon) 4개 범주의 과제를 평가했다. 각 과제당 150개의 teleoperation 궤적으로 미세조정하고, 과제별 20회 롤아웃으로 성공률(SR)과 진행도 점수(PSR)를 측정했다.</p>
+<ul>
+<li>5개 실제 과제(컵 쌓기, 분무기로 물주기, 상자 뒤집기, 시험관 잡기, 물건 분류)에서 DexWAM은 VLA 모델 π0.5와 WAM 베이스라인 OpenWAM-α를 모든 과제에서 일관되게 능가했다(예: 분무기 과제 SR 90% vs 15%/15%, 분류 과제 SR 65% vs 0%/40%).</li>
+<li>인간 사전학습 데이터 규모를 50%→100%로 늘릴수록 검증 행동 손실이 감소하고 실제 로봇 성능도 향상되었으며, 사전학습 없이 로봇 데이터만으로 학습한 경우 성능이 크게 떨어졌다.</li>
+<li>소량의 로봇 시연(50/100/150개)만으로도 인간 사전학습 모델이 사전학습 없는 모델의 150개 시연 성능을 능가(데이터 효율성 입증).</li>
+<li>미지 물체/배경/공간배치에 대한 OOD(out-of-distribution) 일반화 평가에서도 DexWAM이 전 항목 최고 성능을 기록했으며(평균 OOD SR 53.3% vs π0.5의 5%, OpenWAM-α의 11.7%), 사전학습 데이터 확장이 일반화 성능도 높였다.</li>
+<li>소거 실험(ablation)에서 카메라 외부 파라미터 토큰 추가, 뷰별 분리 인코딩(단일 이미지로 합치는 방식보다 우수), 손목 뷰 드롭아웃이 각각 성능을 개선함을 확인했다(뷰 분리+드롭아웃 조합 시 평균 성공률 86.7%, 단일 이미지 연결 방식은 60.0%에 불과).</li>
+</ul>
+<h2>한계점</h2>
+<p>논문은 명시적인 "한계점" 절을 두지 않았으나, 본문에서 다음을 인정한다. 물체 뒤집기(flipping) 과제는 크기가 다른 미지 물체에 대해 여전히 어려움을 겪는다(해당 OOD 설정에서 성공률이 가장 낮음). 또한 후속학습 시 손목 카메라 뷰를 제거하면 성능이 크게 저하되어, 모델이 여전히 손목 관측에 상당히 의존함을 보여준다. 그 외 데이터 규모·연산 비용, 비-양손/비-Wuji2 손 플랫폼으로의 일반화 여부 등은 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>이 연구는 대규모 1인칭 인간 조작 영상이 로봇 덱스터러스 매니퓰레이션을 위한 확장 가능한 사전학습 자원이 될 수 있음을 실증적으로 보여준다. 특히 데이터 큐레이션(필터링·리타겟팅·언어 주석)의 중요성, 인간-로봇 간 관측/행동 공간의 명시적 정렬(카메라 외부 파라미터를 행동 공간에 포함), 멀티뷰 격차를 줄이는 드롭아웃 기법 등은 향후 다른 월드-액션 모델이나 VLA 계열 연구에도 적용 가능한 설계 원칙을 제시한다. 로봇 데이터가 극히 제한된 상황에서도 인간 사전학습만으로 상당한 성능을 확보할 수 있다는 점은, 비용이 큰 실로봇 데이터 수집 의존도를 낮추는 실용적 경로로 평가된다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.09718" target="_blank" rel="noopener">huggingface.co/papers/2612.09718</a> · 2026-12-10</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

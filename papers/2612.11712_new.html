@@ -1,0 +1,110 @@
+<meta charset="UTF-8">
+<title>코드 애니 셰이프</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-10</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 50</span>
+    </div>
+    <h1 class="article-title">Code Any Shape: Feedforward 3D Program Generation from a Single Image</h1>
+    <p class="article-title-ko">코드 애니 셰이프: 단일 이미지로부터의 피드포워드 3D 프로그램 생성</p>
+    <p class="article-sub">단일 이미지를 입력받아 한 번의 순전파(single forward pass)만으로 편집 가능한 3D 프로그램(코드)을 생성하는 비전-언어 모델 Code-Any-Shape를 제안하며, 이를 위해 통합 기하 언어 GeoFunc와 61.7만 쌍의 이미지-3D-코드 데이터셋 CAS-600K를 함께 구축했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.11712" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.11712" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Code Any Shape: Feedforward 3D Program Generation from a Single Image</li>
+<li><strong>저자</strong>: Zehan Zheng, Wei Cao, Chenlong Wang 등 (Johns Hopkins University, UIUC 공동 제1저자), Jianwen Xie(Lambda), Yaoyao Liu(UIUC), Jieneng Chen(Stanford), Alan Yuille(Johns Hopkins University) 등</li>
+<li><strong>출처</strong>: arXiv:2612.11712v1 [cs.CV] (2026년 12월 7일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://dyfcalid.github.io/code-any-shape/">https://dyfcalid.github.io/code-any-shape/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.11712">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>단일 이미지를 입력받아 한 번의 순전파(single forward pass)만으로 편집 가능한 3D 프로그램(코드)을 생성하는 비전-언어 모델 Code-Any-Shape를 제안하며, 이를 위해 통합 기하 언어 GeoFunc와 61.7만 쌍의 이미지-3D-코드 데이터셋 CAS-600K를 함께 구축했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>메쉬나 3D 가우시안 같은 밀집(dense) 3D 표현은 기하학적으로 정교하지만 구조가 없어 편집·재사용이 어렵다. 반면 CAD 프로그램이나 Blender 스크립트 같은 프로그램 기반 표현은 파라미터로 구조화되어 있어 편집이 직관적이고, 텍스트 기반이므로 코드에 사전학습된 대규모 언어모델(LLM)의 사전지식을 활용해 자기회귀적으로 생성할 수 있다. 그러나 기존 이미지-투-프로그램 방법은 CAD 등 좁은 도메인에 한정되거나, 비전-언어 모델(VLM) 에이전트가 프로그램을 생성→렌더링→이미지와 비교→수정을 반복하는 방식(render-and-compare)에 의존해 추론 비용과 지연이 크다는 한계가 있다. 이는 VLM이 이미지-프로그램-3D 형상 간의 시각-기하 정합(visual-geometric alignment)을 내재적으로 갖추지 못해, 매 객체마다 이 대응관계를 처음부터 다시 찾아야 하기 때문이다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 이 정합을 테스트 시점 탐색이 아니라 학습 단계에서 미리 학습시키는 방향을 제안하며, 세 가지를 제시한다.
+- <strong>GeoFunc</strong>: Blender 위에 구축된 경량 함수형 기하 언어로, 11개 계열(family)에 속한 86개 단어(함수) 어휘를 가지며, CAD·메쉬·절차적 모델링을 모두 표현할 수 있다. 모든 연산이 순수 함수(pure function)이고 표준 정규형(canonical form)으로 통일되어 있어 결정적(deterministic) 실행이 가능하다.
+- <strong>CAS-600K / CAS-Bench</strong>: 24개의 공개 데이터셋(12가지 포맷)을 GeoFunc로 번역하고, 에이전트가 텍스트→프로그램, 텍스트→생성기, 이미지→프로그램의 세 경로로 합성한 데이터를 더해 총 61.7만 개의 이미지-3D-코드 트리플렛을 구축했다. 19.8천 개 카테고리, 5개 도메인(기계 부품 PART, 건축·가구 ARCH, 생활·개인용품 ITEM, 장비·차량 EQPT, 유기적 자연물 ORGA)에 걸쳐 있으며, 평가용 CAS-Bench도 함께 제공한다.
+- <strong>Code-Any-Shape</strong>: Qwen3.5-4B 기반 VLM으로, 지도 미세조정(SFT)과 계층적 실행 기반 보상을 사용한 강화학습(RL)을 거쳐 이미지에 정합된 GeoFunc 프로그램을 단 한 번의 순전파로 생성한다.</p>
+<h2>방법론</h2>
+<p>학습은 2단계로 이루어진다. <strong>1단계(SFT)</strong>: Qwen3.5-4B의 전체 파라미터를 CAS-600K의 이미지-프로그램 쌍에 대해 토큰 단위 교차 엔트로피 손실로 미세조정한다. <strong>2단계(RL)</strong>: 정책이 각 이미지당 K개의 프로그램을 샘플링하고, 유효성(validity)→실행(execution)→기하(geometry)의 3단계 게이트형 보상으로 평가한다. 프로그램이 파싱 불가하면 보상 0, 실행에는 성공하나 오류·타임아웃이면 낮은 보상(re=0.06), 실행에 성공하면 목표 메쉬와의 챔퍼 거리(Chamfer distance) d에 기반한 로그-선형 기하 점수(최소 보상 rg=0.1 이상)를 부여하고, 정답 프로그램 길이의 1.5배를 초과하는 토큰에는 길이 패널티를 적용한다. 정책 업데이트는 GRPO의 시퀀스 단위 변형인 GSPO를 사용한다. 이 과정을 통해 에이전트가 매 객체마다 테스트 시점에 수행하던 렌더링-비교 피드백을 학습 시점에 한 번만 소비하도록 전환한다. 학습은 A100 GPU 8장에서 1단계 3에폭(배치 32), 2단계 200회 반복(배치 256, K=8)으로 수행되었다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>CAS-Bench(2,000개 평가 항목)에서 Code-Any-Shape는 단일 이미지만으로 80.7%의 형상을 챔퍼 거리 0.02 이내로 복원했다. 이는 가장 강력한 독점 모델인 GPT-6 Astra(47.5%)보다 33.2%p 높고, 멀티뷰 입력을 사용하는 CAD 특화 모델 cadrille·CADEvolve(각각 4장·8장의 정답 렌더 이미지 사용)보다도 8~10%p 더 높은 성능이다. 비용 측면에서는, render-and-compare 에이전트 방식(GPT-6 Astra 코딩 에이전트 등)과 동등한 정확도를 약 1/200~1/1,721의 추론 비용으로 달성했으며(1건당 약 $0.0027, 9초 소요), 외부 벤치마크인 3DCodeBench·CADBench·BenchCAD에서도 기존 최고 성능을 능가했다. 데이터 규모 및 RL 유무에 대한 ablation에서는 학습 데이터가 많을수록, 그리고 RL 적용 시 성공률이 꾸준히 상승했으며(10% 데이터 48.6% → 전체+RL 80.7%), RL은 특히 학습 중 보지 못한 프로그램 구조에서 성능 향상을 크게 이끌었다.</p>
+<h2>한계점</h2>
+<p>Code-Any-Shape는 단일 객체를 렌더링한 무질감(untextured) 이미지로만 학습·평가되었고, 생성하는 프로그램은 기하 구조만 기술한다. 긴 프로그램과 유기적(organic) 형상은 여전히 어려움이 있으며, 실제 사진, 임의의 카메라 각도, 멀티뷰 입력, 전체 장면(scene) 수준으로의 확장은 향후 과제로 남겨두었다.</p>
+<h2>시사점</h2>
+<p>본 연구는 이미지-프로그램 간 시각-기하 정합을 테스트 시점의 반복적 탐색이 아니라 학습 시점에 내재화할 수 있음을 보여주며, 통일된 기하 언어(GeoFunc)와 대규모 검증된 데이터(CAS-600K)가 이런 정합 학습을 가능케 하는 핵심 요소임을 시사한다. 생성된 프로그램은 부품·파라미터 단위로 구조화되어 있어, 치수 변경이나 연산 수정 같은 직관적인 3D 편집을 지원한다는 점에서 실용적 활용 가능성도 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.11712" target="_blank" rel="noopener">huggingface.co/papers/2612.11712</a> · 2026-12-10</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

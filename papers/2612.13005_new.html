@@ -1,0 +1,116 @@
+<meta charset="UTF-8">
+<title>메트로메시</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-10</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 40</span>
+    </div>
+    <h1 class="article-title">MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</h1>
+    <p class="article-title-ko">메트로메시: 기하 앵커드 마스크 복셀 완성을 통한 희소 항공뷰 기반 도시 메쉬 생성</p>
+    <p class="article-sub">MetroMesh는 희소한 항공 사진 몇 장만으로도 3D 생성모델의 사전지식(prior)을 활용해 건물 뒤에 가려진 영역까지 메트릭 스케일(실제 거리 단위)로 완성된 도시 메쉬를 생성하는 방법이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.13005" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.13005" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</li>
+<li><strong>저자</strong>: Minkyung Kwon, Youngjin Shin, Jooho Son, Sangoh Kim, Seungryong Kim (KAIST AI), Jin-Hwa Kim (NAVER AI Lab, SNU AIIS) 등</li>
+<li><strong>출처</strong>: arXiv:2612.13005v1 [cs.CV] (2026년 12월 8일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://metro-mesh.github.io">metro-mesh.github.io</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.13005">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>MetroMesh는 희소한 항공 사진 몇 장만으로도 3D 생성모델의 사전지식(prior)을 활용해 건물 뒤에 가려진 영역까지 메트릭 스케일(실제 거리 단위)로 완성된 도시 메쉬를 생성하는 방법이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 도시 규모 3D 복원은 NeRF나 3D Gaussian Splatting(3DGS) 기반의 장면별 최적화(per-scene optimization)에 의존한다. 이러한 방식은 (1) 입력 영상에 대한 포토메트릭 손실로만 표면을 지도하기 때문에 영상 간 불일치 영역에서 기하가 약하게 제약되고, (2) 도시 전체를 촬영하려면 밀집된 관측(dense observation)이 필요해 비용이 크며, (3) 새로운 도시마다 최적화를 반복해야 한다는 세 가지 한계를 가진다. 논문은 2DGS 기준 입력 밀도를 1km²당 1,324장에서 138장으로 줄이면 Chamfer distance가 9.26m에서 20.58m로 악화됨을 보여 희소 입력에서의 취약성을 입증한다. 한편 TRELLIS 같은 3D 생성모델은 가려진 부분까지 보완하는 사전지식을 갖지만, 정규화된 단위 바운딩 박스 공간에서 객체 단위로 학습되어 메트릭 스케일이 없고, 건물처럼 넓고 주변 구조에 의존하는 미관측 영역을 다루기 어렵다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>실제 및 합성 도시 데이터로 학습하여 희소 항공뷰로부터 메트릭 스케일의 도시 메쉬를 생성하는 3D 생성모델을 제시.</li>
+<li>기하 앵커드 숏컷(geometry-anchored shortcut)을 결합한 Masked Voxel Completion(MVC)을 제안해 미관측 영역(고층 건물 뒤에 가려진 지역 등)을 보완.</li>
+<li>극희소 입력 설정에서 세 개의 미학습 도시(CARLA-bench, Bexco-bench, Guizhou-bench)에 대해 모든 베이스라인보다 낮은 Chamfer·Hausdorff 거리를 달성했고, 경량화 변형(MetroMesh-Fast)은 2DGS보다 빠르게 동작함을 확인.</li>
+</ul>
+<h2>방법론</h2>
+<p>MetroMesh는 사전학습된 TRELLIS.2 기반 3단계 디퓨전 트랜스포머(복셀 점유 생성 → 메쉬 생성 → 텍스처 생성, flow matching으로 학습)를 확장한다.
+1. <strong>메트릭 스케일 청크(Metric-scale city chunks)</strong>: 도시를 한 변 100m의 겹치는 큐브형 청크로 분할하여 각 청크가 모델의 전체 그리드를 차지하게 함으로써, 각 청크 내 복셀이 항상 동일한 실제 크기를 갖도록 하고 청크들을 추론 시 다시 합칠 수 있게 한다.
+2. <strong>Geo-Semantic Conditioning</strong>: 입력 영상의 메트릭 깊이(DA3로 추정)를 역투영해 얻은 점 구름을 복셀화한 기하 조건(c_geo)을 노이즈 잠재변수와 채널 방향으로 결합해 복셀 모델에 입력한다. 또한 DINOv3 이미지 특징을 IBRNet 방식의 다중 뷰 특징 집계기로 결합한 의미 조건(c_sem)을 모든 블록 입력에 더해준다. 텍스처 모델에는 미세한 외관 디테일 보존을 위해 여러 레이어의 특징을 합산한 다중 레벨 특징을 사용한다.
+3. <strong>Masked Voxel Completion(MVC)</strong>: 복셀 모델의 블록을 인코더(앞쪽 26개)와 디코더(나머지 4개)로 분리하고, 학습 시 무작위 비율(0~0.4)로 복셀 토큰을 마스킹해 인코더에는 마스킹되지 않은 토큰만 입력, 디코더는 학습 가능한 마스크 토큰과 인코더 출력으로부터 전체 토큰을 복원하도록 학습한다. 이를 통해 모델이 가려진 영역을 주변 맥락으로부터 추론하는 능력을 학습한다.
+4. <strong>기하 앵커드 숏컷</strong>: 마스킹으로 손실되는 노이즈 잠재변수(z_t)와 기하 조건(c_geo)을 모든 디코더 블록에 다시 공급하는 숏컷 연결을 추가해, 맥락 기반 보완과 관측 기반 디노이징을 동시에 가능하게 한다. 기존 MDTv2의 숏컷(노이즈 잠재변수만 전달)과 달리 기하 조건까지 함께 전달하는 점이 차이다.
+5. <strong>추론</strong>: 도시를 겹치는 청크로 나누고(겹침 6.25m), 청크마다 관측 뷰 중 겹치는 영역을 최대화하는 N개를 선택한다. MultiDiffusion 방식으로 모든 청크를 동시에 디노이징하며 겹치는 영역의 잠재변수를 평균화해 청크 경계의 일관성을 유지한다. 마지막으로 SAM 3로 움직이는 객체(차량, 보행자)를 감지해 제외하고, 카메라를 메쉬에 재정렬한 뒤 MRF 기반 뷰 선택으로 텍스처를 입력 영상에서 베이킹하는 후처리(TexOpt)를 선택적으로 적용한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>학습은 한국 주요 지역에서 촬영한 실제 항공사진 116,374장과 사진측량으로 제작된 도시 메쉬, 그리고 CARLA와 Open3Dhk로 만든 합성 데이터를 함께 사용했다. 평가는 학습에 쓰이지 않은 세 도시(CARLA-bench, Bexco-bench, 분포 밖(OOD) 벤치마크인 Guizhou-bench)에서 극희소(N=4) 및 희소(N=16) 입력 설정으로 수행했다. 극희소 설정에서 MetroMesh와 경량화 변형 MetroMesh-Fast는 세 도시 모두에서 가장 낮은 Chamfer distance와 95% Hausdorff distance를 기록했으며, 베이스라인 대비 26~66% 개선을 보였다. 외관 평가에서도 Bexco-bench에서 텍스처 후처리 없이도 모든 지표에서 최고 성능을, Guizhou-bench에서는 텍스처 후처리 적용 시 일부 지표(KID, DINO 유사도)에서 CityGaussianV2보다 훨씨 빠른 시간(약 5% 수준)에 최고 성능을 보였다. 속도 면에서 MetroMesh-Fast는 2DGS보다 1.2~2.0배, CityGaussianV2보다 10~43배 빠르다. 구성요소 제거 실험(ablation)에서는 의미 조건(semantic conditioning)을 제거하면 기하·외관 성능이 가장 크게 악화되었고, MVC를 제거하면 모든 영역에서 기하 성능이 저하되었으며, 특히 기하 앵커드 숏컷이 없으면 미관측 영역의 복원이 크게 나빠졌다.</p>
+<h2>한계점</h2>
+<p>카메라 포즈와 추정된 메트릭 깊이에 의존하므로 둘 중 하나에 오차가 있으면 청크 내 생성된 기하가 전체적으로 이동(shift)할 수 있다. 어떤 입력 뷰로도 관측되지 않는 파사드나 안뜰의 경우 여러 기하가 관측값에 똑같이 부합할 수 있어 샘플마다 표면 디테일이 달라질 수 있다. 저자들은 향후 카메라 포즈를 기하와 함께 공동으로 추정하는 방향을 제안한다.</p>
+<h2>시사점</h2>
+<p>MetroMesh는 객체 단위로 학습된 3D 생성모델의 사전지식을 도시 규모로 확장하면서, 메트릭 스케일 청크 분할과 기하 앵커드 마스크 완성이라는 설계로 장면별 최적화 없이도 희소 관측에서 완전한 도시 메쉬를 얻을 수 있음을 보여준다. 이는 디지털 트윈, 재난 대응, 도시계획처럼 넓은 지역을 저비용으로 신속히 3D화해야 하는 응용에 특히 유용할 수 있으며, 마스킹 기반 사전학습 보완 기법이 객체 생성모델을 장면 단위 완성 작업에 전이하는 일반적 전략으로 확장될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.13005" target="_blank" rel="noopener">huggingface.co/papers/2612.13005</a> · 2026-12-10</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

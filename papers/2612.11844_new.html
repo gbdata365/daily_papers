@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>코딩투애니씽</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-11</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 143</span>
+    </div>
+    <h1 class="article-title">Coding2Anything</h1>
+    <p class="article-title-ko">코딩투애니씽: 코드로 무엇이든 만드는 통합 프레임워크</p>
+    <p class="article-sub">코딩 에이전트가 소프트웨어 개발을 넘어 미디어 제작, 상호작용형 월드 구축, 물리적 제어까지 아우르는 범용 생성·제어 인터페이스로 코드를 활용한다는 "Coding2Anything" 패러다임을 제시하고, 7개 응용 분야 92건의 시스템·벤치마크를 종합 분석한 서베이 논문.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.11844" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.11844" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Coding2Anything</li>
+<li><strong>저자</strong>: Ke Wang, Jingtong Tan, Chengyu Shen 등 25명 (Tsinghua University, Renmin University of China, Peking University 등 다수 기관 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.11844v1 [cs.CL] (2026-12-06)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/OpenDCAI/Coding2Anything">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.11844">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코딩 에이전트가 소프트웨어 개발을 넘어 미디어 제작, 상호작용형 월드 구축, 물리적 제어까지 아우르는 범용 생성·제어 인터페이스로 코드를 활용한다는 "Coding2Anything" 패러다임을 제시하고, 7개 응용 분야 92건의 시스템·벤치마크를 종합 분석한 서베이 논문.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 코딩 에이전트는 단순히 소프트웨어를 작성하는 역할을 넘어, 수학 증명 포맷화(Lean), CAD 설계, 시뮬레이션 등 다양한 도메인에서 작업 결과물을 만들어내는 "생산 수단"으로 코드를 사용하고 있다. 저자들은 이러한 흐름을 하나의 공통된 생산 패러다임으로 볼 수 있다고 주장하며, 핵심 질문은 "사용자가 수정 요청을 했을 때 에이전트가 기존 요구사항(제약조건)을 유지한 채 결과물을 수정할 수 있는가"이다. 예컨대 브래킷 부품의 구멍 간격을 넓히면서도 두께와 외형 치수를 유지해야 하는 CAD 수정 사례가 대표적 동기로 제시된다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>코드가 생성·제어의 "인터페이스" 역할을 한다는 공통 분석 틀을 제시하고, 이를 통해 (1) 코드가 제공 가능한 역량(Q1), (2) 에이전트가 이를 실현하는 방식(Q2), (3) 코딩의 기여도를 측정하는 방법(Q3) 세 가지 연구 질문을 축으로 서베이를 구성.</li>
+<li>소프트웨어공학, 웹/앱 운영, 문서·디자인·데이터, 오디오/비디오, CAD/3D 설계, 게임·임바디드 시뮬레이션, 과학적 워크플로우 등 7개 도메인에 걸쳐 2021~2026년 92건(시스템/기법 39건, 벤치마크 53건)의 연구를 타임라인으로 정리.</li>
+<li>생성 과정을 "생성(Generate)→실행(Execute)→관찰(Observe)→수정(Revise)"의 피드백 루프로 formalize하고, 실행 성공과 과업 완수(task completion)를 구분하며 수정(edit) 전후로 요구사항이 유지되는지를 평가축으로 제안.</li>
+<li>32개의 관련 서베이와 비교해 본 논문의 차별점(코드의 역할, 실행 기반 검증·학습, 범도메인 비교, 수정 유지, 재사용/전이 등 7개 평가축 모두를 체계적으로 다룸)을 Table 1로 제시.</li>
+</ul>
+<h2>방법론</h2>
+<p>논문은 새로운 모델을 제안하는 것이 아니라 구조화된 내러티브 리뷰(structured narrative review) 방법론을 사용한다. 도메인별 독서 목록, 표적 arXiv 검색, 인용 추적, 1차 논문·프로젝트 페이지를 통해 연구를 식별했으며, 생성된 표현(코드), 실행 런타임, 결과 검증 방식을 기술한 연구를 우선 포함했다. 분석의 수학적 틀로 작업 명세 x, 생성된 프로그램 c, 초기 상태 s0, 연산·자산·권한을 가진 실행기 E를 정의하고, 생성 과정을 c ~ p_θ(·|x, s0), (y, s1, o) ~ E(c, s0) 로 formalize한다. 또한 요구사항 R(x)와 검증기 V(x, c, y, o)의 관계를 통해 "유용한 검증기"의 개념을 정립한다. 리뷰 대상 기간은 2021년부터 2026년 11월 21일까지이며, 2026년 12월 5일 최신 CAD·게임 벤치마크(예: 3AGameFactory-GameBench)를 추가로 반영했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>논문 자체의 실험이 아니라 기존 문헌에서 보고된 비교 결과들을 교차 인용한다. 대표 사례로: (1) MathCoder에서 실제 Python 실행 결과를 사용할 경우 GSM8K 정확도가 54.1%→79.9%, MATH가 16.9%→45.9%로 상승; (2) ComCADBench에서 GPT-5가 화면 기반 조작 시 AutoCAD 스케치 100개 중 0개를 완료했으나 Python-COM 경로로는 33개를 완료; (3) COMICA 연구에서 좌표 직접 수정, 프로그램 수정, 제약 솔버 기반 수정을 비교했을 때 솔버 기반 방식이 작업당 평균 소요 시간을 646→528초, 459→373초로 단축; (4) Tsoukalas et al.의 자동 정리 증명 시스템이 353개의 당시 공식화된 에르되시 문제 중 9개를 해결(전문가 검토로 목표 명제를 수정한 사례 포함). 이러한 사례들을 통해 코드 기반 인터페이스가 특정 조건에서 성능·효율을 높인다는 근거를 정리한다.</p>
+<h2>한계점</h2>
+<p>논문에 명시된 한계로, (1) "유한한 이진 인코딩이 물리 세계의 어떤 대상·과정이든 완전히 표현할 수 있는가"라는 질문은 미해결 추측(open conjecture)으로 남겨둠; (2) 워크플로우 생산 과정이 많아질수록 모델이 사용 가능하고 수정 가능한 코드를 생성·수정하는 속도가 전체 생산성의 병목이 될 수 있음; (3) 비주얼 아티팩트 편집 연구에서 실행 가능한 표현이 의존관계가 있는 수정은 잘 지원하지만, 요청에 암묵적으로 포함된 의존관계를 추론하는 것은 여전히 어려움; (4) 물리적 생산(로봇, 광학 조립 등)에서는 부품 편차, 기기 드리프트, 가려짐(occlusion) 등으로 인해 다음에 무엇을 관찰할지, 언제 계획을 수정할지를 코드가 명시해야 하는 추가적 난제가 있음.</p>
+<h2>시사점</h2>
+<p>저자들은 앞으로 개별 산출물 생성에서 "지속적으로 산출물을 만들고 적응시키는 워크플로우 생성"으로의 전환을 전망한다. 예컨대 플레이 중 규칙이 변하는 게임 월드, 예기치 못한 상황에서 회복하는 임바디드 로봇 작업, 장면을 재사용해 수정 비용을 줄이는 비디오 제작, 중간 결과에 따라 다음 실험/계산을 선택하는 과학적 워크플로우 등이 유망한 응용으로 제시된다. 이는 코드를 매개로 한 AI 에이전트 연구가 단순 소프트웨어 자동화를 넘어 범용 생산 인터페이스로 확장될 수 있음을 시사하며, 향후 평가는 신뢰성, 수정 간 요구사항 보존(persistence), 새 과업으로의 일반화, 투자 대비 가치라는 네 가지 축을 중심으로 설계되어야 한다고 제안한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.11844" target="_blank" rel="noopener">huggingface.co/papers/2612.11844</a> · 2026-12-11</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

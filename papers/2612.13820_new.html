@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>사이피즈벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-11</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 115</span>
+    </div>
+    <h1 class="article-title">PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?</h1>
+    <p class="article-title-ko">사이피즈벤치: 비전-언어 모델은 얼굴에서 심리·생리 상태를 인식할 수 있는가?</p>
+    <p class="article-sub">비전-언어모델(VLM)은 얼굴에 나타나는 감정·시선 같은 심리적 신호는 어느 정도 읽어내지만, 심박·호흡 같은 생리적 신호는 전혀 읽지 못한다는 사실을 10,110개 테스트 항목으로 체계적으로 규명한 벤치마크 논문이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.13820" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.13820" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?</li>
+<li><strong>저자</strong>: Yifei Li, Juncheng Yan, Naichuan Zheng, Jack Tang, Peiyu Wang 등 (FacePhys Team, 11인)</li>
+<li><strong>출처</strong>: arXiv:2612.13820v1 [cs.CV] (2026-12-08)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://facephys.github.io/PsyPhys-Bench">facephys.github.io/PsyPhys-Bench</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.13820">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>비전-언어모델(VLM)은 얼굴에 나타나는 감정·시선 같은 심리적 신호는 어느 정도 읽어내지만, 심박·호흡 같은 생리적 신호는 전혀 읽지 못한다는 사실을 10,110개 테스트 항목으로 체계적으로 규명한 벤치마크 논문이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>운전자 모니터링, 홈 케어 등에서 VLM이 사람의 상태를 카메라 영상만으로 판단하는 사례가 늘고 있다. 사람의 상태는 얼굴 표정·시선처럼 눈에 보이는 심리적 신호와, 심박·호흡처럼 눈으로는 거의 감지되지 않지만 카메라에는 기록되는 생리적 신호로 나뉜다. 기존의 사람 중심 벤치마크는 얼굴 표정 중심의 심리적 신호만 다뤘고, 생리 신호를 다루는 연구는 전용 원격 광용적맥파(rPPG) 모델이나 소수의 LLM 연구에 그쳐, 두 신호를 동일한 모델·동일한 기준으로 함께 평가한 사례가 없었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>21개 공개 데이터셋에서 추출한 10,110개 테스트 항목으로 구성된 PsyPhys-Bench를 제안. 심박수(HR)·호흡수(RR)·혈중산소포화도(SpO2)·감정·시선 방향·눈 상태 등 6가지 '신호 인식' 과제와, 이 신호들에 의존하는 주의·졸음·최근 운동 여부 등 3가지 '상태 인식' 과제로 구성.</li>
+<li>31개 VLM을 평가하여, 생리 신호 인식 실패가 모델 크기나 사고(thinking) 모드와 무관하게 공통적으로 나타남을 확인.</li>
+<li>레이어별 probing과 프레임 교란 실험을 통해 신호가 사라지는 지점을 비전 인코더 내부까지 추적.</li>
+<li>부족한 두 연산(피부색 평균화, 인접 프레임 비교)을 보완한 PsyPhys-VLM을 제작하여 진단을 검증.</li>
+</ul>
+<h2>방법론</h2>
+<p>신호 인식 과제는 감정(클립 단위 분류), 시선 방향(9개 영역 분류), 눈 상태(개폐 분류)와 같은 범주형 응답과, HR·RR·SpO2처럼 접촉식 센서로 측정한 값과 비교하는 수치형 응답으로 나뉜다. 상태 인식 과제는 3초~20분 길이의 영상에서 운전자 주의(DMD), 학습자 참여도(DAiSEE), 졸음 단계(UTA-RLDD, DROZY), 운동 전후 여부(MMPD)를 판정한다. 모든 수치 점수는 평균값만 출력하는 상수 예측기와 비교해 신호를 실제로 읽었는지 검증했다. 신호 소실 원인 분석에는 5개 오픈 VLM과 5개 전용 rPPG 모델에 대한 레이어별 선형 프로브(probe), 프레임 셔플링, 색상/움직임 교란 주입 실험을 사용했다. PsyPhys-VLM은 Qwen3-VL-2B의 동결된 인코더 옆에, 리사이즈 전 피부색 평균, 인접 얼굴 프레임 차분을 보는 픽셀 경로, 상반신 옵티컬 플로우를 추가한 구조다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>31개 VLM 전반에서 감정과 눈 상태는 무작위 추측보다 뚜렷이 높게 인식했고 시선 방향은 부분적으로 인식했지만, 생리 신호는 센서 측정값과의 최대 상관계수가 𝑟≤0.17에 그쳐 모델 규모나 사고 모드와 무관하게 실패했다. 상태 인식에서도 시선에 의존하는 '운전자 주의'는 45회 실행 중 42회에서 무작위보다 높게 판정됐지만, 심박에 의존하는 '최근 운동 여부'는 45회 중 3회만 성공했다. 측정된 심박수를 텍스트로 직접 제공하면 InternVL3-78B 등 일부 대형 VLM의 정확도가 51~53%에서 64~72%로 뛰어올라, 실패 원인이 인식(perception) 단계에 있음을 보였다. 원인 분석 결과, 맥박 신호는 입력 프레임에는 존재하지만(학습 없는 rPPG 방법으로 r=0.85 복원 가능) 비전 인코더 초반 레이어에서 사라졌고, 호흡 신호는 인접 프레임 간 비교 연산의 부재로 손실됐다. 이를 보완한 PsyPhys-VLM은 held-out 데이터에서 HR 평균 오차 4.9bpm, RR 오차 1.1회/분으로 평가된 모든 VLM을 능가했으며, 자체 측정값으로부터 최근 운동 여부를 60.9% 균형 정확도로 판정해(VLM 최고치 52.7%) 진단이 타당함을 뒷받침했다.</p>
+<h2>한계점</h2>
+<p>SpO2는 광대역 RGB 채널의 특성상 어떤 방법으로도 센서값을 따라가지 못해 관측 가능성의 한계로 남았다. 피부색 유형 IV~VI 대상자에서는 심박 오차가 더 크게 나타났다. 내부 probing 분석은 오픈소스 VLM 5개와 rPPG 전용 모델 5개로 한정되었고, 독점 모델은 응답 결과만으로 간접 평가했다. 학습된 PsyPhys-VLM 모델 자체는 추후 공개될 예정이며, 원본 영상은 각 데이터셋의 라이선스 제약으로 재배포하지 않는다.</p>
+<h2>시사점</h2>
+<p>카메라만으로 비접촉 생리 신호를 읽는 기술은 감시 등에 오용될 위험이 있어 저자들은 코드를 Apache-2.0으로, 새로 학습한 모듈은 비상업적 용도로만 공개했다. 이 연구는 VLM이 생리 신호와 관련된 질문을 받을 때는 범용 의미 인코더만으로는 부족하며, 피부색 평균화나 시간적 비교 같은 측정 전용 프런트엔드를 별도로 갖춰야 한다는 설계 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.13820" target="_blank" rel="noopener">huggingface.co/papers/2612.13820</a> · 2026-12-11</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

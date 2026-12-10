@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>코절비트</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-11</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 153</span>
+    </div>
+    <h1 class="article-title">CausalViT: A Native Causal Vision Encoder at Million-Token Scale</h1>
+    <p class="article-title-ko">코절비트: 백만 토큰 규모의 네이티브 인과 비전 인코더</p>
+    <p class="article-sub">CausalViT는 프레임 내부는 양방향으로, 프레임 간에는 엄격한 인과성(causality)을 유지하는 하이브리드 구조를 통해 수백만 개의 시각 토큰을 일정한 메모리로 처리하는 네이티브 인과 비전 인코더다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.11463" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.11463" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: CausalViT: A Native Causal Vision Encoder at Million-Token Scale</li>
+<li><strong>저자</strong>: KlingAI Research (Muxi Diao, Lele Yang 등 핵심 기여자, Jiankang Chen·Bin Wen 프로젝트 리더 포함 다수)</li>
+<li><strong>출처</strong>: arXiv:2612.11463v2 [cs.CV] (2026-12-09)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://causalvit.github.io/">https://causalvit.github.io/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.11463">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>CausalViT는 프레임 내부는 양방향으로, 프레임 간에는 엄격한 인과성(causality)을 유지하는 하이브리드 구조를 통해 수백만 개의 시각 토큰을 일정한 메모리로 처리하는 네이티브 인과 비전 인코더다.</p>
+<h2>배경 및 문제의식</h2>
+<p>멀티모달 대형 언어모델(MLLM)이 시간 단위 영상, 실시간 영상 스트림, 멀티턴 에이전트 작업을 다루게 되면서 비전 인코더의 표현력과 연산 비용이 병목이 되고 있다. 기존 방식은 두 극단으로 나뉜다: (1) SigLIP/SigLIP 2, Perception Encoder, MoonViT 등 프레임별 독립 인코딩 방식은 시간적 맥락(temporal context)을 놓치고, (2) 전역 시공간 어텐션 방식은 비인과적이거나 영상 길이에 따라 연산량이 제곱으로 증가한다. 저자들은 세밀한 공간적 의미와 인과적 시간 모델링을 동시에, 그것도 제한된(bounded) 비용으로 달성하는 비전 인코더가 필요하다고 지적한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>CausalViT</strong>: Kimi Delta Attention(KDA)과 Mixture-of-Time Attention(MoTA), 연속시간 인코딩(continuous-time encoding)을 결합한 3:1 비율의 하이브리드 인과 백본으로, 고정 크기 순환 상태(recurrent state)만으로 수백만 토큰 규모까지 확장 가능.</li>
+<li><strong>PatchSelector</strong>: CausalViT가 만든 맥락화된(contextualized) 특징 위에서 질의(query)와 무관하게 동작하는 경량 희소 토큰 선택 모듈로, caption-likelihood 보상과 D2S-OPD(Dense-to-Sparse On-Policy Distillation)로 학습되어 시각 토큰의 60~75%를 제거하면서도 정확도 손실을 최소화.</li>
+<li><strong>대규모 2단계 사전학습을 통한 실증 검증</strong>: 200억 개 이미지-텍스트 쌍(1단계)과 50억 이미지-텍스트+100만 시간 영상-텍스트 데이터(2단계)로 학습해, 이미지 검색/이해 및 장영상 벤치마크에서 기존 비전 인코더 대비 우위를 입증.</li>
+</ul>
+<h2>방법론</h2>
+<p>24개 블록으로 구성된 백본은 6개 그룹으로 나뉘며, 각 그룹은 선형 어텐션 블록(GDN→KDA) 3개와 프레임 어텐션 블록(Attn→MoTA) 1개를 쌓은 구조다. KDA는 Gated DeltaNet(GDN)의 스칼라 망각 게이트를 채널별 감쇠 벡터로 확장해 각 키 채널이 독립적인 보존 구간(retention horizon)을 학습하게 하며, 고정 크기 상태로 장거리 시간 맥락을 압축·전파한다. MoTA는 현재 프레임 내부는 전체 패치에 양방향으로 접근하되, 과거 프레임에 대해서는 최근 W개 프레임의 bounded 공간 이웃(기본값 W=8, 3×3)에만 접근하도록 제한한 뒤 단일 joint softmax로 두 신호를 결합한다. 연속시간 인코딩은 프레임 인덱스, 경과 시간, 샘플링 간격을 푸리에 및 로그 정규화 특징으로 인코딩해 가변 프레임레이트를 지원한다. 사전학습은 1단계(SigLIP+SuperClass 지도학습 기반 이미지-텍스트 의미 학습, 200억 쌍)와 2단계(비디오로 확장된 인과 사전학습, 50억 이미지-텍스트+100만 시간 영상)로 구성되며, Qwen3.5-0.8B-LM 가중치로 백본을 초기화하고 Muon 옵티마이저로 학습한다. PatchSelector는 시각 신호만으로 토큰 중요도를 점수화하는 질의-독립적 스코어러이며, GRPO 기반 강화학습으로 caption 재현 품질과 예산(budget) 준수를 보상으로 학습하고, D2S-OPD로 압축된 입력에 다운스트림 디코더를 추가 적응시킨다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Flickr30K, COCO, XM3600 제로샷 이미지-텍스트 검색에서 CausalViT는 SigLIP 2를 전 지표에서 능가했다(예: XM3600 T→I +14.01, I→T +11.91 Recall@1). Qwen3.5-0.6B/0.8B-LM과 결합한 OCRBench·RealWorldQA·MMStar·AI2D·TextVQA·SimpleVQA 등 이미지 이해 벤치마크에서도 평균 43.55점으로 최강 베이스라인(MoonViT-V2, 40.15점) 대비 +3.40점 우위를 보였다. 완전히 고정(freeze)된 비전 인코더로 Video-MME, MMVU, LVBench 영상 이해 벤치마크를 평가했을 때 2단계(인과 영상) CausalViT가 평균 43.50점으로 프레임별 인코딩 방식(+1.13점) 및 Qwen3.5-0.8B 자체 내장 ViT(+2.39점)를 능가했으며, 특히 장영상 벤치마크 LVBench에서 격차가 컸다. PatchSelector는 Qwen3.5-0.8B-LM에서 시각 토큰 75%를 제거해도 평균 점수 하락이 0.38점에 불과했고, Qwen3.5-4B-LM에서는 D2S-OPD 적용 후 60% 토큰 제거 시에도 전체 입력 대비 0.22점 차이로 유지되었다. 대규모 LLM에 대해서는 재학습 없이 PatchSelector를 그대로 적용(40% 유지)해도 평균 정확도가 오히려 +0.38점 상승했고, 256K 컨텍스트에서 LLM prefill 속도가 2.23배 향상되었다.</p>
+<h2>한계점</h2>
+<p>논문 본문에 별도의 "한계점" 절은 없으나, 본문 서술을 통해 유추할 수 있는 제약은 다음과 같다. MoTA의 과거 프레임 접근은 고정된 윈도우(W=8, 3×3 이웃)로 제한되어 있어 이보다 먼 과거의 세밀한 공간 정보는 KDA의 압축된 순환 상태에 의존할 수밖에 없다. 또한 PatchSelector는 특정 동결된 언어모델의 caption-likelihood를 보상으로 학습되므로, 전혀 다른 성격의 다운스트림 디코더로 옮길 때는 D2S-OPD와 같은 추가 적응 과정이 필요할 수 있음을 실험(0.8B→4B 전이)에서 시사한다.</p>
+<h2>시사점</h2>
+<p>비전 인코더 단계에서부터 인과성과 고정 메모리 제약을 내재화함으로써, 다운스트림 LLM에 시간적 추론 부담을 전가하지 않고도 시간 단위 영상·실시간 스트림·멀티턴 에이전트 작업을 다루는 확장 가능한 기반 모델 설계가 가능함을 보여준다. 또한 PatchSelector처럼 질의와 무관하게 캐시 및 재사용이 가능한 토큰 압축 모듈을 분리함으로써, 비전 인코딩과 언어 모델 추론 비용을 함께 최적화하는 실용적인 파이프라인 설계 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.11463" target="_blank" rel="noopener">huggingface.co/papers/2612.11463</a> · 2026-12-11</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>샘톡-v2</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-11</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 34</span>
+    </div>
+    <h1 class="article-title">SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale</h1>
+    <p class="article-title-ko">샘톡-v2: 대규모 밀집 그라운딩 데이터로 학습한 유연 프롬프트 객체 토크나이저</p>
+    <p class="article-sub">멀티모달 대형 언어모델(MLLM)이 점·박스·마스크 중 어떤 형태의 프롬프트를 받아도 객체 하나를 단 2개의 토큰으로 표현하고, 그 토큰으로부터 분할 마스크와 세밀한 설명문을 동시에 생성할 수 있게 한 통합 객체 토크나이저 SAMTok-v2를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.14240" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.14240" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale</li>
+<li><strong>저자</strong>: SAMTok Team (ByteDance, UC Merced, PKU, WHU) — Haobo Yuan 등 다수 (Model/Infra, Data/Benchmark 두 그룹으로 구성)</li>
+<li><strong>출처</strong>: arXiv:2612.14240v1 [cs.CV] (2026-12-09)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://samtok-v2.harboryuan.workers.dev">SAMTok-v2 Project Page</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.14240">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>멀티모달 대형 언어모델(MLLM)이 점·박스·마스크 중 어떤 형태의 프롬프트를 받아도 객체 하나를 단 2개의 토큰으로 표현하고, 그 토큰으로부터 분할 마스크와 세밀한 설명문을 동시에 생성할 수 있게 한 통합 객체 토크나이저 SAMTok-v2를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LISA, GLaMM, Sa2VA 등 기존 MLLM 기반 분할(segmentation) 방법들은 별도의 분할 디코더를 MLLM에 연결해 마스크를 예측한다. 전작인 SAMTok은 객체 하나를 2개의 이산(discrete) 토큰으로 표현해 MLLM이 next-token prediction만으로 영역 이해와 마스크 생성을 학습하도록 했지만, 세 가지 한계가 있었다: (1) 토크나이저가 마스크 입력만 받아 점·박스 기반 상호작용이 어려움, (2) 학습 데이터가 탐지·분할 주석을 재활용한 수준이라 세밀한 grounded 설명이 부족함, (3) 분할 성능과 영역 이해 성능 사이에 트레이드오프가 존재함.</p>
+<h2>핵심 기여</h2>
+<p>논문은 네 가지 개선을 제시한다. ① <strong>유연한 프롬프트 토크나이저</strong>: 점·박스·마스크를 하나의 공유 인코더와 양자화기로 받아 동일한 2-토큰 표현으로 변환. ② <strong>DenseWorld-v2 데이터셋</strong>: SA-1B 이미지 1,120만 장에 대해 phrase-to-object 연결이 포함된 조밀한 grounded 캡션을 자동 구축. ③ <strong>MOPD(Multi-teacher On-policy Distillation) 기반 전문가 통합 사후학습</strong>: 분할·영역 캡셔닝·조밀 grounded 캡셔닝·VQA 네 전문가를 하나의 모델로 증류. ④ <strong>새 평가 벤치마크</strong>: 모호한 지칭 표현을 복구한 Re-RES와, 캡션 내용과 phrase-to-mask 그라운딩을 분리 평가하는 DGC-Bench.</p>
+<h2>방법론</h2>
+<p>토크나이저는 SAM2의 이미지 인코더와 두-방향(two-way) 트랜스포머를 바탕으로, 학습 가능한 영역 쿼리(region query)들이 점/박스/마스크 프롬프트 토큰 및 이미지 특징과 상호작용해 하나의 영역 임베딩을 만들고, 이를 residual vector quantization(RVQ)으로 2개의 코드(c1, c2)로 양자화한다. 학습 중에는 프롬프트 종류를 확률적으로 드롭아웃하여 입력 종류가 달라도 동일 품질의 마스크를 재구성하도록 한다. DenseWorld-v2는 태깅(RAM++·Qwen3-VL) → SAM3 기반 그라운딩·분할 → 객체별 캡션(GAR-1B) → 조밀 grounded 캡션 생성의 5단계 자동 파이프라인으로 구축된다. 모델 학습은 (1단계) DenseWorld-v2와 일반 VQA를 섞은 mid-training, (2a단계) 분할 강화학습과 cycle-consistency 보상을 포함한 4개 전문가(task expert) 학습, (2b단계) 전문가 응답에 대한 cold-start SFT와 MOPD를 통한 통합 순으로 진행되며, 각 route의 손실은 토큰 단위로 평균 후 동일 가중치로 합산해 응답 길이에 따른 불균형을 줄인다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>SAMTok-v2는 Qwen3-VL/Qwen3.5 계열을 백본으로 0.8B부터 27B(및 MoE 35B-A3B)까지 다양한 크기로 구성됐다. 4B 모델 기준으로 GRES에서 gIoU 79.5, DGC-Bench에서 grounded recall 65.5, REGC 68.6을 기록했으며, 6개 VQA 벤치마크 평균은 79.1로 백본보다 0.5점 낮은 수준에 그쳤다. 전작 SAMTok 대비 DGC 점수는 28.4에서 65.5로 크게 향상됐다. 박스·마스크를 동시에 입력했을 때 재구성 IoU는 71.8로 SAMTok(71.2)과 비슷하거나 더 나았고, 점 단독 입력만으로도 IoU 62.6을 달성했다. 블라인드 모델 평가(40개 이미지, 160개 출력)에서 grounded recall과 전체 주석 품질 간 스피어만 상관계수는 0.66으로 나타났으며, SA-1B 테스트 300장에서 이미지당 평균 grounded phrase 수는 SAMTok-v2 12.7개로 SAMTok(4.6개), Sa2VA(5.6개)보다 크게 많았다.</p>
+<h2>한계점</h2>
+<p>논문에 명시된 한계로는, VQA 평균 성능이 백본보다 0.5점 낮게 유지되는 등 영역 이해·생성 능력 통합에 따른 소폭의 트레이드오프가 여전히 존재한다는 점을 들 수 있다. 그 외 세부적인 실패 사례와 추가 한계는 부록에서 다뤄지며 본문에는 구체적으로 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>점·박스·마스크를 가리지 않고 동일한 2-토큰 표현으로 객체를 다루는 통합 인터페이스는 다양한 상호작용 방식(클릭, 드래그 박스, 자유형 마스크)을 지원하는 범용 비주얼 에이전트 설계에 유용한 설계 패턴을 제시한다. 또한 평가 지표 자체의 신뢰도를 검증한 Re-RES·DGC-Bench의 접근은, 그라운딩·분할 연구에서 벤치마크 품질 자체를 재점검해야 한다는 메시지를 준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.14240" target="_blank" rel="noopener">huggingface.co/papers/2612.14240</a> · 2026-12-11</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

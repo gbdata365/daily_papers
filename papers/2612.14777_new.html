@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>오브젝트 앵커</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-12</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 86</span>
+    </div>
+    <h1 class="article-title">Object Anchor: Scaling Instance-Centric Generative Video Rendering</h1>
+    <p class="article-title-ko">오브젝트 앵커: 인스턴스 중심 생성 비디오 렌더링의 확장</p>
+    <p class="article-sub">각 객체에 세계 좌표계 기준의 고정된 "앵커"를 부여하고, 이를 회전형 위치 인코딩(RoPE)에 인스턴스 정체성·카메라-앵커 변환으로 결합한 InstRoPE를 제안해, 뷰와 시간이 바뀌어도 동일 객체의 외형이 일관되게 유지되는 생성형 비디오 렌더링 프레임워크 Object Anchor를 제시한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.14777" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.14777" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Object Anchor: Scaling Instance-Centric Generative Video Rendering</li>
+<li><strong>저자</strong>: Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han (CUHK-심천, GenuX, FNii-심천)</li>
+<li><strong>출처</strong>: arXiv:2612.14777v1 [cs.CV] (2026년 12월 9일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://genuxtech.com/research/object-anchor/">genuxtech.com/research/object-anchor</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.14777">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>각 객체에 세계 좌표계 기준의 고정된 "앵커"를 부여하고, 이를 회전형 위치 인코딩(RoPE)에 인스턴스 정체성·카메라-앵커 변환으로 결합한 InstRoPE를 제안해, 뷰와 시간이 바뀌어도 동일 객체의 외형이 일관되게 유지되는 생성형 비디오 렌더링 프레임워크 Object Anchor를 제시한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>생성형 비디오 렌더링은 거친 3D 렌더링을 사실적인 영상으로 바꿔주지만, 기존 방법은 3D 조건(포인트클라우드, 가우시안, 메시 등)으로 객체가 "어디에 있는지"만 지정할 뿐 "그것이 이전에 본 그 객체와 동일하다"는 인스턴스 수준의 대응 관계를 명시적으로 전달하지 못한다. 표준 RoPE는 토큰의 시공간 그리드 위치만 인코딩하므로, 카메라나 객체가 움직이거나 가려짐·재방문이 일어나면 대응 관계가 쉽게 끊어져 객체 외형이 프레임마다 흔들리는 일관성 문제가 발생한다.</p>
+<h2>핵심 기여</h2>
+<p>(1) InstRoPE: 각 객체의 첫 프레임 바운딩박스에서 고정된 3D 좌표계(앵커)를 정의하고, 인스턴스 ID와 카메라-앵커 간 6자유도(6-DoF) 변환을 RoPE의 위치 인코딩에 주입해 트랜스포머 자기어텐션이 동일 객체의 관측들을 객체 중심 좌표계로 일관되게 추론하도록 하는 기법. (2) HyperScene 데이터셋: 2만 2,126개의 실제 아티스트 제작 실내 장면과 380만 개의 인스턴스 메시·주석으로 구성된 대규모 데이터셋으로, 정적/동적 객체를 포함한 5~15초 단편과 1~2분 분량의 장시간 워크스루 영상을 함께 제공. (3) Object Anchor: MiniMax-H3와 Wan2.1-I2V-14B 위에 InstRoPE를 적용해 오픈소스 모델 중 PROWBench에서 최고 수준의 객체 일관성과 카메라 추종 성능을 달성.</p>
+<h2>방법론</h2>
+<p>먼저 Sketchfab에서 수집한 실내 장면을 실외 필터링, 완전성 필터링, 지오메트리 필터링, 메시 정리, 충돌 검사의 5단계로 정제하고 30명의 전문 아티스트가 결함을 보완해 HyperScene을 구축했다. 객체는 부품 단위("atom")로 모델링되며, 반자동 주석 플랫폼과 뷰포인트 추천 알고리즘으로 인스턴스를 라벨링한다. 각 영상에는 내비게이션 메시 기반의 워크스루 카메라 궤적과, PyBullet 물리 시뮬레이션으로 생성한 객체 동작, Gemini 2.5 Flash 기반의 계층적 캡션이 함께 제공된다. 모델 측면에서는 각 객체의 바운딩박스 중심을 원점으로 하는 고정 앵커 좌표계를 정의하고, 카메라-앵커 변환(PRoPE 표기 기반)과 인스턴스 ID 회전 위상을 결합한 InstRoPE를 LoRA로 적응한 별도의 어텐션 블록(Zero-AdaLN 변조)으로 사전학습 DiT에 잔차 형태로 추가하며, 원래의 플로우 매칭 목적함수로 학습한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>MiniMax-H3와 Wan2.1-I2V-14B 두 백본에 HyperScene 학습 분할 전체(정적·동적 비디오 혼합, 16×H100 GPU, 6,000스텝)로 InstRoPE를 학습시키고, PROWBench(Verified-FF, Long-horizon)와 HyperScene Test(정적 30개, 고정 카메라 동적 40개, 카메라·객체 모두 동적 30개 장면)에서 객체 배치(Ent.), 카메라 추종(Cam.), 화질(Vis.), 시간적 일관성(Tem.), 프롬프트 충실도(Text), 재방문 시 일관성(Mem.) 6개 지표로 평가했다. EdenLive, AgentGarten, Cosmos3-Nano, H3-Base 등 오픈소스 기준선 대비, Object Anchor(MiniMax-H3)는 세 평가셋 모두에서 평균 점수 최고(예: HyperScene Test 평균 71.3, 기준선 최고 63.2)를 기록했으며 특히 Mem.(재방문 일관성) 지표에서 큰 격차로 앞섰다(67.8 대 기준선 최고 29.0). 어블레이션에서는 6-DoF InstRoPE가 표준 RoPE, PRoPE, RayRoPE, 로컬 XYZ 인코딩보다 우수했고, 표면 법선(surface normal) 조건이 3D 바운딩박스·텍스처 없는 메시·시맨틱 맵보다 더 나은 제어력을 보였으며, 학습 데이터 규모가 커질수록(5K→80K 비디오) 성능이 꾸준히 향상되었다.</p>
+<h2>한계점</h2>
+<p>논문은 HyperScene이 현재 실내 장면에 국한되어 있어 향후 실외 환경으로 확장이 필요하다고 명시한다. 또한 실제 배포를 위해서는 렌더링 비용과 지연 시간을 낮추는 few-step distillation이나 추론 가속이 필요하며, 더 긴 롤아웃에서도 인스턴스 일관성과 카메라 추종을 유지하기 위한 "인과적 장시간 비디오 생성"에 대한 추가 연구가 필요하다고 밝힌다.</p>
+<h2>시사점</h2>
+<p>객체 단위의 지속적인 정체성 참조(앵커)라는 단순한 설계 원칙이 RoPE라는 널리 쓰이는 위치 인코딩 체계에 자연스럽게 결합될 수 있음을 보여주며, 이는 3D 조건부 비디오 생성에서 객체 영속성 문제를 다루는 일반적인 틀로 확장될 수 있다. 아울러 완전한 인스턴스 메시와 주석을 갖춘 대규모 데이터셋(HyperScene)의 공개는 객체 중심 월드 모델링과 생성형 렌더링 연구 전반에 기여할 것으로 보인다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.14777" target="_blank" rel="noopener">huggingface.co/papers/2612.14777</a> · 2026-12-12</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

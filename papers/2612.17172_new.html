@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>파이루아코더 1.0</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-12</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 49</span>
+    </div>
+    <h1 class="article-title">PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</h1>
+    <p class="article-title-ko">파이루아코더 1.0: 실시간 오픈월드 로봇 사용 에이전트를 향하여</p>
+    <p class="article-sub">실시간성과 오픈월드 일반화라는 상충되는 목표를 "코드를 행동으로" 쓰는 방식과 잔차적 맥락 추론(RCR)으로 동시에 달성한, 시뮬레이션만으로 학습된 27B 규모의 오픈소스 로봇 사용 에이전트.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.17172" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.17172" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</li>
+<li><strong>저자</strong>: Ruiyang Si, Guodong Lv, Jiayu Huang 등 (DAGroup, Peking University; NVIDIA; Magenta Labs, Impossible Inc.) — 교신저자 Daquan Zhou</li>
+<li><strong>출처</strong>: arXiv:2612.17172v1 [cs.RO] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://dagroup-pku.github.io/PyRUA-Lean/coder/">PyRUA-Coder</a>, <a href="https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.17172">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실시간성과 오픈월드 일반화라는 상충되는 목표를 "코드를 행동으로" 쓰는 방식과 잔차적 맥락 추론(RCR)으로 동시에 달성한, 시뮬레이션만으로 학습된 27B 규모의 오픈소스 로봇 사용 에이전트.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 사용 에이전트는 비전-언어 모델이 카메라 영상을 보고 엔드이펙터(EEF) 명령을 내리는 방식으로 동작하는데, 기존 EEF-as-Action 에이전트(예: PEAR)는 매 동작 전 수천 토큰의 자연어 사고 과정을 거쳐야 해 느리고(턴당 약 22초), 이는 실시간 제어와 오픈월드 일반화가 서로 상충되는 것처럼 보이게 만든다. 저자들은 이 explicit reasoning의 필요성이 EEF 방식의 행동 표현 자체에서 비롯된다고 보고, 실행 가능한 코드가 공간 관계·시간적 의존성·조합 논리를 코드 구조 자체에 담아내므로 별도의 사고 과정을 대부분 대체할 수 있다고 주장한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>4개의 시뮬레이터와 실제 양팔 로봇(Franka Research 3)을 하나의 시스템 프롬프트와 12개 함수로 구성된 Robot API, 로봇별로 교체 가능한 "임바디먼트 카드"로 통합한 로봇 사용 하네스를 제안.</li>
+<li>독립적인 사고 과정(chain-of-thought) 대신 코드가 표현하지 못하는 과업 맥락만을 줄 단위 주석으로 남기는 "잔차적 맥락 추론(Residual Contextual Reasoning, RCR)"을 제안하고, 시뮬레이션에서만 증류 및 강화학습으로 학습.</li>
+<li>MTP(Multi-Token Prediction) 드래프트 헤드와 블록 검증(Block Verification), FP8 서빙을 결합해 48GB RTX 4090 한 장에서 턴당 약 0.91초의 실시간 추론을 달성.</li>
+</ol>
+<h2>방법론</h2>
+<p>Qwen3.8-27B를 베이스로, 1단계에서는 GPT-6 Astra가 생성한 2,048개의 성공 궤적으로부터 "잔차 맥락 증류(Residual Context Distillation)"를 수행해 교사의 맥락 의존적 추론 능력을 extended thinking 없이도 스스로 구사하도록 학습시키고, 2단계에서는 LIBERO와 RoboDojo 두 시뮬레이터에서 GRPO와 Score Centering을 이용한 온라인 강화학습을 적용한다. 보상은 정책이 스스로 finish("success")를 호출하고 그 순간 실제로 과업이 해결되어 있을 때만 1을 주는 이진 보상이며, 벤치마크의 성공 판정 로직은 정책에 노출되지 않는다. 비전 인코더는 두 단계 모두 고정하여 합성 렌더링에 과적합되지 않도록 한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>MuJoCo, Isaac Sim, SAPIEN 3의 세 물리 엔진과 4가지 로봇 구성을 포괄하는 LIBERO, LIBERO-PRO, RoboDojo(인도메인)와 RoboTwin 2.0, RoboLab-120(제로샷) 5개 벤치마크에서 평가했다. PyRUA-Coder 1.0은 모든 벤치마크에서 PEAR보다 높은 성공률을 기록하면서 토큰 사용량은 18~45배 적었고, RoboTwin 2.0에서는 57.1%로 평가된 VLA·월드액션 모델 중 최고 성능의 3.8배에 달했다. RCR을 제거하면 인도메인 성능은 거의 변화가 없지만 제로샷 벤치마크에서 각각 6.6, 12.1%p 하락했으며, 반복 루프에 빠지는 비율도 크게 늘었다. 실제 미학습 양팔 Franka Research 3 로봇에서도 그림 그리기, 장난감 분류, 혼잡 환경 탐색, 화학 실험 도구 조작, 수건 접기 등 7개 과업군에서 실시간 제로샷 동작을 보였고, 10회 반복 시행에서 목표 이미지 블록 쌓기 7/10, 혼잡 탐색 8/10의 성공률을 기록했다.</p>
+<h2>한계점</h2>
+<p>RCR 주석으로 인해 응답 길이가 코드 단독 방식보다 52~85% 길어지고 토큰 생성량도 13~66% 늘어나는 비용이 있으며, 압축한 27B 백본은 약한 지각 능력을 보완하기 위해 SAM 3 분할·깊이·카메라 캘리브레이션 등 무거운 지각 스택에 의존해야 한다(약한 모델일수록 더 강한 하네스가 필요함을 저자들도 명시). 또한 RoboDojo 등 일부 벤치마크 비교는 평가 프로토콜이 달라 절대 수치를 직접 비교하기 어렵다는 점도 언급된다.</p>
+<h2>시사점</h2>
+<p>오픈월드 로봇 조작의 핵심은 더 많은 명시적 추론이 아니라, 코드처럼 행동·추론·메모리를 하나로 통합하는 더 표현력 있는 행동 표현과 이를 보완하는 최소한의 잔차적 맥락이라는 점을 시사한다. 이는 로봇 제어뿐 아니라 코드 기반 행동 표현이 유리한 다른 에이전트 설계에도 적용 가능한 설계 원칙을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.17172" target="_blank" rel="noopener">huggingface.co/papers/2612.17172</a> · 2026-12-12</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

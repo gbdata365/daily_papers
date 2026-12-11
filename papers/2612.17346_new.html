@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>코드 애즈 픽셀</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-12</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 30</span>
+    </div>
+    <h1 class="article-title">Code as Pixels: Language Model Programs for Better Image Diffusion</h1>
+    <p class="article-title-ko">코드 애즈 픽셀: 더 나은 이미지 디퓨전을 위한 언어모델 프로그램</p>
+    <p class="article-sub">비전-언어 코딩 에이전트가 픽셀 공간에서 직접 Python으로 이미지를 편집하고, 고정된(frozen) 디퓨전/플로우 매칭 모델이 그 수정 영역만 다시 디노이징하도록 결합함으로써, 파인튜닝 없이도 텍스트-이미지 생성과 단일/다중 턴 이미지 편집 모두에서 최고 성능을 달성한 프레임워크.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.17346" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.17346" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Code as Pixels: Language Model Programs for Better Image Diffusion</li>
+<li><strong>저자</strong>: Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang (USC Physical Superintelligence Lab, Brown University, Rice University, Cornell University, Toyota Research Institute)</li>
+<li><strong>출처</strong>: arXiv:2612.17346v1 [cs.CV] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문 내 Website/Code/HuggingFace 링크 언급(구체 URL은 논문에 명시되지 않음)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.17346">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>비전-언어 코딩 에이전트가 픽셀 공간에서 직접 Python으로 이미지를 편집하고, 고정된(frozen) 디퓨전/플로우 매칭 모델이 그 수정 영역만 다시 디노이징하도록 결합함으로써, 파인튜닝 없이도 텍스트-이미지 생성과 단일/다중 턴 이미지 편집 모두에서 최고 성능을 달성한 프레임워크.</p>
+<h2>배경 및 문제의식</h2>
+<p>전통적 컴퓨터 그래픽스는 장면 구성(레이아웃·기하)과 렌더링(픽셀화)을 분리하지만, 디퓨전·플로우 매칭 모델은 텍스트로부터 사진처럼 사실적인 이미지를 end-to-end로 생성하면서도 정확한 글자, 객체 개수, 공간 좌표 같은 명시적 제약은 텍스트 프롬프트로 지정할 수 없다. 기존의 잠재 공간 제어 기법(역변환, 속도 편집, 어텐션 조작)이나 프롬프트 수준 에이전트는 얽혀있는 잠재 표현을 다루거나 매 시도마다 전체 이미지를 재샘플링해야 해 정밀한 로컬 제어가 어렵다. 저자들은 정밀한 제어는 명시적 픽셀 공간에 있어야 한다고 주장한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>픽셀 공간 Python 코드로 정밀한 구조적 제어를 하면서 고정된 디퓨전 모델로 사실적 합성을 담당하는 training-free 프레임워크 Code as Pixels(CaP) 제안.</li>
+<li>중간 생성 단계에서 한 단계 깨끗한 잠재 추정치를 디코딩해 코딩 에이전트가 픽셀을 편집한 뒤 수정 영역만 재인코딩·디노이징하는 단일 루프로, 파인튜닝 없이 텍스트-이미지 생성과 단일/다중 턴 편집을 통합.</li>
+<li>SDEdit과 FlowEdit을 하나의 가중치 λ로 연결한 통합 마스크 디노이징 속도 공식을 제시하고, 시각적 피드백 기반의 반복적 정제(최대 3라운드)로 코드와 샘플링 하이퍼파라미터를 조정.</li>
+<li>4개의 오픈 가중치 백본과 14개 벤치마크 전반에서 최신 성능을 달성, 다수 벤치마크에서 독점 모델을 능가.</li>
+</ul>
+<h2>방법론</h2>
+<p>입력 이미지와 텍스트 지시가 주어지면 비전-언어 코딩 에이전트(GPT-6.2 Sol)가 짧은 Python 스크립트를 작성·실행해 편집된 픽셀 초안을 만든다. 편집 전후 이미지의 RGB 차이를 임계값 처리·팽창해 특징이 있는(feathered) 픽셀 마스크를 만들고, 이를 잠재 그리드에 풀링해 이진 마스크로 사용한다. 이 마스크 영역만 고정된 플로우 매칭 모델이 재노이즈 후 디노이징하며, 나머지 영역은 원본을 그대로 유지한다. 디노이징 속도는 SDEdit(λ=0, 구조 변화에 유리)과 FlowEdit(λ=1, 세부 보존에 유리) 사이를 보간하는 통합 속도 v_λ로 제어되며, 에이전트가 이미지별로 λ와 노이즈 레벨 σ_k, 블렌딩 가중치 β를 설정한다. 텍스트-이미지 생성에서는 샘플링을 중간 단계에서 멈춰 한 단계 클린 잠재를 디코딩해 편집하고, 이미지 편집에서는 동일 루프를 소스 이미지에서 시작한다. 각 라운드 후 에이전트는 결과를 지시문과 비교해 조기 종료, 하이퍼파라미터 조정, 코드 재작성, 또는 렌더링 후 추가 보정 중 하나를 선택하며 최대 3라운드까지 반복한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>FLUX.1-dev, Qwen-Image, LongCat-Image, MiniMax-H3-Image 네 개의 고정된 오픈웨이트 백본과 14개의 공개 벤치마크(GenEval2, DPG-Bench, WISE, CVTG-2K 등 텍스트-이미지 생성 7개, GEditBench v2 등 단일 턴 편집 4개, LME-Bench 등 다중 세션 편집 3개)로 평가했다. 텍스트-이미지 생성에서는 7개 벤치마크 중 6개에서 오픈소스 최고 성능을 기록했으며, Qwen-Image의 평균 점수를 69.9에서 79.9로 끌어올려 Nano-Banana-Pro(76.4)를 능가했다. 이미지 편집에서는 GEditBench v2 아레나에서 LongCat-Image를 1048.0 Elo로 끌어올려 모든 단독 오픈웨이트 편집 모델을 앞섰고, MiniMax-H3-Image 기반 CaP는 단일 실행으로 1109.6 Elo(Nano-Banana-2의 1089.8, GPT-Image-2의 1085.4보다 높음)를 기록했으며 테스트 시점 계산을 늘리면 1134.1 Elo로 Nano-Banana-3(1133.6)를 근소하게 앞섰다. 다단계 인과·물리적 추론이 필요한 RISEBench++에서는 오픈웨이트 단독 모델이 14% 미만의 정확도에 머무는 반면 CaP는 단일 실행 42.0%, 테스트 시점 확장 시 42.5%를 기록해 3배 이상의 격차를 보였다. 10턴 LME-Bench에서는 단일 턴 편집기들이 0~7%로 붕괴하는 반면 CaP는 MiniMax-H3-Image 기준 96%, Qwen-Image 기준 98%의 최종 턴 성공률을 유지했다.</p>
+<h2>한계점</h2>
+<p>저자들은 두 가지 한계를 명시한다: 첫째, 외부 비전-언어 에이전트를 여러 라운드에 걸쳐 호출하는 것이 단일 디노이징 패스보다 지연시간을 늘린다(조기 종료와 궤적 증류로 완화 가능). 둘째, 편집 정확도가 에이전트의 시각적 그라운딩 능력에 의존하며, 특히 복잡하고 어수선한 장면에서는 한계가 있고, 현재 파이프라인은 정적 2D 이미지만 다루며 비디오나 3D 장면은 지원하지 않는다.</p>
+<h2>시사점</h2>
+<p>오픈웨이트 디퓨전 모델과 독점 모델 간 격차의 상당 부분이 생성 능력 자체가 아니라 텍스트 전용 조건화 인터페이스의 한계에서 비롯된다는 것을 보여준다. 개수·타이포그래피·상태 변화 같은 이산적 제약을 Python 코드로 옮기면 기존 고정 모델의 파라미터를 바꾸지 않고도 그 격차를 좁힐 수 있으며, 향후에는 이런 멀티라운드 코드-편집 경험을 비전-언어 플래너에 역으로 증류해 테스트 시점 탐색을 단일 패스 추론으로 상각(amortize)하는 코드 네이티브 시각 파운데이션 모델로 나아갈 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.17346" target="_blank" rel="noopener">huggingface.co/papers/2612.17346</a> · 2026-12-12</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

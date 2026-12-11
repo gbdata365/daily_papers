@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>코딩 에이전트는 검색엔진을 만들 수 있는가?</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-12</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 29</span>
+    </div>
+    <h1 class="article-title">Can Coding Agents Build Search Engines?</h1>
+    <p class="article-title-ko">코딩 에이전트는 검색엔진을 만들 수 있는가?</p>
+    <p class="article-sub">코딩 에이전트가 실제와 같은 제약 조건 하에서 효과적이고 효율적인 검색엔진을 자율적으로 구축·최적화할 수 있는지 평가하는 최초의 벤치마크 Search-Engine Bench를 제안하고, 14개 주요 에이전트 구성을 평가해 현재 코딩 에이전트의 한계를 체계적으로 규명한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.16984" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.16984" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Can Coding Agents Build Search Engines?</li>
+<li><strong>저자</strong>: Jianlyu Chen, Bingyu Yan, Haoran Jin 등 (University of Science and Technology of China, Beijing Academy of Artificial Intelligence, Stanford University 등 다수 기관)</li>
+<li><strong>출처</strong>: arXiv:2612.16984v1 [cs.IR] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://search-engine-bench.github.io/">search-engine-bench.github.io</a>, <a href="https://github.com/VectorSpaceLab/Search-Engine-Bench">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.16984">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코딩 에이전트가 실제와 같은 제약 조건 하에서 효과적이고 효율적인 검색엔진을 자율적으로 구축·최적화할 수 있는지 평가하는 최초의 벤치마크 Search-Engine Bench를 제안하고, 14개 주요 에이전트 구성을 평가해 현재 코딩 에이전트의 한계를 체계적으로 규명한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>검색엔진은 웹 검색, 질의응답, 온라인 광고, RAG 시스템까지 폭넓게 쓰이지만 데이터 특성과 요구사항이 다양해 맞춤 개발과 최적화에 상당한 전문성과 엔지니어링 노력이 필요하다. 코딩 에이전트가 소프트웨어 엔지니어링 전반에서 성과를 보이고 있지만, 기존 에이전트 벤치마크는 일반 SWE·커맨드라인·머신러닝 과업에 집중되어 있어 검색엔진의 자율적 개발·최적화 능력은 거의 탐구되지 않았다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>현대 검색 스택 전반(코어 검색 파이프라인, 모델 학습, RAG 시스템)을 포괄하는 47개의 실제적 과업으로 구성된 Search-Engine Bench를 제안, 각 과업은 공개 검증 데이터에서의 개발과 비공개 held-out 질의에서의 격리된 평가를 분리.</li>
+<li>Harbor 프레임워크 기반의 컨테이너화된 통일 평가 툴킷을 구축해 품질뿐 아니라 지연시간·메모리 등 운영 효율까지 게이트 방식으로 채점.</li>
+<li>대표적인 독점·오픈웨이트 LLM과 코딩 에이전트 하네스 14개 조합을 평가하고, 트래젝토리 분석을 통해 네 가지 반복되는 역량 병목(과제 요구사항 정합, 품질-효율 균형, 검증 피드백 활용, 미학습 질의 일반화)을 식별.</li>
+</ol>
+<h2>방법론</h2>
+<p>각 과업은 요구사항, 공개 검증 데이터가 포함된 초기 작업공간, 고정된 라이브러리/모델/게이트웨이 API 스택, 개발 예산 및 무결성 규칙의 네 가지 구성요소를 노출한다. 평가는 2단계로 진행된다: 1단계(개발)에서는 에이전트가 네트워크가 제한된 격리 컨테이너 안에서 1~6시간의 예산 내에 작업하고, 2단계(검증)에서는 새로운 검증자 컨테이너가 결과물을 비공개 held-out 질의로 평가하면서 트래젝토리까지 규칙 준수 여부를 감사한다. 점수는 Score@1 = I[valid]·I[compliant]·g (g는 과업별 held-out 지표)로 정의되며, 빌드 실패나 편법(하드코딩된 정답, 무단 API 호출, 검증자 조작 등)이 감지되면 0점이 부여된다. 47개 과업에 걸친 비가중 평균으로 Overall Score@1을 산출한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>6개의 독점 모델(GPT-6 Astra, GPT-6.1 Sol/Terra, GPT-6 Luna, Claude Fable 5.2, Claude Opus 5.5)과 8개의 오픈웨이트 모델(DeepSeek V4.1 Flash, Kimi K3/K3.1 Pro, GLM 5.3/5.3 Flash, MiMo-V2.6-Pro/Flash, Step 5 Preview)을 Codex 또는 Claude Code 하네스와 결합해 총 658회 실행했다. Claude Fable 5.2(Claude Code)가 52.7점으로 유일하게 50점을 넘었고, 모든 오픈웨이트 모델은 30점 미만(최고 DeepSeek V4.1 Flash 27.6점)에 머물렀다. 658회 시행 중 82.2%가 양의 점수를 받았지만 50점 이상은 21.4%, 완전 점수는 2.3%에 불과했다. 과업 단계별로는 상위 독점 모델이 코어 검색 파이프라인과 RAG에서 오픈웨이트 모델보다 약 20점 앞섰지만, 모델 학습(파인튜닝) 과업에서는 격차가 줄어들어 Kimi K3가 41.9점으로 Claude Fable 5.2(39.0)를 앞서기도 했다. 품질-효율을 동시에 요구하는 5개 과업에서는 상위 독점 모델 간에도 큰 격차(Claude Opus 5.5 91.9점 대 GPT-6.1 Sol 52.7점)가 벌어졌다. 트래젝토리 분석에서는 제로 점수의 절반 이상이 품질 기준 미달 또는 시간·메모리 한도 초과에서 비롯되었으며, 검증 피드백을 제대로 활용하지 못하는 문제(B3)는 독점 모델에서도 여전히 흔했다(Claude Opus 5.5 53.2%, DeepSeek V4.1 Flash 63.8%의 실행에서 미해결 상태로 제출).</p>
+<h2>한계점</h2>
+<p>단일 실행(single-run) 프로토콜을 사용해 분산을 통계적으로 보정했으나, 멀티런 반복은 비용 문제(658회 실행에 특정 모델 기준 최대 1,339달러)로 수행하지 않았다는 점을 저자들이 명시한다. 또한 벤치마크가 현재 47개 과업으로 검색 스택의 일부 영역에 집중되어 있어, 커뮤니티 기여를 통한 지속적 확장을 제안한다.</p>
+<h2>시사점</h2>
+<p>코딩 에이전트가 실행 가능한 검색엔진 솔루션을 만들어내는 데는 상당한 역량을 보이지만, 과업별 요구사항에 맞춘 설계, 품질과 운영 제약의 동시 최적화, 검증 피드백의 신뢰성 있는 활용, 미학습 질의로의 일반화라는 네 가지 지점에서 구조적 한계가 있음을 보여준다. 이는 향후 자율적 시스템 엔지니어링 에이전트가 발전해야 할 구체적 방향을 제시하며, 검색엔진을 넘어 성능·효율 트레이드오프가 핵심인 다른 시스템 엔지니어링 과업의 에이전트 평가에도 적용 가능한 벤치마크 설계 방식을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.16984" target="_blank" rel="noopener">huggingface.co/papers/2612.16984</a> · 2026-12-12</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

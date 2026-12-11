@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>미디VLA</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-12</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 35</span>
+    </div>
+    <h1 class="article-title">MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos</h1>
+    <p class="article-title-ko">미디VLA: 인터넷 비디오로부터의 다중 스케일 분리형 잠재 행동을 이용한 VLA 사전학습</p>
+    <p class="article-sub">레이블 없는 인터넷 비디오에서 다중 스케일 잠재 행동을 학습할 때, 가장 거친(최저해상도) 스케일을 "행동 병목"으로 구조적으로 고정하는 디제너레이션(degeneration) 제약을 통해 행동 정보와 외형 정보를 분리하는 VLA 사전학습 프레임워크.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.16918" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.16918" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos</li>
+<li><strong>저자</strong>: Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang 등 (Harbin Institute of Technology, Nanyang Technological University, Shandong University, Tsinghua University 등)</li>
+<li><strong>출처</strong>: arXiv:2612.16918v1 [cs.CV] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://weiyu0726.github.io/midivla/">MiDiVLA</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.16918">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>레이블 없는 인터넷 비디오에서 다중 스케일 잠재 행동을 학습할 때, 가장 거친(최저해상도) 스케일을 "행동 병목"으로 구조적으로 고정하는 디제너레이션(degeneration) 제약을 통해 행동 정보와 외형 정보를 분리하는 VLA 사전학습 프레임워크.</p>
+<h2>배경 및 문제의식</h2>
+<p>VLA 모델은 대규모 원격조작 로봇 궤적에 의존하는데, 이는 수집 비용이 크고 특정 로봇 구성에 종속되어 행동 다양성이 제한된다. 인터넷 비디오에서 잠재 행동을 학습하려는 시도들이 있었지만, 픽셀 수준 복원 목표는 시점 변화·배경·조명·사람 외형 등이 모션과 함께 공변하는 인터넷 비디오 특성상 행동 정보와 외형 정보를 구분하지 못하는 "외형 유출(appearance leakage)" 문제를 겪는다. 손 키포인트나 광학 흐름 같은 외부 모션 신호를 쓰는 기존 방법들은 외부 추정기에 의존해야 하는 한계가 있다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>다중 스케일 양자화된 동역학 모델에서 행동 정보가 특정 스케일에 배타적으로 위치하지 않는다는 "민감도-배타성 비성립", 그리고 병목 위치에 따라 행동 정보의 배치가 재구성된다는 "병목 배치가 행동 할당을 바꾼다"는 두 가지 실증적 관찰을 제시.</li>
+<li>이 관찰에 기반해, 업스트림 경로가 없는 가장 거친 스케일에 디제너레이션 제약을 가해 전환 관련 정보를 그 지점에 집중시키는 MiDiVLA 프레임워크를 제안.</li>
+<li>인접한 전환들이 유효한 다단계 전환으로 합성 가능하도록 요구하는 시간적 합성(temporal composition) 브랜치를 추가로 도입.</li>
+<li>학습된 잠재 행동이 VLA 사전학습의 효과적인 가짜 레이블로 작동함을 LARY, SimplerEnv, 실제 Franka 로봇 실험으로 입증.</li>
+</ol>
+<h2>방법론</h2>
+<p>다중 스케일 잔차 양자화(MSRQ)로 두 프레임 간 전환 특징을 코스→파인 순으로 양자화하여 L_{x,t} = {r^(1), ..., r^(n)}을 얻고, 첫 번째(최저해상도) 스케일을 행동 병목 a_{x,t}로, 나머지를 맥락 잠재 c_{x,t}로 정의한다. 디제너레이션 브랜치는 첫 스케일의 특징에 노이즈를 주입한 뒤 디코더가 원본 프레임 S_x로 회귀하도록 학습시켜(즉 "전환 없음"을 흉내내도록) 전환 정보가 이 병목에 집중되도록 유도한다. 시간적 합성 브랜치는 S_x→S_{x+t}, S_{x+t}→S_{x+2t}의 두 단일 스텝 행동 토큰을 더해 S_{x+2t}를 예측하도록 학습시켜, 병목 표현이 재사용 가능한 전환 동역학을 담도록 강제한다. 학습된 첫 스케일 토큰을 가짜 레이블로 삼아 LWM-Chat-1M 언어 백본과 고정된 VQGAN 비주얼 토크나이저 위에 VLA 모델을 선택적 자기회귀 목표로 사전학습한 뒤, 소량의 실제 로봇 궤적으로 미세조정한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>LARY(11개 로봇 플랫폼, 120만 개 이상 영상 클립)의 의미 분류 평가에서 MiDiVLA는 평균 51.08%의 분류 정확도로 최강 Embodied LAM 베이스라인(villa-X, 23.85%)을 두 배 이상 상회했으며, 특히 Composite Robot 분할에서 55.45%로 두드러졌다. 물리적 행동 가능성(회귀 MSE) 평가에서도 평균 0.58로 가장 낮은 오차를 기록했고, 시간 간격(stride) 강건성 평가에서도 평균 MSE 0.34로 최고였다. SimplerEnv의 4개 조작 과업에서 SSv2·BridgeDataV2·EgoDex 세 가지 사전학습 데이터 소스 모두에서 LAPA·UniVLA보다 높은 성공률(각각 60.4%, 59.4%, 64.6%)을 보였다. 실제 Franka Research 3 로봇 4개 과업에서는 평균 성공률 61.7%로 LAPA(38.7%), UniVLA(49.3%)를 각각 23.0%p, 12.4%p 앞섰다. 어블레이션에서는 디제너레이션과 시간적 합성 브랜치를 함께 사용할 때(60.4%) 각각 단독 사용보다 우수했으며, VLA 감독 신호로는 가장 거친 스케일 토큰만 사용하는 것이 전체 스케일을 합친 것보다 더 효과적이었다(60.4% vs 54.2%).</p>
+<h2>한계점</h2>
+<p>현재 증거는 고정된 양자화 계층 구조와 제한된 임바디먼트·과업 집합에 한정되어 있으며, 저자들도 더 넓은 비디오 분포와 다양한 로봇 플랫폼으로의 확장이 일반성을 입증하기 위한 중요한 향후 과제임을 명시한다. 또한 Stack Cups처럼 정밀한 접촉이 필요한 과업에서는 토크나이저의 시간적 간격(stride) 한계로 성능이 가장 낮게 나타난다.</p>
+<h2>시사점</h2>
+<p>다중 스케일 잠재 계층에서 전환 정보의 위치가 고정되어 있지 않고 학습 목표를 통해 구조적으로 조정될 수 있다는 점을 보여줌으로써, 외부 모션 추정기나 로봇 행동 레이블 없이도 인터넷 비디오만으로 효과적인 행동 표현을 얻을 수 있는 설계 원칙(가장 거친 스케일을 병목으로 활용)을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.16918" target="_blank" rel="noopener">huggingface.co/papers/2612.16918</a> · 2026-12-12</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

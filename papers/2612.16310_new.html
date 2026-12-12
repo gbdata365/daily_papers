@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>연속의 세계로</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-13</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 21</span>
+    </div>
+    <h1 class="article-title">Into the Continuum: Efficient Semi-Continuous Diffusion LLMs</h1>
+    <p class="article-title-ko">연속의 세계로: 효율적인 반(半)연속 확산 LLM</p>
+    <p class="article-sub">사전학습된 오토리그레시브(AR) LLM을 약 1.1B 토큰이라는 적은 추가 학습만으로 블록 단위의 "반연속(semi-continuous)" 확산 언어모델로 변환하여, 기존 디스크리트 확산 변환 기법(Fast-dLLM v2)보다 더 높은 성능과 처리량을 동시에 달성한 연구.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.16310" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.16310" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Into the Continuum: Efficient Semi-Continuous Diffusion LLMs</li>
+<li><strong>저자</strong>: Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang (싱가포르국립대학교, NUS)</li>
+<li><strong>출처</strong>: arXiv:2612.16310v1 [cs.CL] (2026년 12월 10일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음 (GitHub: https://github.com/xyangzhou/SC-dLLM, 모델/데이터는 HuggingFace에 공개)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.16310">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>사전학습된 오토리그레시브(AR) LLM을 약 1.1B 토큰이라는 적은 추가 학습만으로 블록 단위의 "반연속(semi-continuous)" 확산 언어모델로 변환하여, 기존 디스크리트 확산 변환 기법(Fast-dLLM v2)보다 더 높은 성능과 처리량을 동시에 달성한 연구.</p>
+<h2>배경 및 문제의식</h2>
+<p>확산 언어모델(DLM)은 토큰 예측을 여러 라운드에 걸쳐 점진적으로 정제하는 방식으로 텍스트를 생성한다. 최근 LangFlow, ELF 등의 연속 상태(continuous-state) 확산모델은 마스킹 대신 연속적인 임베딩 공간에서 정제를 수행해 디스크리트 확산모델과 경쟁할 만한 품질을 보이지만, 이를 처음부터 학습하려면 막대한 토큰 수(ELF는 45B, LangFlow는 추정 524B)가 필요하다. 저자들은 사전학습된 AR 모델을 적은 데이터로 연속 상태 생성으로 변환할 수 있는지를 묻는다. 그러나 AR 백본을 가우시안 노이즈 입력에 직접 적응시키면 생성이 실패하고, 반대로 마스크 예측만 학습한 Fast-dLLM v2 위에 연속 상태 refinement만 추가해도(MLFM 방식) 코드 생성 정확도가 10% 미만에 그치는 등, 하나의 예측기가 MASK 입력·연속 상태·클린 토큰 컨텍스트를 모두 처리해야 하는 "호환성 문제"가 핵심 장애물로 지적된다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>약 1.1B 추가 토큰만으로 7B AR LLM을 블록 단위 연속 상태 확산 생성기로 변환하는 최초의 저데이터 변환 사례를 제시했다.</li>
+<li>하나의 예측기가 MASK 입력, 연속 상태 피드백, 클린 토큰 컨텍스트에 모두 대응하도록 하는 "엔드포인트-내부(interior) 조인트 학습" 기법을 개발했다.</li>
+<li>1.5B/7B 모델에서 7개 벤치마크 평균 46.8/63.89점을 달성하여 Fast-dLLM v2를 1.8~3.6점 앞섰다.</li>
+</ol>
+<h2>방법론</h2>
+<p>SC-dLLM은 각 블록을 MASK 임베딩에서 시작해, 마스크↔클린 토큰을 잇는 브라운 다리(Brownian-bridge) 형태의 연속 상태를 거쳐 디스크리트 토큰으로 "확정(commit)"하는 생성 과정을 따른다. 학습은 2단계로 구성된다: (1) Stage I "연속 엔드포인트 초기화"는 마스킹된 응답 토큰(t=0)과 보이는 토큰(t=1), 즉 두 끝점에서의 동일 위치 토큰 예측만 학습해 기본적인 마스크 예측 능력을 확립한다. (2) Stage II "블록 단위 내부 디노이징"은 diffusion forcing 원리를 블록 단위로 적용하여, 블록마다 공유되는 노이즈 시간 t_b와 독립적인 가우시안 섭동을 가진 연속 상태를 샘플링해 학습하며, 엔드포인트 업데이트와 내부 업데이트를 번갈아 섞어 학습한다. 입력에는 시간 조건을 반영하는 게이트형 잔차가 더해져 양 끝점(t=0,1)에서는 원래 임베딩이 그대로 유지되도록 설계했다. 추론 시에는 각 위치의 신뢰도(confidence)가 임계값 τ를 넘으면 해당 토큰을 조기에 확정하고 남은 디노이징 스텝을 건너뛰는 "조기 확정(early commitment)" 샘플링을 사용해 속도를 높인다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen2.5-Instruct(1.5B, 7B)를 기반으로 약 1.1B개의 추가 토큰(Nemotron SFT 수학·코드 데이터 포함)으로 변환했으며, HumanEval(+), MBPP(+), GSM8K, MATH, IFEval, MMLU, GPQA 등 9개 세부 점수로 평가했다. 7B 모델은 전체 평균 63.89점으로 AR 초기화 모델, AR 파인튜닝 대조군, Fast-dLLM v2, Fast-dLLM v2-FT를 모두 능가했으며, 특히 코드 생성에서 가장 큰 개선을 보였다(HumanEval+/MBPP+에서 각각 +6.3~+8.47점). 신뢰도 임계값 τ=0.9에서는 HumanEval+와 MBPP+에서 Fast-dLLM v2보다 처리량이 각각 1.27배, 1.14배 높으면서도 더 높은 점수를 기록했다. 분석 결과 조기 확정은 구두점·공백·식별자 등 구조적으로 예측이 쉬운 토큰 위주로 이루어지며, 노이즈를 제거하고 가중치를 고정한 비교에서도 연속 상태 활용이 디스크리트 샘플링보다 일관되게 더 나은 성능을 보였다.</p>
+<h2>한계점</h2>
+<p>저자들이 명시적으로 기술한 한계는 제한적이지만, 실험을 통해 암시되는 한계로는 (1) 중간 노이즈 스케일(σ=0.2) 선택이 성능에 민감하게 작용하며 이를 적절히 조정하지 않으면 성능이 저하되고, (2) 낮은 신뢰도 임계값에서는 품질-처리량 트레이드오프가 발생해(예: τ=1.0에서는 오히려 Fast-dLLM v2보다 처리량이 낮음) 속도 향상이 품질 저하와 맞물려 있다는 점, (3) 변환 비용이 작다는 주장은 AR 사전학습에 들어간 막대한 비용을 제외한 것이라는 점 등이 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 완전히 새로 학습해야 했던 연속 상태 확산 언어모델을 기존의 거대한 AR LLM 자산을 재활용해 저비용으로 얻어낼 수 있음을 보여준다. 이는 향후 다양한 오픈소스 AR LLM을 적은 추가 비용으로 고속·고품질 확산 기반 생성기로 전환하는 실용적 경로를 제시하며, 특히 디스크리트 마스킹 방식 대비 연속 상태가 제공하는 "부분 정보 보존" 능력이 실제 다운스트림 품질 향상에 기여함을 정량적으로 입증했다는 점에서 의의가 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.16310" target="_blank" rel="noopener">huggingface.co/papers/2612.16310</a> · 2026-12-13</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

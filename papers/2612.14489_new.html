@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>H2-DETR</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-13</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 26</span>
+    </div>
+    <h1 class="article-title">H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection</h1>
+    <p class="article-title-ko">H2-DETR: 실시간 객체 탐지를 위한 계층적 하이브리드 비전 트랜스포머</p>
+    <p class="article-sub">비전 트랜스포머(ViT) 백본의 가장 고해상도 단계를 합성곱으로 대체한 계층적 하이브리드 구조와, 이 다중 스케일 특징을 단일 스케일 ViT 교사 모델에서 동시에 증류하는 전략을 결합해, 실시간 객체 탐지에서 작은 물체 검출 성능을 크게 끌어올린 H2-DETR을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.14489" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.14489" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection</li>
+<li><strong>저자</strong>: Longfei Liu, Yuting Li 외 (Intellindust AI Lab, Shanghai Jiao Tong University, Huawei Noah's Ark Lab, HKUST Guangzhou 소속 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.14489v1 [cs.CV] (2026-12-09)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://intellindust-ai-lab.github.io/projects/H2-DETR/">H2-DETR 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.14489">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>비전 트랜스포머(ViT) 백본의 가장 고해상도 단계를 합성곱으로 대체한 계층적 하이브리드 구조와, 이 다중 스케일 특징을 단일 스케일 ViT 교사 모델에서 동시에 증류하는 전략을 결합해, 실시간 객체 탐지에서 작은 물체 검출 성능을 크게 끌어올린 H2-DETR을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 실시간 DETR 계열 탐지기들은 DINOv2/DINOv3 같은 대규모 사전학습 ViT를 백본으로 삼아 지식 증류를 통해 성능을 높이고 있다. 그러나 저자들은 전체 정확도(AP)가 비슷해도 ViT 기반 탐지기가 CNN 기반 탐지기보다 작은 물체 탐지(APS)에서 체계적으로 뒤처진다는 점을 COCO 데이터셋 분석을 통해 보인다. 이는 CNN은 다중 해상도의 계층적 특징을 자연스럽게 생성하지만, 일반적인 ViT는 단일 스케일(보통 stride 16) 표현만 만들기 때문이며, 보간이나 역합성곱 같은 후처리로는 고해상도에서 직접 추출한 미세한 공간 정보를 완전히 대체할 수 없다는 데서 기인한다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 두 가지로 기여를 요약한다. 첫째, 초반 단계는 합성곱으로 세밀한 지역 특징을 포착하고 후반 단계는 전역 자기주의(self-attention)로 문맥을 모델링하는 계층적 하이브리드 ViT 백본을 제안하고, 단일 스케일 ViT 교사로부터 이 백본의 세 단계를 동시에 지도하는 다단계 특징 증류 기법을 설계했다. 둘째, 이 설계로 COCO와 VisDrone(드론 촬영 영상) 양쪽에서 기존 실시간 탐지기 대비 더 나은 정확도-지연시간 균형을 달성해 새로운 state-of-the-art를 세웠다.</p>
+<h2>방법론</h2>
+<p>백본은 입력을 세 번의 stride-2 합성곱(스템)으로 처리한 뒤, 가장 미세한 stride-8 단계에서는 RepVGG 기반 합성곱 블록을 사용하고, 이후 stride-16, stride-32의 두 단계에서는 표준 전역 자기주의 트랜스포머 블록(레지스터 토큰 포함)을 사용한다. 저자들은 베이스라인(ECViT, 단일 스케일), 모든 단계에 전역주의를 적용한 완전 계층적 ViT, Swin과 같은 윈도우 주의 기반 계층적 ViT 등 여러 변형을 비교해, 가장 고해상도 단계만 합성곱으로 바꾸는 하이브리드 설계가 지연시간을 거의 늘리지 않으면서도 작은 물체 성능 향상의 대부분을 유지함을 보였다. 세 단계에서 나온 특징은 PAN 스타일의 합성곱 인코더로 융합되어 쿼리 선택 및 디코더로 전달된다. 증류 단계에서는 교사(DINOv3로 학습된 과업 특화 ViT)의 마지막 두 블록 출력을 이어붙여 단일 타깃으로 만들고, 학생의 세 단계 특징을 모두 교사의 공간 해상도에 맞춰 보간·결합한 뒤 2계층 어댑터로 투영해 하나의 L2 손실로 정렬한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>COCO val2017(탐지·인스턴스 분할)과 드론 영상 벤치마크인 VisDrone2019-DET val에서 평가했으며, 지연시간은 NVIDIA T4 GPU, FP16, TensorRT로 측정했다. Objects365 사전학습을 적용한 경우 H2-DETR-S/M/L/X는 COCO에서 각각 55.1/58.0/60.0/61.0 AP를 달성해 동급 ECDet보다 1.0~1.5 AP 높았고, 특히 작은 물체 AP는 2.1~3.0점 더 크게 개선되었다. H2-DETR-X는 RF-DETR-2X보다 파라미터 수 41%, 추론 속도 1.68배 빠르면서도 0.9 AP 더 높은 61.0 AP를 기록했고, 인스턴스 분할에서는 51.1 mask AP로 실시간 모델 중 처음으로 50 mask AP를 넘었다. VisDrone에서는 소형·중형 모델이 ECDet보다 각각 3.0, 3.6점 높은 전체 AP를 보였다. 어블레이션 결과, 모든 단계에 전역주의를 적용하면 AP가 더 오르지만 지연시간이 두 배 이상 늘어나고, Swin 방식의 윈도우 주의는 오히려 베이스라인보다 성능이 떨어져 증류 효과가 제한됨을 확인했다. 또한 세 단계 모두를 증류 목표로 포함할 때, 가장 깊은 단계만 쓸 때보다 AP와 APS가 모두 향상되었다.</p>
+<h2>한계점</h2>
+<p>논문 본문에 명시된 한계점은 뚜렷하게 제시되어 있지 않으나, Swin과 같은 윈도우 주의 기반 구조는 단일 스케일 교사로부터의 특징 증류와 잘 맞지 않는다는 점, 그리고 전 단계에 전역 주의를 적용하는 설계는 성능은 높지만 지연시간 비용이 매우 크다는 트레이드오프가 실험적으로 드러난다.</p>
+<h2>시사점</h2>
+<p>이 연구는 ViT 기반 실시간 탐지기가 CNN 대비 작은 물체에서 약점을 보이는 근본 원인이 단일 스케일 표현에 있다는 점을 명확히 진단하고, 합성곱과 전역 주의를 단계별로 적절히 배치하는 하이브리드 설계와 다단계 동시 증류가 효율성과 정확도를 동시에 개선하는 실용적 해법이 될 수 있음을 보여준다. 이는 향후 엣지 디바이스나 드론 등 실시간성이 중요한 환경에서 ViT 기반 백본을 채택할 때 참고할 수 있는 구조적 지침을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.14489" target="_blank" rel="noopener">huggingface.co/papers/2612.14489</a> · 2026-12-13</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>포인트 트랙을 이용한 에이전틱 비디오 모션 편집</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-13</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 24</span>
+    </div>
+    <h1 class="article-title">Agentic Video Motion Editing with Point Tracks</h1>
+    <p class="article-title-ko">포인트 트랙을 이용한 에이전틱 비디오 모션 편집</p>
+    <p class="article-sub">코딩 에이전트가 비전 도구로 원본 영상의 포인트 트랙을 측정하고 텍스트 편집 지시에 맞는 목표 트랙을 코드로 작성한 뒤, 트랙 조건부 비디오-투-비디오 모델이 이를 실제 영상으로 변환하고, 다시 별도 세션의 에이전트가 결과를 검토·수정하는 방식으로 "무엇이 일어나는지"를 바꾸는 비디오 모션 편집을 수행한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.17336" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.17336" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Agentic Video Motion Editing with Point Tracks</li>
+<li><strong>저자</strong>: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu (국립양밍자오퉁대, 워털루대, Adobe Research, 메릴랜드대 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.17336v1 [cs.CV] (2026-12-10)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://agentic-video-motion-editing.github.io/">Agentic Video Motion Editing 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.17336">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코딩 에이전트가 비전 도구로 원본 영상의 포인트 트랙을 측정하고 텍스트 편집 지시에 맞는 목표 트랙을 코드로 작성한 뒤, 트랙 조건부 비디오-투-비디오 모델이 이를 실제 영상으로 변환하고, 다시 별도 세션의 에이전트가 결과를 검토·수정하는 방식으로 "무엇이 일어나는지"를 바꾸는 비디오 모션 편집을 수행한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>많은 영상 편집 요구는 외형이 아니라 사건 자체를 바꾸는 것이다(예: 공이 볼링 핀을 모두 쓰러뜨리게 하기, 사람이 바나나 껍질에 미끄러지게 하기). 그러나 기존 지시문 기반 비디오 편집기는 주로 객체 추가·제거·교체나 스타일 변환 위주로 학습되어 원본 모션을 그대로 유지하는 경향이 있고, 참조 비디오를 받는 최신 상업용 비디오 생성 모델(MiniMax-H3, Seedance 2.5 등)은 새로운 모션을 만들 수는 있지만 장면 전체를 다시 생성하면서 원본에서 벗어나거나, 충돌·인과관계를 잘못 표현하는 문제(예: 공이 닿지도 않았는데 랙이 부서짐)가 있다. 한편 포인트 트랙 기반 편집은 모션을 정밀하게 제어할 수 있지만 사용자가 직접 목표 트랙을 그려야 해서, 관절이 있는 신체나 다수 물체의 물리적 상호작용에는 매우 번거롭다.</p>
+<h2>핵심 기여</h2>
+<p>저자들은 텍스트 기반 비디오 모션 편집을 위한 에이전틱 프레임워크를 제안한다. 코딩 에이전트("궤적 에이전트")가 비전 도구를 이용해 원본 모션을 포인트 트랙으로 측정하고, 이를 코드로 변환해 편집된 모션의 트랙을 작성한다. 또한 생성된 결과를 별도의 "새 세션" 에이전트가 검토하고 사용자 승인 하에 트랙을 수정하는 "검토 및 수정(review &amp; revision)" 절차를 도입했다. 이 구조로 기존 비디오 편집·생성 방법들이 어려움을 겪던 상호작용 및 물리적 사건을 포함한 모션 편집을 성공적으로 수행함을 보였다.</p>
+<h2>방법론</h2>
+<p>궤적 에이전트는 Claude Code 기반 코딩 에이전트로, SAM 3.1(개체 분할·추적)과 AllTracker(밀집 포인트 궤적 추정) 두 비전 도구와 샌드박스 환경(셸, 파일 도구)을 사용한다. 에이전트는 먼저 원본 비디오에서 관절, 손, 머리 등의 랜드마크나 물체 표면·배경의 코너점을 선택해 소스 트랙 S를 구성하고, 역운동학이나 중력에 의한 투사체 운동, 당구공의 2D 충돌 시뮬레이션 등 간단한 모델로 목표 트랙 T를 작성하는 코드를 직접 작성한다. 배경 트랙은 그대로 유지되어 카메라 모션을 보존한다. 이후 트랙 조건부 V2V 모델(Go-with-the-Track 기반, Wan2.2-A14B 위에서 LoRA로 미세조정)이 원본 비디오와 S, T, 프롬프트를 입력받아 편집된 비디오를 생성한다. 생성된 결과는 새로운 에이전트 세션이 검토해 문제와 원인(트랙 문제, V2V 모델 문제, 불명확)을 진단하고, 트랙에 원인이 있는 경우 같은 세션이 트랙을 재수정한다. 여러 물체가 충돌하는 복잡한 물리 현상(예: 무너지는 탑)에는 역그래픽스 확장을 적용해 3D로 장면을 재구성하고 물리 엔진으로 시뮬레이션한 뒤 이를 다시 트랙으로 투영한다. V2V 모델은 Kubric으로 만든 합성 데이터와 WISA-80K에서 추출한 실제 영상 쌍으로 학습되었다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>웹과 비디오 생성 모델에서 수집한 20개 영상에 대해 동작, 상호작용, 물리적 연쇄 반응을 포함하는 편집 프롬프트를 작성해 평가했다. Gemini 4 Argon을 VLM 심판으로 사용해 편집 정확도(Edit Acc.)와 보존도(Pres.)를 측정한 결과, 제안 방법은 87.7% 편집 정확도와 3.97점의 보존도로 VideoCoF, Aurora, MiniMax-H3, Seedance 2.5 등 모든 비교 대상을 능가했다. 40명을 대상으로 한 사용자 연구에서도 Aurora 대비 97.6%, MiniMax-H3 대비 56.6%의 선호도를 얻었다. 어블레이션에서는 코딩 에이전트(도구 없이 VLM이 직접 좌표를 쓰는 경우 대비), 비전 도구 사용, 검토·수정 절차가 각각 성능을 추가로 끌어올리는 것으로 나타났으며, 추론 노력(reasoning effort)을 높일수록 정확도가 개선되지만 토큰 비용이 급증해, 높은 노력 수준에 검토·수정을 결합하는 것이 최대 노력 단일 패스보다 더 적은 비용으로 더 높은 정확도를 달성했다. 서로 다른 에이전트/모델(Codex+GPT, Claude Code+여러 모델)로도 유사한 성능을 보여 파이프라인의 범용성을 시사했다.</p>
+<h2>한계점</h2>
+<p>논문은 이 방법이 지시문 기반 편집기와 달리 원본 영상에 존재하지 않는 새로운 객체를 추가할 수는 없다는 점, 그리고 작고 빠르게 움직이는 물체는 결과 영상에서 흐릿해질 수 있다는 점을 한계로 명시한다. 또한 2D 트랙만으로는 다수 물체가 뒤엉키는 복잡한 충돌(예: 탑 붕괴)을 제대로 표현하기 어려워 역그래픽스 확장이 필요하다.</p>
+<h2>시사점</h2>
+<p>이 연구는 코딩 에이전트의 추론·도구 사용·자기검증 능력을 비디오 편집의 "모션 설계" 단계에 적용하고, 이를 생성 모델의 "모션 실행" 단계와 분리함으로써 텍스트만으로는 어려운 정밀한 인과적 모션 편집을 가능하게 한다는 점을 보여준다. 이러한 에이전트-생성모델 분업 구조는 향후 코딩 에이전트와 비디오 생성 모델이 함께 발전함에 따라 더욱 효과적인 편집 도구로 이어질 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.17336" target="_blank" rel="noopener">huggingface.co/papers/2612.17336</a> · 2026-12-13</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

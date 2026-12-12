@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>캐주얼 Exo2Ego</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-13</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 20</span>
+    </div>
+    <h1 class="article-title">Casual Exo2Ego: From Third-Person Recordings to First-Person Videos</h1>
+    <p class="article-title-ko">캐주얼 Exo2Ego: 3인칭 영상에서 1인칭 영상으로</p>
+    <p class="article-sub">카메라가 자유롭게 움직이는 캐주얼한 3인칭(제3자 시점) 동영상 하나만으로도, 장면 기하 구조·사람의 움직임·카메라 정보를 함께 재구성해 해당 인물의 1인칭(에고센트릭) 시점 영상을 생성하는 비디오 생성 프레임워크.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.16424" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.16424" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Casual Exo2Ego: From Third-Person Recordings to First-Person Videos</li>
+<li><strong>저자</strong>: Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless (University of Washington, National Yang Ming Chiao Tung University)</li>
+<li><strong>출처</strong>: arXiv:2612.16424v1 [cs.CV] (2026년 12월 10일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://casual-exo2ego.github.io">https://casual-exo2ego.github.io</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.16424">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>카메라가 자유롭게 움직이는 캐주얼한 3인칭(제3자 시점) 동영상 하나만으로도, 장면 기하 구조·사람의 움직임·카메라 정보를 함께 재구성해 해당 인물의 1인칭(에고센트릭) 시점 영상을 생성하는 비디오 생성 프레임워크.</p>
+<h2>배경 및 문제의식</h2>
+<p>요리, 춤, 하이킹 등 일상 속 동영상은 대부분 관찰자(제3자) 시점에서 촬영되지만, 그 순간을 수행자의 눈으로 보는 듯한 1인칭 시점으로 재현할 수 있다면 체험형 콘텐츠 제작이나 1인칭 카메라 없이도 에고센트릭 학습 데이터를 확보하는 데 유용하다. 그러나 기존의 exo-to-ego(3인칭→1인칭) 변환 연구들은 대부분 정지되어 있거나 거의 움직이지 않는 촬영 카메라를 가정한다. 실제 "캐주얼"한 촬영에서는 카메라가 인물과 함께 움직이거나 주변을 돌면서 찍기 때문에, 화면상의 움직임이 카메라 움직임과 사람의 움직임이 뒤섞인 형태로 나타나 수행자의 1인칭 시점을 시간에 걸쳐 일관되게 복원하기가 훨씬 어려워진다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>움직이는 카메라로 촬영된 영상까지 포함해, 단일 3인칭 영상으로부터 1인칭 영상을 합성하는 프레임워크를 제시했다.</li>
+<li>사람의 동작과 에고 카메라 정보를 인코딩하기 위한 압축된 바디(body) 및 격자(lattice) 조건화와, 공간 정렬·시간적 로컬 어텐션 기법을 설계했다.</li>
+<li>다양한 활동, 손-물체 상호작용, 그리고 다양한 카메라 움직임을 포괄하는 6개 데이터셋 조합의 학습용 혼합 데이터를 구축했다.</li>
+</ol>
+<h2>방법론</h2>
+<p>먼저 보정되지 않은 입력 영상에서 Pi3X로 장면의 3D 포인트와 외부(exo) 카메라 궤적을 추정하고, SAM-Body4D로 선택된 인물의 3D 바디 메시(SMPL-X 형식)를 복원한다. 신체의 눈(eye) 위치와 장면 포인트 간의 대응 관계를 최소제곱으로 정렬해 스케일과 평행이동을 추정함으로써, 머리 위치와 방향으로부터 에고(ego) 카메라의 궤적을 유도한다. 이후 에고 시점 기준으로 세 가지 조건 영상을 렌더링한다: (1) 장면 포인트를 에고 시점에 투영한 RGB 프라이어 P, (2) 인물의 동작을 보여주는 바디 렌더 B, (3) Wonder 기법을 변형해 만든 합성 3D 격자(lattice) L로 카메라 움직임·시야각·렌즈 왜곡 정보를 encoding한다. 이 세 조건과 원본 3인칭 영상을 사전학습된 비디오 생성 모델(MiniMax-H3 Ref2V2A)에 입력하되, 전체 가중치는 동결하고 공통/바디/격자 각각에 대한 LoRA 어댑터만 학습한다. 다운샘플링된 바디·격자 토큰을 에고 비디오 토큰 좌표계에 매핑하는 공간 정렬(RoPE 위치 재조정)과, 에고 토큰이 인접한 시간대(τ-1, τ, τ+1)의 바디·격자 토큰에만 주의를 기울이도록 제한하는 시간적 로컬 어텐션을 적용해 조건 정보의 정합성을 높였다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Ego-Exo4D, Nymeria, EgoHTR, H2O, ARCTIC, 그리고 합성 데이터셋 TRUMANS를 혼합해 총 5,728개의 쌍(exo-ego) 클립으로 학습했다. Ego-Exo4D의 New Activity/New Scene 분할과 Nymeria의 New Participant 분할에서, 제안 방법은 PSNR·SSIM·CLIP-I에서 가장 높은 점수를, LPIPS·FVD에서 가장 낮은(좋은) 값을 기록하며 EgoX, Vista4D, CrossView Warp 등 기존 베이스라인을 모두 능가했다(예: Ego-Exo4D New Activity에서 PSNR 18.85 대 최고 베이스라인 15.44). DAVIS 데이터셋을 이용한 정성적 평가에서는 EgoX가 카메라가 움직이는 경우 심한 아티팩트를 보이고 Vista4D와 CrossView Warp은 여전히 3인칭 시점을 유지하는 경향이 있는 반면, 제안 방법은 두 경우 모두에서 실제 1인칭 시점을 안정적으로 생성했다. Ablation 연구에서는 바디 조건, 격자 조건, 다중 데이터셋 혼합 각각이 PSNR·SSIM·LPIPS를 모두 개선하는 것으로 확인됐다(예: 바디 조건이 없으면 생성된 영상에서 손이 사라지는 현상이 관찰됨).</p>
+<h2>한계점</h2>
+<p>저자들은 빠른 동작이 블러(blur)를 유발할 수 있고, 혼잡한 장면에서는 투영된 RGB 프라이어가 희박해져 선택된 인물의 시점을 정확히 생성하기 어려울 수 있다고 밝혔다. 향후 과제로는 빠른 동작에 대한 더 강력한 시간적 모션 모델링과, 혼잡한 장면에서 더 완전한 장면 프라이어 및 인물 특화 조건화를 제시했다.</p>
+<h2>시사점</h2>
+<p>이 연구는 정적 카메라만을 가정했던 기존 exo-to-ego 합성 연구의 한계를 넘어, 실제 "야생(in-the-wild)" 환경에서 흔히 발생하는 움직이는 카메라 촬영에도 대응 가능한 1인칭 영상 생성 방법을 제시했다는 점에서 의미가 있다. 장면 기하, 사람 동작, 카메라 정보를 분리된 조건으로 명시적으로 모델에 제공하는 방식은 향후 로봇 학습용 1인칭 데모 데이터 생성이나, 일반 사용자가 촬영한 영상을 체험형 콘텐츠로 전환하는 응용에 기여할 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.16424" target="_blank" rel="noopener">huggingface.co/papers/2612.16424</a> · 2026-12-13</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

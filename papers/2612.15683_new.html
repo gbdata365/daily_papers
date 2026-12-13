@@ -1,0 +1,133 @@
+<meta charset="UTF-8">
+<title>FORM-HOI</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-14</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 11</span>
+    </div>
+    <h1 class="article-title">FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions</h1>
+    <p class="article-title-ko">FORM-HOI: 대규모 4D 데이터셋과 마커리스 사람-사물 상호작용 파이프라인</p>
+    <p class="article-sub">마커나 웨어러블 센서 없이 4대의 스테레오 카메라와 비전 파운데이션 모델만으로 사람과 사물의 4D 상호작용을 자동 주석하여, 기존 대비 압도적으로 큰 규모(43.6시간, 50명, 96개 객체)의 데이터셋을 구축하고 이를 휴머노이드 로봇 정책 학습까지 연결한 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.15683" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.15683" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions</li>
+<li><strong>저자</strong>: Daniel Zou, Bowen Wen 등 NVIDIA 연구팀 (총 17명, NVIDIA Isaac 프로젝트)</li>
+<li><strong>출처</strong>: arXiv:2612.15683v1 [cs.CV] (2026년 12월 9일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://nvidia-isaac.github.io/FORM-HOI/">https://nvidia-isaac.github.io/FORM-HOI/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.15683">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>마커나 웨어러블 센서 없이 4대의 스테레오 카메라와 비전 파운데이션 모델만으로 사람과 사물의 4D 상호작용을 자동 주석하여, 기존 대비 압도적으로 큰 규모(43.6시간, 50명, 96개 객체)의 데이터셋을 구축하고 이를 휴머노이드 로봇 정책 학습까지 연결한 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<ul>
+<li>사람-사물 상호작용(HOI)을 4D로 복원·예측하거나 로봇에게 모방시키려면 사람과 사물의 움직임이 함께 기록된 데이터가 필요하지만, 기존 데이터셋은 마커, 웨어러블 센서, 수작업 보정에 의존해 규모가 매우 작다(대표적으로 BEHAVE는 8명·20개 객체·4.6시간에 불과).</li>
+<li>기존 파이프라인은 피험자와 객체마다 사전 장비 부착이 필요하거나, 시각 기반 피팅이라도 라벨링·초기화·보정 등 수작업 단계를 거쳐야 해 확장이 어렵다.</li>
+<li>또한 기존 데이터셋 대부분은 로봇 학습을 고려하지 않았고, 사람의 동작을 로봇에 물리적으로 실행 가능하게 전이한 사례도 CORE4D 정도(그것도 단일 객체 범주)로 극히 제한적이었다.</li>
+</ul>
+<h2>핵심 기여</h2>
+<ul>
+<li>마커·센서 없이 촬영된 대규모 4D HOI 데이터셋 FORM-HOI 제시: 50명 피험자, 96개 객체(77개 범주), 43.6시간 분량으로 기존 비교 데이터셋 중 최대 규모이며 유일하게 스테레오 영상을 포함.</li>
+<li>비전 파운데이션 모델(SAM, SAM3D-Body, FoundationStereo, FoundationPose 등)의 뷰별 예측을 융합해 전신 동작(MHR)과 미터 단위 6-DoF 객체 궤적을 자동으로 복원하는 주석 파이프라인 개발.</li>
+<li>복원된 상호작용을 Unitree G1 휴머노이드에 리타기팅하고 물리 시뮬레이션에서 로코-매니퓰레이션 정책을 학습해, 모든 객체에 대해 성공적인 로봇 궤적을 확보.</li>
+<li>FORM-HOI로 학습하면 4D HOI 복원, 모션 예측, 휴머노이드 정책 학습 등 여러 다운스트림 과제의 성능이 향상됨을 실증.</li>
+</ul>
+<h2>방법론</h2>
+<ul>
+<li><strong>촬영</strong>: 정사각형 공간 네 모서리에 설치된 동기화 스테레오 카메라 4대로 촬영하며, 각 에피소드는 짧은 자연어 지시문을 따른다.</li>
+<li><strong>사람 자세 주석</strong>: Detectron2+SAM으로 사람 마스크를 얻고, SAM3D-Body로 뷰별 MHR 파라미터와 2D 키포인트를 예측한 뒤, 월드 좌표로 변환·평균화(교차뷰 초기화)하고, 각 뷰 재투영 오차를 최소화하는 다중뷰 피팅으로 전체 시퀀스를 정제한다(가려진 키포인트는 가중치를 낮춤, Geman-McClure 강건 손실 사용).</li>
+<li><strong>객체 자산/자세</strong>: 핸드헬드 스캐너 또는 BundleSDF 기반 재구성으로 미터 단위 객체 메쉬를 한 번 획득하고, GPT 기반 에이전트로 시뮬레이션 가능하도록 기하·물성을 보정한다. 자세 추정은 뷰마다 독립적인 FoundationPose 트래커를 신뢰도 가중(IoU 기반)으로 융합하며, 실패 시 재초기화와 역방향 보정, One Euro 필터로 지터를 줄인다.</li>
+<li><strong>품질 검사</strong>: 깊이·세그멘테이션과의 자동 기하 검증 후, 가벼운 인간 검수로 실패 구간을 표시(포즈 자체는 수정하지 않음)한다.</li>
+<li><strong>로봇 전이</strong>: CHORD의 리타기터로 SOMA 동작을 G1 로봇에 전이하고, 손-객체 거리 기반으로 접촉 라벨을 자동 생성하여 물리 시뮬레이션에서 로코-매니퓰레이션 정책을 학습한다.</li>
+</ul>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li><strong>주석 정확도</strong>: 18대 카메라 Vicon 모션캡처와 비교한 결과, 사람 챔퍼 거리 0.96cm, 객체 챔퍼 거리 0.25cm 수준의 센티미터급 정확도를 달성.</li>
+<li><strong>4D HOI 복원(교차 도메인, InterCap 평가)</strong>: CARI4D에 FORM-HOI를 추가 학습하면 모든 지표(CD-h/CD-o/CD-c, 가속도 오차)가 개선되고, VisTracker는 주로 객체 복원 지표가 개선됨.</li>
+<li><strong>모션 예측(교차 도메인, InterCap 평가)</strong>: InterDiff+FORM, ObjectForesight+FORM 모두 전신 및 객체 단독 예측 지표(JPE, OTE, ORE, PEN / ADE, FDE, ARE, FRE)에서 일관된 개선을 보임.</li>
+<li><strong>휴머노이드 정책 학습</strong>: CHORD와 H2S2R 두 방법 모두 FORM-HOI의 사람 동작 레퍼런스를 사용할 때(96개 객체 × 3시퀀스 × 3시드, 총 3,456회 학습) AUC, 성공률, 평균 포즈 오차(MPPE)가 크게 향상되며, 특히 접촉 라벨까지 함께 활용하는 CHORD에서 개선 폭이 가장 큼.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>논문에 명시된 한계는 제한적이나, 자동 주석이 깊이·세그멘테이션 추정 품질에 의존하므로 완전히 사람 검수를 배제할 수 없고(가벼운 human review 단계 필요), 일부 프레임은 여전히 무효(invalid)로 표시되어 제외해야 함.</li>
+<li>피험자 50명·객체 96개로 기존 대비 크게 확장되었지만, 실제 세계의 모든 물체·행동 다양성을 포괄하지는 못하며, 촬영 환경이 통제된 스튜디오(4대 스테레오 카메라, 3~4m 정사각 영역)로 한정됨.</li>
+</ul>
+<h2>시사점</h2>
+<ul>
+<li>마커·센서 없이 비전 파운데이션 모델만으로 신뢰도 높은 4D HOI 데이터를 자동 생성할 수 있음을 보여, 향후 HOI 데이터셋 구축의 확장성 병목(수작업 주석)을 완화할 수 있는 방향을 제시한다.</li>
+<li>사람 동작과 정밀한 접촉 정보를 포함한 데이터가 휴머노이드 로봇의 로코-매니퓰레이션 정책 학습 신뢰성을 크게 높인다는 결과는, 인간 시연 기반 로봇 학습 파이프라인 설계에 중요한 근거를 제공한다.</li>
+</ul>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.15683" target="_blank" rel="noopener">huggingface.co/papers/2612.15683</a> · 2026-12-14</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>에피션트스트림</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-14</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 6</span>
+    </div>
+    <h1 class="article-title">EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices</h1>
+    <p class="article-title-ko">에피션트스트림: 모바일 기기에서의 실시간 스트리밍 비디오 이해를 향하여</p>
+    <p class="article-sub">EfficientStream은 컨텍스트를 매 스텝마다 재구성하지 않고 각 영상 청크를 한 번만 저장·캐싱하며, 이벤트당 한 번만 응답하도록 학습시켜 스마트폰에서도 실시간으로 동작하는 스트리밍 비디오 이해 모델이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.17232" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.17232" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices</li>
+<li><strong>저자</strong>: Ahmed Heakl, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M Shaker, Fahad Shahbaz Khan, Salman Khan (Mohamed bin Zayed University of Artificial Intelligence, UAE 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.17232v1 [cs.CV] (2026년 12월 10일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음 (코드와 모델은 추후 공개 예정이라고만 언급)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.17232">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>EfficientStream은 컨텍스트를 매 스텝마다 재구성하지 않고 각 영상 청크를 한 번만 저장·캐싱하며, 이벤트당 한 번만 응답하도록 학습시켜 스마트폰에서도 실시간으로 동작하는 스트리밍 비디오 이해 모델이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>스마트폰이나 스마트글래스에서 동작하는 영상 어시스턴트는 (1) 카메라 속도를 따라가고, (2) 오래전에 지나간 사건을 기억해 질문에 답하고, (3) 적절한 시점에만 능동적으로 말해야 한다. 기존 스트리밍 비디오 LLM들은 이 세 가지 중 하나 이상을 충족하지 못한다. 매 스텝마다 컨텍스트를 재구성하는 방식은 실시간보다 느리고(OneStreamer는 실시간의 1.5배 느림), 최근 프레임만 유지하면 과거를 잊어버리며, 과거 프레임을 다시 인코딩해 검색하면 응답 지연이 두 배 이상 늘어난다. 또한 대부분의 선제적(proactive) 응답 모델은 이벤트가 끝나기 전에 너무 일찍 답하거나, 답한 뒤에도 계속 반복해서 답하는 문제를 보인다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>스트리밍 캐시</strong>: 컨텍스트를 캐싱하고 최근 청크로 구성된 윈도우만 유지하며, 하이브리드 모델의 어텐션 레이어에서만 오래된 청크를 제거(eviction)한다. 재구성 방식 대비 2.6배 빠르면서 정확도 손실은 벤치마크별로 최대 0.5%에 불과하다.</li>
+<li><strong>KV 메모리</strong>: 제거된 청크의 키·값을 디스크로 옮기고, 청크당 하나의 이미지 임베딩으로 색인하여, 과거에 대한 질문이 들어오면 프레임 재인코딩 없이 해당 키·값을 캐시에 다시 불러온다. 이를 통해 TTFT(첫 토큰까지의 시간)를 프레임 재인코딩 대비 3.3배, 키 스코어링 방식 대비 8배 줄이고 정확도도 최대 4.9% 향상시켰다.</li>
+<li><strong>타이밍 교정(Timing Correction)</strong>: 이벤트 응답을 너무 이르게 하거나 응답 후에도 계속 말하는 문제의 원인이 "답변에서 끝나는" 학습 데이터와 모델 자신의 실수를 보여주지 않는 학습 방식에 있음을 규명하고, 이를 교정하는 2단계 학습법(답변 후 침묵 학습 + 모델 자신의 롤아웃 중 잘못된 답변만 재레이블링)을 제안해 OVO-Timing F1을 7.8% 향상시켰다.</li>
+</ul>
+<h2>방법론</h2>
+<p>비디오는 고정 길이 청크(1초 단위, 청크당 1프레임)로 분할되며, 모델은 매 청크마다 Silence/Observe(캡션)/Summary(이벤트 요약)/Response(답변) 중 하나의 상태 토큰을 출력한다. GPU 캐시는 시스템 프롬프트(어텐션 싱크)와 최근 W=32개 청크 윈도우만 유지하고, 제거된 청크는 디스크로 이동한다. 제거로 생긴 회전위치인코딩(RoPE)의 간격은 캐시된 키를 재인덱싱해 메움으로써 추가 연산 없이 해결한다. 두 단계 메모리 구조로 질문과 무관한 "캡션 메모리"(모델의 캡션·요약을 전부 보관)와 질문별로 필요한 청크만 불러오는 "KV 메모리"를 두며, 프레임 간 코사인 유사도가 임계값(κ=0.38) 아래로 떨어지면 강제로 요약을 쓰게 해 작은 모델이 놓치기 쉬운 이벤트 경계를 보완한다. 중복 캡션은 앞 6개 토큰 반복 여부로 걸러내 Silence로 대체한다. 타이밍 교정은 1단계(답변 후 침묵 레이블 추가)와 2단계(모델 자신의 롤아웃에서 틀린 응답을 찾아 침묵으로 재레이블링하고, KL 항으로 이전 라운드 모델에 다른 결정들을 고정)로 구성된 반복적 온폴리시 학습이다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen3.5 기반의 0.8B/2B 모델과 또 다른 백본 기반 4B 모델로 실험했으며, OVO-Bench, StreamingBench, StreamBench, ODV-Bench, TwinPast(인지/기억) 및 OVO-Timing, OmniMMI-PA, Proactive VQA, LiveProBench(선제적 응답) 벤치마크에서 평가했다. EfficientStream-4B는 9B 이하 파라미터의 오픈 모델 중 두 벤치마크 그룹 모두에서 최고 평균 성능을 기록했고, OneStreamer-4B보다 5.5배 빠르게 응답했다(AMD MI210 기준). iPhone 17 Pro에서 EfficientStream-0.8B는 bf16으로 피크 메모리 2.8GB, TTFT 0.12초를 보였고, 1시간 연속 스트리밍 시 배터리 소모가 OneStreamer 대비 낮아 완충 시 1.7배 더 오래 지속되었으며, 열 상태도 더 안정적이었다. 타이밍 교정 적용 전후 비교에서 1단계는 늦은 응답을, 2단계는 이른 응답과 늦은 응답을 함께 줄였다.</p>
+<h2>한계점</h2>
+<p>모든 질문에 대해 저장된 청크를 검색하는데, 실제로는 최근 프레임만으로 답할 수 있는 경우에도 검색을 수행해 불필요한 연산이 생길 수 있다(스스로 검색 여부를 판단하는 모델이면 이를 줄일 수 있음). 또한 모든 청크의 키·값을 보관하므로 스트림이 길어질수록 디스크 저장 공간이 계속 늘어난다. 마지막으로 완전 양방향(full duplex)이 아니어서, 응답을 생성하는 동안에는 새로운 질문을 받아들이지 못한다.</p>
+<h2>시사점</h2>
+<p>컨텍스트 재구성과 중복 인코딩이라는 "낭비되는 연산"을 체계적으로 제거하는 것만으로도 모바일 기기에서 실시간 스트리밍 비디오 이해가 가능함을 보여주며, 특히 타이밍 교정처럼 모델 자신의 추론 궤적(on-policy rollout)을 학습에 재사용하는 방식이 선제적 응답의 정확한 타이밍 학습에 효과적임을 시사한다. 이는 온디바이스 AI 어시스턴트, 스마트글래스 등 프라이버시와 배터리 제약이 큰 환경에서 실용적인 비디오 LLM 설계의 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.17232" target="_blank" rel="noopener">huggingface.co/papers/2612.17232</a> · 2026-12-14</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>앵커에 고정된 세계</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-14</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 14</span>
+    </div>
+    <h1 class="article-title">Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors</h1>
+    <p class="article-title-ko">앵커에 고정된 세계: 3D 앵커를 이용한 일관적인 멀티에이전트 월드 생성</p>
+    <p class="article-sub">여러 에이전트가 공유 환경을 각자의 궤적으로 이동할 때, 장면 기하 구조에 기반한 공유 3D 앵커를 통해 에이전트 간 정보 교환을 명시적으로 유도함으로써 서로 겹치는 영역의 장면 일관성을 크게 향상시킨 멀티에이전트 비디오 월드 모델을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.09618" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.09618" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors</li>
+<li><strong>저자</strong>: Woonho Ko, Minjun Kim, Hyun-kyu Ko, Younghyun Kim, Woojeong Baek, Eunbyung Park (Yonsei University 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.09618v2 [cs.CV] (2026년 12월 10일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://kowoonho.github.io/Worlds-at-Anchor/">https://kowoonho.github.io/Worlds-at-Anchor/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.09618">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>여러 에이전트가 공유 환경을 각자의 궤적으로 이동할 때, 장면 기하 구조에 기반한 공유 3D 앵커를 통해 에이전트 간 정보 교환을 명시적으로 유도함으로써 서로 겹치는 영역의 장면 일관성을 크게 향상시킨 멀티에이전트 비디오 월드 모델을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 비디오 월드 모델은 대부분 단일 에이전트의 시점 변화를 다루었지만, 여러 에이전트가 같은 환경을 서로 다른 궤적으로 이동하며 관측을 생성하는 멀티에이전트 설정에서는 각 에이전트의 시야가 겹치는 영역을 서로 일관되게 생성해야 하는 어려움이 있다. 기존 접근법들은 에이전트 간 특징이나 공유 표현을 통해 정보를 교환하지만, 어느 비디오 토큰이 동일한 3D 장면 위치에 대응하는지에 대한 공간적 대응 관계가 암묵적으로만 처리되어, 한 에이전트의 초기 프레임에 보이지 않던 영역을 생성할 때 에이전트 간 불일치가 발생하기 쉽다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>3D Anchor Attention</strong>: 모든 에이전트가 공유하는 3D 앵커를 통해 비디오 토큰 간 정보 교환을 장면 기하 구조에 따라 명시적으로 유도하는 어텐션 모듈을 제안.</li>
+<li><strong>Anchor Sampling</strong>: 관측된 영역과 관측되지 않은 영역 모두를 포괄하도록 타깃 카메라 광선을 따라 앵커를 배치하는 샘플링 전략.</li>
+<li><strong>Anchor Refinement</strong>: 생성 과정 중 관측되지 않은 앵커의 깊이를 점진적으로 보정하여 실제 장면 표면에 정렬시키는 메커니즘.</li>
+<li>정적/동적 장면에 대한 2에이전트 비디오 데이터셋을 직접 수집하고, 에이전트 간 장면 일관성 평가를 위한 벤치마크 <strong>SharedScene-Bench</strong>를 새로 제안.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 생성 청크마다 모든 에이전트의 참조 프레임(초기 프레임, 롤아웃의 첫 프레임, 선택된 과거 프레임)과 타깃 프레임의 잠재 토큰을 하나의 시퀀스로 묶어 Diffusion Transformer(DiT, Wan 2.2 TI2V-5B 백본)에 입력하고, flow matching으로 미래 프레임을 공동 생성한다. 각 DiT 블록 내부에서 3D Anchor Attention은 (1) video-to-anchor cross-attention으로 앵커가 주변 비디오 토큰에서 정보를 모으고(write), (2) 앵커들 간 self-attention과 FFN으로 정보를 갱신하며, (3) anchor-to-video cross-attention으로 갱신된 특징을 다시 비디오 토큰에 돌려준다(read). 앵커는 사전학습된 3D 기하 추정 모델로 깊이를 구해 관측 영역에 고정 배치되는 "관측 앵커"와, 미관측 영역의 카메라 광선을 따라 배치된 뒤 깊이를 점진적으로 조정하는 "미관측 앵커"로 구성되며, 멀티뷰 커버리지를 고려한 탐욕적(greedy) 샘플링으로 선택된다. 앵커 정제는 여러 DiT 블록에서 단계적으로 수행되며, 각 단계에서 소형 MLP가 로그 깊이 보정량을 예측해 앵커를 광선을 따라 실제 표면 쪽으로 이동시킨다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Unreal Engine 5로 제작한 정적 장면 데이터셋과 도시 시뮬레이터 Valdrada의 동적 장면 데이터셋(차량·보행자 포함)으로 2에이전트 궤적 데이터를 수집해 학습하였고, 시야 수렴·동기화 패닝·일방 정렬·반대 시점·일시적 겹침 등 5가지 궤적 유형을 포함한 SharedScene-Bench(정적 126개, 동적 100개 평가 케이스)로 평가했다. Solaris, γ-world, MultiWorld 등 기존 멀티에이전트 월드 모델과 동일한 백본·조건으로 비교한 결과, 제안 모델은 TSED, MEt3R, RPE 등 장면 일관성 지표에서 정적·동적 장면 모두 최고 성능을 보였고, 정적 장면에서는 시각 품질(FID/FVD)도 가장 우수했으며 동적 장면에서도 경쟁력 있는 품질을 유지했다. Ablation 결과, 3D Anchor Attention, 탐욕적 샘플링, 관측 앵커, Anchor Refinement를 순차적으로 추가할 때마다 일관성 지표가 꾸준히 개선되었고, 정제 단계를 거칠수록 앵커의 로그 깊이 오차와 재투영 오차가 감소해 앵커가 실제 표면에 점차 정렬됨을 확인했다.</p>
+<h2>한계점</h2>
+<p>실험이 2개 에이전트로 한정되어 있어 더 많은 에이전트로 확장했을 때의 일관성 및 확장성 검증이 추가로 필요하다. 또한 앵커 특징을 청크 간 지속되는 외부 3D 메모리로 재사용하지 않기 때문에, 장기 롤아웃에서 과거 장면 정보를 누적해 활용하는 능력은 제한적이며 이는 향후 과제로 남겨두었다.</p>
+<h2>시사점</h2>
+<p>비디오 월드 모델에서 암묵적 특징 교환 대신 명시적인 3D 공간 참조(앵커)를 도입하는 방식이 멀티에이전트 간 장면 일관성을 효과적으로 높일 수 있음을 보여주며, 이는 자율주행·로보틱스·멀티플레이어 시뮬레이션 등 다수 에이전트가 동일 환경을 공유하는 세계 모델 응용 전반에 적용 가능한 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.09618" target="_blank" rel="noopener">huggingface.co/papers/2612.09618</a> · 2026-12-14</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

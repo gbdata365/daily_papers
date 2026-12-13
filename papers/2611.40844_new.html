@@ -1,0 +1,128 @@
+<meta charset="UTF-8">
+<title>자비스-벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-14</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 8</span>
+    </div>
+    <h1 class="article-title">JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</h1>
+    <p class="article-title-ko">자비스-벤치: 장기간 실사용자 일상 기록을 통한 개인 지능 에이전트 벤치마킹</p>
+    <p class="article-sub">실제 사용자 70명(최종 42명)의 28~44일간 일상 다중모달 기록을 기반으로, LLM 개인화 에이전트가 암묵적 선호·선제적 도움·감정 인식·도메인 간 전이를 얼마나 잘 수행하는지 평가하는 벤치마크 JARVIS-Bench를 제안하고, 54개 LLM을 평가한 결과 최고 모델도 오라클 수준 메모리에서 73.2% 정확도에 그쳐 아직 견고한 개인 지능에는 미치지 못함을 보였다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2611.40844" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2611.40844" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</li>
+<li><strong>저자</strong>: Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang 외 다수 (University of Illinois Chicago, Illinois Institute of Technology, NVIDIA, University of Washington 등 다수 기관 공동 연구팀, Philip S. Yu 교신저자 포함)</li>
+<li><strong>출처</strong>: arXiv:2611.40844v1 [cs.CL] (2026년 11월 30일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://agentmemoryworld.github.io/jarvis-bench/">https://agentmemoryworld.github.io/jarvis-bench/</a> (GitHub: https://github.com/AgentMemoryWorld/JARVIS-Bench, 데이터셋: https://huggingface.co/datasets/WZDavid/JARVIS-Bench)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2611.40844">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실제 사용자 70명(최종 42명)의 28~44일간 일상 다중모달 기록을 기반으로, LLM 개인화 에이전트가 암묵적 선호·선제적 도움·감정 인식·도메인 간 전이를 얼마나 잘 수행하는지 평가하는 벤치마크 JARVIS-Bench를 제안하고, 54개 LLM을 평가한 결과 최고 모델도 오라클 수준 메모리에서 73.2% 정확도에 그쳐 아직 견고한 개인 지능에는 미치지 못함을 보였다.</p>
+<h2>배경 및 문제의식</h2>
+<ul>
+<li>개인화 에이전트는 사용자의 선호, 루틴, 감정 상태를 장기간 상호작용으로부터 학습해 능동적으로 도움을 줄 수 있어야 하지만, 기존 벤치마크는 추천·사실 검색 등 단순화된 과제에 치중하고 실제 사용자 데이터가 아닌 시뮬레이션 데이터에 의존하는 경우가 많다.</li>
+<li>사용자 선호는 명시적 사실이 아니라 행동·루틴·감정·상호작용에 분산되어 암묵적으로 드러나는 패턴이므로, 기존 벤치마크들은 이러한 잠재적 선호를 실제 행동으로부터 추론하는 능력을 제대로 측정하지 못한다는 문제의식에서 출발한다.</li>
+</ul>
+<h2>핵심 기여</h2>
+<ul>
+<li>IRB 승인을 받은 모바일 앱을 통해 70명의 참가자로부터 28~44일간 다중모달 일상 기록, 구조화된 페르소나, 8개 생활 영역에 걸친 100문항 암묵적 선호 설문을 수집하고 42명의 데이터를 최종 공개(실제 사용자 기반 롱 호라이즌 벤치마크 구축).</li>
+<li>실제 로그(anchor event)를 그대로 보존하면서, 선호를 직접 서술하지 않고 행동적 결과로만 드러나도록 합성 이벤트를 추가하는 4단계 "clue-planting" 합성 파이프라인 설계.</li>
+<li>암묵적 선호 추론(Implicit Preference Reasoning), 선제적 도움 예측(Proactive Help Prediction), 감정 인식 모델링(Emotion-Aware Modeling), 도메인 간 전이(Cross-Domain Transfer)라는 4개 과제 축과, 메모리 없음부터 평생 메모리(lifelong memory)까지 5단계 입력 사다리(C0~C4)로 구성된 통합 평가 체계 제시.</li>
+</ul>
+<h2>방법론</h2>
+<ul>
+<li>공개 데이터는 참가자별 약 440개 이벤트(절반은 실제 anchor 이벤트, 절반은 합성 이벤트)로 구성되며, 단일 타입 스키마 아래 날짜 순으로 기록된다.</li>
+<li>암묵적 선호 추론은 메모리 사다리(C0 없음, C1 짧은 14일 로그, C2 전체 로그, C3 로그+페르소나, C4 로그+페르소나+설문 통찰 오라클)에서 4지선다 100문항에 답하는 방식으로 평가한다.</li>
+<li>선제적 도움과 감정 인식 과제는 사진을 포함한 특정 이벤트를 대상으로 텍스트 또는 이미지 형태로 제시해 이진 분류/정서 극성·감정 라벨을 예측하게 하고, 도메인 간 전이는 특정 생활 도메인을 제거(S1)하거나 해당 도메인만 남기는(S2) 방식으로 전이 효과를 측정한다.</li>
+</ul>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>GPT, Claude, Gemini, Qwen, Grok 등 11개 모델 패밀리의 LLM 54종을 평가했으며, 행동 궤적(trajectory)이 명시적 페르소나보다 개인화 성능 향상에 훨씬 크게 기여함을 확인(C0→C2 구간에서 평균 정확도가 34.8%→47.2%로 약 12점 상승한 반면, 페르소나 추가(C2→C3)는 3.5점 상승에 그침).</li>
+<li>오라클 수준 메모리(C4)에서도 최고 성능 모델의 정확도는 73.2%에 불과했으며, 실질적인 장기 궤적만 사용하는 C2 조건에서는 최고 모델이 55.0%에 그쳐, 잠재적 선호 추론은 여전히 해결되지 않은 과제임을 보였다.</li>
+<li>선제적 도움 예측과 감정 인식에서는 이미지 추가가 모델·지표별로 효과가 엇갈렸고(예: GPT-5-Mini는 이미지 추가 시 F1이 25점 이상 상승), 도메인 간 전이 분석에서는 "여가(leisure)" 도메인이 가장 필수적이면서도 자기충족적인 도메인으로 나타나는 등, 어떤 모델도 4개 과제 전반에서 일관되게 우수하지 않았다.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>참가자 수가 70명 중 42명으로 비교적 적고(탈락률 40%), 참가자의 75%가 미국에 집중되어 있어 다른 문화권으로의 일반화에 한계가 있다.</li>
+<li>합성 데이터 생성에 GPT-4o, GPT-5-mini 등 단일 벤더의 모델을 사용해 생성기 편향 가능성이 있으며, 제3자 인간 평가 기준선 없이 참가자 본인의 응답을 100% 정답 기준으로 삼는다는 한계도 있다.</li>
+</ul>
+<h2>시사점</h2>
+<ul>
+<li>개인화 성능 향상의 핵심 동력은 명시적 프로필보다 실제 행동 궤적임을 보여주어, 향후 개인 지능 에이전트 설계가 장기 행동 로그 활용에 더 집중해야 함을 시사한다.</li>
+<li>모델 규모와 메모리 조건을 확장해도 현재 프런티어 모델들이 실제 사용자를 깊이 이해하는 데는 한계가 뚜렷해, 암묵적 선호 추론·선제적 개입·감정 인식을 아우르는 다차원적 개인 지능 연구가 필요함을 제시한다.</li>
+</ul>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2611.40844" target="_blank" rel="noopener">huggingface.co/papers/2611.40844</a> · 2026-12-14</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

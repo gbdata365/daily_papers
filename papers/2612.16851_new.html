@@ -1,0 +1,130 @@
+<meta charset="UTF-8">
+<title>플래노폴리스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-14</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 10</span>
+    </div>
+    <h1 class="article-title">Planopolis: From a Single Layout to a Realistic 3D Urban World</h1>
+    <p class="article-title-ko">플래노폴리스: 단일 레이아웃으로부터 사실적인 3D 도시 세계 생성</p>
+    <p class="article-sub">상단 뷰의 시맨틱 맵과 높이 맵만으로 면(face) 단위 시맨틱 레이블이 부착된 상세한 3D 도시 메시를 생성하고, 이를 비디오 디퓨전 모델의 조건으로 활용해 사실적인 도시 영상을 만드는 프레임워크를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.16851" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.16851" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Planopolis: From a Single Layout to a Realistic 3D Urban World</li>
+<li><strong>저자</strong>: KAIST AI, Yonsei University, KAIST Urban Institute 연구팀 (Sangoh Kim, Jinhyeok Choi 외 9인, 교신저자 Yoonjin Yoon, Seungryong Kim)</li>
+<li><strong>출처</strong>: arXiv:2612.16851v1 [cs.CV] (2026년 12월 10일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://cvlab-kaist.github.io/Planopolis">https://cvlab-kaist.github.io/Planopolis</a> (코드: <a href="https://github.com/cvlab-kaist/Planopolis">https://github.com/cvlab-kaist/Planopolis</a>)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.16851">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>상단 뷰의 시맨틱 맵과 높이 맵만으로 면(face) 단위 시맨틱 레이블이 부착된 상세한 3D 도시 메시를 생성하고, 이를 비디오 디퓨전 모델의 조건으로 활용해 사실적인 도시 영상을 만드는 프레임워크를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<ul>
+<li>자율주행 시뮬레이션, 도시계획, 디지털 트윈 등을 위해 상단 레이아웃(시맨틱 맵+높이 맵)으로부터 3D 도시 장면을 생성하는 연구가 활발하지만, 기존 방법들은 입력 레이아웃을 충실히 따르면서도 디테일한 기하구조를 동시에 만들어내는 데 어려움을 겪는다.</li>
+<li>사전정의된 에셋이나 기하학적 프리미티브를 쓰는 방식은 배치는 예측 가능하지만 형태 다양성이 떨어지고, 객체 단위로 생성 후 조립하는 방식은 레이아웃과의 불일치를 낳으며, 지역/블록 단위 생성 방식은 세밀한 레이아웃 제약을 놓치기 쉽다.</li>
+<li>또한 사실적인 외관 생성에는 시맨틱 가이드가 중요하지만, 새로 생성된 기하구조에는 그런 시맨틱 정보가 자연히 따라오지 않는다는 점도 과제다.</li>
+</ul>
+<h2>핵심 기여</h2>
+<ul>
+<li>상단 레이아웃(시맨틱 맵+높이 맵)만으로 면 단위 시맨틱 레이블이 붙은 상세 도시 메시를 직접 생성하는 최초의 프레임워크 Planopolis를 제안.</li>
+<li>3D 생성의 여러 단계(coarse-to-fine)에 걸쳐 시맨틱 조건화와 디코딩을 점진적으로 결합하는 "Cascaded Semantic Conditioning" 기법을 도입.</li>
+<li>생성된 시맨틱 메시에서 렌더링한 깊이·시맨틱 맵을 비디오 디퓨전 모델의 조건으로 사용해, 기하구조·시맨틱과 정합된 사실적 도시 영상을 텍스트로 제어 가능하게 생성.</li>
+</ul>
+<h2>방법론</h2>
+<ul>
+<li>사전학습된 3D 생성모델 TRELLIS.2의 2단계(희소 구조 생성 → 세부 형태(shape SLAT) 생성) 파이프라인을 기반으로 함.</li>
+<li>1단계: 2D 레이아웃을 높이 정보를 활용해 64³ 복셀 그리드에 "lifting"하여 시맨틱 분포를 만들고 이를 희소 구조(sparse structure) 생성 트랜스포머에 조건으로 주입하며, 생성된 구조로부터 복셀별 시맨틱 분포를 예측하는 디코더를 학습.</li>
+<li>2단계: 예측된 복셀 시맨틱을 다시 조건으로 사용해 세부 형태(shape SLAT)를 생성하고, 생성된 메시의 각 면(face)에 대해 복셀 시맨틱과 보간된 특징을 이용해 시맨틱 레이블을 예측하는 face semantic decoder를 둠. 학습 시 클래스 가중 soft cross-entropy와 Lovász-softmax 손실을 결합해 희소 클래스 불균형을 보완.</li>
+<li>3단계: 생성된 시맨틱 메시에서 임의의 카메라 궤적을 따라 깊이 맵과 시맨틱 맵을 렌더링하고, 이를 ControlNet 형태로 Cosmos-Transfer2.5 기반 비디오 디퓨전 모델에 넣어 텍스트 프롬프트와 함께 사실적인 영상을 생성.</li>
+</ul>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>CARLA, Open3DHK, SUM-Helsinki의 도시 메시를 가공해 50m×50m×50m 청크 단위 학습 데이터를 구성하고, 33개 도시 장면(130m×130m)으로 구성된 In-domain/Out-domain 벤치마크로 평가.</li>
+<li>레이아웃 충실도 비교(Map2World, MajutsuCity 대비)에서 공간 정렬·시맨틱 정확도·구조적 일관성 모두 GPT 평가 기준 압도적 우위(대부분 승률 95~100%)를 보였고, 건물 높이 MAE도 크게 낮춤.</li>
+<li>외관 생성 품질(CLIP-IQA, FID)에서도 CityDreamer, GaussianCity, UrbanWorld, MeSS 등 기존 기법 대비 가장 우수한 수치(CLIP-IQA 0.609, FID 122.1)를 기록.</li>
+<li>Ablation을 통해 Cascaded Semantic Conditioning(복셀/면 시맨틱 조건화)이 단순 2D 레이아웃 lifting이나 조건 없음 대비 mIoU/mAcc를 크게 향상시키고, 외관 생성 시 시맨틱 가이드가 클래스에 맞는 외관(예: 도로가 식생으로 잘못 생성되는 오류 방지)을 만든다는 것을 확인.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>논문에 명시되지 않음 (본문에서 별도의 "한계점" 절을 두지 않았으며, 결론에서도 향후 과제보다는 성과 요약에 집중함). 다만 학습 데이터가 CARLA·홍콩·헬싱키 등 제한된 도시 메시 소스에 기반하며, 높이 맵 해상도(64³ 복셀 그리드)에 따른 세밀도 제약이 존재할 수 있음을 방법론에서 유추할 수 있다.</li>
+</ul>
+<h2>시사점</h2>
+<ul>
+<li>레이아웃 조건을 3D 생성의 각 단계에 "캐스케이드"로 점진적으로 주입/디코딩하는 설계는, 2D 입력과 3D 표현 간 정보 격차를 줄이는 일반적인 전략으로 다른 조건부 3D 생성 작업에도 확장 가능하다.</li>
+<li>기하구조 생성과 시맨틱 레이블링을 분리하지 않고 동시에 다룸으로써, 별도의 시맨틱 메시 없이도 비디오 디퓨전 기반 사실적 렌더링에 바로 활용할 수 있는 조건을 제공한다는 점에서 자율주행 시뮬레이션·디지털 트윈 제작 파이프라인에 실용적 가치가 있다.</li>
+</ul>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.16851" target="_blank" rel="noopener">huggingface.co/papers/2612.16851</a> · 2026-12-14</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

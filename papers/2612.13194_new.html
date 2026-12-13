@@ -1,0 +1,133 @@
+<meta charset="UTF-8">
+<title>토큰브러시</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-14</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 6</span>
+    </div>
+    <h1 class="article-title">TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation</h1>
+    <p class="article-title-ko">토큰브러시: 토큰 변조를 통한 피드포워드 가우시안 아바타 스타일화</p>
+    <p class="article-sub">TokenBrush는 사전학습된 3D 가우시안 토크나이저의 콘텐츠 토큰을 고정한 채, 스타일별로 학습된 "스타일 토큰"이 디코더의 모든 레벨을 변조(modulation)하도록 하여, 한 번의 feed-forward 패스만으로 1초 이내에 3D 가우시안 아바타를 원하는 화풍으로 전체적으로 다시 그려내는 모델이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.13194" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.13194" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation</li>
+<li><strong>저자</strong>: Wangze Xu, Yifan Zhan 등 (The University of Tokyo, Shanghai AI Laboratory, KIRI Innovations, National Institute of Informatics, Shanghai Jiao Tong University 소속 연구진)</li>
+<li><strong>출처</strong>: arXiv:2612.13194v1 [cs.CV] (2026년 12월 8일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.13194">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>TokenBrush는 사전학습된 3D 가우시안 토크나이저의 콘텐츠 토큰을 고정한 채, 스타일별로 학습된 "스타일 토큰"이 디코더의 모든 레벨을 변조(modulation)하도록 하여, 한 번의 feed-forward 패스만으로 1초 이내에 3D 가우시안 아바타를 원하는 화풍으로 전체적으로 다시 그려내는 모델이다.</p>
+<h2>배경 및 문제의식</h2>
+<ul>
+<li>포토리얼리스틱한 3D 가우시안 아바타를 게임, 영화, 텔레프레즌스 등에서 다양한 화풍으로 보여주려는 수요가 커지고 있다.</li>
+<li>기존 3D 스타일 전이 기법들은 대부분 하나의 스타일 이미지에서 저수준 특징(색상, 패턴)만 매칭하기 때문에, 사람을 그 화풍으로 "다시 그리는" 것이 아니라 단순히 "재질을 입히는(retexture)" 수준에 그친다.</li>
+<li>참조 뷰 기반이나 3D 편집 기법은 장면·사람·스타일·강도가 바뀔 때마다 매번 수 분 이상 걸리는 장면별 최적화를 새로 수행해야 하는 한계가 있다.</li>
+</ul>
+<h2>핵심 기여</h2>
+<ul>
+<li>스타일 이미지나 사람별 최적화 없이, 입력 아바타와 원하는 스타일 선택만으로 1초 이내에 전신을 해당 화풍으로 재창조하는 feed-forward 모델을 제안했다.</li>
+<li>콘텐츠(사람의 기하·외형)와 스타일을 분리하는 "토큰 변조" 설계를 도입하여, 하나의 모델이 여러 스타일을 동시에 다루고 재학습 없이 스타일 강도 조절, 스타일 믹싱, 부위별 스타일링까지 지원하도록 했다.</li>
+<li>실제 아바타를 이미지·비디오 편집 생성 모델로 재구성해 2천여 개의 스타일화된 페어 데이터를 자동으로 만드는 데이터 엔진을 구축해, 별도의 수작업 데이터 없이 학습 지도 신호를 확보했다.</li>
+</ul>
+<h2>방법론</h2>
+<ul>
+<li>사전학습된 3D 가우시안 토크나이저(희소 3D CNN 오토인코더+벡터양자화)를 아바타용으로 미세조정하여 인코더/양자화기를 고정하고, 사람의 기하·외형을 담은 콘텐츠 토큰을 모든 스타일이 공유하도록 한다.</li>
+<li>스타일마다 하나씩 학습되는 스타일 토큰이 FiLM 방식(γ, β에 의한 스케일·시프트)으로 디코더의 각 레벨 특징을 변조하여, 콘텐츠 토큰을 색상뿐 아니라 형태·질감 등 모든 가우시안 속성이 바뀐 스타일화된 가우시안으로 복원한다.</li>
+<li>데이터 엔진은 입력 3DGS의 궤도 렌더링에 이미지 편집 모델로 전/후면 스타일 키프레임(anchor)을 만들고, 이를 비디오 편집 모델로 전체 궤도 영상에 전파해 뷰 일관성이 어느 정도 확보된 스타일화 학습 데이터를 생성한다.</li>
+<li>학습은 L1·지각 손실과 함께 사람 영역의 Gram 행렬 기반 스타일 손실을 사용하는 2단계 과정으로 진행되며, 2단계에서는 앵커 기반 스타일 손실 비중을 높여 스타일 충실도를 강화한다.</li>
+<li>스타일 토큰에 대한 선형 보간(강도 조절), 두 토큰의 가중 결합(스타일 믹싱), 신체 부위별 토큰 할당(부위별 스타일링)을 통해 재학습 없이 다양한 제어를 지원한다.</li>
+</ul>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>애니메이션, 수묵화, 유화, 클레이메이션 등 4가지 스타일에 대해 미공개 테스트 인물들을 대상으로, 최적화 기반 기법(SGSST, ReGS)과 feed-forward 기법(Stylos)과 비교했다.</li>
+<li>ArtFID(스타일 충실도), ArcFace 유사도(정체성 보존), 광학 흐름 기반 장기 일관성 지표에서 TokenBrush가 대부분의 스타일에서 최고 또는 상위권 성능을 보였으며, 처리 시간은 스타일당 0.7초로 SGSST(약 1793초), ReGS(약 307초)보다 월등히 빨랐다.</li>
+<li>베이스라인에 테스트 대상의 정면 스타일 앵커 이미지를 추가로 제공해도 전반적으로 TokenBrush가 우위를 유지했다.</li>
+<li>30명이 참여한 사용자 평가에서 전체적 품질, 스타일 유사성, 정체성 보존 모든 항목에서 TokenBrush에 대한 선호도가 86~100%로 나타났다.</li>
+<li>어블레이션 결과, 스타일 토큰이 색상만 바꾸도록 제한한 변형(기하학적 스타일화 제거)에서 스타일 충실도(ArtFID)가 가장 크게 저하되어, 기하까지 바꾸는 설계의 중요성을 확인했다.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>정적인 아바타와 학습된 스타일 집합에만 대응하며, 새로운 스타일을 추가하려면 그에 맞는 새 데이터 수집과 재학습이 필요하다.</li>
+<li>결과 품질은 학습 데이터를 만드는 데 사용한 이미지·비디오 편집 생성 모델의 성능에 의존적이다.</li>
+</ul>
+<h2>시사점</h2>
+<ul>
+<li>콘텐츠와 스타일을 토큰 수준에서 분리하고 디코더 변조로 스타일을 주입하는 설계는, 매 장면·매 스타일마다 최적화가 필요했던 3D 스타일 전이를 하나의 범용 feed-forward 모델로 대체할 수 있음을 보여준다.</li>
+<li>생성형 이미지·비디오 편집 모델을 오프라인 데이터 엔진으로 활용해 3D 지도 데이터를 자동 생성하는 전략은, 향후 애니메이션 아바타나 일반 3D 장면의 스타일화·편집 연구에도 응용될 수 있는 일반적인 접근법을 제시한다.</li>
+</ul>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.13194" target="_blank" rel="noopener">huggingface.co/papers/2612.13194</a> · 2026-12-14</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

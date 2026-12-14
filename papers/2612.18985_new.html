@@ -1,0 +1,118 @@
+<meta charset="UTF-8">
+<title>액션 조건부 영상 세계 모델을 통한 범용 로봇 데이터 플랫폼</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-15</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 36</span>
+    </div>
+    <h1 class="article-title">Action-Conditioned Video World Model as a Generalist Robotic Data Platform</h1>
+    <p class="article-title-ko">액션 조건부 영상 세계 모델을 통한 범용 로봇 데이터 플랫폼: 에코로보월드</p>
+    <p class="article-sub">로봇의 헤드 카메라 영상을 양팔 말단장치(EEF) 궤적으로 조건화해 생성하고, 원래의 명령 액션과 쌍을 이뤄 감사(audit)된 "H-pack" 데이터로 만들어 사전학습과 미세조정 모두에 활용할 수 있는 범용 로봇 데이터 플랫폼.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18985" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18985" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Action-Conditioned Video World Model as a Generalist Robotic Data Platform</li>
+<li><strong>저자</strong>: Weiyang Jin 등, 홍콩대학교(HKU), 홍콩과기대(HKUST), JD Joy Future Academy, 중국과기대, 미시간대, 난양공대 공동 연구진</li>
+<li><strong>출처</strong>: arXiv:2612.18985v1 [cs.CV] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://waynejin0918.github.io/echo-roboworld-page">Echo-RoboWorld</a> / <a href="https://github.com/WayneJin0918/Echo-RoboWorld">코드</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18985">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>로봇의 헤드 카메라 영상을 양팔 말단장치(EEF) 궤적으로 조건화해 생성하고, 원래의 명령 액션과 쌍을 이뤄 감사(audit)된 "H-pack" 데이터로 만들어 사전학습과 미세조정 모두에 활용할 수 있는 범용 로봇 데이터 플랫폼.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 시연 영상은 어떤 액션이 명령되었는지는 기록하지만, 그 작업이 실제로 성공했는지는 별도로 검증해야 한다. 기존의 액션 조건부 비디오 월드 모델(DreamGen, DreamDojo, BWM, GeniWorld 등)은 생성된 영상에서 액션을 역추정하거나 시뮬레이터로 활용하는 데 그쳐, 원래 알려진 액션 정보를 유지하면서 학습 데이터로 재활용하는 체계적 접근이 부족했다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>이미 액션이 알려진 로봇 시연으로부터 헤드 카메라 관측을 재생성하여, 원본 명령을 지도학습 신호로 그대로 유지하는 방식 제안</li>
+<li>생성된 클립과 원본 명령, 출처 에피소드를 묶어 저장하되 작업 성공 여부는 라벨링하지 않는 "H-pack" 데이터 포맷과 감사(G0/G1) 절차 도입</li>
+<li>동작 추종 정도를 측정하기 위해 궤적을 고정/역재생하는 반사실(counterfactual) futures 평가 설계</li>
+<li>모션 일관성과 종점 충실도에 초점을 둔 ERWBench 벤치마크(50개 클립) 공개</li>
+</ul>
+<h2>방법론</h2>
+<p>MiniMax H3(FL2VA/Ref2VA) 영상 생성 백본을 로봇 헤드 카메라 영상에 적응시키며, 3D 비디오 VAE·VLM 텍스트 인코더·DiT 구조는 그대로 유지한다. 초기 프레임, 장면 설명(PE-v3 캡션), 양팔의 동기화된 EEF 궤적을 조건으로 받아 미래 영상을 생성하며(식 1), 궤적은 프레임 0 기준 상대 좌표(Δp, ΔR)로 정규화하고 손끝 투영을 가우시안 히트맵·깊이·그리퍼 개도 3채널로 latent patch grid에 잔차(residual) 형태로 주입한다(식 2~4). 체크포인트 선택 시 실제/정지/역재생/부재 궤적 조건에서 영상 변화를 비교해 액션 반응성을 점검한다. 효율화를 위해 비디오 희소 어텐션(VSA), 소수 스텝 증류, 근사 디코더를 적용해 배치 생성 비용을 낮췄다.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li><strong>WorldArena</strong> 8개 공유 장면에서 텍스트+초기 프레임만 받는 오픈 베이스라인 대비 AQ(0.4342)와 FID(197.1)·FVD(1397)에서 우위를 보였으나 IQ·Dyn에서는 1위가 아니었다.</li>
+<li><strong>ERWBench</strong>에서 Overall 75.32점으로 Cosmos 3 Nano(71.55), DreamDojo(58.79)를 상회.</li>
+<li>미세조정하지 않은 FL2VA 백본 대비 12개 AgiBot 샘플에서 PSNR +1.36dB, SSIM +0.1088, LPIPS −0.0647 개선.</li>
+<li>Mixture-H의 고유 윈도우 수를 1만→98.2만 개로 늘리자(업데이트 수 32,768회 고정) 홀드아웃 액션 손실이 0.02561→0.00781로 단조 감소. AgiBot·RoboCOIN·Galaxea·RoboTwin 네 출처 모두에서 개선 확인.</li>
+<li>RoboTwin 미세조정 파일럿에서 시뮬레이터 헤드뷰의 20%를 생성 영상(H)으로 대체 시 클린 환경 Elo +52 상승. 그러나 40~80%로 비율을 높이면 클린 Elo가 오히려 기준선 이하로 하락(−26~−128)한 반면, 랜덤화 환경에서는 60%에서 최대 +223의 이득을 보여 트레이드오프 존재.</li>
+</ul>
+<h2>한계점</h2>
+<p>단일 헤드 카메라 시점은 그리퍼나 접촉면을 가릴 수 있고, 전체 프레임 유사도 지표는 정적 배경을 과대평가할 위험이 있다. 로봇마다 캘리브레이션과 절대 EEF 가용성이 다르다. Mixture-H 연속학습 및 RoboTwin SFT 실험 모두 단일 시드와 일부 태스크에 한정되어 전체 스위트·다중 시드 검증은 아직 이뤄지지 않았다. 액션 손실 감소가 곧 정책 전이나 작업 성공을 보장하지는 않으며, 실제 로봇 영상의 재배포는 원 데이터셋 라이선스에 종속된다.</p>
+<h2>시사점</h2>
+<p>단일 월드 모델을 사전학습용 관측 풀과 미세조정용 데이터 증강 소스로 동시에 활용할 수 있음을 보여주며, 생성 데이터의 "양"(고유 윈도우 수)이 학습 품질에 미치는 영향과 "대체 비율"에 따른 민감한 트레이드오프를 정량화했다는 점에서 합성 로봇 데이터 활용 전략 수립에 실질적 지침을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18985" target="_blank" rel="noopener">huggingface.co/papers/2612.18985</a> · 2026-12-15</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>웨이브알엘</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-15</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 14</span>
+    </div>
+    <h1 class="article-title">WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models</h1>
+    <p class="article-title-ko">웨이브알엘: 거대 음성언어모델에서의 표현력 있는 음성 증류를 위한 강화학습</p>
+    <p class="article-sub">서로 다른 음성 토크나이저를 쓰는 전문 TTS 교사 모델의 표현력을 파형(waveform)을 매개로 강화학습으로 거대 음성언어모델(LALM)에 전수하는 프레임워크, WaveRL을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18324" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18324" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models</li>
+<li><strong>저자</strong>: Tianle Liang, Chong Deng 등 (Zhejiang University, Token Foundry/Alibaba Group 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.18324v1 [cs.SD] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://mm-speech.github.io/WaveRL/">WaveRL 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18324">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>서로 다른 음성 토크나이저를 쓰는 전문 TTS 교사 모델의 표현력을 파형(waveform)을 매개로 강화학습으로 거대 음성언어모델(LALM)에 전수하는 프레임워크, WaveRL을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LALM은 의미적으로 올바른 답변뿐 아니라 감정, 어조, 억양이 담긴 자연스러운 음성을 내야 하지만, 전문 TTS 모델에 비해 음향적 표현력이 떨어진다. 전문 TTS 모델의 능력을 LALM에 증류하려면 온폴리시 증류(OPD)가 유망하지만, 기존 토큰 단위 OPD는 교사·학생 모델이 동일한 음성 토크나이저와 코드북 구조를 공유해야 한다는 제약이 있다. LALM과 TTS 모델은 보통 서로 다른 토크나이저와 생성 구조를 쓰기 때문에, 토큰 분포를 직접 맞추는 방식은 적용하기 어렵다는 것이 핵심 문제다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>파형을 공통 인터페이스로 사용해, 토큰 어휘를 공유하거나 명시적으로 토큰을 정렬하지 않고도 전문 TTS 모델의 표현력을 LALM에 전수하는 강화학습 프레임워크 WaveRL 제안.</li>
+<li>학생이 생성한 음성을 파형으로 디코딩한 뒤 고정된(frozen) TTS 교사로 재인코딩하여 조건부 로그우도를 음향 보상으로 변환하는 파형 기반 교사 보상 메커니즘 설계. 무음 구간을 제외하는 정규화, 의미 보상, 음질 제약을 결합.</li>
+<li>Fun-Audio-Chat-8B와 StepAudio2-mini라는 서로 다른 생성 구조를 가진 두 LALM에서 실험적으로 효과를 검증.</li>
+</ul>
+<h2>방법론</h2>
+<p>학생 LALM은 사용자의 음성 입력에 대해 응답 텍스트와 음성 토큰을 생성한다. 이를 학생 고유의 디코더로 파형으로 변환한 뒤, 고정된 TTS 교사 모델의 토크나이저로 재인코딩하고, 교사 모델이 티처 포싱 방식으로 해당 파형의 조건부 로그우도(음향 보상)를 계산한다. 무음 구간은 짧은 구간 에너지(RMS)로 탐지해 보상 집계에서 제외하는데, 이는 무음이 예측하기 쉬워 보상을 인위적으로 높이는 것을 막기 위함이다. 여기에 별도의 텍스트 언어모델이 응답의 정확성·관련성을 평가하는 의미 보상과, 단어 오류율(WER)·DNSMOS·과도한 무음·파형 클리핑 등을 벌점화하는 음질 제약을 더해 최종 보상을 구성한다. 이 보상을 바탕으로 GRPO(Group Relative Policy Optimization)로 학생 정책을 최적화하며, 학습 후에는 외부 TTS 교사 없이 학생이 자체 음성 생성 모듈로 추론한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Fun-Audio-Chat-8B, StepAudio2-mini 두 LALM을 학생으로, Qwen3-TTS와 CosyVoice3를 교사로 사용했다. VStyle, EchoMind, VoiceBench, Seed-TTS-Eval 벤치마크로 평가한 결과, 기본 모델 대비 VStyle Overall이 각각 8.4%, 9.1% 향상되었고 EchoMind VES는 5.6%, 4.4% 향상되었다. Fun-Audio-Chat-8B는 VStyle Overall 4.14점으로 평가에 포함된 4개 상용 모델 중 3개를 능가했다. VoiceBench 평가에서는 SFT 방식들이 일반 능력을 저하시킨 것과 달리 WaveRL은 전반적인 음성 이해·상호작용 능력을 거의 그대로 유지하거나 오히려 향상시켰다. 사람 평가에서도 WaveRL은 비교 대상 베이스라인 전체에 대해 50% 이상의 음향적 선호 승률을 보였다.</p>
+<h2>한계점</h2>
+<p>논문에 별도의 한계점 절이 명시되지 않음. 다만 실험 결과에서, 의미 보상이 없을 경우 StepAudio2-mini처럼 텍스트·음성·제어 토큰을 하나의 모델이 생성하는 구조에서는 음향 최적화가 응답 내용 자체에 악영향을 줄 수 있음이 관찰되었고, StepAudio2-mini에서는 일부 개별 지표(예: VoiceBench 일부 항목)가 기존 GRPO 방식보다 낮게 나타나는 경우도 있었다.</p>
+<h2>시사점</h2>
+<p>서로 다른 토크나이저 구조를 가진 모델 간에도 파형이라는 공통 표현을 매개로 지식을 증류할 수 있음을 보여주어, 이기종 모델 간 증류 일반에 적용 가능한 아이디어를 제공한다. 또한 무음 구간처럼 보상을 왜곡할 수 있는 요인을 정규화로 걸러내는 설계는 보상 해킹을 방지하는 강화학습 설계에 참고할 만하다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18324" target="_blank" rel="noopener">huggingface.co/papers/2612.18324</a> · 2026-12-15</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

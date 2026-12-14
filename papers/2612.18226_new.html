@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>코와이즈</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2026-12-15</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 19</span>
+    </div>
+    <h1 class="article-title">CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</h1>
+    <p class="article-title-ko">코와이즈: 세계 정보를 표현하고 활용하기 위한 LLM 에이전트와 월드 모델의 공동 학습</p>
+    <p class="article-sub">에이전트와 월드 모델을 하나의 백본에서 함께 학습시키되, 월드 모델이 무엇을 예측할지를 실제 관측 재현이 아니라 에이전트의 과제 성공 여부(보상)로부터 학습하게 함으로써, 적은 파라미터로도 여러 대형 API 모델을 능가하는 성능을 달성한 프레임워크.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18226" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18226" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</li>
+<li><strong>저자</strong>: Qing Zong 외 (홍콩과학기술대학교, LIGHTSPEED, 홍콩대학교 등)</li>
+<li><strong>출처</strong>: arXiv:2612.18226v1 [cs.CL] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/HKUST-KnowComp/CoWISE">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18226">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>에이전트와 월드 모델을 하나의 백본에서 함께 학습시키되, 월드 모델이 무엇을 예측할지를 실제 관측 재현이 아니라 에이전트의 과제 성공 여부(보상)로부터 학습하게 함으로써, 적은 파라미터로도 여러 대형 API 모델을 능가하는 성능을 달성한 프레임워크.</p>
+<h2>배경 및 문제의식</h2>
+<p>LLM 에이전트용 월드 모델은 보통 "다음 실제 관측을 그대로 재현"하도록 학습된다. 그러나 이런 정확한 예측은 과제와 무관한 세부사항에 모델 용량을 낭비하고, 정작 에이전트에게 필요한 핵심 정보를 가려버릴 수 있다. 기존 연구들은 상태 변화나 에이전트 관련 정보 등 다른 표현 형태를 시도했지만, 그 형태는 여전히 사람이 미리 정해둔 것이었다. 저자들은 월드 모델이 "무엇을, 어떤 형태로" 예측할지를 미리 정의하지 않고 에이전트의 과제 성공 결과로부터 직접 학습해야 한다고 주장한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>콜드 스타트(cold start) 단계에서 월드 모델에게 전체 다음 상태, 상태 변화, 구조화된 사실, 과제 관련 요약, 실행 가능한 코드 등 다양한 텍스트·코드 표현 형태를 가르친 뒤, 공동 강화학습 단계에서 에이전트의 과제 성공 결과가 어떤 형태를 선호할지 선택하게 한다.</li>
+<li>에이전트와 월드 모델이 하나의 백본을 공유하여, 에이전트가 행동 결과를 예측하는 능력뿐 아니라 "어떤 세계 정보가 중요한지"에 대한 월드 모델의 감각까지 내재화하도록 한다.</li>
+<li>7B/9B 크기의 작은 백본만으로 ALFWorld, ScienceWorld, WebShop, HotpotQA 네 개 벤치마크에서 모든 베이스라인과 다수의 대형 API 모델(GPT-6 계열, DeepSeek V4 계열)을 능가한다.</li>
+</ol>
+<h2>방법론</h2>
+<p>각 단계에서 에이전트가 먼저 후보 행동을 제안하면, 월드 모델이 그 행동의 결과를 텍스트 또는 코드 실행을 통해 예측하고, 에이전트는 이 예측을 보고 행동을 유지(KEEP)하거나 수정(REVISE)한다(최대 K회 반복). 실제로 실행된 최종 행동의 과제 성공 여부가 GRPO(Group Relative Policy Optimization) 방식의 보상으로 두 역할 모두에 전달되며, 에이전트가 검토에 사용한 월드 모델 예측에는 스케일된 보상(λ)이 부여된다. 추가로 잘못된 형식 출력, 환경 거부, 불필요한 수정 반복 등에는 페널티를 부과해 두 역할의 행동을 정교화한다. 콜드 스타트 데이터는 GPT-6 Luna를 이용해 실제 전이(ot, at, ot+1)를 다섯 가지 텍스트 형태 및 코드 형태로 재작성하여 구축한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen2.5-7B-Instruct와 Qwen3.5-9B를 백본으로 사용해 ALFWorld, ScienceWorld, WebShop, HotpotQA에서 평가했다. CoWISE는 두 백본 모두에서 전체 베이스라인 중 최고 성능을 기록했으며, 최강 베이스라인 대비 평균 7.9점(7B) 및 5.6점(9B) 향상을 보였다. 특히 ALFWorld, WebShop, HotpotQA에서는 GPT-6 Sol/Luna, DeepSeek V4/V4.1 Flash 같은 API 모델보다도 높은 성능을 기록했다. 월드 모델 없이 에이전트 단독으로 행동해도 CoWISE의 이득 대부분이 유지되어 에이전트가 월드 모델의 능력을 내재화했음을 보였고, 관측에 노이즈를 추가한 실험에서도 CoWISE 에이전트는 거의 영향을 받지 않은 반면 일반 GRPO는 WebShop에서 성공률이 29점 가까이 하락했다. 분석 결과 월드 모델이 선호하는 예측 형태는 환경마다 다르지만(예: ScienceWorld는 전체 상태/상태 변화, WebShop은 구조화된 사실/요약, HotpotQA는 전체 상태), 두 백본 간에는 일관되게 나타나 과제 결과가 실제로 형태를 결정함을 뒷받침했다. 제거 실험(ablation)에서는 공유 백본, 다양한 월드 모델 형태, 월드 모델 보상, 공동 강화학습 중 어느 하나라도 제거하면 성능이 하락했으며, 특히 공동 강화학습을 제거했을 때 하락 폭이 가장 컸다.</p>
+<h2>한계점</h2>
+<p>실험이 텍스트 기반 환경 네 가지로 제한되어 있으며(시각적 관측이 있는 멀티모달 환경은 다루지 않음), 컴퓨팅 자원 제약으로 7B/9B 규모의 백본만 평가했다. 또한 콜드 스타트 데이터를 다양한 형태로 재작성하기 위해 더 강력한 외부 LLM(GPT-6 Luna)에 의존했는데, 저자들은 충분히 강력한 백본이라면 이 재작성을 스스로 수행할 수 있어 이 의존성을 제거할 수 있다고 언급한다.</p>
+<h2>시사점</h2>
+<p>월드 모델의 예측 내용과 형식을 사람이 미리 정의하지 않고 에이전트의 실제 과제 성공 여부로부터 학습하게 하는 접근이, 단순히 세계를 충실히 재현하는 기존 방식보다 더 효율적이고 효과적일 수 있음을 보여준다. 이는 작은 모델로도 대형 API 모델과 경쟁할 수 있는 실질적인 경로를 제시하며, 에이전트-월드모델 공동학습 연구의 설계 방향을 "충실한 재현"에서 "과제 유용성 기반 선택"으로 전환할 필요성을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18226" target="_blank" rel="noopener">huggingface.co/papers/2612.18226</a> · 2026-12-15</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

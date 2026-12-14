@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>실리콘코더</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-15</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 14</span>
+    </div>
+    <h1 class="article-title">SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow</h1>
+    <p class="article-title-ko">실리콘코더: 반도체 설계 전 과정에 걸친 전문적 코딩 학습</p>
+    <p class="article-sub">반도체 설계 전 과정에서 쓰이는 전문 소프트웨어의 코딩 관례를 학습시키기 위해, 소프트웨어 기능별 "지식 트리"로 데이터를 조직화하고 2단계 학습을 적용한 27B 코드 LLM 실리콘코더를 제시한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.09384" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.09384" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow</li>
+<li><strong>저자</strong>: Hongcheng Gao 등 (Tsinghua University, Zhiman AI, UCAS, Tongji University, Beihang University 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.09384v1 [cs.CL] (2026년 12월 6일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.09384">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>반도체 설계 전 과정에서 쓰이는 전문 소프트웨어의 코딩 관례를 학습시키기 위해, 소프트웨어 기능별 "지식 트리"로 데이터를 조직화하고 2단계 학습을 적용한 27B 코드 LLM 실리콘코더를 제시한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>반도체 설계는 합성·배치·배선, 공정/소자 모델링, 검증 테스트벤치 작성 등 각 단계마다 특정 산업용 소프트웨어의 인터페이스와 관례를 엄격히 따르는 코드를 요구한다. 그러나 이런 코드는 일반 학습 데이터에 드물어 범용 코드 모델의 반도체 분야 성능이 제한되며, 기존 도메인 특화 모델들도 RTL(레지스터 전송 수준) 생성이나 EDA 툴 구동 등 워크플로우의 일부에만 집중해 왔다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>10개 반도체 코딩 벤치마크 전체에서 기반 모델 대비 평균 52.47%→70.93%(+18.46점)로 향상시키면서 출력 토큰은 평균 37.2% 줄인 27B 모델 실리콘코더 공개.</li>
+<li>산업 워크플로우를 소프트웨어 기능 단위로 조직한 "지식 트리"를 구축하고, 모델 성능 피드백으로 여러 차례 데이터 수집·과제 합성을 반복하는 데이터 플라이휠 설계.</li>
+<li>교사 모델(Kimi K3) 증류 후, 학생 모델 자신의 검증된 응답과 정답 기반 오류 수정(리페어) 궤적으로 추가 학습하는 2단계 학습법으로 증류 이후에도 성능이 계속 향상되도록 함.</li>
+</ul>
+<h2>방법론</h2>
+<p>반도체 설계를 6단계(제품/아키텍처, 공정/소자, 프론트엔드 설계, 검증/시뮬레이션, 합성/물리설계, 사인오프)로 나누고 CVA6, Amaranth, Yosys, KLayout 등 21개 오픈소스 칩 설계·EDA 패키지에 매핑한다. 각 패키지마다 사용자 가이드·코드·개발 기록(PR 등)을 기능별 노드로 정리한 지식 트리를 만들고, 보류된 검증 과제에서 모델이 틀리거나 불안정한 노드를 찾아 다음 라운드 데이터 수집을 유도한다. 과제는 코드 완성·디버깅·모듈 구현·전체 기능 구현의 4가지 유형으로 자동 생성되며, 정답과 대조 검증이 가능하도록 설계된다. 학습은 1단계에서 검증된 교사(Kimi K3) 시연을 증류하고, 2단계에서는 학생이 부분적으로만 푸는 과제에 대해 자기 생성 검증 응답으로, 전혀 못 푸는 과제에 대해서는 정답을 참고한(특권 정보) 오류 진단·수정 궤적으로 커리큘럼 학습을 수행한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>RTL, VHDL, Python 기반 HDL, SPICE 넷리스트, 설계 규칙 스크립팅 등을 다루는 10개 벤치마크(CVDP-static, VerilogEval-v2, VHDLBench, PyHDL-Eval, NetlistBench, Rule2DRC, ChipBench 등)에서 평가했다. 실리콘코더는 모든 벤치마크에서 기반 모델 Qwen3.8-27B를 능가했고, 약 100배 많은 파라미터를 가진 교사 모델 Kimi K3(2.8T)와 평균 점수 0.04점 차이로 대등했으며 5개 벤치마크에서는 이를 앞섰다. Gemini 3.0 Flash와 Claude Sonnet 5.0도 능가했다. 데이터 합성 요소(무작위 샘플링, 단일 노드만 사용, 코드만 사용, 검증 생략)를 각각 제거한 소거 실험에서 모든 제거가 성능을 낮췄으며, 특히 무작위 샘플링 대체 시 평균 9.04점 하락해 지식 트리 기반 노드 커버리지의 중요성을 보였다. 2단계 학습 소거에서도 단순 지속 학습만으로는 효과가 없었고(-0.45~0.00점), 자기선택 학습과 리페어 학습을 결합해야 최대 효과(+3.12점)가 나타났다.</p>
+<h2>한계점</h2>
+<p>단일 27B 모델만 학습했으며 다른 모델 크기나 기반 모델로의 일반화는 추후 과제로 남겼다(다만 저자들은 플라이휠과 학습 파이프라인 자체는 특정 아키텍처에 종속되지 않는다고 설명). 두 단계 모두 지도 미세조정(SFT)만 사용했으며, 모든 합성 과제가 자동 검증 가능하다는 점에서 검증 가능한 보상 기반 강화학습을 추가 적용하면 더 향상될 여지가 있다고 밝혔다.</p>
+<h2>시사점</h2>
+<p>업계 실무자가 실제로 사용하는 소프트웨어와 기능 단위로 학습 데이터를 조직화하면, 중간 규모 모델도 100배 큰 모델과 대등한 도메인 코딩 능력을 달성할 수 있음을 보여준다. 지식 트리를 더 많은 산업 소프트웨어로 확장하고, 다단계 에이전트형 설계 플로우에 플라이휠을 적용하는 것이 향후 자연스러운 발전 방향으로 제시된다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.09384" target="_blank" rel="noopener">huggingface.co/papers/2612.09384</a> · 2026-12-15</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

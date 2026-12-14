@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>내 로봇에서 당신의 로봇으로</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-15</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 65</span>
+    </div>
+    <h1 class="article-title">From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</h1>
+    <p class="article-title-ko">내 로봇에서 당신의 로봇으로: 로컬 경험을 이식 가능한 로봇 스킬로 전환하기</p>
+    <p class="article-sub">코딩 에이전트가 한 로봇에서 쌓은 개발 경험을 "플랫폼에 무관한 작업 스킬(task skill)"로 증류해 다른 로봇·시뮬레이터로 재학습 없이 이식하는 프레임워크 OpenSauce를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.17072" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.17072" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</li>
+<li><strong>저자</strong>: Peiyan Li, Tianyi Xia, Yunfan Lou 외 다수 (산업계·학계 공동 연구, Project Leader: Peiyan Li)</li>
+<li><strong>출처</strong>: arXiv:2612.17072v2 [cs.RO] (2026-12-11)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://robot-opensauce.github.io/">robot-opensauce.github.io</a>, <a href="https://robot-opensauce.com/">Skill Hub: robot-opensauce.com</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.17072">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코딩 에이전트가 한 로봇에서 쌓은 개발 경험을 "플랫폼에 무관한 작업 스킬(task skill)"로 증류해 다른 로봇·시뮬레이터로 재학습 없이 이식하는 프레임워크 OpenSauce를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 개발자가 특정 로봇에서 작업을 구현하고 디버깅하며 얻는 노하우(어떤 전략이 통하는지, 무엇이 실패 원인인지)는 보통 개발 로그나 개발자의 기억 속에만 남고 다른 랩, 다른 로봇으로 전달되지 않는다. 기존 VLA(Vision-Language-Action)나 WAM(World Action Model) 같은 학습 기반 접근은 새로운 로봇·카메라·장면에 적응하려면 매번 새 데모 수집과 GPU 파인튜닝이 필요해, 경험 전달이 모델 가중치에 묶여 있다는 한계가 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>코딩 에이전트가 쌓은 로봇 개발 경험을 "작업 스킬"이라는 명시적·해석 가능한 형태로 증류하여, 모델 가중치를 보완하는 경험 전달 수단으로 제안하고 검증함.</li>
+<li>작업 스킬(플랫폼 무관)과 환경 MCP(Model Context Protocol, 플랫폼 종속 인터페이스 설명)를 분리하는 OpenSauce 프레임워크를 설계함. 이를 통해 필요한 아티팩트 수가 작업 수×플랫폼 수가 아니라 작업 수+플랫폼 수로 줄어듦.</li>
+<li>시뮬레이터 간, 시뮬레이터→실제 로봇, 실제 로봇→실제 로봇 전이를 아우르는 "독립 배포 프로토콜"을 수립하고, 학습 기반 정책 및 적응 모델 교체 효과까지 비교 실험함.</li>
+<li>버전 관리된 스킬과 재현 기록(reproduction record)을 연결하는 오픈소스 공유 플랫폼(OpenSauce)을 공개함.</li>
+</ul>
+<h2>방법론</h2>
+<p>작업 스킬은 전략(작업 단계와 핵심 결정), 적용 조건(필요한 관측·장비 가정), 실패 유형과 그 수정 방법, 참조 코드로 구성된다. 환경 MCP는 특정 로봇/시뮬레이터가 제공하는 인터페이스(관측, 포즈 이동, 그리퍼 제어 등)와 좌표계·단위·동작 한계 같은 운영 조건을 기술한다. 증류 절차는 (1) 개발 세션(코드 버전, 실행 로그, 성공/실패 신호) 수집 → (2) 성공한 최종 해법에서 전략 추출 → (3) 실패 사례에서 실패 유형 추출 → (4) 적용 조건 도출 → (5) 플랫폼 종속 상수를 제거한 참조 코드 추상화 → (6) 개발자의 선택적 검토 순으로 진행된다. 적응(수신 측) 절차는 스킬의 적용 조건과 대상 환경 MCP를 대조해 충족/미충족/불확실 조건을 판단하고, 각 단계를 재사용·수정·재구현할지 결정한 뒤 참조 코드를 대상 인터페이스에 다시 연결하고, 실행 피드백으로 반복 개선한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>RoboDojo, RoboSuite, RLBench, RoboCasa, LIBERO 등 8개 시뮬레이션 플랫폼과 ARX LIFT3·AgileX NERO 2개의 실제 로봇을 대상으로 sim-to-sim, sim-to-real, real-to-real 전이를 평가했다. 스킬을 사용하면 적응 시간이 33.5~46.5%, 토큰 사용량이 29.8~47.7% 감소했고, 평균 테스트 성공률은 sim-to-sim에서 41.1%→93.3%, sim-to-real에서 30.0%→89.4%, real-to-real에서 30.0%→94.4%로 상승했다. 대표적인 VLA(π0.5)·WAM(FastWAM, 과제당 데모 1,000개·최대 406 GPU시간 학습)과 비교해 OpenSauce는 플랫폼 간 전이 성공률(100% vs 최대 61.3%)과 LIBERO-Plus 교란 환경에서의 일반화(83.3% vs 최대 70.7%) 모두에서 더 우수했고, 적응 비용은 100배 이상 저렴했다($0.88 vs $192). 저비용 오픈웨이트 모델(DeepSeek V4.1 Flash)로 스킬을 적응시켜도 성능을 크게 유지하면서 비용을 73.9% 절감할 수 있음을 보였다.</p>
+<h2>한계점</h2>
+<p>실제 로봇 실험이 NERO(타깃)·ARX LIFT3(소스) 단 두 종의 로봇에 국한되어 있으며, 양손 조작형 로봇이나 더 다양한 과제(정교한 손놀림 등)로의 확장이 필요하다. 또한 스킬 적응을 연구팀 내부에서만 수행해, 저자와 무관한 외부 개발자가 직접 스킬을 재현했을 때의 증거는 아직 부족하다. 스킬 형식과 증류 절차도 하나의 단순한 설계만 검토했고 최적 여부는 분석하지 않았으며, 현재 프로그램은 실행 중 VLA/WAM 같은 학습된 정책을 호출하지 않는다.</p>
+<h2>시사점</h2>
+<p>로봇 경험 전달을 모델 가중치가 아닌 사람이 읽을 수 있는 "스킬"로 포장함으로써, 재학습이나 추가 데이터 수집 없이도 코딩 에이전트가 경험을 랩 간·로봇 간에 재사용할 수 있다는 가능성을 보여준다. 저자들은 스킬이 가중치를 대체하기보다 보완하는 자원이 될 수 있으며, 스킬 증류 방식 자체가 모델 학습에서의 조기 종료·멀티태스크 학습·커리큘럼 학습과 유사한 설계 선택지를 가진다고 제안한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.17072" target="_blank" rel="noopener">huggingface.co/papers/2612.17072</a> · 2026-12-15</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

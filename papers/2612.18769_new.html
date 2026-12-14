@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>RSI-컴퍼스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-15</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 15</span>
+    </div>
+    <h1 class="article-title">RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</h1>
+    <p class="article-title-ko">RSI-컴퍼스: 자율 연구, 자기개선, 재귀적 자기개선 평가를 위한 확장 가능 프레임워크</p>
+    <p class="article-sub">AI 연구 에이전트가 스스로의 연구 경험을 통해 더 나은 연구자가 되고(자기개선, SI), 나아가 개선 자체의 속도까지 빨라지는지(재귀적 자기개선, RSI)를 누출 없이 측정하는 개방형 평가 프레임워크 RSI-Compass를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18769" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18769" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</li>
+<li><strong>저자</strong>: Hypervolve Team</li>
+<li><strong>출처</strong>: arXiv:2612.18769v1 [cs.AI] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://hypervolve-ai.github.io/rsi-compass/">https://hypervolve-ai.github.io/rsi-compass/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18769">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>AI 연구 에이전트가 스스로의 연구 경험을 통해 더 나은 연구자가 되고(자기개선, SI), 나아가 개선 자체의 속도까지 빨라지는지(재귀적 자기개선, RSI)를 누출 없이 측정하는 개방형 평가 프레임워크 RSI-Compass를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>프런티어 LLM 기반 에이전트가 장시간 자율 연구·개발(R&amp;D) 작업을 수행하기 시작했지만, 기존 평가는 두 갈래로 나뉘어 한계를 보인다. 자율 AI R&amp;D/과학적 발견 벤치마크는 연구 시스템 R을 고정(freeze)한 채 산출물 T만 채점하고, 반대로 에이전트 자기진화 벤치마크는 R을 진화시키되 짧고 단순화된 과제에 그쳐 실제 연구 복잡도나 성과의 전이·누적 여부를 검증하지 못한다. 저자들은 SI/RSI를 투기적 주장이 아닌 경험과학으로 전환하려면 (1) 목표물(T) 개선과 시스템(R) 개선의 혼동, (2) 진화에 쓰인 과제에 대한 과적합, (3) 통제되지 않은 2차(재귀적) 가속 주장이라는 세 가지 난제를 해결해야 한다고 지적한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>연구 능력(Tier 0, R0→T), 진화 능력(Tier 1 SI, R0→R1), 재귀 능력(Tier 2 RSI, 고정된 이중분기 Difference-in-Differences 프로토콜)의 3단계로 자기개선 역량을 분리하는 평가 체계를 제시.</li>
+<li>과제 전이 거리(Base·Near·선택적 Cross-gap) 축을 재귀 깊이 축과 직교시켜, 전이 가능한 방법론과 과적합을 구분.</li>
+<li>모델 사후학습, 멀티모달 학습 레시피, 에이전트 하네스 엔지니어링, AI4S(과학을 위한 AI) 등 5개 과제군·10개 장시간(2~8시간) 연구 과제로 구성된 v0.1 벤치마크 스위트를 컨테이너화된 검증 및 독립 정책 감사와 함께 공개.</li>
+<li>6개 프런티어 연구 시스템과 3가지 자기진화 패러다임(Skills Evolve, HyperAgents, Hill Climb)을 평가.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 시행은 내부 루프(고정된 R 스냅샷이 2~8시간 예산 내에서 목표물 T를 생성하고 독립 검증기 + LLM 정책 감사로 채점)와 외부 루프(허용된 경험 E만으로 R을 진화시켜 불변 스냅샷 R1, R2를 생성하되 평가 과제에는 블라인드)로 분리된다. 동일 연구군 내에서 Base 과제로 진화시키고 짝지어진 Near-transfer 과제로 평가함으로써 과제별 땜질과 일반화 가능한 방법론을 구분한다. Tier 2는 진화된 시스템(R1)과 미진화 통제군(R2(0))을 동일 예산으로 비교하는 이중분기 통제 설계를 사용한다. 세 가지 외부 루프 패러다임은 모두 연구자의 기반 모델 가중치(MR)는 고정한 채 스킬/메모리(M_R) 또는 하네스(HR)만 갱신한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Tier 0에서는 Claude Code 계열 5종(Opus 5.5<em>, GLM 5.3 Flash, DeepSeek V4.1 Flash 1017, Kimi K3.1 Pro, Gemini 4 Neon)과 Codex 계열 GPT-6.2 Sol을 10개 과제 전부에서 평가한 결과, 단일 시스템이 모든 영역을 지배하지 않았다(Gemini 4 Neon이 6/10 과제에서 1위, GPT-6.2 Sol·Opus 5.5</em>·DeepSeek V4.1이 각각 특정 영역에서 1위). Tier 1에서는 중간 수준 기반 시스템(GLM 5.3 Flash)에 외부 루프 진화를 적용한 결과, 10/10 과제에서 자기 개선(최대 +15.55점)이 나타났고 15개 근접전이 사례 중 13개에서 긍정적 전이(최대 +11.89 스피어만 점수)를 보여 더 강한 정적 프런티어 시스템을 능가하기도 했다. 다만 구조적 탐색 기반 진화(HyperAgents, Hill Climb)는 Decision20K에서 변동성을 크게 줄이는 등 이득을 주지만, 멀티모달 목표 모델이 커지면 음의 전이(−2.82~−5.59점)를 일으켰고, 환경에 결합된 하네스 과제에서는 실행 환경이 바뀌면 이득이 약화되었다.</p>
+<h2>한계점</h2>
+<p>현재 v0.1의 세 가지 외부 루프 기법은 모두 연구자의 모델 가중치(MR)가 아닌 스킬·하네스만 갱신하며, 가중치 수준의 모델 진화는 다루지 않는다. Tier 2 RSI의 실제 이중분기 실험과 다회차(R0→R1→R2→...) 동역학 검증도 아직 완료되지 않았고(향후 과제로 명시), 더 강한 기반 시스템이나 비용 매칭 통제군에서의 결과, Cross-gap 범위 확장, 모델·하네스 공동 최적화 등도 추후 연구로 남겨져 있다.</p>
+<h2>시사점</h2>
+<p>자기개선/재귀적 자기개선을 과장된 주장이 아니라 통제된 실험으로 검증할 수 있는 인프라를 제공함으로써, 향후 에이전트 연구 시스템의 발전 속도와 안전성을 가늠하는 핵심 척도가 될 수 있다. 특히 "진화 방식에 따라 전이 효과가 상반된다"는 발견은 자기개선 알고리즘 설계 시 공격적 구조 탐색보다 보수적인 지식 증류가 더 안정적일 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18769" target="_blank" rel="noopener">huggingface.co/papers/2612.18769</a> · 2026-12-15</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,118 @@
+<meta charset="UTF-8">
+<title>트랙 액션 모델</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-16</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 27</span>
+    </div>
+    <h1 class="article-title">Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy</h1>
+    <p class="article-title-ko">트랙 액션 모델: 3D 포인트 트래커를 범용 조작 정책으로 재활용하기</p>
+    <p class="article-sub">사전학습된 비디오 디퓨전 기반 3D 포인트 트래커를 그대로 재활용해, 단일 RGB-D 관측과 언어 지시만으로 장면의 미래 움직임과 로봇 행동을 동시에 예측하는 범용 조작 정책 Track Action Model(TAM)을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.22942" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.22942" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy</li>
+<li><strong>저자</strong>: Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh (KAIST AI, Queen Mary University of London; Seungryong Kim과 Changjae Oh은 교신저자)</li>
+<li><strong>출처</strong>: arXiv:2612.22942v1 [cs.CV] (2026년 12월 14일)</li>
+<li><strong>프로젝트 페이지</strong>: https://cvlab-kaist.github.io/TAM</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.22942">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>사전학습된 비디오 디퓨전 기반 3D 포인트 트래커를 그대로 재활용해, 단일 RGB-D 관측과 언어 지시만으로 장면의 미래 움직임과 로봇 행동을 동시에 예측하는 범용 조작 정책 Track Action Model(TAM)을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 조작 정책이 다양한 환경과 작업에 일반화되려면 장면 이해와 행동 생성을 긴밀히 연결해야 하지만, 이를 가능하게 할 만큼 풍부한 (관측, 행동) 짝 데이터를 대규모로 모으기는 어렵다. 이 때문에 비전-언어 모델이나 비디오 생성 모델 같은 대규모 사전학습 자원으로부터 지식을 전이하려는 시도가 이어져 왔다. 그러나 비디오 생성으로 미래 RGB를 직접 예측해 행동을 유도하는 방식은 시각적으로는 그럴듯해도 기하학적·물리적 정합성을 보장하지 않으며, 3D 포인트 궤적은 미래의 장면 변화를 초기 장면 기하와 직접 연결할 수 있지만 기존 연구들은 이 모션 잠재표현과 초기 기하 사이의 대응관계를 행동 예측에 명시적으로 활용하지 못했다는 한계가 있다. 저자들은 기존에 참조 프레임에 앵커링된 구조로 3D 포인트를 추적하는 비디오 디퓨전 트랜스포머 기반 트래커(TrackCraft3R)가 이러한 초기 장면-미래 움직임 정합을 이미 내재하고 있다는 점에 착안했다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>비디오 디퓨전 기반 3D 트래커를 모션 예측과 행동 학습을 공동 학습시켜 조작 정책으로 전환하는 TAM을 제안</li>
+<li>모션 잠재표현을 초기 장면 기하 및 로봇 상태와 결합하는 참조 기반(reference-based) 행동 readout 구조를 제안</li>
+<li>실제 환경에서의 제로샷 전이와 소수 시연(10개)만으로의 공간적 일반화를 실증</li>
+<li>공동 학습을 지원하기 위해 밀집 3D 트랙과 로봇 행동이 정밀하게 정렬된 4만 개의 합성 시연 데이터셋을 구축</li>
+</ul>
+<h2>방법론</h2>
+<p>TAM은 초기 RGB-D 관측(I0, D0)과 지시문 l을 받아, 깊이를 역투영해 얻은 초기 포인트맵 P0을 기준으로 K+1개 프레임에 걸친 장면 모션을 예측한다. 기반이 되는 TrackCraft3R은 실제 관측된 미래 프레임들로부터 추적을 수행하지만, TAM은 이 미래 프레임 잠재표현을 학습 가능한 잠재표현으로 대체하여 미래 RGB 없이 초기 장면만으로 모션을 예측하도록 바꾼다. 언어 지시는 크로스 어텐션으로 주입되어, 비디오 디퓨전 백본이 지시에 맞는 모션 잠재표현 {Z_k}를 출력한다.</p>
+<p>행동 헤드는 이 모션 잠재표현을 현재 기하(P0) 및 초기 로봇 상태와 결합해 "참조 정렬 포인트 토큰"을 만든다. 먼저 마스크 헤드와 그라운딩 포인트 토크나이저가 지시문에 따라 물체(obj)·목적지(dst)·그리퍼(grp) 관련 지점을 선별하고, 각 지점의 현재 위치와 미래 모션 정보를 그룹 임베딩과 함께 결합해 포인트 토큰을 구성한다. 초기 로봇 상태로 조건화된 행동 쿼리 토큰이 언어 잠재표현에 먼저 크로스 어텐션한 뒤, 포인트 토큰들에 포인트 크로스 어텐션, 프레임 간 시간적 셀프 어텐션을 차례로 적용해 각 프레임의 행동 잠재표현 h_k를 얻는다. 이로부터 TCP(도구 중심점) 목표 위치는 초기 장면 포인트들의 가중 평균에 학습된 오프셋을 더해 예측하고, 회전은 6차원 표현으로, 그리퍼 개폐는 시그모이드 확률로 각각 별도 헤드가 예측한다.</p>
+<p>학습은 트랙 손실(변위·가시성), 행동 손실(TCP 위치·회전·그리퍼), 그라운딩 손실(마스크)을 가중합한 하나의 목표로 모션 예측과 행동 예측 표현을 동시에 업데이트한다. 사전학습 데이터는 MuJoCo 시뮬레이터에서 MolmoSpaces 자산과 Franka FR3 로봇팔 + Robotiq 2F-85 그리퍼로 생성한 4만 개 성공 에피소드(1.8만 장면, 2.1천 하우스, 407개 물체, 58개 카테고리)로, 모든 유효 깊이 픽셀의 표면 지점이 시뮬레이터 상태로부터 정밀하게 추적되어 로봇 행동과 함께 정렬되어 있다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>TAM은 TrackCraft3R 체크포인트에서 LoRA(rank 128)와 행동 헤드만 학습시키고, 기본 백본·인코더·트랙 헤드는 고정한 채 적응시킨다.</p>
+<p>제로샷 실측 실험에서는 Franka Emika Panda 팔과 Robotiq 그리퍼를 사용해, 가림(occlusion), 색상·형태가 유사한 방해물 속 그라운딩, 다양한 파지 방향이 필요한 얇은 물체, 회전 타이밍이 중요한 따르기(pouring) 등 네 가지 과제군에서 비디오 생성+행동 계획 파이프라인인 NovaFlow, 170만 개 합성 전문가 궤적으로 학습한 VLM 기반 정책 MolmoBot과 비교했다. TAM은 모든 과제군에서 최고 점수를 기록했다(가림 70% vs 30%/20%, 그라운딩 100% vs 45%/0%, 얇은 물체 80% vs 70%/5%, 따르기 90% vs N/A/15%).</p>
+<p>소수 시연 적응 실험에서는 사전학습에 없던 두 새 과제(경첩 구조의 Open Toolbox 열기, 두 블록 위에 막대를 걸치는 Build Bridge)에 대해 10개의 시연만으로 DP, DP3, 3PoinTr, μ0, π0.5와 비교했다. 시연과 유사한 배치(Demo)뿐 아니라 중간 정도(Mod.)·크게 변화된(Large) 배치, OOD 배치에서도 TAM이 가장 높은 성공률을 보였으며, 다른 방법들은 Large/OOD 설정에서 대부분 실패했다. 궤적 예측 오차(ADE/FDE/DTW/중심 오차) 지표에서도 TAM이 3PoinTr, μ0보다 낮은 오차를 기록했다.</p>
+<p>공동 학습의 효과를 검증한 소거 실험에서는 행동 손실만 사용(Action-only, 25%), 모션 사전학습 후 행동만 미세조정(2-stage, 55%), 트랙·행동 손실을 함께 학습(Joint=TAM, 95%)을 비교해, 행동 학습 중에도 밀집 트랙 감독을 유지하는 것이 모호한 지시 상황에서의 정확한 타겟 선택에 결정적임을 보였다. 또한 Joint 학습은 학습이 진행될수록 모션 예측 오차(Object ADE)가 감소하는 반면 2-stage는 오히려 증가해, 행동 학습이 모션 예측 품질을 저하시킬 수 있음을 시사했다.</p>
+<p>SimplerEnv WidowX 벤치마크로의 제로샷 전이 실험에서는, Franka FR3 기반 합성 데이터로만 학습했음에도 실제 로봇 데이터(OXE/Bridge)로 학습한 RT-1-X, OpenVLA, Octo, RoboVLM, SpatialVLA 등과 대등한 평균 성공률(32.3%)을 보였고, 비교 대상 중 가장 높은 파지 성공률(72.9%)을 기록했다.</p>
+<h2>한계점</h2>
+<p>TAM은 3D 기하에 예측을 정박(ground)시키기 위해 RGB-D 입력이 반드시 필요하며, 현재는 개루프(open-loop) 방식으로 전체 행동 시퀀스를 한 번에 실행하기 때문에 폐루프(closed-loop) 재계획 기능은 향후 과제로 남아 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 비디오 생성 모델의 내부 표현을 직접 행동 생성에 활용하는 기존 흐름과 달리, "비디오 디퓨전 기반 3D 추적기"라는 보다 구조화된 사전학습 표현을 재활용함으로써 미래 RGB 이미지 재구성 없이도 기하학적으로 일관된 모션-행동 결합을 달성할 수 있음을 보여준다. 밀집 트랙 감독을 행동 학습 내내 유지하는 공동 학습 전략이 모호한 지시 상황에서의 강건성과 소수 시연 적응력을 크게 끌어올린다는 소거 결과는, 향후 범용 조작 정책 설계에서 "모션 예측과 행동 예측을 분리하지 않고 공유 표현으로 묶는 것"이 중요한 설계 원칙이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.22942" target="_blank" rel="noopener">huggingface.co/papers/2612.22942</a> · 2026-12-16</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>코그로우</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-16</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 24</span>
+    </div>
+    <h1 class="article-title">CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks</h1>
+    <p class="article-title-ko">코그로우: 장기 호라이즌 과제 정복을 위한 에이전틱 공진화</p>
+    <p class="article-sub">대규모 사전학습 모델 기반의 상위 플래너와 저수준 컨트롤러가 서로의 능력에 맞춰 함께 진화하도록 만든 자기진화(self-evolving) 프레임워크 CoGrow를 통해, 희소 보상과 긴 수행 시간을 특징으로 하는 장기 과제(long-horizon task)에서 기존 최강 베이스라인 대비 큰 폭의 성능 향상을 달성한 연구.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18192" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18192" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks</li>
+<li><strong>저자</strong>: Kaichen He, Siyuan Cao, Zihao Wang, Yitao Liang, Zilong Zheng, Yiwu Zhong (베이징대학교 지능과학기술학원·국가 범용 AI 중점연구실, 베이징 범용인공지능연구원)</li>
+<li><strong>출처</strong>: arXiv:2612.18192v1 [cs.RO] (2026년 12월, 정확한 일자는 논문에 명시되지 않음)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/PKU-VaLuE-Lab/CoGrow">github.com/PKU-VaLuE-Lab/CoGrow</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18192">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>대규모 사전학습 모델 기반의 상위 플래너와 저수준 컨트롤러가 서로의 능력에 맞춰 함께 진화하도록 만든 자기진화(self-evolving) 프레임워크 CoGrow를 통해, 희소 보상과 긴 수행 시간을 특징으로 하는 장기 과제(long-horizon task)에서 기존 최강 베이스라인 대비 큰 폭의 성능 향상을 달성한 연구.</p>
+<h2>배경 및 문제의식</h2>
+<p>마인크래프트형 아이템 획득, 로봇 조작처럼 보상이 희소하고 한 단계라도 실패하면 전체 과제가 실패하는 장기 과제에서는, 대규모 사전학습 모델을 활용한 상위 플래너가 과제를 여러 스킬(skill)로 분해하고, 이를 실행하는 하위 컨트롤러(학습 정책, 프로그램, 도구 등)를 호출하는 계층적 구조가 널리 쓰인다. 그러나 플래너가 제안하는 스킬의 세분화 수준(granularity)이 실제 컨트롤러의 역량과 어긋나는 경우가 많다는 점이 문제다. 스킬이 너무 거칠면(coarse) 컨트롤러가 학습하기 어렵고, 반대로 너무 잘게 쪼개면(fine) 플래너가 관리해야 할 전환·분기가 늘어나 계획 자체가 어려워진다. 기존 연구들은 플래너를 고정한 채 컨트롤러만 학습시키거나, 반대로 컨트롤러를 고정한 채 플래너(스킬 선택·실행 순서)만 개선하는 식으로 한쪽만 갱신해왔고, 이 때문에 플래너의 요구와 컨트롤러의 실제 능력 사이에 구조적 불일치가 계속 남는다는 것이 저자들의 핵심 문제의식이다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>플래너와 컨트롤러가 폐루프(closed-loop) 과제 실행을 통해 서로의 능력에 맞춰 협력적으로 적응·진화하는 에이전틱 공진화 프레임워크 CoGrow를 제안.</li>
+<li>공진화의 핵심 메커니즘으로 "병목(bottleneck) 유도" 방식을 설계: 과제 실행 중 성공률이 낮아 전체 진행을 가로막는 병목 스킬을 식별하고, 우선 해당 컨트롤러를 강화학습으로 집중 개선하며, 그래도 학습이 정체되고 실패가 지속되면 플래너가 스킬 트리 자체를 개편(재구성)하도록 함.</li>
+<li>마인크래프트(Minecraft), Craftax, RoboCasa라는 서로 다른 성격의 세 환경(오픈월드 게임, 장기 목표형 게임, 로봇 조작 시뮬레이션)에서 프레임워크의 효과를 검증하고, 스킬 조직 방식과 병목 중심 학습 전략의 기여도를 분석하는 ablation(제거) 실험을 수행.</li>
+</ul>
+<h2>방법론</h2>
+<p>CoGrow는 과제를 플래너 실행 트리(harness) G와 컨트롤러 집합 Π 간의 상호작용으로 정식화한다. 플래너는 Pei et al.(2013)의 아이디어에서 착안해, 스킬들을 트리 구조로 조직하는 "실행 가능한 하니스"로 구현된다. 트리의 리프(leaf) 노드는 하나의 컨트롤러가 달성해야 할 국소 목표를 지정하고, 내부 노드는 두 가지 방식으로 스킬을 결합한다: 순차 실행을 뜻하는 SeqAnd(여러 하위 스킬을 순서대로 모두 실행)와, 조건부 분기를 뜻하는 Xor(환경 피드백에 따라 여러 하위 스킬 중 하나로 라우팅). 사전학습된 대형 비전-언어 모델(VLM)이 이 트리를 제안·수정하되, 모델 자체의 가중치는 동결된 상태로 유지된다. 반면 컨트롤러는 관측과 스킬 지시를 입력받아 실제 행동을 출력하는 학습 가능한 정책으로, PPO를 이용한 온라인 강화학습으로 가중치가 갱신된다.</p>
+<p>전체 루프는 다음과 같이 진행된다. 먼저 현재 트리와 컨트롤러들로 폐루프 롤아웃을 수행해 스킬 진입 상태, 완료 결과, 실패 궤적 등 실행 증거를 수집한다. 이 증거를 바탕으로 과제 완수를 가로막는 "병목 스킬"을 식별하고, 최근 진입 상태들을 모아둔 체크포인트 버퍼에서 초기 상태를 샘플링해 해당 컨트롤러만 국소적으로 집중 학습시킨다. 컨트롤러 개선이 정체되고도 실패가 반복되면, 플래너가 현재 스킬 노드를 그대로 유지(Keep)하거나, 순차적 하위 스킬로 분해(SeqAnd)하거나, 조건부 분기로 재구성(Xor)하는 세 가지 선택지 중 하나를 택해 트리를 개정한다. 개정된 스킬에 대해서는 해당 컨트롤러가 새로 학습을 진행하며, 개정이 실제로 과제 성능을 높이는지는 전후 비교를 통해 검증한 뒤 수용 여부가 결정된다. 이러한 과정을 반복함으로써 플래너의 과제 분해 granularity와 컨트롤러의 실제 역량이 서로 맞춰지며 공진화한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>세 가지 환경에서 평가가 이루어졌다. 마인크래프트(MineStudio 기반, 30개 장기 아이템 획득 과제, 모든 방법이 동일한 사전학습 STEVE-1 컨트롤러로 시작)에서 CoGrow는 컨트롤러를 동결한 채 플래너만 진화시켜도 52.8%의 평균 성공률을 달성했고(기존 특화 베이스라인들과 대등 이상), 컨트롤러까지 함께 진화시키면 58.6%로 최강 베이스라인(MineEvolve, 53.6%) 대비 9.3%의 상대적 향상을 보였다. Craftax(4개 장기 목표, 컨트롤러를 처음부터 학습)에서는 평균 40.13%의 성공률로, 최강 베이스라인(PPO-RNN 등, 22.68%) 대비 76.9%의 상대적 향상을 기록했다. RoboCasa 로봇 조작 과제(전자레인지, 서랍, 스토브, 커피머신 등 9개 과제)에서는 평균 72.36%의 성공률로, 사람이 직접 설계한 사전 지식(prior)을 사용하는 최강 베이스라인(PPO+prior, 59.62%) 대비 21.4%의 상대적 향상을 보였다. 흥미로운 발견으로, CoGrow는 "서랍 닫기"처럼 사람에게는 단일 동작처럼 보이는 스킬도 손잡이에 다가가기, 접촉하기, 밀어 닫기 등 더 세분화된 단계로 자동 재구성하는 것이 컨트롤러 학습에 유리함을 보였다. Ablation 결과, 스킬 경계를 고정하지 않고 적응적으로 개정하는 것이 사람이 설계한 고정 구조나 기존 강한 사전 지식(SCALAR 기반) 대비 우수했으며, 트리 기반(SeqAnd/Xor) 하니스가 단순 선형 체인이나 자유도가 지나치게 높은 코드 기반 하니스보다 동일한 개정 예산 하에서 더 효과적이었다.</p>
+<h2>한계점</h2>
+<p>논문에서 명시적으로 별도의 "한계점" 절로 제시된 내용은 찾아보기 어려우며(논문에 명시되지 않음), 본문 내용을 바탕으로 유추할 수 있는 한계는 다음과 같다. 플래너 역할을 하는 대형 비전-언어 모델의 가중치는 동결된 채로 사용되므로, 모델 자체의 추론 능력 한계를 넘어서는 트리 개정은 기대하기 어렵다. 또한 병목 식별과 트리 개정, 컨트롤러의 온라인 PPO 학습을 반복하는 구조상 상당한 횟수의 폐루프 롤아웃과 VLM 호출이 필요해 계산 비용이 크며, 검증은 마인크래프트·Craftax·RoboCasa라는 시뮬레이션 환경에 한정되어 실제 물리 로봇 등 더 복잡한 실세계 환경으로의 일반화는 추가 검증이 필요하다.</p>
+<h2>시사점</h2>
+<p>CoGrow는 플래너(기호적 과제 분해)와 컨트롤러(파라메트릭 신경망 학습)를 별개로 개선하던 기존 관행에서 벗어나, 실행 중 드러나는 병목을 공통의 신호로 삼아 두 구성요소를 같은 루프 안에서 맞물려 진화시킬 수 있음을 보여준다. 이는 코딩 에이전트/계획 에이전트와 파라메트릭 학습을 결합하는 에이전틱 솔루션 설계에 있어, 스킬의 분해 수준을 고정된 설계 선택이 아니라 실행 피드백에 따라 동적으로 조정 가능한 대상으로 다룰 수 있음을 시사하며, 게임형 환경부터 로봇 조작까지 폭넓게 적용 가능한 일반적인 공진화 틀을 제시했다는 점에서 후속 연구의 출발점이 될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18192" target="_blank" rel="noopener">huggingface.co/papers/2612.18192</a> · 2026-12-16</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

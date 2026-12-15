@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>오픈피직스-벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-16</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 94</span>
+    </div>
+    <h1 class="article-title">OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</h1>
+    <p class="article-title-ko">오픈피직스-벤치: 물리학 프론티어에서의 자율 AI 연구 측정</p>
+    <p class="article-sub">정답이 알려지지 않은 물리학의 미해결(open) 연구 문제 41개와 재현 과제 9개, 총 50개 과제로 구성된 벤치마크 OpenPhysics-Bench를 통해, 자율 AI 에이전트가 실제로 물리학의 과학적 지식 경계를 얼마나 전진시킬 수 있는지를 프로그램적으로 검증 가능한 방식으로 측정한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18501" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18501" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</li>
+<li><strong>저자</strong>: Yixiong Chen 등 60여 명 (Johns Hopkins University, UC San Diego, Stanford University, Cornell University, UC Berkeley, Harvard University 등 다수 기관 공동 저술, OpenRSI Foundation 주도)</li>
+<li><strong>출처</strong>: arXiv:2612.18501v1 [cs.AI] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: 리더보드 및 trajectory 공개 페이지(https://openrsi.foundation/openrsi-physics/), 코드(https://github.com/OpenRSI-Foundation/openphysics-bench), 과제 데이터셋(HuggingFace, gated)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18501">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>정답이 알려지지 않은 물리학의 미해결(open) 연구 문제 41개와 재현 과제 9개, 총 50개 과제로 구성된 벤치마크 OpenPhysics-Bench를 통해, 자율 AI 에이전트가 실제로 물리학의 과학적 지식 경계를 얼마나 전진시킬 수 있는지를 프로그램적으로 검증 가능한 방식으로 측정한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 AI 에이전트는 문헌 검색, 코딩 환경, 계산 도구를 갖추고 몇 시간에 걸쳐 후보 해를 탐색하고 다듬는 방식으로 과학 연구를 수행할 수 있는 잠재력을 보여주고 있다. 수학, 머신러닝, 이론과학 분야에서는 이미 미해결 문제에 대한 AI의 기여를 평가하는 벤치마크들이 등장했지만, 물리학 전 분야를 아우르며 "정답을 모르는 상태에서 과학적 진전을 어떻게 검증할 것인가"라는 근본적인 질문에 답하는 체계적인 평가 틀은 부재했다. 저자들은 이 문제를 해결하기 위해, 기존 문헌이나 검증된 결과를 "연구 기준점(research reference)"으로 고정하고, 에이전트가 이를 얼마나 능가하는지를 프로그램적 검증기(verifier)로 측정하는 방식을 제안한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>7개 물리학 하위분야</strong>(양자정보, 응집물질, 패킹·기하학, 고전역학, 유체·중력, 원자·분자·광학(AMO), 수리물리학)에 걸친 50개 과제(미해결 41개 + 재현 9개)로 구성된 OpenPhysics-Bench를 제시.</li>
+<li>각 과제에 대해 문헌 기반 <strong>연구 기준점</strong>을 고정하고, 유효 제출(L0)부터 기준 달성(L1), 문헌 결과 일치(L2), 문헌 결과 개선(L3), 사전 설정된 발전 목표 달성(L4)까지 5단계의 <strong>연구 마일스톤</strong>과 연속 점수 체계를 설계.</li>
+<li>엄밀한 해석적 증명, 구간 산술, 최적화 인증서, SAT 증명, Lean 4 형식 검증, 독립적 수치 재계산, 무작위 대수적 항등식 검정 등 <strong>문제 성격에 맞춘 다양한 프로그램적 검증 방법</strong>을 적용.</li>
+<li>43명의 분야 전문가 검토, 적대적(adversarial) 검증기 테스트(1,482개 케이스), 연구 트레일(trajectory) 감사라는 <strong>3중 검증 절차</strong>로 과제 품질과 채점기 신뢰성을 담보.</li>
+<li>20개의 모델-하네스 조합에 대해 1,200건의 자율 연구 실행을 수행하고, 그 결과 독립 검증을 거친 <strong>35건의 새로운 과학적 결과</strong>(양자 오류정정 부호 거리 개선, 3체 궤도의 엄밀한 존재 증명, Maxwell 추측을 넘어서는 5전하 평형점 구성 등)를 도출.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 과제는 과학적 질문과 제약조건, 문헌에서 가져온 고정된 연구 기준점(reference), 평가 기준, 그리고 프로그램적 검증기로 구성된다(Harbor 포맷 사용, Codex CLI·Claude Code 등 기존 에이전트 하네스와 호환). 에이전트는 연구 방법과 사용할 오픈소스 계산 도구를 자유롭게 선택할 수 있으며, 검증기는 평가뿐 아니라 에이전트가 스스로 해를 점검·개선하는 연구 도구로도 활용된다. 점수는 milestone별 상한(10/15/20/50/100점)을 두고, 검증된 결과량 q를 과제별 함수 π_T(q)로 표준화 점수에 매핑한 뒤 상한으로 cap을 씌우는 방식(p = min(c_ℓ, π_T(q)))으로 산출된다. 과제 난이도를 낮추기 위한 축소판(Lite, 20개 과제)도 함께 제공한다. 검증 신뢰성 확보를 위해 (1) 48개 후보 문제를 과학적 중요도·검증 가능성 기준으로 사전에 걸러내는 전문가 검토, (2) 유효/무효 제출을 모두 넣어 검증기의 강건성을 시험하는 적대적 테스트, (3) 문헌 컷오프 준수 및 모델 정체성 등을 확인하는 트레일 감사를 수행한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>OpenAI, Anthropic, Google 등 20개의 모델-하네스 조합(GPT-6.2 Astra/Sol, Claude Fable 5.2, Opus 5.5, Gemini 4 Neon 등)을 대상으로, 과제당 6시간·CPU 8코어·메모리 30GB의 표준 예산 하에 총 1,200회의 자율 연구 실행을 수행했다. GPT-6.2 Astra가 Full 벤치마크에서 최고점(50.9점)을 기록했고 Claude Fable 5.2(45.9점)가 뒤를 이었으며, 상위 10개 조합 모두 OpenAI·Anthropic·Google 계열이었다. 에이전트들은 41개 미해결 과제 중 30개에서 기존 연구 기준을 능가했고, 12개 과제에서는 사전 설정된 발전 목표(L4)까지 달성했다. 연구 진전은 엄밀한 증명·인증된 계산(58.0%가 L3+ 도달)에서 새로운 구성·최적화(36.9%, 37.5%)보다 더 성공적이었다. 상위 6개 에이전트 기준 개선의 78%가 첫 1시간 내에 발생했으며, 추론 비용과 성능 간 상관관계는 중간 수준(Spearman's ρ=0.43)에 그쳐 비용 대비 효율에 상당한 편차가 있었다(예: GPT-6.2 Sol은 Astra의 약 1/3 비용으로 비교적 높은 점수 달성). 부가적으로, 이 실험 과정에서 독립 검증과 문헌 대조를 거쳐 35건의 새로운 과학적 결과(예: 밀도 0.2516의 희박 주기적 구 패킹, 뉴턴 3체 문제의 신규 주기 궤도 존재 증명, Maxwell 추측(16개)을 넘어서는 18개의 평형점을 갖는 5전하 구성, 양자 오류정정 부호표 20개 항목의 최소 거리 개선)를 확인했다.</p>
+<h2>한계점</h2>
+<p>논문에 "한계점"을 별도로 명시한 절은 없으나, Discussion에서 다음과 같은 제약을 언급한다. 에이전트는 엄밀한 증명이나 인증된 계산에는 비교적 강하지만 새로운 구성이나 최적화가 필요한 문제에서는 상대적으로 취약하며, 생산적인 연구 방향을 조기에 식별하는 능력과 효과적인 구성·최적화 전략 개발은 여전히 향후 에이전트가 해결해야 할 과제로 남아 있다. 또한 현재 벤치마크는 프로그램적으로 검증 가능한 문제로 범위가 제한되어 있어 실험물리학이나 에이전트 스스로 문제를 설정하는(autonomous problem formulation) 연구로는 아직 확장되지 않았다. 어떤 에이전트도 25점 이상의 점수를 과제당 12달러 미만 비용으로 달성하지 못해, 비용 효율성 측면에서도 개선의 여지가 크다.</p>
+<h2>시사점</h2>
+<p>이 연구는 정답이 알려지지 않은 실제 연구 문제에서도 문헌 기준점과 프로그램적 검증기를 결합하면 AI의 과학적 기여도를 신뢰성 있게 측정할 수 있음을 보여준다. 나아가 벤치마크 수행 과정 자체에서 다수의 독립 검증된 신규 과학적 결과가 발견되었다는 점은, 이러한 검증 가능한 미해결 문제 모음이 AI 연구 역량의 측정 도구인 동시에 실제 과학적 발견의 통로로 기능할 수 있음을 시사한다. 저자들은 OpenPhysics-Bench를 물리학자들과의 협업을 통해 새로운 미해결 문제와 갱신된 연구 기준으로 지속적으로 확장되는 벤치마크로 발전시키고자 한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18501" target="_blank" rel="noopener">huggingface.co/papers/2612.18501</a> · 2026-12-16</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

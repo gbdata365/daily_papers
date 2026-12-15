@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>ArcheOne-3D</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-16</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 69</span>
+    </div>
+    <h1 class="article-title">ArcheOne-3D: Grounding Any 3D Object in the Wild</h1>
+    <p class="article-title-ko">ArcheOne-3D: 야생 환경에서 임의의 3D 객체 그라운딩하기</p>
+    <p class="article-sub">ArcheOne-3D는 이미지와 자연어 지시만으로 실제 환경(in-the-wild) 속 임의의 3D 객체를 직접 찾아내 메트릭 3D 바운딩 박스로 출력하는 "3D-네이티브" 멀티모달 대형언어모델(MLLM)이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.19038" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.19038" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: ArcheOne-3D: Grounding Any 3D Object in the Wild</li>
+<li><strong>저자</strong>: Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai (Huazhong University of Science and Technology, ArcheOne AI)</li>
+<li><strong>출처</strong>: arXiv:2612.19038v1 [cs.CV] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://ArcheOne-AI.github.io/ArcheOne-3D">ArcheOne-AI.github.io/ArcheOne-3D</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.19038">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>ArcheOne-3D는 이미지와 자연어 지시만으로 실제 환경(in-the-wild) 속 임의의 3D 객체를 직접 찾아내 메트릭 3D 바운딩 박스로 출력하는 "3D-네이티브" 멀티모달 대형언어모델(MLLM)이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 MLLM들은 주로 2D 이미지-언어 이해에 특화되어 있어, 로봇 조작이나 자율주행처럼 물리 세계와 상호작용해야 하는 공간 지능(spatial intelligence) 과제에는 한계가 있다. 단안(monocular) 3D 객체 그라운딩은 단일 이미지에서 지시된 객체를 메트릭 3D 공간에 위치시키는 과제로, 기존 전문 3D 탐지기들은 정확하지만 자연어 지시를 이해하지 못해 유연성이 떨어진다. 반대로 기존 MLLM 기반 3D 탐지 방식들은 먼저 2D 영역을 찾은 뒤 이를 3D로 "끌어올리는(lifting)" chain-of-sight 방식에 의존하기 때문에, 실제 타깃 식별은 여전히 2D 평면에서 이루어지고 3D 지오메트리와의 통합이 약하다. 또한 명시적 범주 라벨 없이 암묵적 의도(상식 추론)나 다른 객체와의 공간적 관계로 타깃을 지정해야 하는 경우, 기존 방법들은 잘 대응하지 못한다. 저자들은 대규모의 지시 기반 3D 그라운딩 데이터가 부족한 것이 이러한 능력 실현을 가로막는 핵심 병목이라고 본다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>ArcheOne-3D-Data</strong>: 858K개의 이미지와 대응 깊이맵, 469만 개의 3D 박스, 13.5K개 객체 범주를 아우르는 대규모 단안 3D 그라운딩 데이터셋을 구축했다. 라벨/2D 프롬프트 기반의 전통적 과제뿐 아니라 범주 인지형, 범주 무관형, 지식 기반 추론형, 공간 관계 추론형 등 네 가지 자연어 지시 기반 그라운딩 과제를 포함해 총 850만 개의 지시-응답 쌍을 제공한다.</li>
+<li><strong>ArcheOne-3D 모델</strong>: 다양한 자연어 지시, 라벨, 2D 박스/포인트 프롬프트를 받아들여 어떤 3D 객체든 직접 그라운딩하는 3D-네이티브 MLLM을 제안했다.</li>
+<li>추가적인 박스 예측 최적화 장치 없이 대규모 데이터 학습만으로도 MLLM이 자연스럽게 네이티브 3D 지각 능력을 획득하며, 이것이 구체화(embodied) 조작 과제로도 전이됨을 보였다.</li>
+</ul>
+<h2>방법론</h2>
+<p>ArcheOne-3D는 Qwen3.5(4B) 아키텍처를 기반으로 한다. RGB 이미지는 표준 비전 인코더로 시각 토큰을 추출하고, 선택적으로 RGB-D 입력이 주어지면 Lingbot-Depth 인코더를 통해 깊이 정보를 별도의 "공간 토큰"으로 추출한다. 두 토큰을 바로 융합하지 않고 독립적인 입력으로 유지함으로써, 깊이 정보가 없을 때도 모델이 시각 정보만으로 메트릭 공간을 추론하는 능력을 보존한다. 2D 박스·포인트 프롬프트는 텍스트로 변환하는 대신 SAM2 기반의 전용 2D 프롬프트 인코더로 공간적으로 민감한 특징을 추출해 임베딩에 투영함으로써 좌표 정밀도를 유지한다. 카메라 파라미터는 텍스트 템플릿으로 인코딩해 지시문에 포함시킨다. 모델은 각 타깃 객체에 대해 중심 좌표, 크기, 방향(회전)으로 구성된 3D 바운딩 박스와 라벨을 JSON 형태의 텍스트로 직접 출력한다. 학습은 일곱 가지 그라운딩 과제를 하나의 통합된 구조적 출력 포맷과 표준 자기회귀 언어모델링 목적함수로 동시에 최적화하는 단일 단계 멀티태스크 전략을 사용하며, 깊이 입력은 학습 샘플의 일부에서만 무작위로 제공해(depth-optional training) 깊이 유무에 관계없이 강인하게 동작하도록 한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>평가는 WildDet3D-Bench 기반의 도메인 내(in-domain) 벤치마크와 ScanNet, Stereo4D, SUNRefer를 이용한 도메인 외(out-of-domain) 벤치마크로 구성되며, IoU 기반 AP(AP_I)와 거리 기반 AP(AP_D) 지표를 사용한다. 도메인 내 평가에서 ArcheOne-3D는 깊이 입력 없이도 전체 AP_D 27.3%를 달성해 전문 탐지기(WildDet3D)와 공간 인지형 MLLM(RynnBrain 1.1-9B 등)을 능가했으며, 깊이 입력을 추가하면 AP_D가 66.4%까지 상승했다. 특히 지식 추론(Knowledge Reasoning)과 공간 추론(Spatial Reasoning) 같은 어려운 과제에서 성능 향상 폭이 더 컸다. 도메인 외 평가에서도 ScanNet(AP_D 59.9%), Stereo4D(AP_D 47.7%), SUNRefer(Acc@0.25 62.4%)에서 비교 대상 모델들을 능가해 미지의 장면·범주·지시문에 대한 일반화 능력을 보였다. 데이터 스케일링 실험에서는 학습 데이터 양이 늘수록 성능이 꾸준히 향상되지만 점차 포화 경향을 보였다. 또한 ArcheOne-3D로 사전학습한 VLA(비전-언어-행동) 정책이 RoboTwin2.0 로봇 조작 벤치마크에서 성공률을 4.2%p 개선해, 3D 그라운딩 능력이 구체화 조작 과제로 전이될 수 있음을 시사했다.</p>
+<h2>한계점</h2>
+<p>논문에 별도의 한계점 절은 없으나, 본문 및 소거(ablation) 실험 결과로부터 다음을 유추할 수 있다. 깊이 입력이 없을 때의 절대 성능(AP_I 11.2%, AP_D 27.3%)은 깊이를 포함할 때(AP_I 34.9%, AP_D 66.4%)에 비해 여전히 큰 격차가 있어, 순수 단안 설정에서의 3D 위치·크기·방향 추정 정확도는 개선 여지가 크다. 또한 WildDet3D-Bench의 약 44.9%가 COCO 학습 세트와 겹쳐 데이터 누수 위험이 있었던 점(저자들이 해당 샘플을 제외해 보정), 사전학습 데이터가 전적으로 일반 장면으로 구성되어 있고 실제 로봇 구체화 데이터를 전혀 포함하지 않는다는 점도 모델이 실환경 조작 과제에 최적화되어 있지 않을 가능성을 내포한다.</p>
+<h2>시사점</h2>
+<p>이 연구는 대규모의 다양한 지시-3D 박스 쌍 데이터만으로도 범용 MLLM이 별도의 기하학적 손실 함수나 전용 예측 헤드 없이 네이티브한 3D 공간 지각 능력을 학습할 수 있음을 보여준다. 이는 2D 중심이었던 MLLM 패러다임을 3D 공간 이해로 확장하는 실용적 경로를 제시하며, 특히 자연어 지시를 이해하고 메트릭 3D 좌표로 직접 응답하는 능력이 로봇 조작과 같은 구체화 AI 분야로 전이될 수 있다는 점에서 범용 공간 지능 에이전트 개발에 의미 있는 시사점을 준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.19038" target="_blank" rel="noopener">huggingface.co/papers/2612.19038</a> · 2026-12-16</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

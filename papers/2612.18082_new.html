@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>CAMEL 프레임워크</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-16</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 36</span>
+    </div>
+    <h1 class="article-title">CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications</h1>
+    <p class="article-title-ko">CAMEL 프레임워크: 에이전트 시스템과 애플리케이션 확장을 위한 포괄적 프레임워크</p>
+    <p class="article-sub">CAMEL은 에이전트 수·환경·진화라는 세 축을 따라 멀티에이전트 시스템의 "스케일링 법칙"을 탐구하기 위한 연구 인프라로, evolvability(진화 가능성)·scalability(확장성)·statefulness(상태 유지)·code-as-prompt(코드를 프롬프트로 간주) 네 가지 원칙 위에 플러그앤플레이 모듈 모음을 제공하고 30개 이상의 벤치마크와 응용 사례로 그 효과를 입증한 포괄적 멀티에이전트 프레임워크이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18082" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18082" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications</li>
+<li><strong>저자</strong>: Guohao Li, Wendong Fan, Ziyi Yang를 리더로 하여 CAMEL-AI.org, Eigent.AI, KAUST 등 다수 기관 소속 100명 이상의 연구자·기여자가 참여한 대규모 오픈소스 협업 프로젝트</li>
+<li><strong>출처</strong>: arXiv:2612.18082v1 [cs.CL] (2026-12-11)</li>
+<li><strong>프로젝트 페이지</strong>: 프레임워크 코드 <a href="https://github.com/camel-ai/camel">github.com/camel-ai/camel</a>, 실험 코드 <a href="https://github.com/camel-ai/benchmarks-and-applications">github.com/camel-ai/benchmarks-and-applications</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18082">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>CAMEL은 에이전트 수·환경·진화라는 세 축을 따라 멀티에이전트 시스템의 "스케일링 법칙"을 탐구하기 위한 연구 인프라로, evolvability(진화 가능성)·scalability(확장성)·statefulness(상태 유지)·code-as-prompt(코드를 프롬프트로 간주) 네 가지 원칙 위에 플러그앤플레이 모듈 모음을 제공하고 30개 이상의 벤치마크와 응용 사례로 그 효과를 입증한 포괄적 멀티에이전트 프레임워크이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LLM 기반 자율 에이전트와 멀티에이전트 시스템은 분업적 문제 해결, 인간 사회에서 영감을 받은 협업 구조, 불완전한 정보에 대한 적응 등을 통해 범용 인공지능(AGI)으로 가는 유망한 경로로 주목받아 왔다. 그러나 AutoGen, LangGraph, LlamaIndex, Smolagents 등 기존 멀티에이전트 프레임워크들은 대부분 소규모 에이전트 집합이나 고정된 파이프라인, 대화형 상호작용에 초점을 맞추고 있어, 수백·수천 개 이상으로 에이전트 수를 늘리거나 다양한 환경 위에서 에이전트를 진화시키는 등 "스케일링" 자체를 체계적으로 뒷받침하는 범용 인프라는 부족했다. 저자들은 에이전트 시스템의 성능이 (1) 상호작용하는 에이전트 수, (2) 에이전트가 경험을 쌓는 환경의 다양성, (3) 환경과의 상호작용을 통한 에이전트의 진화라는 세 차원에서 함께 커진다는 가설을 세우고, 이를 실증적으로 탐구할 수 있는 연구 인프라의 부재를 핵심 문제로 제기한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>에이전트 수·환경·진화라는 세 차원의 "에이전트 스케일링 법칙" 가설을 제시하고, 이를 뒷받침하는 네 가지 설계 원칙(evolvability, scalability, statefulness, code-as-prompt)에 기반한 CAMEL 프레임워크를 제안했다.</li>
+<li>비동기 통신과 트리 구조 작업 분해를 지원하는 Workforce라는 태스크 지향형 멀티에이전트 협업 엔진을 새롭게 제시하여, 대규모 에이전트 간 동적 작업 할당과 조율 문제를 해결했다.</li>
+<li>에이전트를 외부 MCP 클라이언트와 호환되는 지능형 도구로 노출시키는 Agent-as-MCP 개념을 도입하여 에이전트 자체를 재사용 가능한 모듈형 도구로 전환했다.</li>
+<li>코드 실행·브라우저·터미널·검색(RAG)·데이터 로더 등 실제 환경과 상호작용하기 위한 최적화된 네이티브 툴킷 모음과, 강화학습 연동을 위한 롤아웃-학습 분리 구조, 합성 데이터 생성, 휴먼인더루프 제어, 벤치마킹 구성 요소를 통합적으로 제공했다.</li>
+<li>30개 이상의 벤치마크와 18개의 실제 응용 사례(로보틱스, 컴퓨터 사용, 정보 검색, 딥리서치, 소프트웨어 공학, 보안, 의료, 사회 시뮬레이션 등)를 통해 프레임워크의 범용성과 실효성을 폭넓게 검증했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>CAMEL은 Agent·Model·Memory·Tool을 핵심 축으로 하는 모듈형 계층 구조로 설계되었다. Agent는 ChatAgent를 중심으로 KnowledgeGraphAgent, TaskAgent, CriticAgent, MCPAgent 등 사전 구성된 전문 에이전트들을 제공하며, Model 계층은 BaseModelBackend라는 통일된 인터페이스로 OpenAI·Anthropic·Gemini·Ollama·vLLM 등 40개 이상의 모델 제공자를 추상화한다. Memory는 VectorDBBlock, ScoreBasedContextCreator, LongtermAgentMemory 등 조합 가능한 블록으로 구성되어 토큰 한도 내에서 관련성 기반 컨텍스트 관리와 장기 기억을 지원하며, Tool은 FunctionTool과 BaseToolkit으로 추상화되어 코드 실행·웹 브라우징·터미널 조작·데이터 로딩·RAG 임베딩 등 다양한 기능을 패키징한다. 이러한 코어 컴포넌트들은 Workforce라는 조율 계층으로 연결되는데, Workforce는 코디네이터 에이전트가 작업을 하위 작업들의 트리 구조로 분해해 적합한 워커 에이전트에게 비동기적으로 할당하고, 실패 시 재시도·재계획·새 워커 생성을 수행한 뒤 결과를 취합하는 구조로 동작한다. 추가로 Agent-as-MCP를 통해 에이전트 자체를 MCP 호환 도구로 노출하고, 강화학습 환경에서는 롤아웃 추론과 학습 과정을 분리해 복잡한 도구 의존성과 컨테이너화된 실행 환경에서도 학습 병목을 완화한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>CAMEL은 지식 집약적 질의응답(PopQA), 웹 검색(SimpleQA-Verified, BrowseComp, FRAMES, WebWalkerQA, X-Bench 등), 딥리서치, 로봇 조작(RoboTwin2.0), 도구-사용자 상호작용(τ²-Bench), 터미널 조작(TerminalBench), 범용 비서(GAIA), 멀티모달 이해(M3Bench, MMEBench), 시각 작업(VISTA) 등 30개 이상의 벤치마크에서 평가되었다. 예를 들어 PopQA 실험에서는 질의 분석·검색·답변 생성·근거 기반 자기검증의 4단계로 구성된 검증-재시도 워크플로우를 Workforce로 구현했는데, 동일한 Qwen2.5-7B-Instruct 백본 기준으로 단순 RAG 기준선(EM 0.392) 대비 CAMEL의 멀티에이전트 오케스트레이션이 EM 0.403으로 성능을 높였고, Qwen3-8B로 백본을 교체했을 때도 별도 프롬프트 수정 없이 EM 0.438을 달성해 검색·조율 구조 자체의 효과를 입증했다. 또한 촉매 설계(CatDT) 사례에서는 CAMEL 기반 메멘토 메모리와 강화학습 워크플로우 정책을 결합한 결과, 미지의 촉매 표면에 대한 held-out 성공률이 41.2%에서 83.5%로 크게 향상되었고, 동일 도구를 호출하지만 CAMEL의 에이전트·메모리 구조가 없는 상태 없는(stateless) 기준선은 48.6%에 머물러 CAMEL의 상태 관리와 메모리 기반 조율이 핵심 성능 향상 요인임을 보였다. 전반적으로 논문은 이러한 결과들이 에이전트 수, 환경 다양성, 진화 각 차원에서의 성능 향상에 대한 예비적 증거를 제공한다고 설명한다.</p>
+<h2>한계점</h2>
+<p>저자들은 스스로 몇 가지 한계를 명시한다. 첫째, 본 논문은 에이전트 수·환경·진화 세 차원에 걸친 스케일링 법칙을 엄밀하게 정량적으로 규명한 것이 아니라 예비적 증거만을 제시하며, 세 차원을 동시에 검증할 수 있는 적절한 벤치마크의 부재가 향후 과제로 남아 있다. 둘째, 대규모 멀티에이전트 시스템에서는 도구 오류, 예상치 못한 환경 상태, 불안정한 LLM 출력으로 인한 연쇄적 실패 가능성이 있으며, 재시도 메커니즘이 모든 복잡한 워크플로우에서 실패 전파를 완전히 막지는 못한다. 셋째, 샌드박스 실행과 런타임 모니터링에도 불구하고 적대적 입력이나 예기치 못한 도구 상호작용에 대한 안전성을 완전히 보장할 수는 없다. 넷째, 실험 재현에는 상당한 계산·비용 자원이 필요하며(예: GPT-4.1-mini 기반 SWE-bench 단일 실험이 약 100달러 소요), 일부 유료 외부 서비스 의존과 데이터 사용 정책 제약도 재현성을 제한한다.</p>
+<h2>시사점</h2>
+<p>CAMEL은 개별 에이전트의 성능 향상을 넘어, 에이전트 수·환경·진화라는 세 축을 중심으로 멀티에이전트 시스템을 "어떻게 체계적으로 확장할 것인가"라는 연구 질문 자체를 인프라 수준에서 다루려는 시도라는 점에서 의미가 크다. Workforce와 Agent-as-MCP 같은 설계는 에이전트 간 협업을 도구화·모듈화함으로써 향후 수백만 개 규모의 에이전트 생태계 구축 가능성을 열어주며, 롤아웃-학습 분리 구조는 강화학습 기반 에이전트 훈련의 실용적 병목을 줄이는 방향을 제시한다. 로보틱스부터 의료, 보안, 사회 시뮬레이션에 이르는 폭넓은 응용 사례는 범용 에이전트 프레임워크가 단일 도메인을 넘어 다양한 실세계 문제에 적용될 수 있음을 보여주며, 동시에 자율 도구 실행 능력의 오남용 가능성과 사회적 편향 증폭 같은 위험에 대한 책임 있는 설계와 휴먼인더루프 안전장치의 중요성도 함께 환기시킨다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18082" target="_blank" rel="noopener">huggingface.co/papers/2612.18082</a> · 2026-12-16</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

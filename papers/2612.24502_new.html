@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>타일스트림</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-17</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 10</span>
+    </div>
+    <h1 class="article-title">TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding</h1>
+    <p class="article-title-ko">타일스트림: 오프라인·스트리밍 비디오 이해를 위한 코덱 기반 옴니 모델</p>
+    <p class="article-sub">비디오 코덱이 계산한 압축 비용(bitcost)을 이용해 예측 가능한 영역을 큰 타일로 병합함으로써, 하나의 모델로 오프라인 비디오 질의응답과 실시간 스트리밍 음성·영상 대화를 모두 처리하면서 시각 토큰 수를 2.5~3.5배 줄이는 비디오 언어 모델.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.24502" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.24502" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding</li>
+<li><strong>저자</strong>: Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu, Xing Sun, Xiaojuan Qi (홍콩대학교(HKU), 텐센트 유투랩(Tencent Youtu Lab))</li>
+<li><strong>출처</strong>: arXiv:2612.24502v1 [cs.CV] (15 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://kcz358.github.io/TileStream/">TileStream</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.24502">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>비디오 코덱이 계산한 압축 비용(bitcost)을 이용해 예측 가능한 영역을 큰 타일로 병합함으로써, 하나의 모델로 오프라인 비디오 질의응답과 실시간 스트리밍 음성·영상 대화를 모두 처리하면서 시각 토큰 수를 2.5~3.5배 줄이는 비디오 언어 모델.</p>
+<h2>배경 및 문제의식</h2>
+<p>비전-언어 모델이 오프라인 비디오 이해와 실시간 스트리밍 상호작용 양쪽에서 널리 쓰이고 있지만, 프레임을 조밀하게 토큰화하면 유사한 내용이 반복적으로 인코딩되어 시각 인코딩 비용, 언어모델의 컨텍스트 길이, KV 캐시 메모리 사용량이 급격히 늘어난다. 기존 해법인 프레임 선택, 토큰 압축, 압축 메모리 등은 각각 일부 사건 누락, 세부 정보 손실, 질의 접근이 필요한 전제 등의 한계가 있다. 코덱 기반 방법(LLaVA-OneVision-2, Mage-VL, CoPE-VideoLM, AdaCodec 등)은 비디오의 예측 가능성을 이용해 토큰 수를 줄이지만, (1) 각 프레임의 일부 영역만 패치로 선택해 공간 정보를 누락하거나, (2) 모션 벡터·잔차를 다루는 별도의 코덱 인코더와 정렬 단계가 필요해 학습 비용이 늘고, (3) 스트리밍 음성·영상 상호작용에 필요한 모달리티 간 시간 정렬과 응답 시점 제어가 부족하다는 세 가지 문제가 있었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>코덱 기반의 통합 옴니(omni) VLM: 오프라인 비디오 질의응답과 점진적 음성·영상 스트리밍을 하나의 모델, 하나의 학습 단계로 처리하며, 언어모델 스스로가 응답 시점과 속도를 결정한다.</li>
+<li>코덱 비용 기반 RGB 영역 병합(codec-guided RGB merging): 예측하기 쉬운(비트 비용이 낮은) 이웃 영역을 큰 타일로 합치되, 모든 프레임의 전체 공간 영역을 그대로 유지하고 기존에 학습된 RGB 비전 인코더를 그대로 재사용한다.</li>
+<li>실질적 성능과 효율의 동시 확보: 6개 벤치마크 대부분에서 조밀한 입력을 쓰는 모델과 경쟁력 있는 정확도를 내면서도 시각 토큰 2.5~3.5배 절감, 첫 토큰 생성 시간(TTFT) 3배 단축, 동일 컨텍스트 내 처리 가능 프레임 수 3.1~4.6배 증가를 달성했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>먼저 영상을 x265 코덱으로 무손실 재인코딩해 각 4×4 픽셀 셀이 소비한 비트 수(bitcost)를 구하고, 이를 이용해 프레임들을 GOP(Group of Pictures) 단위로 묶는다. 각 GOP의 첫 프레임(기준 프레임)은 전체 해상도 격자를 그대로 유지하고, 이후 프레임들에서는 비용이 낮은(변화가 적은) 인접 영역들을 반복적으로 병합해 큰 사각형 타일로 만든다. 병합 목표 토큰 수는 GOP가 소비한 전체 비트 양에 비례하게 정해지므로, 정보량이 많은 구간에는 더 많은 타일이, 적은 구간에는 더 적은 타일이 할당된다. 병합된 각 영역은 크기와 관계없이 32×32 픽셀로 리사이즈된 뒤 4개의 16×16 패치로 나뉘고, 기존 비전 인코더의 2×2 패치 병합기를 거쳐 정확히 1개의 시각 토큰이 된다. 즉, 별도의 코덱 전용 인코더 없이 기존 RGB 인코더 구조를 그대로 재사용한다.</p>
+<p>모델은 Qwen3.5-9B(언어모델 및 비전 인코더)와 Qwen2-Audio 기반 오디오 인코더로 초기화되며, 1초 단위의 '윈도우'마다 시각 타일, 오디오 토큰(초당 25개), 사용자 텍스트, 모델 출력을 인과적으로 이어 붙인 하나의 시퀀스로 입력을 표현한다. 언어모델은 매초 '침묵' 또는 '응답(출력 속도 지정 포함)'을 나타내는 결정 토큰을 일반적인 다음 토큰 예측으로 생성하므로, 별도의 응답 게이트 모듈 없이 언제·얼마나 말할지를 스스로 학습한다. 오프라인 질의응답과 온라인 스트리밍은 동일한 포맷과 가중치를 공유하며, 스트리밍 시에는 과거 윈도우의 KV 캐시를 재사용해 이미 처리한 내용을 다시 인코딩하지 않는다. 학습은 약 2.16M개 샘플(비디오 질의응답 45.7%, 조밀한 캡셔닝 36.5%, 이벤트 트리거 응답, 스트리밍 ASR, 카운팅, 환각 탐지 등)로 구성된 20개 소스 데이터를 섞어 약 10.2B 토큰 규모로 단일 단계 사후학습(post-training)만을 수행한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>OVO-Bench, StreamingBench(온라인 스트리밍), Video-MME/Video-MME-v2(오프라인), DailyOmni·WorldSense(음성·영상 결합) 등 6개 벤치마크에서 평가했다. TileStream은 OVO-Bench 63.08점, StreamingBench 57.51점을 기록해 코덱 기반 경쟁 모델(LLaVA-OV-2, Mage-VL)을 9점 이상 앞섰고, 초기화 모델인 Qwen3.5-9B 대비 OVO-Bench는 비슷한 수준(+0.46)을, StreamingBench는 9.28점 향상을 보였다. StreamingBench의 음성·영상 결합 과제(OSU)에서는 65.90점으로 비교 모델 중 최고치였다. 효율 측면에서는 256프레임 기준 TTFT가 10.50초에서 3.51초로(3.0배) 줄었고, 262K 토큰 컨텍스트 안에 담을 수 있는 스트리밍 길이가 조밀한 입력 대비 3.1~4.6배 늘었으며, 8FPS 스트리밍에서 p95 응답 지연은 1.14초에 불과했다. 동일한 시각 토큰 예산으로 비교했을 때도 코덱 타일 방식이 모든 벤치마크에서 일관되게 더 높은 정확도를 보였다. 소거 실험에서는 패치 선택 방식보다 영역 병합 방식이 더 우수했고, 프레임 수는 256이 512보다 효율적이었으며, 오디오 포함 학습이 StreamingBench 성능은 높이지만 순수 시각 과제 성능은 다소 낮추는 트레이드오프가 있었다.</p>
+<h2>한계점</h2>
+<p>TileStream은 기준 모델보다 '선제적 응답(Forward Active Responding)' 과제와 Video-MME에서 다소 낮은 성능을 보였으며, 저자들은 적은 시각 토큰 수, 오디오 공동 학습, 제한된 카운팅 데이터를 가능한 원인으로 제시하지만 명확히 분리해 검증하지는 못했다. CPU에서 수행하는 코덱 전처리는 24FPS에서 1초 예산에 근접하는 수준이며, 8FPS로도 약 7.6분이 지나면 262K 토큰 컨텍스트가 가득 차므로 무한정 긴 세션에는 메모리 압축이나 축출(eviction) 기법이 추가로 필요하다. 또한 지연시간 측정은 학습에 사용된 영상과 강제된 응답 길이로 수행되어 처리량(throughput) 위주의 측정이며, 자연스러운 응답 타이밍을 완전히 반영하지는 않는다.</p>
+<h2>시사점</h2>
+<p>이 연구는 비디오 코덱이 이미 계산해주는 압축 비용 신호를 별도의 학습이나 외부 모듈 없이 그대로 시각 토큰화 전략에 활용할 수 있음을 보여준다. 기존 RGB 인코더 구조를 그대로 재사용하면서도 공간 정보를 누락 없이 보존하는 이 접근은, 오프라인·온라인 비디오 이해를 분리된 시스템으로 다룰 필요 없이 하나의 모델로 통합할 수 있는 실용적인 경로를 제시하며, 향후 장시간 스트리밍을 위한 메모리 관리 연구와 결합될 경우 더 긴 세션까지 확장될 잠재력이 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.24502" target="_blank" rel="noopener">huggingface.co/papers/2612.24502</a> · 2026-12-17</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

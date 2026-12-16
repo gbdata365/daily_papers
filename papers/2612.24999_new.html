@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>덱스트러스 조작을 위한 계층적 정책 학습</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-17</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 13</span>
+    </div>
+    <h1 class="article-title">Hierarchical Policy Learning for Dexterous Manipulation: Status and Future</h1>
+    <p class="article-title-ko">덱스트러스 조작을 위한 계층적 정책 학습: 현황과 미래</p>
+    <p class="article-sub">다지(多指) 로봇 손을 이용한 정교한 조작(dexterous manipulation) 연구를 "작업 의미 결정(System 2) - 동작 정책(System 1) - 접촉 실행(System 0)"의 3단 계층으로 통합 정리하고, 현재 능력의 병목이 상위 계층에서 최하위 접촉 실행 계층으로 이동하고 있음을 주장하는 서베이 논문이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.24999" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.24999" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Hierarchical Policy Learning for Dexterous Manipulation: Status and Future</li>
+<li><strong>저자</strong>: Yunsong Zhou, Kailin Li 등 Shanghai AI Laboratory, Fudan University, Shanghai Jiao Tong University 등 다수 기관의 공동 연구팀 (교신저자: Bin Zhao, Weinan Zhang)</li>
+<li><strong>출처</strong>: arXiv:2612.24999v1 [cs.RO] (15 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: dexmanip_survey.github.io (논문에 기재된 사이트, 접속 확인은 논문에 명시되지 않음)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.24999">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>다지(多指) 로봇 손을 이용한 정교한 조작(dexterous manipulation) 연구를 "작업 의미 결정(System 2) - 동작 정책(System 1) - 접촉 실행(System 0)"의 3단 계층으로 통합 정리하고, 현재 능력의 병목이 상위 계층에서 최하위 접촉 실행 계층으로 이동하고 있음을 주장하는 서베이 논문이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>사람 손을 본떠 만든 다지 로봇 손은 사람용 도구와 조작 전략을 그대로 재사용할 수 있어 범용 로봇 조작의 핵심 말단장치로 여겨진다. 그러나 손가락-물체 간 접촉 개수와 위치가 끊임없이 변하고, 접촉면이 손 자체에 가려 시각적으로 관측하기 어려우며, 로봇 손마다 구동 방식과 센싱이 크게 달라 데이터가 부족하다는 근본적 어려움이 있다. 지난 10여 년간 ①기구·역학 설계, ②시뮬레이션 기반 강화학습, ③시연 기반 모방학습, ④파운데이션 모델(VLA·월드액션모델) 이라는 네 갈래 연구가 병렬적으로 발전해 왔지만, 서로 다른 계층의 문제를 다루면서도 직접 비교되는 경우가 많아 동일 용어가 논문마다 다른 의미로 쓰이는 혼란이 있었다. 기존 서베이들은 대부분 연대순이나 방법론 범주로 조직되어 있어, 어떤 결과가 어느 계층의 능력을 반영하는지 체계적으로 가려내기 어려웠다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>3계층 프레임워크 제안</strong>: 인지과학의 이중과정이론(dual-process theory)에서 이름을 빌려 System 2(작업 의미 계층, 무엇을 할지 결정), System 1(동작 정책 계층, 하나의 스킬 생성), System 0(접촉 실행 계층, 상위 의도를 물리적으로 실행)으로 나누고, 손-물체 동역학 방정식에 근거해 계층 간 경계를 '책임'과 '피드백 루프'로 정의했다.</li>
+<li><strong>계층별 기존 연구의 전수 정리</strong>: 각 계층에서의 대표 방법들을 비교·분류하고, System 1을 시각언어행동모델(VLA), 월드액션모델(WAM), 전문가 정책 등으로, System 0을 접촉 피드백을 어느 정도 깊이 활용하는지(암묵적 처리→접촉 관측→힘 반응→명시적 힘 제어)에 따라 4단계로 세분화했다.</li>
+<li><strong>계층별 데이터 분석</strong>: 어떤 데이터(시뮬레이션, 원격조작, 사람 영상)가 어떤 계층을 학습시킬 수 있는지 기준을 제시하고, 향후 재사용 가능한 접촉 실행 계층 구축에 필요한 인터페이스와 평가 체계를 논의했다.</li>
+</ol>
+<h2>방법론</h2>
+<p>이 논문은 새로운 모델을 제안하는 것이 아니라, 손-물체 접촉의 운동방정식(그랩 매트릭스, 접촉 자코비안, 마찰원뿔 제약 등)을 출발점으로 삼아 계층을 정당화하는 이론적 분석을 수행한다. System 1과 System 0의 경계는 "상위 계층의 두 명령 업데이트 사이에 컨트롤러가 상호작용 피드백(고유수용감각, 접촉 신호, 물체 상태)에 따라 출력을 바꾸는가"라는 기능적 기준으로 판정하며, System 2와 System 1의 경계는 작업 결정과 동작 생성이라는 책임으로 구분한다. 이 기준에 따라 수십~수백 편의 선행 연구(Dactyl, Hora, DexterityGen, RotateIt, T-Rex, GR00T N1, Helix, GPT 계열 파운데이션 모델을 로봇 정책으로 쓴 평가 등)를 표로 정리하여 계층별 발전 상황과 한계를 비교한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>자체 실험이 아니라 선행 연구들의 수치를 종합 비교하는 방식이다. 주요 관찰로는: 시뮬레이션 강화학습 기반 손안 회전(in-hand rotation) 정책들은 System 1과 System 0을 하나로 합쳐 특정 작업에 특화된 형태로 성공하지만 재사용성이 낮다는 점, 촉각 피드백을 명시적으로 결합한 방법들(예: DexTacWAM이 6개 접촉 중심 작업에서 평균 점수를 38.0에서 70.6으로 향상, HACo가 접촉력에 민감한 5개 작업에서 평균 성공률을 기존 최강 베이스라인 35%에서 83%로 향상)이 촉각을 뺀 경우보다 뚜렷이 우수함을 보였다. 또한 GPT-6 Astra, Claude Opus 5.5 등 범용 파운데이션 모델을 직접 로봇 정책으로 평가한 여러 최근 연구들을 인용했는데, 이들은 손가락을 직접 조작해야 하는 연속적 손안 회전 과제에서는 강화학습 정책(목표 허용오차 내 유지율 76.9%)에 비해 극히 낮은 성능(0.51%)을 보이는 등, 현재 범용 모델은 상위 계층(작업 결정) 또는 중간 계층 일부는 맡을 수 있지만 실시간 접촉 실행(System 0)은 아직 담당하기 어렵다는 결론을 제시했다.</p>
+<h2>한계점</h2>
+<p>이 논문 자체가 서베이이므로 저자들이 직접 명시한 한계는 다음과 같다: System 0 간 인터페이스(어떤 컨트롤러가 어떤 상위 계층의 명령을 받아들이는지)가 아직 파편화되어 있어 직접 비교·교체가 어렵고, 명시적 힘 제어를 목표로 하는 학습 기반 정책은 아직 희소하며 독립적인 힘 센서로 힘 추종 정확도가 검증된 사례가 거의 없다. 또한 System 0이 접촉 상태를 System 1로 올려보내는 상향 인터페이스는 거의 구현되지 않아, 상위 계층이 하위 계층의 실패를 실시간으로 파악하기 어렵다는 점도 지적한다.</p>
+<h2>시사점</h2>
+<p>저자들은 향후 덱스트러스 조작의 성능 향상이 작업 이해(System 2)보다는 접촉 실행(System 0)을 범용적으로 재사용 가능하게 만드는 데 달려 있으며, 이를 위해서는 "System 1을 고정하고 System 0을 교체"하는 방식의 체계적 실험과, 접촉 데이터를 체계적으로 수집·평가하는 인프라가 핵심 자원이 될 것이라고 전망한다. 이는 VLA·월드모델 연구가 앞으로 시각 기반 계획 능력뿐 아니라 촉각·힘 피드백을 다루는 저수준 제어 모듈과의 유기적 결합에 집중해야 함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.24999" target="_blank" rel="noopener">huggingface.co/papers/2612.24999</a> · 2026-12-17</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

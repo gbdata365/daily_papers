@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>터치 인 더 루프</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-17</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 27</span>
+    </div>
+    <h1 class="article-title">Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation</h1>
+    <p class="article-title-ko">터치 인 더 루프: 접촉이 많은 조작을 위한 계층적 시각-촉각 세계행동모델</p>
+    <p class="article-sub">실시간 촉각 신호를 로봇의 행동 보정뿐 아니라 다음 행동 청크(chunk) 예측 과정 자체에도 스트리밍 방식으로 반영하는 계층적 시각-촉각 세계행동모델(World Action Model) TouchCompass와, 이를 위한 대규모 촉각 조작 데이터셋 TouchAtlas를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.13532" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.13532" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation</li>
+<li><strong>저자</strong>: Moyang Liu, Chen Gao, Yuhang Zheng 등 (베이항대학교, 싱가포르국립대학교, TARS Robotics, 푸단대학교, 중국과학원 자동화연구소 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.13532v1 [cs.RO] (8 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://bl9cksheep.github.io/touch-in-the-loop/">Touch in the Loop</a> (데이터·코드·모델 공개)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.13532">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실시간 촉각 신호를 로봇의 행동 보정뿐 아니라 다음 행동 청크(chunk) 예측 과정 자체에도 스트리밍 방식으로 반영하는 계층적 시각-촉각 세계행동모델(World Action Model) TouchCompass와, 이를 위한 대규모 촉각 조작 데이터셋 TouchAtlas를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>접촉이 많은(contact-rich) 로봇 조작 과제에서는 시각만으로는 구분하기 힘든 미세한 접촉 상태 변화(예: 기어가 살짝 기울어져 삽입 중 걸리는 현상)가 성공과 실패를 가른다. 기존 접근은 크게 두 갈래로 나뉜다. (1) 촉각 조건부 정책은 행동 청크를 생성할 때 촉각을 입력으로만 사용하고 이후 청크 실행은 개방 루프(open-loop)로 진행되어, 실행 중 발생하는 접촉 변화를 즉시 반영하지 못한다. (2) 고주파 촉각 피드백 방식은 실행 단계에서 라이브 촉각으로 행동을 보정하는 폐루프를 구성하지만, 이 보정은 이미 예측된 행동 주변의 국소적 조정에 그치고, 예측기 자체는 변화하는 접촉 상태나 적용된 보정 내용을 알지 못한다. 즉, 기존 방법들은 라이브 촉각을 행동 "예측" 과정에는 반영하지 못한다는 공통된 한계를 가진다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 다음을 제시한다.
+- <strong>TouchAtlas</strong>: 105개 과제와 26개 접촉 행동(contact behavior)에 걸친 32,081개의 시각-촉각-언어-행동 다중모달 궤적 데이터셋으로, 동일 과제 내 전략 다양성, 과제 간 공유되는 접촉 행동, 성공·회복·부분성공·실패를 포괄하는 실행 결과 다양성을 체계적으로 수집했다.
+- <strong>TouchCompass</strong>: 실행 수준과 예측 수준 모두에서 촉각 피드백 루프를 닫는 계층적 시각-촉각 세계행동모델 패러다임.
+- 이를 구현하는 두 모듈, Streaming Interaction Modulation(SIM)과 Contact-Reactive Action Correction(CRAC)을 통해 촉각 피드백을 예측과 실행 양쪽에 걸쳐 조율.
+- 8개의 실제 로봇 접촉 과제에서 기존 최강 베이스라인 대비 평균 23점 높은 성능을 달성하고, 접촉 교란 및 미지 물체/위치에 대한 강건성과 일반화를 실험적으로 입증.</p>
+<h2>방법론</h2>
+<p>TouchCompass는 세 가지 시간 척도로 촉각을 통합한다. (i) 느린 척도에서는 시각-촉각 세계행동모델(WAM)이 언어 지시와 과거 시각·촉각·행동 이력을 조건으로, 비대칭 Mixture-of-Transformers(MoT) 어텐션 구조를 가진 다중모달 디노이징을 통해 미래 시각 관측, 미래 촉각 신호, 다음 행동 청크를 동시에 예측한다(시각·촉각 인코더는 Wan VAE, 언어 인코더는 T5 사용). (ii) 빠른 척도의 CRAC는 관측된 촉각과 예측된 촉각을 비교하여 현재 실행 중인 행동에 잔차 보정을 적용한다. (iii) 중간 척도의 SIM은 GRU 기반 순환 구조로 실시간 촉각과 CRAC가 적용한 보정 정보를 누적해 "상호작용 상태(Interaction State)"를 구성하고, 이 상태를 다음 청크의 디노이징 과정에 지속적으로 주입하여 생성 과정 자체를 현재 실행 상황에 맞게 적응시킨다. CRAC는 약 33ms, SIM은 약 133ms 주기로 갱신되며, WAM은 5단계 디노이징으로 약 1.0초 만에 다음 청크(1.2초 분량, 15Hz 기준 18개 행동)를 생성한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>xArm7 로봇팔, Robotiq 2F-85 그리퍼, Xense G1-WS 촉각 센서 2개, RGB-D 카메라를 사용해 기어 조립, 오이 껍질 벗기기, 꽃병 닦기, 과일 쥐기, USB 삽입, 붓글씨 쓰기, 병 세우기, 스냅 체결의 8개 실제 과제(과제당 20회 시행)에서 평가했다. TouchCompass는 평균 과제 점수 73.75점으로 8개 과제 중 7개에서 최고 성능을 보였고, 최강 베이스라인(N0-TWAM, 50.75점) 대비 23점 높았다. TouchAtlas 데이터로 사전학습을 추가하면 평균 79.75점까지 상승했다. 소거 실험에서 SIM과 CRAC을 함께 사용할 때(스트리밍 방식) 4개 과제 평균 70.50점으로, 상호작용 상태를 디노이징 중 고정하면 오히려 37.25점으로 떨어져 과거의 접촉 편향이 생성 과정에 악영향을 줄 수 있음을 보였다. 또한 SIM 적용 시 경계 전환 시 움직임의 불연속(boundary jump)이 5.391mm에서 1.079mm로, RMS 저크(jerk)가 86.5% 감소했고, 예측 촉각의 MAE는 24.2% 줄고 SSIM은 상승했다. 회전 교란 및 수직 변위 교란 실험에서도 TouchCompass가 모든 베이스라인을 능가했다.</p>
+<h2>한계점</h2>
+<p>논문에 별도의 "한계점" 절은 명시되어 있지 않다. 다만 평가가 xArm7과 Xense G1-WS 촉각 센서라는 특정 하드웨어 구성에 한정되어 있고, TouchAtlas 사전학습이 대부분의 과제 성능을 끌어올렸지만 기어 조립 과제에서는 오히려 소폭 하락이 관찰되는 등 모든 과제에 균일하게 이득을 주지는 않는다는 점이 결과에서 드러난다.</p>
+<h2>시사점</h2>
+<p>이 연구는 촉각 피드백을 단순히 행동 보정의 입력으로만 쓰는 것을 넘어, 생성 중인 예측 과정 자체에 실시간으로 주입할 수 있다는 점을 보여주며, 접촉이 중요한 정밀 조작 로봇에서 "느린 예측-빠른 보정"을 넘어선 다중 시간척도 설계가 유효함을 시사한다. 공개된 대규모 촉각 데이터셋(TouchAtlas)은 향후 촉각 기반 조작 연구의 공통 벤치마크 자원으로 활용될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.13532" target="_blank" rel="noopener">huggingface.co/papers/2612.13532</a> · 2026-12-17</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

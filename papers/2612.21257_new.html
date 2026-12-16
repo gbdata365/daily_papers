@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>이노베이터VL-v2</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-17</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 35</span>
+    </div>
+    <h1 class="article-title">InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry</h1>
+    <p class="article-title-ko">이노베이터VL-v2: 과학적 발견과 산업을 위한 멀티모달 대형언어모델</p>
+    <p class="article-sub">Qwen3.5-9B를 기반으로 한 90억 파라미터급 멀티모달 모델로, 데이터 중심(data-centric) 학습 파이프라인과 시각적 근거 교정 강화학습(VEC-RL)을 통해 일반·과학·공간 이해 능력을 모두 끌어올린 모델이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.21257" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.21257" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry</li>
+<li><strong>저자</strong>: Tianle Niu, Junjie Chen 등 (상하이자오퉁대학교 인공지능대학, DP Technology 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.21257v1 [cs.CV] (14 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://turturturturtur.github.io/innovatorVLv2/">홈페이지</a>, <a href="https://github.com/turturturturtur/InnovatorVL-v2-eval-harness">GitHub</a>, <a href="https://huggingface.co/InnovatorLab/InnovatorVL-v2">모델(HuggingFace)</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.21257">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>Qwen3.5-9B를 기반으로 한 90억 파라미터급 멀티모달 모델로, 데이터 중심(data-centric) 학습 파이프라인과 시각적 근거 교정 강화학습(VEC-RL)을 통해 일반·과학·공간 이해 능력을 모두 끌어올린 모델이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 멀티모달 대형언어모델(MLLM)은 다양한 시각 인식·문서 이해·추론 과제에서 폭넓은 능력을 보이지만, 과학적 응용으로 확장하려면 정보 밀도가 높은 시각적 증거를 도메인 지식과 연결해 정밀한 구조와 관계를 복원해야 한다. 그러나 일반 시각 데이터·과학 이미지·지시문(instruction) 데이터는 품질·범위·학습 목표가 서로 달라, 어떤 데이터를 남기고 어느 소스에 얼마나 학습 비중을 둘지 결정하기 어렵다. 또한 기존 데이터 혼합 기법(RegMix, Olmix 등)은 텍스트 전용 언어모델을 대상으로 하여, 멀티모달 후속학습에서 과제마다 점수 스케일이 다른 문제를 다루지 못한다. 강화학습 측면에서도 응답 단위의 최종 결과만으로는 개별 시각적 관찰과 추론 단계의 기여도를 구분하기 어렵다는 한계가 있다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 크게 세 가지 기여를 제시한다. 첫째, 재귀적 자기개선(recursive self-improvement) 기반의 데이터 선별 절차로 사전학습·후속학습 데이터 풀을 일관되게 정제한다. 둘째, 개발셋 오류 유형을 분석해 부족한 문제 유형을 합성하는 실패 유도 합성(failure-guided synthesis)과, 모델 병합을 평가 프록시로 활용하는 순위 기반 데이터 혼합 최적화(rank-based mixture optimisation)를 제안한다. 셋째, 강화학습 단계에서 시각적 증거와 토큰 단위 기여도를 연결하는 시각적 증거 교정 강화학습(Visual Evidence-Calibrated Reinforcement Learning, VEC-RL)을 도입해 응답 내 각 토큰에 대한 보상 신호를 세밀하게 재분배한다.</p>
+<h2>방법론</h2>
+<p>학습은 사전학습(pre-training)과 후속학습(post-training) 두 단계로 구성된다. 사전학습에서는 OBELICS, MINT-1T, COYO-700M, DataComp-1B, SA-1B, ImageNet 등 공개 멀티모달 코퍼스를 대상으로, 여러 품질·난이도·관련성 채점 연산자의 점수 구간(score-range)을 탐색 에이전트와 합의(consensus) 에이전트가 반복적으로 조정해 최적의 데이터 유지 구간을 찾고, 이를 소규모→중간규모→목표 규모 모델에서 교차 검증한 뒤 전체 데이터에 재적용하는 '합의 기반 점수구간 최적화' 절차를 사용한다. 후속학습에서는 (1) 다중 패널 과학 도표에서 시각적 관찰과 추론 그래프를 구성한 뒤 정답에 필요한 시각적 단서는 숨기고 필요한 전제만 노출하는 방식으로 질문-답변 쌍을 합성하는 증거 기반 지시문 합성, (2) 디리클레 분포에서 후보 혼합 비율을 샘플링하고 모델 병합 결과의 벤치마크 내 순위로 대리 평가하는 데이터 혼합 최적화, (3) 중간 은닉 상태로부터 각 토큰의 이미지 연관도를 측정해 그룹 상대적 이점(advantage)의 부호를 유지한 채 토큰별 가중치를 재분배하는 VEC-RL(기존 GSPO-token과 결합, 별도의 프로세스 보상모델이나 추가 추론 구성요소 불필요)을 순서대로 적용한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>총 22개의 일반·과학·공간 이해 벤치마크에서 Qwen3-VL-8B, Gemma4-12B-IT, InternVL3.5-8B, Step3-VL-10B 등 5개의 사후학습 모델 및 기반 모델 Qwen3.5-9B-Base와 비교하였다. InnovatorVL-v2는 일반 80.18점, 과학 59.71점, 공간 61.56점의 카테고리 평균을 달성해 모든 비교 모델을 전 카테고리에서 앞섰으며, 22개 벤치마크 중 17개에서 1위(ERQA 동률 포함)를 기록했다. 기반 모델 Qwen3.5-9B 대비 22개 중 21개 벤치마크에서 성능이 개선되었고, 특히 MolParse에서 68.40점, OpenRxn에서 42.10점의 큰 향상을 보였으며 일반 과제인 MME-RealWorld(EN)에서도 11.25점, V*Bench에서 6.29점 향상되었다.</p>
+<h2>한계점</h2>
+<p>논문에 명시된 별도의 '한계점' 절은 없으나, 저자들이 밝힌 향후 과제를 통해 간접적으로 확인할 수 있다. 현재 모델은 보다 큰 모델 규모, 더 긴 멀티모달 컨텍스트, 더 다양한 과학 분야로의 확장이 아직 이루어지지 않았으며, 다단계의 복잡한 시각적 추론이나 장기 과학 워크플로우에 대한 자동화된 데이터 반복 개선, 그리고 세밀한 중간 추론 단계에 대한 보상 교정은 추가 연구가 필요한 과제로 남아 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 멀티모달 모델의 성능 향상이 반드시 모델 구조 혁신에서만 오는 것이 아니라, 데이터 선별·합성·혼합 비율 결정 과정을 체계화하는 데이터 중심 접근과, 강화학습에서 토큰 단위로 시각적 근거를 반영하는 세밀한 보상 설계를 통해서도 크게 달성될 수 있음을 보여준다. 특히 과학적 사실 왜곡(텍스트만으로 답을 유추할 수 있는 지름길)을 방지하는 증거 기반 지시문 합성 절차는, 과학 도메인에 특화된 멀티모달 모델을 구축하려는 다른 연구에도 적용 가능한 일반적인 방법론을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.21257" target="_blank" rel="noopener">huggingface.co/papers/2612.21257</a> · 2026-12-17</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

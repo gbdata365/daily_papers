@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>어닐</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-17</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 11</span>
+    </div>
+    <h1 class="article-title">Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video</h1>
+    <p class="article-title-ko">어닐: 단일 월드모델로 1인칭 영상의 손 동작·카메라 궤적·행동 언어를 동시에 추출하기</p>
+    <p class="article-sub">단일 사전학습 월드모델(Cosmos 3)에 경량 어댑터(PEFT)만 적용해, 1인칭(에고센트릭) 영상에서 양손 3D 포즈·미터 단위 카메라 궤적·시간 정렬된 행동 언어를 한 번에 추론하는 통합 영상 주석(annotation) 시스템 Anneal을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.24835" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.24835" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video</li>
+<li><strong>저자</strong>: Pingxin Ku, Runze Lv, Siyuan Chen, Jiahong Zhang, Irvine Lu, Xinlei Yi (Tongji University, DexGEM Lab, Shanghai Jiao Tong University)</li>
+<li><strong>출처</strong>: arXiv:2612.24835v1 [cs.CV] (15 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://anneal.dex-gem.com">Anneal</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.24835">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>단일 사전학습 월드모델(Cosmos 3)에 경량 어댑터(PEFT)만 적용해, 1인칭(에고센트릭) 영상에서 양손 3D 포즈·미터 단위 카메라 궤적·시간 정렬된 행동 언어를 한 번에 추론하는 통합 영상 주석(annotation) 시스템 Anneal을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 조작 정책을 사람의 1인칭 영상으로부터 대규모로 학습시키려면, 영상의 각 프레임에 양손의 3D 위치·머리 카메라의 미터 단위 궤적·손별 행동 설명을 동일한 시간축 위에서 동시에 복원해야 한다. 그러나 기존 주석 파이프라인은 이 문제를 조각내어 처리한다. 프레임 단위 손 추정기는 언어 설명을 만들지 못하고, 비전-언어 주석기는 미터 단위 기하 정보를 복원하지 못하며, 다중 모델 파이프라인은 손 검출기·SLAM·깊이 추정기·VLM을 순차적으로 연결해 가려짐(occlusion)에 의한 검출 누락, 스케일 드리프트, 모달리티 간 시간 불일치가 누적된다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>단일 15.2B 파라미터 Cosmos 3 Mixture-of-Transformers 월드모델에 파라미터 효율적 어댑터(LoRA 계열)만 적용해, 양손 3D 포즈·미터 단위 카메라 궤적·구조화된 손별 행동 언어를 동시에 해결하는 검출기 없는(detector-free) 통합 주석 체계를 제시.</li>
+<li>프레임 단위가 아닌 클립 단위(16초) 처리로 대형 백본의 비용을 상각하고, 단일 순전파(single-forward) 결정론적 행동 읽기로 반복적 디퓨전 샘플링을 대체해 단일 GPU에서 16초 클립당 6.7초의 처리 속도를 달성.</li>
+<li>좌/우 손을 구분하는 이중 슬롯(dual-slot) 행동 언어 문법과, 단일 참조 캡션에 의존하지 않고 영상 자체에 기반해 행동 타임라인을 검증하는 참조 없는(reference-free) 벤치마크 AnnealBench를 공개(오픈소스 예정).</li>
+<li>2만 시간 규모로 학습 데이터를 확장했을 때 손목 위치 오차가 61%, 손가락 포즈 오차가 48% 감소하며 로그-선형적으로 성능이 계속 향상됨을 확인(포화 없음).</li>
+</ul>
+<h2>방법론</h2>
+<p>Anneal은 이해 타워(UND, Qwen3-VL 기반 비전-언어 인코더)와 생성 타워(GEN, 양방향 비디오·액션 생성기)로 구성된 동결된 Cosmos 3 백본을 그대로 두고, 두 타워에 공유 LoRA 어댑터를 결합해 학습한다. GEN 타워는 역동역학(inverse-dynamics) 인터페이스를 개조해 카메라 내부 파라미터(및 스테레오 기저선 정보)에 조건화된 결정론적 "제로 쿼리" 단일 순전파로 21관절 손 골격과 프레임별 카메라 델타를 직접 회귀하며, 선택적으로 KLT 번들 조정 및 IMU 융합으로 장기 궤적을 보정한다. UND 타워는 시간이 명시되지 않은 거시 활동 설명과 좌/우 손별 명시적 타임라인을 교차 배치한 이중 슬롯 문법을 자기회귀적으로 생성하도록 적응되며, 구조화된 프리픽스 복원과 제한된 비가능성(bounded unlikelihood) 손실로 노출 편향(exposure bias)을 억제한다. 포즈와 언어 두 과제는 UND 위의 공유 저랭크 어댑터를 통해 공동 학습되어, 후처리 방식으로 어댑터를 교체할 때 생기는 조건화 불일치를 피한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>ARCTIC, HOT3D, EgoStandard 세 벤치마크에서 Anneal은 거의 완전한 손 포착률(프레임 정확도 1.000/0.992/1.000)과 최상위 수준의 패널티 적용 3D 포즈 정확도(MP-p 기준 15.33/15.22/9.19mm)를 달성했으며, 외부 깊이 네트워크 없이도 미터 단위 카메라 궤적을 네이티브로 복원(호-길이 비율 0.941/0.987)하여 경량 KLT 번들 조정과 결합 시 14.4mm/13.3mm의 이동 오차(RPE-T)를 기록했다. AnnealBench(49개 1인칭 조작 클립)에서는 종합 점수 69.33으로, 어댑터를 적용하지 않은 원본 Cosmos 3(61.86) 대비 +7.47점 향상되었고, 상용 비공개 모델인 GPT-6.3 Astra(72.39)와 판정 편차 범위 내에서 유사한 수준을 보였으며 전환 정밀도(transition precision, 0.820)에서는 가장 높은 점수를 얻었다.</p>
+<h2>한계점</h2>
+<p>논문은 다음 네 가지를 구조적 한계 및 향후 과제로 명시한다. ① 전역 토큰 예산(18,432토큰, 6fps) 하에서는 전체 화면 폭의 5% 미만인 미세한 세부 요소나 초소형 구성품을 읽어내기 어려워, 온디맨드 방식의 원본 해상도 관심영역(ROI) 판독이 필요하다. ② 16초 단위 윈도우 처리는 처리량과 양방향 정밀도를 극대화하지만, 다분 단위로 긴 녹화 전체에 걸친 개체 정체성 및 작업 상태의 지속성은 현재 겹치는 윈도우 스티칭에 의존하며, 순환 구조나 키-값 캐시 기반의 창 간 메모리가 필요하다. ③ 한쪽 손이 프레임 경계 근처에 있거나 물체 뒤에 가려진 상태에서 단안(monocular) 영상만으로는 비대칭적인 양손 역할(어느 손이 무엇을 하는지)을 정확히 구분하고 유휴 손에 대한 불필요한 설명을 억제하기가 전역 활동·물체 인식보다 더 어렵다. ④ 현재는 UND에서 GEN으로 향하는 단방향 K/V 연결만을 활용하므로, 예측된 3D 접촉 기하가 행동 경계 및 손 귀속 판단에 직접 반영되는 양방향 기하-언어 결합은 아직 탐구되지 않은 방향으로 남아 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 별도의 검출기·SLAM·깊이 추정기·VLM을 연쇄적으로 묶는 기존 방식 대신, 하나의 동결된 사전학습 월드모델에 경량 어댑터만 추가해 기하적 정보와 의미적 정보를 하나의 시간축 위에서 동시에, 그리고 빠르게 뽑아낼 수 있음을 보여준다. 저자들은 Anneal을 더 큰 로드맵(사람 영상을 행동-언어 궤적으로 변환 → 동일 행동 공간에서 손재주 정책 학습 → 후보 궤적에 조건화된 영상 롤아웃 생성 → 통합 월드-액션 모델로의 폐루프 완성)의 첫 단계로 위치시키며, 대규모 사람 영상을 로봇 조작 학습의 스케일러블한 데이터 엔진으로 전환하는 실용적 경로를 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.24835" target="_blank" rel="noopener">huggingface.co/papers/2612.24835</a> · 2026-12-17</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

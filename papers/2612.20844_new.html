@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>델타소프트맥스 어텐션</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-17</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 10</span>
+    </div>
+    <h1 class="article-title">Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling</h1>
+    <p class="article-title-ko">델타소프트맥스 어텐션: 키 선택적 삭제와 상수 메모리 확장을 통한 무제한 회상</p>
+    <p class="article-sub">전체(full) 어텐션을 "추가 전용"에서 "키 단위로 선택적 삭제가 가능한" 구조로 바꾸어, 정확한 장기 회상(recall)을 유지하면서도 메모리를 상수 크기로 고정하는 Delta-Softmax Attention을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.20844" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.20844" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling</li>
+<li><strong>저자</strong>: Ping Guo, Tiantian Zhang, Rui Zhang, Xiaotian Song, Xi Lin, Mingxuan Yuan (홍콩시티대, 홍콩메트로폴리탄대, 쓰촨대, 시안교통대, 화웨이 테크놀로지스 홍콩연구센터 등 소속)</li>
+<li><strong>출처</strong>: arXiv:2612.20844v2 [cs.LG] (15 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: 코드 github.com/pgg3/delta-softmax, 모델 huggingface.co/pgg3/Qwen3.5-9B-DeltaSoftmax</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.20844">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>전체(full) 어텐션을 "추가 전용"에서 "키 단위로 선택적 삭제가 가능한" 구조로 바꾸어, 정확한 장기 회상(recall)을 유지하면서도 메모리를 상수 크기로 고정하는 Delta-Softmax Attention을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>긴 문맥을 다루는 모델은 지속적으로 유효한 사실(persistent facts)은 정확히 기억하면서도, 이미 덮어써지거나 종료된 상태(예: 폐기된 추론 초안)는 물리적으로 비워야 한다. 그러나 기존 접근은 두 갈래로 나뉘어 각각 한계가 있다. 첫째, 고정 크기 재귀 구조(linear recurrence, 예: Gated DeltaNet)는 헤드 차원을 넘어서는 활성 사실 수가 늘어나면 랭크(rank) 한계에 부딪혀 성능이 무너진다. 둘째, 소프트맥스 내부에서 시간에 따라 감쇠·게이팅을 적용하는 기존 기법들은 "같은 시점에 생성된(co-aged)" 사실들까지 함께 감쇠시키거나, 한 번 기록된 후에는 나중에 덮어써진 사실을 다시 지우지 못하는 등 완전한 키 단위 삭제(key-selective erasure)를 제공하지 못한다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 네 가지 기여를 제시한다. (1) 코사인 유사도에 임계값을 적용한 커널로, 같은 시점에 생성된 사실들 사이에는 전혀 간섭(decay)이 없으면서도 지수적으로 큰 삭제 용량을 갖는 "키 선택적 삭제" 기법. (2) 페이지 단위 정렬과 "Survival-Time RoPE"를 결합해 학습 때의 소프트 감쇠를 추론 때 물리적 페이지 제거로 그대로 전환, 토큰당 0바이트 상태(0.0B/tok)의 3:1 하이브리드 구조를 구현하고 테스트 시점 연산 확장의 로그 기울기를 2배로 늘림. (3) 백본을 전혀 건드리지 않고 경량 모듈만 얹어 적응시키는 Zero-LoRA 자기증류와 "선택적 삭제를 위한 강화학습(RLSE)". (4) 사전학습 단계에서부터 초과-랭크(super-rank) 덮어쓰기 문제를 해결하고, Qwen3.5-9B에 전체 파라미터의 0.38%만 추가해 적응시킨 결과 고정 2048MB 메모리 풀에서 EvalScope·LongBench v2 기준 풀 메모리 모델보다 더 높은 성능(54.87% vs. 53.28%)을 내면서 262K 토큰 상태를 12.0배 축소했다.</p>
+<h2>방법론</h2>
+<p>Delta-Softmax는 표준 소프트맥스 어텐션의 로짓에 페이지 단위의 "로그-생존 편향(log-survival bias)"을 더하는 방식으로 동작한다. 길이 B(=16)인 페이지마다, 학습된 투영을 통해 토큰은 단위 노름의 "삭제 질의" 벡터로, 페이지는 단위 노름의 "삭제 키" 벡터로 매핑되고, 둘의 코사인 유사도가 마진 κ를 넘을 때만 삭제가 활성화되는 "문턱값 코사인 커널"을 사용한다. 이 문턱값 설계 덕분에 코사인 유사도가 κ 이하인 무관한(cold) 키들에는 정확히 0의 감쇠가 적용되고, 겹치는 부분은 제곱된 ReLU로 매끄러운 미분이 가능하도록 했다. 추론 시에는 생존 가중치가 임계값 ε 아래로 떨어진 페이지를 "Hard Evict"로 영구 제거하며, Survival-Time RoPE가 제거된 페이지만큼 위치 인덱스를 당겨 남은 페이지들의 회전 위치가 항상 학습 범위 내에 들도록 유지한다. 모든 전체-어텐션 레이어가 고정된 개수의 물리 슬롯 풀을 공유하는 "상수 메모리 슬롯 풀"과, 풀이 꽉 찼을 때 삭제가 덜 된 페이지부터 비우는 "워터마크 축출" 규칙으로 메모리 상한을 강제한다. 사전학습은 교차엔트로피, 삭제 벡터를 등방적으로 유지하는 공분산 백색화 항, 그리고 생존 페이지 비율을 목표치 이하로 누르는 희소성 budget 항을 결합한 손실로 진행되며, 학습 후반부(마지막 7~13% 구간)에만 budget 항을 켜서 조기 가지치기를 방지한다. 동결된(frozen) 모델에는 Zero-LoRA로 전체-어텐션 레이어에만 경량 삭제 모듈을 부착하고, 1단계에서는 풀 메모리 모델을 교사로 한 온폴리시 자기증류, 2단계에서는 GRPO 기반의 RLSE로 다양한 메모리 상한에 맞춰 write gate를 보정한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>합성 형식언어 과제(MQAR-Overwrite, Scoped Scratchpad)에서 2층·2헤드 모델을 8배 길이 외삽까지 테스트한 결과, Delta-Softmax는 거의 모든 페이지를 비우면서도(2.1%만 유지) 콜드·핫 키 모두에서 100%에 가까운 회상 정확도를 유지한 반면, Transformer++·FoX·Gated DeltaNet 등 비교 모델은 랭크 한계나 외삽 실패로 성능이 크게 떨어졌다. FineWeb-Edu 기반 125M~345M 규모 사전학습에서는 Delta-Softmax가 Transformer++와 비슷한 perplexity를 절반 수준의 KV 메모리로 달성했고, 3:1 하이브리드 구조(Delta-Softmax-H)는 오히려 가장 낮은 perplexity와 10.5~11.9%의 KV 메모리 비율을 보였다. Qwen3.5-9B를 완전히 동결한 채 0.38%의 파라미터만 추가해 검증한 결과, EvalScope 5개 과제 평균이 풀 메모리 모델의 77.60%에서 무제한 삭제 시 80.13%, 2048MB 고정 풀에서 78.86%로 오히려 향상되었고, LongBench v2에서도 2048MB 제한 환경에서 54.87%로 풀 메모리(53.28%)를 능가했다. 262K 토큰까지 단일 A800 GPU에서 측정한 결과 상수 메모리 풀은 활성 상태 메모리를 12.0배 줄이면서도 디코딩 처리량 저하는 262K 기준 3.1% 이내였다.</p>
+<h2>한계점</h2>
+<p>논문에 별도의 "한계점" 절은 없으나, 본문에서 확인되는 제약들이 있다. Hard Evict 방식은 Soft Read 대비 일부 과제(Scoped Scratchpad의 Kept 비율 등)에서 성능 저하를 보였고, 단일 문서에서 사전학습 윈도우를 넘어서는 범위까지 삭제를 확장하려면 추가적인 지도 적응(Zero-LoRA/RLSE)이 필요하다고 언급된다. 또한 검증은 125M~345M 규모의 자체 사전학습 모델과 9B 규모로 동결 적응시킨 Qwen3.5-9B에 국한되어 있어, 더 큰 모델이나 더 다양한 아키텍처에 대한 일반화는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>이 연구는 장문맥 처리에서 "정확한 회상"과 "일정한 메모리 사용량"이 상충한다는 오래된 트레이드오프를 어텐션 내부에 삭제 메커니즘을 심는 방식으로 완화할 수 있음을 보여준다. 특히 백본을 전혀 재학습하지 않고 소량의 파라미터만 덧붙여 기존 공개 모델(Qwen3.5-9B)에 적용 가능하다는 점은, 이미 배포된 대형 모델의 장문맥 서빙 비용을 사후적으로 크게 낮출 수 있는 실용적 경로를 제시한다는 점에서 의미가 크다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.20844" target="_blank" rel="noopener">huggingface.co/papers/2612.20844</a> · 2026-12-17</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

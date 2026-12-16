@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>360도제파</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-17</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 219</span>
+    </div>
+    <h1 class="article-title">360°-JEPA: Latent Prediction Is All You Need</h1>
+    <p class="article-title-ko">360도제파: 잠재 예측만으로 충분하다</p>
+    <p class="article-sub">일반 사전학습 비전 인코더를, 별도의 구면(spherical) 전용 구조나 외부 작업 레이블 없이, 회전된 물리적 광선(ray)을 따라 잠재 표현을 예측하는 단순한 자기지도 목표만으로 360° 파노라마에 적응시킬 수 있음을 보인 연구.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.22573" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.22573" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: 360°-JEPA: Latent Prediction Is All You Need</li>
+<li><strong>저자</strong>: Yao Zhang, Shijie Lian, Bin Yu 등 다수 저자 (Wuhan University, Zhongguancun Academy, DeepCybo 등 다기관 공동연구, 교신저자 Yu Wu, Kai Chen)</li>
+<li><strong>출처</strong>: arXiv:2612.22573v2 [cs.CV] (15 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://deepcybo-physai.github.io/360-JEPA">360°-JEPA 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.22573">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>일반 사전학습 비전 인코더를, 별도의 구면(spherical) 전용 구조나 외부 작업 레이블 없이, 회전된 물리적 광선(ray)을 따라 잠재 표현을 예측하는 단순한 자기지도 목표만으로 360° 파노라마에 적응시킬 수 있음을 보인 연구.</p>
+<h2>배경 및 문제의식</h2>
+<p>퍼스펙티브(평면) 이미지로 사전학습된 비전 파운데이션 모델은 다양한 인식·기하 과제에 잘 전이되지만, 이를 전방위(omnidirectional) 시야로 확장하려면 평면 이미지 파라미터화와 구면 기하학 사이의 불일치를 해결해야 한다. 파노라마를 등장방형 투영(ERP)으로 펼치면 카메라 회전(요잉·틸트)에 따라 영상 내용이 경도 방향 이음선을 가로질러 이동하거나 적도 부근 구조가 극 지역에서 심하게 왜곡된다. 기존 접근은 (1) 구면 합성곱이나 아이코사헤드럴 메쉬 기반의 게이지 등변(gauge-equivariant) 어텐션으로 구조 자체를 구면에 맞게 바꾸거나 (웹 규모 사전학습 모델과의 직접 초기화를 포기해야 함), (2) 평면 ViT를 유지한 채 퍼스펙티브 전문가 모델이 생성한 다중 과제 의사 레이블(seg·depth·normal)을 증류하는 방식(전처리·학습 비용이 크고 퍼스펙티브 교사의 수평 지향 편향을 물려받음)으로 나뉜다. 저자들은 구(sphere) 위에서 카메라 회전이 표면을 가리거나 장면 깊이에 의존하지 않고 모든 시선 방향의 물리적 정체성을 보존한다는 점에 주목해, 이 정확한 기하학적 대응 관계를 자기지도 학습 신호로 직접 활용할 수 있는지 탐구한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>잠재 예측만으로 충분함을 입증</strong>: 모멘텀 교사(momentum teacher)의 표현을 정렬된 물리적 광선을 따라 예측하는 단일 목표만으로, 구조 변경이나 과제별 사전지식, 픽셀 복원, 보조 정규화 항 없이 사전학습 인코더를 파노라마에 적응시킴. 85k장 파노라마 1회 학습에 1.2~1.5 GPU-시간만 소요되며 배포 시 추론 비용 증가 없음.</li>
+<li><strong>구면 예측 학습의 기하학적 메커니즘 규명</strong>: 교차 프레임(cross-frame)에서 이미 보이는(visible) 광선을 예측하는 것이 틸트 강건성 향상의 핵심 요인임을 통제 실험으로 분리해 보임.</li>
+<li><strong>다양한 아키텍처·스케일에서의 범용성 확인</strong>: 동일한 레시피가 16개 중 15개의 사전학습 백본에서 회전된 분할 성능을 향상시키며, 과제 증류된 파노라마 인코더도 추가로 개선시키고, 21M~6.7B 파라미터 규모의 DINOv3 계열 전반에서 단조롭게 성능이 향상됨.</li>
+<li><strong>360RepBench와 PanoEnhance-10K 공개</strong>: 장면 인식, 기하 이해, 영상 복원을 아우르는 14개 트랙의 통합 벤치마크와 3만 쌍 규모의 실외 파노라마 복원(비 제거·안개 제거·노이즈 제거) 데이터셋을 새로 구축.</li>
+</ul>
+<h2>방법론</h2>
+<p>360°-JEPA는 일반 사전학습 ViT 인코더(학생), 경량 트랜스포머 예측기, EMA(지수이동평균) 기반 모멘텀 교사로 구성된다. 학생은 마스킹되고 회전된 256×512 해상도의 ERP 파노라마를 인코딩하고, 예측기는 이를 바탕으로 더 높은 해상도(384×768)의 전체 파노라마를 보는 교사의 밀집 표현을 예측한다. 두 좌표계(학생 회전 𝑅_S, 교사 회전 𝑅_T)의 물리적 광선 대응 관계는 구면 회전의 닫힌 형태 전단사(𝑢 ↦ 𝑅⁻¹_T 𝑅_S u)로 정확히 정의되며, 이를 이용해 학생의 각 패치가 교사 그리드 상 어디에 대응하는지 보간(bilinear)으로 정렬한다. 타깃은 두 가지 방식으로 파라미터화된다: (1) 연속적 잠재 예측(360°-JEPA-C, 정규화된 교사 벡터를 L1 손실로 회귀), (2) 확률적 잠재 예측(360°-JEPA-P, DINO/iBOT 스타일의 학습된 프로토타입 분포에 대한 교차 엔트로피). 핵심 설계 축은 컨텍스트 지지 영역, 타깃 지지 영역(보이는/숨겨진 광선), 좌표 프레임(동일 프레임 vs 교차 프레임)이며, 이 중 "교사는 캐노니컬 업라이트 프레임 유지, 학생은 회전"이라는 교차-회전(cross-rotation) 설정이 가장 효과적임을 보인다. 배포 시에는 예측기와 교사를 버리고 원래의 학생 인코더만 그대로 사용하므로 추론 비용 증가가 없다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Holo360D, SUN360, Structured3D, Matterport3D 등에서 추출한 8만5천 장의 파노라마로 적응 학습을 수행하고, Stanford2D3D를 주요 벤치마크로 사용했다(Structured3D·Matterport3D는 평가용 빌딩을 학습 데이터에서 엄격히 제외). ViT-Base/Large 백본을 사용했으며, 적응 학습은 4×A100 기준 1.22~1.31 GPU-시간이 소요됐다. 주요 결과: DINOv3-L 기준 극지방 의미 정보 보존(polar mIoU)이 19.72에서 46.78로 2배 이상 향상되었고, 깊이 추정 정확도(δ1)가 67.25%에서 78.19%로 +10.94%p 상승했다. 회전된 분할 성능은 V-JEPA 2.1-L에서 28.88→46.69 mIoU로 개선되어 성능 저하율이 33.24%에서 3.09%로 줄었다. 16개의 다양한 사전학습 백본 중 15개에서 회전된 분할 성능이 향상되었고(V-JEPA 2.1-L +17.25, VGGT-Ω +17.00 등), DINOv3 용량을 21M에서 6.7B까지 확장할 때 업라이트 54.98 / 회전 54.49 mIoU로 업라이트-회전 간 격차가 0.5점 미만으로 거의 해소되었다. 분해 실험에서는 "이미 보이는 광선"을 교차 프레임으로 예측하는 것이 틸트 강건성 향상(+13.65점 회전 mIoU 기여)의 주된 원인임이 확인되었고, 마스킹 없이도(0% 마스킹) 동일 프레임에서 교차 프레임으로 바꾸는 것만으로 유의미한 성능 향상이 관찰되었다. 과제 증류된 파노라마 인코더(MTPano)에 보수적인 학습률로 한 번의 추가 패스를 적용하면 극지방 mIoU가 25점 이상 상승하는 등 기존 모델의 극지방 붕괴 문제를 치유하는 효과도 확인했다.</p>
+<h2>한계점</h2>
+<p>이 방법은 고정된 광학 중심을 기준으로 한 3D 카메라 회전이 만드는 정확하고 가려짐이 없는 광선 대응 관계를 전제로 하므로, 카메라 이동(translation)과 장면 깊이에 따른 시차(parallax), 동적 장면 움직임이 존재하는 360° 비디오로의 확장은 향후 과제로 남아 있다. 또한 경량 예측기를 통한 토큰 수준 정렬 방식이라 대수적 군 등변성이나 픽셀 수준 복원을 강제하지는 않으므로, 세부(sub-patch) 수준의 고주파 복원에는 픽셀 스킵 연결이나 다중 스케일 디코더가 추가로 필요하다. 실내 비중이 높은 코퍼스에서 다중 패스로 추가 학습할 경우 실외 도메인 드리프트를 막기 위해 보수적인 학습 스케줄이 요구되며, 완전한 SO(3) 불변성을 확보하면 실내·거리 장면에서 중요한 중력 정렬 깊이 단서가 다소 희석되는 트레이드오프가 존재한다.</p>
+<h2>시사점</h2>
+<p>이 연구는 파노라마와 같은 특수 도메인에 모델을 적응시키기 위해 반드시 구조적 변경이나 외부 레이블링 파이프라인이 필요한 것은 아니며, 문제의 정확한 기하학적 구조(여기서는 구면 회전의 닫힌 형태 대응 관계)를 포착하는 적절한 자기지도 목표만으로도 충분할 수 있음을 보여준다. 최소 비용(1.5 GPU-시간, 추론 비용 변화 없음)으로 기존 공개 비전 파운데이션 모델들을 전방위 인식에 활용 가능하게 만든다는 점에서 실용적 가치가 크며, 6.7B 파라미터까지 성능이 단조롭게 확장된다는 결과는 향후 초대형 파운데이션 모델에도 동일한 전략이 유효할 가능성을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.22573" target="_blank" rel="noopener">huggingface.co/papers/2612.22573</a> · 2026-12-17</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

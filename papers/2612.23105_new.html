@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>플래너는 행동 모델에게 무엇을 전달해야 하는가? 비전-언어-행동 모델의 컨텍스트 조건화에 대한 실증 연구</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 17</span>
+    </div>
+    <h1 class="article-title">What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models</h1>
+    <p class="article-title-ko">플래너는 행동 모델에게 무엇을 전달해야 하는가? 비전-언어-행동 모델의 컨텍스트 조건화에 대한 실증 연구</p>
+    <p class="article-sub">고수준 VLM 플래너가 저수준 VLA(Vision-Language-Action) 실행 모델에게 텍스트로 어떤 정보를 전달해야 행동 성능이 실제로 향상되는지를, 콘텐츠·포맷·학습 방식을 분리한 통제 실험으로 규명한 실증 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.23105" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.23105" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models</li>
+<li><strong>저자</strong>: Shuai Liu, Jiawei Gu, Li Siyao, Lingdong Kong, Jingkang Yang, Ziwei Liu (Nanyang Technological University S-Lab, University of Washington, National University of Singapore)</li>
+<li><strong>출처</strong>: arXiv:2612.23105v1 [cs.CV] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://choiszt.github.io/context-for-vla">https://choiszt.github.io/context-for-vla</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.23105">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>고수준 VLM 플래너가 저수준 VLA(Vision-Language-Action) 실행 모델에게 텍스트로 어떤 정보를 전달해야 행동 성능이 실제로 향상되는지를, 콘텐츠·포맷·학습 방식을 분리한 통제 실험으로 규명한 실증 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 에이전트형 로봇 시스템은 고수준 추론을 담당하는 VLM 플래너(System 2)와 저수준 동작을 실행하는 VLA 모델(System 1)을 분리하는 이중 구조를 널리 채택하고 있다. 이때 플래너는 과제 지시문 외에도 물체 위치, 속성, 과거 사건, 다음 행동 등 훨씬 많은 정보를 텍스트로 전달할 수 있지만, 정확히 "무엇을" 전달해야 VLA의 실행 성능이 개선되는지는 잘 알려져 있지 않다. 기존 연구들은 텍스트 추가가 도움이 된다는 것을 보여주었지만, 텍스트의 내용·길이·구조·학습 레시피를 뒤섞어 다루었기 때문에 실제로 어떤 요인이 효과를 내는지 분리하지 못했다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 플래너가 작성할 수 있는 컨텍스트를 인간 인지에서 착안해 L1 Perception(현재 보이는 것), L2 Knowledge(상식적 속성), L3 Memory(과거에 일어난 일), L4 Prediction(다음에 할 행동)의 4단계, 9개 세부 유형으로 분류하고, 6개의 VLA 모델 계열(π0.5, GR00T N1.6, Hy-VLA, X-VLA, OpenVLA-OFT, NEO-VLA)과 3개 벤치마크(LIBERO, RoboMME, RoboCasa365)에서 한 번에 한 요인만 바꾸는 통제 실험을 수행했다. 또한 텍스트 수준(정보이론적 추정)과 정책 내부 피처 수준(레이어별 선형 프로빙)에서 행동 관련 정보량을 정량적으로 측정하는 방법론을 제안해, 블랙박스 성능 비교를 모델 내부 메커니즘 분석과 연결했다.</p>
+<h2>방법론</h2>
+<p>각 데모 trajectory로부터 시뮬레이터 상태를 이용해 규칙 기반으로 9개 콘텐츠 하위유형(외형, 상태/배치/로봇, 물체 속성, 과거 행동, 과거 관측, 다음 단계, 남은 단계, 이동 방향, 변위)의 텍스트를 자동 생성하고, 정밀도(이름/서수/사분면/좌표), 길이(기본/2배/4배 재서술, 무관 텍스트 패딩), 구조(자연어/JSON/코드) 세 축의 포맷도 독립적으로 변화시켰다. 각 조건마다 가족별 사전학습 베이스 모델에서 정책 하나씩을 파인튜닝해 행동 예측 손실만으로 post-training하고(학습 시 텍스트는 입력에만 사용), 폐루프 성공률 외에 두 가지 프로빙을 설계했다: (1) 텍스트 수준 프로빙은 정책 학습 전 컨텍스트를 템플릿+슬롯으로 파싱해, 베이스라인 B(과제·지시문·로봇 상태) 대비 컨텍스트 Tc가 미래 행동 레이블 Y(모션 레벨 변위, 액션 레벨 그립/릴리즈 변화)의 교차 엔트로피를 얼마나 줄이는지(I(C))로 정보량을 측정한다. (2) 피처 수준 프로빙은 컨텍스트로 학습된 정책과 지시문만으로 학습된 정책의 백본/액션 헤드 피처에 선형 프로브를 적용해 동일 레이블에 대한 디코딩 가능 정보량 차이(I_feat(C))를 비교함으로써, 모델이 텍스트를 실제로 어떻게 인코딩·전달하는지 추적한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>테스트 시점에 학습되지 않은 컨텍스트를 추가하는 것은 거의 효과가 없었으며(최대 +3.1점), 특히 LIBERO의 L4-Displacement는 성공률을 최대 10.9점 하락시켰다. 반면 동일 텍스트로 사후학습(post-training)을 진행하면 최대 +57.0점까지 상승했다. L1 Perception/L2 Knowledge처럼 이미 카메라로 보이는 정보를 다시 서술하는 텍스트는 어떤 벤치마크에서도 최대 +3.8점에 그쳐 거의 도움이 되지 않았던 반면, L3 Memory(가려진 과거 사건 복원)는 RoboMME에서 최대 +29.4점, LIBERO-Mem에서 최대 +57.0점, L4 Prediction(다음 행동/변위 제시)은 다섯 개 가족에서 RoboMME 최대 +54.3점, RoboCasa365 최대 +19.1점의 큰 향상을 보였다. 피처 수준 프로빙 결과, 모든 VLA 백본은 학습된 텍스트를 네트워크 초반부터 인코딩하지만(L1 Perception처럼 이득이 없는 텍스트도 포함), 전용 flow/diffusion 액션 전문가를 가진 가족(π0.5, GR00T, X-VLA, NEO-VLA)은 해당 정보가 액션 헤드 입력까지 잘 보존되는 반면, OpenVLA-OFT는 백본 내부에는 정보가 있어도 액션 헤드 도달 시 손실되어 이득이 절반 수준에 그쳤다. 포맷 측면에서는 학습-평가 구조가 일치하면 JSON/코드와 자연어 사이에 일관된 우위가 없었고(1.3점 이내), 정밀도(예: 서수 대신 좌표)만이 과제 정보를 바꿀 때 유의미한 차이를 만들었다. 텍스트를 2~4배 길게 재서술해도 성능 향상이 없었고 벤치마크에 따라 최대 8.4점 하락하기도 했다. RoboMME의 7개 과제에 대한 주요 비교에서, 9B/27B 플래너의 전체 출력으로 학습한 정책은 지시문만 사용한 정책보다 15.4~34.9점 높은 성공률을 보였으며, ground-truth 서브골만 사용해도 두 플래너 모두로부터 이득을 얻었다.</p>
+<h2>한계점</h2>
+<p>논문은 학습된 컨텍스트에 정책이 지나치게 의존하게 되는 현상을 지적한다: 반사실적(counterfactual) 메모리가 다른 타당한 목표를 지칭하면 π0.5는 88%의 경우 이를 그대로 따라가 성공률이 지시문만 사용할 때보다 15.9점 낮아졌고, 메모리를 아예 제거하면 π0.5와 GR00T 모두 베이스라인보다 성공률이 낮아졌다. 즉 컨텍스트가 정확하지 않거나 누락되면 오히려 손해를 볼 수 있어, 배포 시 플래너가 제공하는 컨텍스트의 정확성에 민감하다는 한계가 있다. 또한 NEO-VLA와 OpenVLA-OFT 등 일부 가족은 전반적 경향에서 벗어난 예외를 보여 아키텍처에 따라 효과가 다르게 나타난다. 연구는 규칙 기반으로 생성된 텍스트와 특정 벤치마크·정책 레시피에 한정되어 있어 더 다양한 실제 플래너 출력이나 환경에 대한 일반화는 추가 검증이 필요하다.</p>
+<h2>시사점</h2>
+<p>이 연구는 플래너가 VLA에게 전달해야 할 텍스트는 정책이 카메라로 직접 관찰하거나 스스로 추론할 수 없는 정보(가려진 과거 사건이나 다음 행동 지침)로 한정하고, 프롬프트를 간결하게 유지하며, 배포 시 제공할 컨텍스트와 동일한 형태로 정책을 학습시켜야 한다는 실용적 설계 원칙을 제시한다. 이는 멀티모달 에이전트 시스템에서 플래너-실행자 간 인터페이스를 설계할 때 불필요한 중복 정보 전달을 피하고, 학습-배포 간 컨텍스트 분포를 일치시키는 것이 시스템 전체 성능에 핵심적임을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.23105" target="_blank" rel="noopener">huggingface.co/papers/2612.23105</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

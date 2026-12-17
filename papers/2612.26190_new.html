@@ -1,0 +1,136 @@
+<meta charset="UTF-8">
+<title>비디오파운드리</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 18</span>
+    </div>
+    <h1 class="article-title">VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation</h1>
+    <p class="article-title-ko">비디오파운드리: 확장 가능한 비디오 수집과 주석을 위한 자가진화형 에이전틱 데이터 엔진</p>
+    <p class="article-sub">VideoFoundry는 벤치마크 설명만으로 YouTube 영상 수집과 QA 주석 생성을 함께 자동화하면서, 수집기와 주석기 양쪽 모두를 타겟 VideoLLM의 성능 피드백에 기반해 스스로 진화시키는 에이전트형 데이터 엔진이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.26190" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.26190" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation</li>
+<li><strong>저자</strong>: Seohyun Lee, Dohwan Ko (공동 1저자), Jihwan Park, Jinyoung Park, Sihyeon Kim, Joonmyung Choi, Jaewon Chu, Heera Kim, Noo-ri Kim, Minho Kim, Hyunwoo J. Kim (교신저자) — KAIST, Korea University, Hanwha Vision 공동 연구</li>
+<li><strong>출처</strong>: arXiv:2612.26190v1 [cs.CV] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://mlv.kaist.ac.kr/VideoFoundry/">https://mlv.kaist.ac.kr/VideoFoundry/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.26190">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>VideoFoundry는 벤치마크 설명만으로 YouTube 영상 수집과 QA 주석 생성을 함께 자동화하면서, 수집기와 주석기 양쪽 모두를 타겟 VideoLLM의 성능 피드백에 기반해 스스로 진화시키는 에이전트형 데이터 엔진이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>Video Large Language Model(VideoLLM)을 새로운 도메인·태스크에 맞게 적응시키려면 관련 영상과 신뢰할 수 있는 주석으로 구성된 대규모 학습 데이터가 필요하지만, 이를 수작업으로 구축하는 것은 매우 노동집약적이고 비용이 많이 든다. 최근 LLM 에이전트를 활용해 영상 주석을 자동화하는 파이프라인들이 등장했지만, 이들은 대부분 (1) 사전에 수집된 영상 풀(pool)에 의존하여 영상 수집 자체는 에이전트 파이프라인 밖에 두고, (2) 주석 품질 관리도 타겟 모델의 피드백이 아닌 고정된 주석 정책(fixed annotation policy)에 의존한다는 한계가 있다. 그 결과 새로운 도메인에 적응하려면 여전히 사람이 직접 관련 영상을 모아야 하고, 주석 품질도 이런 피드백 기반 개선이 없어 제한적이다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>벤치마크 설명(예: 논문)만으로 영상 수집과 주석 생성을 함께 자동화하여 최소한의 사람 개입으로 타겟 도메인·태스크에 맞는 학습 데이터를 구축하는 자가진화형(self-evolving) 에이전트 데이터 엔진 VideoFoundry 제안.</li>
+<li>수집기의 검증자(verifier) 피드백을 이용해 검색 질의(search query)를 반복적으로 개선하는 search query evolution과, 타겟 VideoLLM의 성능 피드백을 이용해 주석 정책(annotation policy)을 반복 개선하는 annotation policy evolution이라는 두 가지 상호 보완적인 자가진화 메커니즘 개발.</li>
+<li>고정 주석 정책 또는 사전 수집 영상 풀에 의존하는 기존 에이전트 데이터 구축 파이프라인 대비, VideoFoundry가 타겟 VideoLLM 성능을 실질적으로 향상시킴을 로보틱스, 의료, 비디오 이상탐지 등 다양한 도메인의 6개 벤치마크에서 입증. 사람 주석 대비 10.9%p 더 높은 성능을 10.3배 저렴하고 6.9배 빠르게 달성.</li>
+</ul>
+<h2>방법론</h2>
+<p>VideoFoundry는 두 개의 자가진화형 멀티에이전트 시스템, 즉 <strong>Video Collector</strong>와 <strong>Video Annotator</strong>로 구성된다.</p>
+<ol>
+<li><strong>Video Collector</strong> (4개 에이전트: Collection Guideline Generator, Query Generator, Video Verifier, Video Editor)</li>
+<li>Collection Guideline Generator가 벤치마크 설명(논문 등)에서 실험 결과·분석 등 정보 유출 가능 부분은 제외하고 태스크 정의, 평가 절차 등만 추출해 고정된 수집 가이드라인을 생성한다.</li>
+<li>Query Generator가 이 가이드라인을 바탕으로 YouTube 검색 질의를 생성하고, 질의당 다수의 영상을 검색해 N×M개의 후보 영상을 확보한다.</li>
+<li>Video Verifier가 각 영상이 주석에 필요한 근거와 맥락을 포함하는지 평가하고, Video Editor가 적합한 구간을 잘라낸 뒤 Verifier가 재평가하여 채택/반려를 결정한다.</li>
+<li>
+<p><strong>Self-evolving search query</strong>: 매 수집 라운드 후 Verifier가 채택/반려 영상에 대한 피드백(과소표현된 내용, 반려 사유 등)을 생성하면 Query Generator가 이를 반영해 다음 라운드의 검색 질의를 갱신한다.</p>
+</li>
+<li>
+<p><strong>Video Annotator</strong> (4개 에이전트: Annotation Guideline Generator, Annotation Policy Generator, Annotation Generator, Annotation Verifier)</p>
+</li>
+<li>Annotation Guideline Generator가 벤치마크 설명에서 태스크 정의·정답 기준·출력 스키마 등 고정 가이드라인을 생성한다.</li>
+<li>Annotation Generator가 고정 가이드라인과 현재 주석 정책 $P$를 결합해 영상별 QA쌍과 근거(시간 구간)를 생성한다(평균 영상당 12개 QA).</li>
+<li><strong>주석 정책 검증</strong>: 정책 $P$ 하에서 생성된 학습 데이터로 타겟 VideoLLM을 별도로 학습시키고, 검증용 영상·질문에 대한 모델 응답을 Annotation Verifier가 과제별 기준으로 [0,1] 점수화하여 평균한 정책 점수 $S(P)$를 산출한다. 검증용 주석은 정책마다 재생성하지 않고 고정하여(최초 정책 $P_0$ 기준) 특정 정책이 "쉬운" 검증 문항을 만들어 점수를 유리하게 만드는 편향을 방지한다.</li>
+<li><strong>Self-evolving annotation policy</strong>: PE2(automatic prompt optimization) 기법을 응용한 트리 탐색으로 정책을 개선한다. 각 refinement 단계에서 Annotation Policy Generator가 현재 정책을 두 개의 자식 정책으로 확장(저점수 실패 사례와 고득점 성공 사례를 참고해 서로 다른 샘플 배치로 독립적으로 제안)하고, 부모와 두 자식 중 점수 $S(P)$가 가장 높은 정책을 다음 단계의 기준 정책으로 선택한다(수식: $P^{(t+1)} = \arg\max_{P \in {P^{(t)}} \cup C^{(t)}} S(P)$). 공식 벤치마크 정답/점수는 정책 선택·개선 과정에서 전혀 사용하지 않는다.</li>
+</ol>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li><strong>백본 모델</strong>: Qwen3.5-2B, InternVL3.5-4B 두 가지 타겟 VideoLLM 사용(교차 전이 실험에는 VideoChat3-4B도 포함).</li>
+<li><strong>벤치마크</strong>: 4개 도메인, 6개 벤치마크 — 비디오 이상탐지(VALU), 의료 영상 이해(ReXSonoVQA, MedVidBench), 로보틱스 추론(RoboBench-MCQ), 시공간 그라운딩(GroundingYT, V-STaR).</li>
+<li><strong>비교 대상</strong>: Zero-shot(사전학습 모델), Static engine(고정 질의·고정 정책), Self-evolving collector(질의만 진화), Self-evolving annotator(정책만 진화), VideoFoundry(둘 다 진화).</li>
+<li><strong>주요 결과</strong>: VideoFoundry가 32/36 (모델×지표) 조합에서 최고 성능을 기록. 예를 들어 Qwen3.5-2B에서 VALU ALD mIoU가 20.7→57.9, GroundingYT mAP이 15.8→56.4로 크게 향상. 질의만 진화시킨 경우(VALU ALD mIoU 41.5→54.3)와 정책만 진화시킨 경우(GroundingYT mAP 39.7→54.3)보다, 둘을 함께 진화시킨 VideoFoundry가 더 큰 개선을 보여 두 메커니즘의 상호 보완성을 입증.</li>
+<li><strong>검증자 신뢰성</strong>: 정책 점수 $S(P)$와 실제 VALU 벤치마크 점수 간 Spearman $\rho=0.79$, Pearson $r=0.81$의 높은 상관관계를 보여, 벤치마크 정답 없이도 좋은 정책을 선별할 수 있음을 확인.</li>
+<li><strong>비용 효율성</strong>: VideoFoundry는 학습 영상 100개당 $27.0로 64.7점을 달성, 사람 주석($277.9, 53.8점) 대비 10.9점 높은 성능을 10.3배 저렴한 비용으로 확보.</li>
+<li><strong>데이터 확장성</strong>: 학습 영상 수가 50→800개로 늘어날 때 VideoFoundry는 62.9→72.0으로 꾸준히 향상되며, 영상 50개만으로도 다른 엔진이 800개로 학습한 성능을 능가.</li>
+<li><strong>교차 모델 전이성</strong>: Qwen3.5-2B에 맞춰 최적화된 주석 정책으로 만든 데이터를 InternVL3.5-4B, VideoChat3-4B 등 다른 모델에 전이해도 Zero-shot 대비 각각 +25.7, +6.3, +11.5점의 개선을 보여, 특정 모델 전용 데이터 재구축 없이도 데이터 재사용이 가능함을 시사.</li>
+</ul>
+<h2>한계점</h2>
+<p>논문에 별도의 "한계점" 섹션은 없다. 본문에서 유추 가능한 제약으로는, (1) 영상 수집이 YouTube 검색에 의존하므로 검색 엔진이 제공하는 영상 풀과 메타데이터 품질에 성능이 좌우될 수 있는 점, (2) 주석 정책 평가를 위해 정책마다 타겟 VideoLLM을 별도로 재학습해야 하므로 정책 탐색 자체에 상당한 계산 비용이 들 수 있는 점, (3) LLM 에이전트(GPT, Gemini 등 외부 상용 모델)를 수집·주석·검증·정책 개선 전 과정에 사용하므로 이들 API의 성능과 편향에 결과가 의존적일 수 있는 점 등을 들 수 있다. 이 역시 논문에 명시된 한계는 아니며 추정에 가깝다.</p>
+<h2>시사점</h2>
+<p>VideoFoundry는 "사전 수집된 영상 풀 + 고정 주석 정책"이라는 기존 에이전트 데이터 구축 파이프라인의 공통된 가정을 깨고, 벤치마크 정답이나 사람 개입 없이 검증자 피드백만으로 영상 수집과 주석 생성을 동시에, 또 서로 다른 피드백 신호로 각각 자가진화시킬 수 있음을 보였다. 이는 새로운 도메인·태스크에 VideoLLM을 저비용·고속으로 적응시키는 범용적인 데이터 엔진 설계로, 특정 모델에 최적화된 데이터가 다른 모델로도 전이 가능하다는 점에서 실무적 재사용성 또한 높다. 벤치마크 정답 없이도 모델 성능과 상관관계가 높은 자체 검증 점수를 설계한 점은, 테스트셋 유출 없이 데이터 품질을 자동으로 관리하는 방법론으로서 다른 모달리티의 에이전트형 데이터 구축에도 참고할 만하다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.26190" target="_blank" rel="noopener">huggingface.co/papers/2612.26190</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>시행착오를 넘어서</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 54</span>
+    </div>
+    <h1 class="article-title">Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation</h1>
+    <p class="article-title-ko">시행착오를 넘어서: 신뢰할 수 있는 옴니모달 비디오 생성을 향한 패러다임 전환</p>
+    <p class="article-sub">PixVerse-Omni는 텍스트·이미지·비디오·오디오 레퍼런스를 하나의 통합 백본으로 처리해 최대 90초 길이의 2K 해상도 영상을 별도의 태스크별 전문 모델 라우팅 없이 생성·편집할 수 있는, 저자 주장 기준 세계 최초의 네이티브 90초 2K 비디오 생성 모델이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.25958" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.25958" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation</li>
+<li><strong>저자</strong>: Lionel Deng, Muyuan Lin 외 PixVerse Research 및 베이징대학교(Peking University) DAGroup 소속 다수 공동 저자 (약 30명, Changhu Wang·Daquan Zhou 교신저자)</li>
+<li><strong>출처</strong>: arXiv:2612.25958v1 [cs.CV] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://app.pixverse.ai/">PixVerse 앱/서비스 페이지</a> (논문 내 블로그: https://pixverse.ai/en/blog/pixverse-omni-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generation/)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.25958">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>PixVerse-Omni는 텍스트·이미지·비디오·오디오 레퍼런스를 하나의 통합 백본으로 처리해 최대 90초 길이의 2K 해상도 영상을 별도의 태스크별 전문 모델 라우팅 없이 생성·편집할 수 있는, 저자 주장 기준 세계 최초의 네이티브 90초 2K 비디오 생성 모델이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>영상 생성 기술은 CogVideo, Make-A-Video 같은 초기 텍스트-투-비디오 모델에서 Sora, HunyuanVideo, Wan 등 대규모 파운데이션 모델로 발전해 왔지만, 실제 창작 현장(영화, 광고, 커머스 콘텐츠)에서는 입력이 텍스트 한 줄보다 훨씬 복잡하다. 캐릭터 사진, 동작을 보여주는 참고 영상, 특정 목소리의 오디오 등 여러 모달리티의 레퍼런스를 동시에 반영하면서 정체성·스타일·음성을 일관되게 유지해야 한다. 기존 시스템들은 이런 이종 조건을 결합하는 데 한계가 있었고, 길이가 길어질수록 인물 정체성 유지, 물체 지속성, 시점 변화 간 정합성, 사건의 인과적 전개 같은 요구가 더 까다로워진다. 저자들은 이러한 "여러 번 시도해서 그럴듯한 결과를 건지는(trial and error)" 방식에서 벗어나 처음부터 신뢰 가능한(reliable) 결과를 내는 패러다임이 필요하다고 주장한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>PixVerse Omni-One 아키텍처</strong>: 텍스트·이미지·비디오·오디오를 하나의 공유 생성 백본으로 통합하여, 태스크나 모달리티별로 별도 모델을 라우팅하지 않고 생성과 편집을 모두 처리.</li>
+<li><strong>OmniCore 연산 엔진</strong>: Flow-Adaptive Sparse Attention(지역적 세부 정보와 압축된 전역 컨텍스트를 함께 유지하는 이중 분기 3D 블록-스파스 어텐션)과 Pix-MoE(시각 토큰 단위로 전문가를 선택하는 Mixture-of-Experts)를 결합해 100만 토큰이 넘는 시공간 컨텍스트에서 최대 99%의 어텐션 희소성을 달성.</li>
+<li><strong>점진적(Progressive) 멀티모달 학습 레시피</strong>: 사전학습(PT)-지속학습(CT)-지도 미세조정(SFT)-강화학습(RL) 4단계로 멀티모달 사전지식, 구성적 제어력, 지각적 품질, 선호 정렬을 순차적으로 발전.</li>
+<li><strong>하드웨어 네이티브 추론 스택</strong>: 스파스 커널, 통계적으로 보정된 NVFP4 전문가 연산, 중첩 분산 시퀀스 병렬화를 결합해 풀-프리시전 대비 약 60%의 서빙 연산 비용 절감.</li>
+<li><strong>V-Pitfalls 벤치마크</strong>: 물리적 타당성과 인과적 사건 전개를 평가하기 위한 15개 카테고리, 300개 케이스 규모의 신규 평가 벤치마크를 PhysLoop 관점을 참고해 구축.</li>
+</ul>
+<h2>방법론</h2>
+<p>PixVerse Omni-One은 텍스트 인코더, 비디오 인코더, 오디오 토크나이저(AudioVAE)가 각 모달리티를 공유 토큰 시퀀스로 매핑하고, 이를 OmniCore 엔진이 처리한 뒤 리파이너가 고해상도 비디오를, 별도 디코더가 오디오를 복원하는 구조다. Flow-Adaptive Sparse Attention은 세밀한 지역 상호작용을 보는 fine 분기와 장면 전체 정보를 압축해 유지하는 global 분기를 결합하며, 생성 초기(고노이즈) 단계에서는 넓은 컨텍스트를, 후기 정제 단계에서는 지역적 세부사항 위주로 어텐션 예산을 동적으로 조정한다. Pix-MoE는 라우팅된 전문가와 공유 전문가 경로를 결합해 토큰별 연산량은 낮게 유지하면서 전체 모델 용량은 키운다. 학습은 PT(폭넓은 멀티모달 사전지식 확보, flow matching 기반 학습) → CT(레퍼런스 조건부 구성·복잡한 상호작용·장기 시간 구조 학습, 조건 드롭아웃 활용) → SFT(디테일·조명·질감·모션의 지각 충실도 정제) → RL(지시 이행·레�퍼런스 일관성·시간적 일관성·물리적 타당성에 대한 선호 정렬) 순으로 진행된다. 추론 단계에서는 (1) 구조화된 희소 어텐션을 Tensor Core에 맞춘 압축 비트맵과 타일링으로 실행, (2) 라우팅·게이트 등 민감한 연산은 고정밀도로 유지하되 전문가 피드포워드 연산은 오프라인 보정된 NVFP4로 실행, (3) 비동기 전송과 시퀀스 병렬 파이프라인으로 통신과 연산을 중첩시키는 세 가지 메커니즘을 공동 설계했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>세 갈래로 평가를 수행했다. 첫째, Artificial Analysis의 공개 리더보드(2026년 12월 15일 스냅샷, PixVerse V7로 표기)에서 텍스트-투-비디오(오디오 포함/미포함) 두 트랙 모두 1위(Elo 1209, 1196), 이미지-투-비디오 두 트랙에서 2위(Elo 1186, 1175)를 기록했으며, 네 트랙 모두 공개 순위구간 1-2위였다(단, 일부 점수는 반올림 시 동점이거나 신뢰구간이 겹쳐 통계적 유의성은 단정할 수 없다고 명시). 둘째, 자체 구축한 V-Pitfalls(300케이스 중 297개 공통 프롬프트, Gemini·GPT·Qwen 3개 심사 모델 평균)에서 물리적 타당성(4.18), 인과적 순서(4.54), 시각적 사실성(4.67), 시간적 일관성(4.59), 지시 이행(4.31), 중대 결함 없음(4.11) 등 6개 차원 모두에서 비교 대상(Top-2/Top-3/Top-4) 대비 최고 평균 점수를 기록했다. 셋째, 로봇 지향 비디오 생성 벤치마크 RBench(Qwen 평가자 기준, 5개 과제×4개 로봇 형태)에서 전체 22개 모델 중 종합 점수 0.811로 1위를 차지했고, 특히 공간 관계(0.948), 다개체 협업(0.978), 장기 계획(0.881) 범주에서 선두였다. 또한 최대 40샷·90초 분량의 내러티브(영화적 스토리, 액션 안무, 광고, 제품 PV 등)와 이미지 30장·비디오 5개·오디오 5개 레퍼런스를 결합한 다양한 정성적 예시를 제시했다.</p>
+<h2>한계점</h2>
+<p>복잡한 레퍼런스 조합이 서로 충돌하는 요구를 발생시킬 수 있고, 시퀀스가 길어질수록 인물 정체성·장면 구조·사물 상태에 편차가 누적될 수 있다. 작은 글자 텍스트 렌더링이나 제품의 세부 디테일, 혼잡한 상호작용 장면, 정밀한 오디오-비주얼 정렬은 여전히 도전 과제로 남아 있다. 레퍼런스 기반 편집에서는 요청된 변경과 주변 콘텐츠 보존 사이의 균형이 필요하다. 또한 90초 생성 기능은 현재 추론 자원 제약으로 온라인 플랫폼에서는 아직 제공되지 않으며, 오디오 트랙에서는 대사·립싱크 동기화, 이미지 조건 인체 묘사와 카메라 제어에서 개선 여지가 있다고 보고되었다. RBench 비교는 서로 다른 소스에서 보고된 점수를 그대로 사용한 것으로, 완전히 동일한 샘플 기준의 엄밀한 비교는 아니라는 점도 저자들이 밝히고 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 모달리티별로 전문화된 별도 모델을 라우팅하는 대신 단일 통합 백본으로 텍스트·이미지·비디오·오디오 조건을 함께 처리하는 방향이 장편·고해상도·멀티모달 영상 생성에서 실용적으로 가능함을 보여준다. 희소 어텐션, 조건부 전문가 연산(MoE), 저정밀도 실행, 분산 병렬화를 아키텍처 설계 단계부터 함께 고려하는 "공동 설계(co-design)" 접근은 향후 장기 컨텍스트 생성 모델의 서빙 비용을 낮추는 데 참고가 될 수 있다. 또한 V-Pitfalls와 같이 물리적 타당성·인과적 사건 전개에 초점을 맞춘 벤치마크는 단순 선호도 평가를 넘어 생성 영상의 "신뢰 가능성"을 측정하는 평가 체계가 앞으로 중요해질 것임을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.25958" target="_blank" rel="noopener">huggingface.co/papers/2612.25958</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

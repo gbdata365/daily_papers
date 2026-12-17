@@ -1,0 +1,120 @@
+<meta charset="UTF-8">
+<title>풀-푸시 벡터 양자화</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 38</span>
+    </div>
+    <h1 class="article-title">Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses</h1>
+    <p class="article-title-ko">풀-푸시 벡터 양자화: 보조 손실 없이 모든 코드를 학습하기</p>
+    <p class="article-sub">코드북(codebook) 손실과 commitment 손실 같은 보조 손실(auxiliary loss) 없이, 재구성 손실(reconstruction loss)의 그래디언트만으로 인코더와 코드북 전체를 함께 학습시키는 벡터 양자화(VQ) 기법 PPVQ(Pull-Push Vector Quantization)를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.21769" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.21769" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses</li>
+<li><strong>저자</strong>: Joowon Kim, Jung Hyun Lee, Joonsuk Park, Eunho Yang, Jeonghoon Kim (NAVER Cloud, KAIST, University of Richmond, AITRICS 소속)</li>
+<li><strong>출처</strong>: arXiv:2612.21769v1 [cs.AI] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.21769">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코드북(codebook) 손실과 commitment 손실 같은 보조 손실(auxiliary loss) 없이, 재구성 손실(reconstruction loss)의 그래디언트만으로 인코더와 코드북 전체를 함께 학습시키는 벡터 양자화(VQ) 기법 PPVQ(Pull-Push Vector Quantization)를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>자기회귀(AR) 이미지 생성 모델은 VQ 토크나이저가 만든 이산 토큰 시퀀스를 사용하는데, VQ의 최근접 코드 선택(nearest-code assignment)은 미분이 불가능하여 코드북에는 그래디언트가 전달되지 않는다. 이를 해결하기 위해 기존 방법들은 straight-through estimator로 인코더·디코더만 재구성 손실로 학습시키고, 코드북 학습을 위해 별도의 codebook loss(선택된 코드를 인코더 특징 쪽으로 이동)와 commitment loss(인코더 특징을 선택된 코드 쪽으로 당김)라는 보조 손실을 추가로 사용해 왔다. 그러나 저자들은 이 두 보조 손실이 인코더 특징 공간에서의 거리만 줄일 뿐, 실제 목표인 재구성 손실 최소화와는 방향이 잘 맞지 않는다는 점을 지적한다. 실제로 LlamaGen(VQ), FVQ, IBQ 세 모델에서 codebook loss 그래디언트와 재구성 그래디언트의 평균 코사인 유사도는 0.08~0.16으로 거의 무관했고, commitment loss 그래디언트는 대부분의 인코더 특징에서 재구성 그래디언트와 반대 방향(평균 코사인 유사도 음수, 부호 검정 p&lt;0.001)으로 나타났다. 또한 보조 손실을 단순히 제거하면 코드북 활용률(utilization)이 초기 학습 단계에서 크게 떨어지는 문제(19.8%)가 발생해, 단순 제거도 해법이 아니었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>코드마다 보조 손실 없이, 재구성 손실 그래디언트를 모든 코드에 전달하여 코드북을 학습시키는 PPVQ를 제안하고, 이때 발생하는 "pull-push" 그래디언트를 닫힌 형태(closed form)로 유도했다.</li>
+<li>codebook loss 그래디언트가 재구성 그래디언트와 정렬되지 않고, commitment loss 그래디언트는 대부분의 인코더 특징에서 재구성 그래디언트와 반대 방향임을 실증적으로 보여, 두 보조 손실이 재구성 손실 최적화를 오히려 방해할 수 있음을 규명했다.</li>
+<li>ImageNet 256×256 실험에서 FVQ와 IBQ 두 백본 모두에 PPVQ를 적용해 재구성 품질(rFID)과 생성 품질(gFID)을 동시에 개선했으며, 토크나이저와 AR 생성기를 공동 학습(end-to-end)하는 설정에서 개선 폭이 더 크다는 것을 확인했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>PPVQ는 각 인코더 특징 $z_i$와 모든 코드 ${C_k}$ 사이의 거리에 가우시안 커널을 적용해 할당 확률 $p_{i,k} = \exp(-\frac{\tau}{2}|z_i-C_k|^2) / \sum_j \exp(-\frac{\tau}{2}|z_i-C_j|^2)$을 계산한다($\tau$는 분포의 뾰족함을 조절하는 온도). Forward pass에서는 표준 VQ와 동일하게 확률이 가장 높은(=거리가 가장 가까운) 코드를 원-핫(one-hot)으로 선택한다. Backward pass에서는 non-differentiable한 argmax/one-hot 연산에 straight-through estimator를 적용해, 선택된 원-핫 벡터 $r_i$에 대한 재구성 손실 그래디언트를 할당 확률 $p_i$ 전체로 그대로 복사한다. 이렇게 하면 재구성 손실의 그래디언트가 인코더뿐 아니라 코드북의 모든 코드(선택되지 않은 코드 포함)로 전달되며, 학습 목적함수는 재구성 손실 하나로만 구성된다(코드북·commitment·엔트로피 손실 불필요).</p>
+<p>이 메커니즘을 수식으로 전개(Proposition 1)하면, 각 코드 $C_k$는 재구성 손실 관점에서 "확률가중 평균 손실"보다 유리한지($s_{i,k}&lt;0$, pull) 불리한지($s_{i,k}&gt;0$, push)에 따라 해당 인코더 특징 쪽으로 당겨지거나 밀려나며, 동시에 각 인코더 특징은 모든 코드들의 pull-push 영향을 합산해 업데이트된다. 이 때문에 선택되지 않은(사용되지 않는) 코드도 전체 인코더 특징들로부터 집계된 그래디언트를 받을 수 있어, 보조 손실 없이도 코드북 활용률 붕괴를 완화하는 효과가 있다고 가설을 세우고 실험으로 검증했다. PPVQ는 기존의 강력한 양자화기인 FVQ와 IBQ의 할당 규칙과 손실 부분만 교체하여 적용했으며, 인코더/코드에는 L2 정규화를 적용하고 기본 온도 $\tau=1$을 사용했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>ImageNet 256×256에서 16배 다운샘플링(이미지당 256토큰), 코드 차원 256 설정으로 FVQ(16K/262K 코드북)와 IBQ(16K 코드북)에 PPVQ를 적용했다. 지각 손실(LPIPS)과 적대적 손실(GAN)을 함께 사용해 FVQ는 40 epoch, IBQ는 330 epoch 학습했고, 5만 장의 ImageNet 검증 이미지로 rFID와 코드북 사용률을 측정했다.</p>
+<ul>
+<li><strong>재구성</strong>: PPVQ는 두 백본 모두에서 코드북 사용률 100%를 유지하면서 rFID를 개선했다(FVQ: 16K 1.306→1.269, 262K 1.013→0.983; IBQ: 1.374→1.341). CelebA-HQ에 대한 제로샷(파인튜닝 없는) 재구성에서도 PPVQ가 더 낮은 rFID와 높은 코드북 사용률을 보였다.</li>
+<li><strong>클래스 조건부 생성</strong>: 동일한 레시피로 학습한 FVQ-L, IBQ-L AR 모델에서, PPVQ 토큰으로 학습한 모델이 gFID·sFID를 모두 개선했다(FVQ-L: gFID 2.958→2.825, sFID 6.462→6.278; IBQ-L: gFID 2.563→2.488, sFID 4.764→4.755).</li>
+<li><strong>토크나이저-생성기 공동 학습(GEAR)</strong>: GEAR 프레임워크에서 IBQ 대신 PPVQ-IBQ만 교체했을 때, 세 가지 모델 크기(GEAR-B/L/XL) 모두에서 1단계(stage-1) gFID가 18~30% 낮아졌으며, GEAR-L에서 2단계 학습 후에도 격차(9.51 대 13.70)가 유지되었다.</li>
+<li><strong>분석(코드북 기하 구조)</strong>: PPVQ는 코드 간 최근접 거리의 변동계수(spacing irregularity)를 낮추고(FVQ 0.145→0.081, IBQ 0.381→0.058), 유효 사용률(effective usage, perplexity 기반 지표)을 높여 더 고르게 분포된 코드북을 학습했다.</li>
+<li><strong>보조 손실 완전 제거 비교</strong>: IBQ에서 코드북·commitment·엔트로피 손실을 모두 0으로 설정하면 코드 사용률이 20K 스텝 안에 19.8%로 붕괴하는 반면, 동일 조건의 PPVQ-IBQ는 100%에 가까운 코드 사용률을 회복했다.</li>
+<li><strong>온도 $\tau$ 민감도</strong>: $\tau$를 1에서 4, 16으로 높이면 rFID가 악화되고(1.269→1.328→1.917) $\tau=16$에서는 87%의 코드가 미사용 상태가 되었으며, 공동 학습에서 선택되지 않은 코드로의 그래디언트를 차단하면 gFID가 14.1에서 16.3으로 악화되어, 모든 코드에 그래디언트를 전달하는 것이 성능에 중요함을 확인했다.</li>
+</ul>
+<h2>한계점</h2>
+<p>저자들은 실험이 ImageNet 데이터셋과 클래스 조건부 AR 생성에 국한되어 있음을 명시했다. 1024×1024 같은 고해상도, 더 크고 다양한 학습 데이터, 텍스트 조건부 생성(text-conditional generation) 등은 아직 검증하지 않았다고 밝혔다. 다만 PPVQ는 양자화기의 backward pass만 바꾸고 별도의 손실 항을 추가하지 않으므로, 이러한 설정에도 수정 없이 적용될 수 있을 것으로 기대하며 향후 연구 방향으로 제시했다.</p>
+<h2>시사점</h2>
+<p>이 연구는 VQ 토크나이저 학습에서 오랫동안 표준으로 여겨진 codebook loss와 commitment loss가 실제로는 재구성 목표와 어긋날 수 있음을 정량적으로 보여주고, 재구성 손실 하나만으로 인코더·디코더·코드북을 동시에 학습시키는 대안을 제시했다는 점에서 VQ 설계에 대한 재고를 유도한다. 특히 가우시안 커널 기반 확률적 할당과 straight-through 방식을 결합해 선택되지 않은 코드에도 그래디언트를 전달하는 아이디어는, 코드북 붕괴(collapse) 문제를 보조 손실이나 재시작(reinitialization) 트릭 없이 자연스럽게 완화할 수 있음을 시사한다. 이는 향후 더 큰 코드북이나 통합 멀티모달 토크나이저 설계에서 학습 안정성과 코드 활용 효율을 동시에 높이는 방향으로 응용될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.21769" target="_blank" rel="noopener">huggingface.co/papers/2612.21769</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

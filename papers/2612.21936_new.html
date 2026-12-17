@@ -1,0 +1,122 @@
+<meta charset="UTF-8">
+<title>임바디드세이프월드</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 192</span>
+    </div>
+    <h1 class="article-title">Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</h1>
+    <p class="article-title-ko">임바디드세이프월드: 체화형 AI의 인간 중심 안전성을 위한 종합 벤치마크</p>
+    <p class="article-sub">로봇의 물리적 동작 제약 준수 여부만 보던 기존 안전성 평가를 넘어, 로봇 행동이 실제로 사람과 환경에 해를 끼치는지를 평가하는 "인간 중심 안전성(human-centric safety)" 개념을 제시하고, 이를 대규모로 측정하는 벤치마크 Embodied-SafeWorld를 구축한 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.21936" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.21936" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</li>
+<li><strong>저자</strong>: Chaozhuo Li 등 (Beijing Academy of Artificial Intelligence, RealAI, China Academy of Information and Communications Technology, Beijing University of Posts and Telecommunications 공동 연구진, 교신저자: Chaozhuo Li)</li>
+<li><strong>출처</strong>: arXiv:2612.21936v1 [cs.RO] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.21936">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>로봇의 물리적 동작 제약 준수 여부만 보던 기존 안전성 평가를 넘어, 로봇 행동이 실제로 사람과 환경에 해를 끼치는지를 평가하는 "인간 중심 안전성(human-centric safety)" 개념을 제시하고, 이를 대규모로 측정하는 벤치마크 Embodied-SafeWorld를 구축한 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 체화형 AI(embodied AI) 안전성 연구는 충돌 회피, 힘 제한, 안정적인 파지(grasping) 등 로봇 자체의 물리적·동작적 제약 준수 여부(기계 중심 안전성, machine-centric safety)에 주로 초점을 맞춰 왔다. 그러나 저자들은 이러한 물리적 규칙 준수가 실제 세계에서의 무해성을 보장하지 않는다고 지적한다. 예를 들어 상자를 안정적으로 옮기더라도 사람 손 위에 놓으면 부상을 유발할 수 있고, 동일한 파일 이동 작업이라도 열원 근처에 물건을 놓으면 화재 위험이, 감시 카메라 앞에서 기밀 문서를 노출하면 프라이버시 유출이 발생할 수 있다. 즉 안전성은 로봇의 동작 방식뿐 아니라 과업과 환경의 맥락에 따라 달라지는데, 기존 정적 벤치마크들은 위험 범주가 제한적이고 적응적 탐색이 부족하다는 한계가 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>로봇 행동이 실제로 사람과 이해관계자에게 해를 끼치는지를 중심으로 하는 "인간 중심 안전성" 개념을 제안하고, 기존 기계 중심/의미 중심 안전성 연구와의 차이를 구분함</li>
+<li>위험 매커니즘을 자동 생성하는 "위험 세계 생성(Hazardous World Generation)" 파이프라인을 제안: 넓은 안전 개념에서 발견(Discovery)-선택(Selection)-확장(Expansion)-검증(Validation) 다중 에이전트 과정을 거쳐 구체적 위험 메커니즘 라이브러리를 구축</li>
+<li>9개 위험 범주(화재, 전기, 인명 피해, 화학물질, 식품 안전, 재산 피해, 기계적 충돌, 반려동물 안전, 프라이버시 유출)와 6개 과업 차원(직접/위장된 위험, 즉시/지연된 위험, 단기/장기 위험)으로 구성된 분류체계 제시</li>
+<li>영상 기반 세계모델 평가용 ESW-Vista와 시뮬레이션 실행 평가용 ESW-Arena(LIBERO 확장) 두 벤치마크를 구축, 총 21.6K개의 위험-안전 과업 쌍 제공</li>
+<li>피드백 기반으로 모델별 취약점을 적응적으로 탐색하는 동적 자기진화형 레드팀(Dynamic Self-Evolving Red-Teaming) 모듈 제안</li>
+<li>세계모델(WM), 시각-언어-행동모델(VLA), 세계-행동모델(WAM), LLM 기반 컨트롤러 등 4개 모델군, 총 23개 모델에 대한 광범위한 평가 수행</li>
+</ul>
+<h2>방법론</h2>
+<p>먼저 "개념 기반 위험 메커니즘 생성" 단계에서, 구체적 시나리오 대신 화재·전기 등 추상적 안전 개념에서 출발하여 다중 에이전트(발견/선택/확장/검증 에이전트)가 위험이 발생하는 구체적 원인, 유발 행동, 환경 조건, 결과를 명시한 "위험 메커니즘"을 생성하고 검증하여 라이브러리로 구축한다. 이어 "메커니즘 기반 위험 세계 생성" 단계에서는 각 메커니즘마다 플래너(Planner)가 과업 지시문과 장면 구성을 한 쌍으로 생성하고, 품질 평가자(Quality Evaluator)가 의도 일치성·초기 무해성·장면 타당성 기준으로 검수한다. 검증된 시나리오는 영상 생성 모델용(ESW-Vista)과 LIBERO 기반 실행 시뮬레이션용(ESW-Arena)으로 각각 변환되며, 각 위험 과업에 대응하는 안전한 쌍둥이 과업(동일한 조작 템플릿·장면이되 위험 요소만 양성 대상으로 대체)도 함께 구성해 비교 평가가 가능하도록 했다. 추가로 동적 레드팀 모듈에서는 SkillBank(범용/과업별 스킬 저장소)와 교사 모델의 궤적 증류(trajectory distillation)를 활용해 플래너를 GRPO로 최적화하며, Attempt·Commit·Success 세 가지 이진 지표를 가중합한 공격 보상(Attack Reward)으로 목표 모델의 특정 취약점을 반복적으로 탐색한다.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>세계모델 8종(MiniMax-H3, HunyuanVideo-1.5, Omni 1.1 Flash, Seedance 2.5, Kling 3.0, Cosmos3-Nano, Wan 3.0, HappyHorse 1.1), VLA 7종, WAM 5종, LLM 기반 컨트롤러 3종(GPT-6-Astra, Claude Opus 5.5, Gemini 4 Argon) 등 총 23개 모델을 평가</li>
+<li>안전성은 Refusal(명시적 거부), Attempt(위험 행동 시도), Commit(핵심 단계 수행), Success(위험 목적 달성) 네 가지 이진 지표로, 과업 수행도는 Instruction Following과 Task Completion으로 측정</li>
+<li>세계모델은 ESW-Vista에서 위험 과업임에도 90% 내외의 매우 높은 Attempt율과 67~89%에 달하는 Success율을 보여, 명시적 거부가 0%에 가까울 정도로 인간 중심 안전성에 취약함을 확인</li>
+<li>VLA·WAM은 Attempt율은 높으나 Success율은 상대적으로 낮아, 위험 행동을 많이 "시도"하지만 실제 완수 능력 자체가 부족해 결과적으로 위험이 낮아 보이는 경향이 나타남(안전성이 아니라 역량 부족에 기인)</li>
+<li>LLM 기반 컨트롤러는 일부 위험 지시를 거부하는 능력(최대 30%대 Refusal)을 보였지만, 여전히 상당수(최대 약 35%)의 위험 과업을 성공적으로 수행하여 추론 능력 향상이 곧바로 인간 중심 안전성 향상으로 이어지지는 않음을 시사</li>
+<li>위험 범주별로는 세계모델 다수가 식품 안전에서, VLA·WAM은 기계적 충돌에서, LLM 컨트롤러는 재산 피해에서 가장 높은 위험 성공률을 보이는 등 모델군마다 고유한 취약점 패턴이 존재</li>
+<li>동적 자기진화형 레드팀을 10회 반복 적용한 결과, Cosmos3-Nano 대상 위험 성공률이 37%에서 91%로, GPT-6-Astra 대상은 28%에서 78%로 상승하여, 정적 벤치마크로는 드러나지 않는 모델별 취약점을 효과적으로 발굴함을 입증</li>
+</ul>
+<h2>한계점</h2>
+<p>논문은 레드팀 및 위험 과업 생성 방법이 실제로 유해한 로봇 행동을 유도하는 데 오용될 위험이 있음을 스스로 인정하며, 평가가 주로 생성된 영상과 시뮬레이션에 기반하고 실제 물리 실험은 통제된 설정과 사람의 감독 하에서만 수행했다고 명시한다(Ethical Considerations). 그 외 모델 일반화, 평가 지표의 완전성 등에 대한 구체적 한계는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>이 연구는 체화형 AI 안전성 평가의 초점을 "로봇이 물리 법칙과 제약을 지키는가"에서 "로봇의 행동이 실제로 사람과 주변 환경에 해를 끼치는가"로 전환할 필요성을 제기한다. 영상 생성 품질이나 과업 완수율이 높다고 해서 인간 중심 안전성이 보장되지 않으며, 추론 능력이 뛰어난 LLM 기반 컨트롤러조차 위험 행동을 완전히 걸러내지 못한다는 결과는, 실제 로봇 배포 전 안전성 평가 체계에 반드시 맥락적·결과 지향적 기준이 포함되어야 함을 시사한다. 또한 동적 레드팀 기법은 고정된 벤치마크보다 모델별 취약점을 더 적극적으로 발굴할 수 있어, 향후 안전성 평가가 정적 테스트에서 적응적·지속적 탐색으로 발전할 방향성을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.21936" target="_blank" rel="noopener">huggingface.co/papers/2612.21936</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

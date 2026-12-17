@@ -1,0 +1,116 @@
+<meta charset="UTF-8">
+<title>과거와 현재의 조화</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 41</span>
+    </div>
+    <h1 class="article-title">Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation</h1>
+    <p class="article-title-ko">과거와 현재의 조화: 상호보완적 온폴리시 자기증류를 통한 스트리밍 비디오 이해</p>
+    <p class="article-sub">끝없이 들어오는 비디오 스트림을 유한한 메모리로 처리해야 하는 스트리밍 비디오 이해(SVU)에서, 과거 이력을 압축된 캡션(History teacher)으로, 현재 관찰을 원본 프레임(Realtime teacher)으로 분리해 각각에 특화된 teacher를 만들고, 이를 근거 기반 라우팅과 on-policy 자기증류(self-distillation)로 하나의 student 모델에 통합해 과거 회상(recall)과 실시간 인지(perception)를 동시에 향상시키는 StreamDuo 프레임워크를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.26075" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.26075" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation</li>
+<li><strong>저자</strong>: Junwei Chen, Jinrui Zhang (공동 1저자), Zhiyuan Qi, Lei Zhang (교신저자) — The Hong Kong Polytechnic University 및 OPPO Research Institute 소속 (Visual Computing Lab)</li>
+<li><strong>출처</strong>: arXiv:2612.26075v1 [cs.CV] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.26075">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>끝없이 들어오는 비디오 스트림을 유한한 메모리로 처리해야 하는 스트리밍 비디오 이해(SVU)에서, 과거 이력을 압축된 캡션(History teacher)으로, 현재 관찰을 원본 프레임(Realtime teacher)으로 분리해 각각에 특화된 teacher를 만들고, 이를 근거 기반 라우팅과 on-policy 자기증류(self-distillation)로 하나의 student 모델에 통합해 과거 회상(recall)과 실시간 인지(perception)를 동시에 향상시키는 StreamDuo 프레임워크를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>스트리밍 비디오 이해는 MLLM이 고정된 메모리 예산 안에서 끝없이 들어오는 프레임에 실시간으로 응답하면서도 과거 사건에 대한 기억(historical recall)을 유지해야 하는 과제다. 기존 연구들은 시각적 압축, 영속적 메모리 구조, KV-cache 관리 등으로 과거 정보를 선별·보존하려 했으나, 최근 연구(SimpleStream)는 최근 몇 프레임만 사용하는 단순한 training-free 베이스라인이 정교한 스트리밍 메모리 시스템과 대등하거나 더 나은 성능을 보인다는 점을 밝혀 기존 메모리 설계의 효용성에 의문을 제기했다. 저자들은 레이어별 logit margin 분석과 linear probing을 통해, 과거의 원본 비주얼 히스토리(균일 샘플링, CLIP 선택, SAM3 마스킹 등)를 그대로 붙이면 과거 회상(backward tracing)을 위한 margin은 커지지만 현재 인지(real-time perception)를 위한 margin은 오히려 줄어드는 것을 확인했다. 반면 과거를 압축된 텍스트 캡션으로 바꾸면 두 margin이 모두 개선됨을 발견했다. 즉 "과거와 현재는 서로 간섭한다"는 내재적 충돌이 존재하며, 이를 어떻게 조화시킬지가 핵심 문제의식이다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>원본 비주얼 히스토리는 native 예측이 충분히 활용하지 못하는 잠재적 단서(latent cue)를 담고 있지만 최근 프레임에 대한 attention을 분산(dilution)시키는 반면, 압축된 캡션 메모리는 과거 의미 정보를 보존하면서도 현재 관찰에 대한 attention 집중도를 유지함을 실증적으로 규명했다.</li>
+<li>과거와 현재를 조화시키는 complementary on-policy self-distillation 프레임워크 StreamDuo를 제안했다. frozen backbone으로부터 History teacher와 Realtime teacher라는 두 개의 특화된 teacher를 구성(Duo Supervision)하고, 이를 근거 기반 라우팅(evidence-based routing)을 통해 하나의 통합 student 모델로 증류한다.</li>
+<li>OVO-Bench와 StreamingBench에서 StreamDuo가 recent-frame 베이스라인, 스트리밍 메모리 모델, 온라인 비디오 에이전트들을 모두 능가하며, 2B~32B의 다양한 모델 아키텍처·규모에서 일관된 성능 향상을 보임을 검증했다.</li>
+</ul>
+<h2>방법론</h2>
+<ol>
+<li><strong>Complementary Privileged Views(상호보완적 특권 정보)</strong>: 질의 시점 t에서 입력을 최근 프레임 R_t와 그 이전의 과거 프레임 H_t로 분리한다. H_t를 J_t개의 짧은 클립으로 나누고, frozen 상태의 사전학습 MLLM(θ_0)을 캡셔닝 인터페이스로 사용해 각 클립을 독립적으로 캡셔닝함으로써 캡션 메모리 M_t를 생성한다. 각 클립을 독립적으로(이전 텍스트에 의존하지 않고) 캡셔닝하는 것은 체인 형태의 캡셔닝에서 생기는 환각(hallucination) 누적을 막고, 질의와 무관하게 재사용 가능한 저지연 메모리를 만들기 위함이다.</li>
+<li><strong>Duo Supervision</strong>: Real-Time teacher는 과거 토큰 없이 (Q_t, R_t)만으로 구성된 context에서 현재 인지에 특권적으로 집중하고, History teacher는 (Q_t, M_t)만으로 구성된 context에서 명시적 과거 의미 회상에 특권적으로 접근한다. 반면 student는 원본의 뒤섞인 context (Q_t, H_t, R_t)를 그대로 관찰하도록 하여, 깨끗하게 분리된 teacher view와 student의 복잡한 입력 사이에 의도적인 정보·모달리티 격차를 두어 student가 스스로 잠재적 과거 단서를 추출하고 교차 소스 간섭을 억제하도록 유도한다.</li>
+<li><strong>Evidence-based Routing(근거 기반 라우팅)</strong>: 오프라인 verifier가 각 학습 예제에 대해 캡션만, 최근 프레임만, 둘의 결합만으로 정답을 맞출 수 있는지(b_H, b_R, b_C)를 평가해 정답 벡터를 만든다. (1,0,1)이면 History teacher, (0,1,1)이면 Realtime teacher, (1,1,1)이면 둘 다를 supervision 소스로 선택하고, 그 외 패턴은 제거한다. 이 과정으로 공개 비디오 QA 데이터셋에서 걸러낸 StreamDuo 56K(56,081개 검증된 예제)를 구축한다.</li>
+<li><strong>On-Policy Self-Distillation(OPSD)</strong>: 선택된 teacher view와 student 간 vocabulary 상의 예측 분포에 대해 reverse KL divergence를 최소화하여(teacher 쪽에는 stop-gradient 적용) student를 LoRA로 미세조정한다. 추론 시에는 증류된 모델이 캡션 메모리와 원본 최근 프레임을 함께 사용해 답을 생성한다.</li>
+</ol>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen3-VL-Instruct 4B/8B를 백본으로 사용했고, 각 질의를 해당 시점까지의 비디오 프리픽스로 제한하여 OVO-Bench(Backward Tracing, Real-Time Visual Perception)와 StreamingBench(Real-Time Visual Understanding)에서 평가했다. StreamDuo는 OVO-Bench에서 4B/8B 각각 72.65%/74.51%, StreamingBench에서 82.67%/83.31%의 평균 정확도를 달성해 SimpleStream, VST-7B, StreamForest-7B, TimeChat-Online-7B, Dispider-7B 등 스트리밍 메모리 모델과 StreamAgent-7B, EventMemAgent-8B, OASIS-8B, R3-Streaming 등 온라인 비디오 에이전트를 모두 능가했다(8B 기준 OASIS-8B 대비 OVO 평균 +6.83점). 특히 과거 환각 탐지(HLD) 항목에서 Duo Supervision 적용 후 4B는 +12.37점, 8B는 +9.68점의 큰 향상을 보였다. 효율성 측면에서 StreamDuo-8B는 1,974개의 context token만으로(16개 원본 과거 프레임 대비 context 길이 78.3% 절감) TTFT 0.65초, QA 지연 0.68초를 기록해 VST-7B(2.30초), StreamForest-7B(1.61초) 등 특화 메모리 시스템보다 훨씬 빠르면서도 state-of-the-art 정확도를 보였다. Ablation에서는 History-only teacher가 Backward Tracing에서, Realtime-only teacher가 Real-Time Perception에서 각각 우위를 보여 두 teacher의 상호보완성이 확인되었고, 두 입력을 하나의 teacher에 합친 Joint 설정은 Duo Supervision보다 성능이 낮아 teacher 특화의 중요성을 뒷받침했다. Qwen2.5-VL(3B~32B), Qwen3-VL(2B~32B), Qwen3.5, InternVL2.5/3.5 등 11개 백본 전반에서 Duo Supervision이 일관되게(+0.19~+4.79점) 성능을 개선함을 확인했다.</p>
+<h2>한계점</h2>
+<p>캡셔너는 미래 질의가 어떤 세부사항을 요구할지 모르는 상태에서 무엇을 기록할지 미리 결정해야 한다. 만약 캡션이 이미 최근 윈도우를 벗어난 객체를 누락하면, 독자(student)는 원본 프레임에 접근할 수 없어 그 세부정보를 복원할 방법이 없다. 논문은 사례 연구(Fig. 3)를 통해 캡션 속 한 단어("closet"를 "dresser"로 치환)만 바꿔도 시각 입력이 동일함에도 예측이 뒤집히는 위험을 보여준다. 향후 과제로 캡션이 제공하는 것보다 더 세밀한 정보가 필요한 질의에 대비해 소수의 원본 과거 프레임을 함께 보존해 재검토할 수 있도록 하는 방향을 제시한다.</p>
+<h2>시사점</h2>
+<p>이 연구는 스트리밍 비디오 이해에서 "더 많은 과거 정보를 보존할수록 좋다"는 통념에 반박하며, 과거와 현재를 위한 입력 표현을 역할에 따라 분리(텍스트 캡션 vs. 원본 프레임)하는 것이 attention 간섭을 줄이는 핵심 설계 원리가 될 수 있음을 보여준다. 또한 별도의 ground-truth 정답이나 수작업 증거 주석 없이, 동일한 frozen backbone에서 파생된 두 개의 특권적 teacher view와 근거 기반 라우팅만으로 self-distillation을 수행할 수 있다는 점은, 비용이 큰 인간 주석 없이도 모델이 스스로 잠재적 단서를 발굴하도록 유도하는 self-improvement 패러다임으로서 다른 멀티모달·장기 컨텍스트 과제에도 일반화될 여지를 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.26075" target="_blank" rel="noopener">huggingface.co/papers/2612.26075</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

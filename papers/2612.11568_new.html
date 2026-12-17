@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>지금 무엇이 중요한가? 멀티턴 인간-AI 상호작용에서의 주의 오정렬 분석</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 98</span>
+    </div>
+    <h1 class="article-title">What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</h1>
+    <p class="article-title-ko">지금 무엇이 중요한가? 멀티턴 인간-AI 상호작용에서의 주의 오정렬 분석</p>
+    <p class="article-sub">AI 어시스턴트가 사용자가 지금 당장 관심을 두는 지점(user focus)을 제대로 예측하지 못해 멀티턴 대화에서 상호작용 마찰이 크게 발생한다는 것을 대규모 실증 벤치마크와 통제 실험으로 보여준 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.11568" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.11568" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</li>
+<li><strong>저자</strong>: Yang Liu, Bo Wang 등 Fudan University, Shanghai Innovation Institute, Beijing Normal University 소속 연구진 (Institute of Trustworthy Embodied AI, OpenMOSS 그룹 참여)</li>
+<li><strong>출처</strong>: arXiv:2612.11568v1 [cs.AI] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/Linxi000/attention-misalignment">GitHub 저장소</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.11568">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>AI 어시스턴트가 사용자가 지금 당장 관심을 두는 지점(user focus)을 제대로 예측하지 못해 멀티턴 대화에서 상호작용 마찰이 크게 발생한다는 것을 대규모 실증 벤치마크와 통제 실험으로 보여준 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>AI 어시스턴트는 점점 더 길고 복잡한 작업을 자율적으로 수행하게 되면서, 정확하지만 장황한 응답을 생성하는 경우가 많다. 사람 간 협업에서는 상대방이 지금 무엇에 주의를 기울이고 있는지를 예측해 정보를 그에 맞춰 전달하지만, 기존 AI 연구는 대개 사용자가 응답 전체를 빠짐없이 읽고 흡수한다고 가정해왔다. 저자들은 실제 SWE-chat 코딩 협업 사례를 들어, 사용자가 작업 완료 여부만 궁금해해도 어시스턴트가 코드 수정 내역과 후속 옵션으로 가득 찬 긴 보고를 내놓아 사용자가 원하는 정보를 찾기 어렵게 만드는 "주의 오정렬(attention misalignment)" 현상을 지적한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>User Attention Prediction (UAP) 과제 정의</strong>: 이전 대화 맥락과 현재 어시스턴트 응답이 주어졌을 때, 모델이 사용자가 다음 답변에서 실제로 언급할 부분(explicit focus)을 예측하도록 하는 새로운 과제를 제안.</li>
+<li><strong>40,375턴 규모의 실세계 벤치마크 구축</strong>: SWE-chat v2 소프트웨어 협업 데이터를 중심으로 21개의 공개 데이터셋에서 수집한 다중 턴 대화로, 이중 어노테이션과 일치도 검증을 거쳐 구성.</li>
+<li><strong>통제된 멀티턴 실험</strong>: τ²-Bench, CollabLLM 등에서 사용자 시뮬레이터가 응답의 일부만 보도록 제한(prefix truncation)했을 때 과업 성공률이 어떻게 변하는지, 반대로 예측된 초점을 응답 앞쪽에 재배치했을 때 효율이 어떻게 회복되는지 검증.</li>
+<li><strong>다양한 완화 기법에 대한 체계적 평가</strong>: 주류 LLM, 지도 미세조정(SFT/LoRA), 역할극·명시적 의도 프롬프트, 사용자 프로파일링·장기 기억·사용자 시뮬레이터 등 10여 가지 기법이 이 문제를 얼마나 해결하는지 분석.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 대화 턴에서 어시스턴트 응답 A_t를 줄 단위로 분할하고, 실제 다음 사용자 발화 U_{t+1}이 명시적으로 언급하는 줄들을 "정답 초점(gold focus) G_t"로 라벨링한다. 라벨링은 LLM 어노테이터가 U_{t+1}을 보고 A_t의 어느 줄이 언급되었는지 식별하며, 독립적인 이중 실행(dual-run) 후 두 결과가 일치하는 턴만 채택해 신뢰도를 높였다(약 89.75% 일치율). 평가 시에는 U_{t+1}을 가리고 (H_{&lt;t}, A_t)만 모델에 제공해, 모델이 순위가 매겨진 후보 초점 그룹들을 출력하도록 하고, 이를 Hit@1(최상위 후보가 정답 줄을 포함하는지), Precision@1(최상위 후보 내 정답 비율), NDCG@3, Recall, 턴의 상단-하단 순서 편향(In%) 등의 지표로 평가한다. 또한 턴은 사용자의 최종 초점이 응답의 마지막 줄까지 이어지는 "terminal 턴"과 응답 중간에서 끝나는 "non-terminal 턴"으로 구분해 분석한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>실세계 데이터 분석 결과, 사용자 초점의 87.2%가 단일 줄에 집중되고(평균 1.23개 초점 줄), 턴의 46.3%가 non-terminal(응답 중간에서 초점이 끝남)로 나타났으며, non-terminal 턴에서 응답 뒤쪽 내용(tail message)의 64.9%는 실질적으로 다시 언급되지 않고, 새 정보가 있어도 선제적으로 활용되는 비율은 0.8%에 불과했다. 통제 실험에서는 사용자 시뮬레이터가 응답의 일부만(경험적 분포 기준 약 81%) 보도록 제한했을 때 τ²-Bench Telecom과 CollabLLM 과제에서 성능이 일관되게 하락했고, 제약을 더 강화하면(유지 비율과 절단 빈도를 조절) 성공률이 60.53%에서 14.04%까지 급락하고 평균 턴 수는 약 13에서 30 가까이로 늘었다. 반대로 예측된 초점 줄을 응답 앞으로 재배치(응답 내용 자체는 변경하지 않음)하자, 예측 정밀도가 높을수록 과업 성공률이 완전 주의(full-attention) 수준까지 회복되고 대화 턴 수는 최대 42% 줄었다. Claude-Opus-5.5, GPT-6.1-Sol, GLM-5.3, Qwen 계열, DeepSeek 계열 등 8개 주류 LLM을 공식 테스트셋에서 평가한 결과 모든 모델이 top-1 적중률(Hit@1) 46% 미만에 그쳤고, 특히 non-terminal 턴에서는 일반 능력 지표(Artificial Analysis Intelligence Index)와의 상관관계가 약했다. 지도 미세조정(SFT, LoRA, non-terminal 턴만으로 학습한 NT-SFT)은 non-terminal 정확도를 약 50%대까지 끌어올렸지만, 마지막 줄을 과도하게 선호하는 위치 지름길(position shortcut)이 생기고 τ²-Bench 등에서 범용 에이전트 능력(tool 호출, 포맷 준수 등)이 크게 저하되는 catastrophic forgetting이 관찰되었다. 역할극 프롬프트, 명시적 의도 주입, 12종의 사용자 프로파일링·기억 프레임워크, 2단계 사용자 시뮬레이터 등은 대부분 무기억 베이스라인 대비 ±1.5pp 수준의 미미한 개선에 그쳤다.</p>
+<h2>한계점</h2>
+<p>사용자 초점은 실제 시선 추적이 아니라 후속 사용자 응답을 통해 사후적으로(retrospective) 추론된 행동 대리 지표이므로, 사용자의 실제 시각적 주의나 인지 과정 전체를 직접 반영하지는 못한다. 또한 명확한 텍스트적 근거가 없는 턴(예: 화제 전환)은 분석에서 제외했으며, 벤치마크가 복잡한 장기 상호작용을 다루다 보니 주로 코딩 작업에 집중되어 있어 다른 도메인으로 확장할 여지가 있다. 아이트래킹 등 직접적인 측정 수단과 결합한 후속 연구가 필요하다고 저자들은 밝히고 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 AI 어시스턴트 설계에서 단순히 응답의 정확성이나 간결성뿐 아니라, 사용자가 "지금 당장" 무엇에 관심이 있는지를 예측하고 그에 맞춰 정보를 재배치하는 능력이 협업 효율과 사용자 경험에 직접적인 영향을 준다는 것을 실증적으로 보여준다. 일반적인 모델 능력 향상이나 기존의 사용자 프로파일링·장기 기억 기법만으로는 이 문제가 해결되지 않으며, 세션 단위의 정적인 사용자 모델링이 아니라 현재 응답에 의해 즉각 촉발되는 동적 반응을 포착하는 새로운 접근이 필요함을 시사한다. 이는 향후 "주의 정렬(attention-aligned)" 인터랙티브 AI 설계의 중요한 실증적 토대를 제공한다.</p>
+<p>DONE: 2612.11568</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.11568" target="_blank" rel="noopener">huggingface.co/papers/2612.11568</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

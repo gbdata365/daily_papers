@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>인과적 병렬 디코딩 증류</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-18</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 14</span>
+    </div>
+    <h1 class="article-title">Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation</h1>
+    <p class="article-title-ko">인과적 병렬 디코딩 증류: 소수 단계 자기회귀 비디오 생성을 위한 방법</p>
+    <p class="article-sub">인과적(causal) 교사와 양방향(bidirectional) 교사를 동시에 활용하는 단일 단계 증류 기법과 학습 가능한 KV 압축/검색 모듈을 결합하여, 실시간으로 길고 일관된 영상을 생성하는 4단계 자기회귀 비디오 생성기를 제안한 논문이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.27215" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.27215" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation</li>
+<li><strong>저자</strong>: Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour (공동 1저자), Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat (NVIDIA, 일리노이대 어바나-샴페인, 토론토대, 스탠퍼드대 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.27215v1 [cs.CV] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://research.nvidia.com/labs/genair/causal-pdd">https://research.nvidia.com/labs/genair/causal-pdd</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.27215">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>인과적(causal) 교사와 양방향(bidirectional) 교사를 동시에 활용하는 단일 단계 증류 기법과 학습 가능한 KV 압축/검색 모듈을 결합하여, 실시간으로 길고 일관된 영상을 생성하는 4단계 자기회귀 비디오 생성기를 제안한 논문이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>비디오 확산/플로우 모델은 고품질의 짧은 클립 생성에는 강하지만, 대부분 양방향 어텐션을 사용해 전체 시퀀스를 한 번에 디노이즈하기 때문에 실시간·상호작용형 스트리밍 생성에 적합하지 않다. 이를 해결하기 위한 자기회귀(AR) 비디오 모델은 청크(chunk) 단위로 순차 생성하지만, 세 가지 과제를 안고 있다: (1) 품질 측면에서 학습 시 깨끗한 과거(teacher forcing)로 조건화되는 것과 추론 시 모델 자신의 불완전한 과거로 조건화되는 것 사이의 노출 편향(exposure bias)으로 인해 색이 바래거나 디테일이 뭉개지는 오류 누적이 발생한다. (2) AR 확산 모델은 청크당 여러 단계의 반복적 디노이징이 필요해 속도가 느리다. (3) 긴 시간 범위에서 카메라가 과거 장면으로 되돌아올 때(viewpoint revisit) 장면 일관성을 유지해야 하는데, 전체 KV 캐시를 유지하면 메모리/연산 비용이 선형으로 증가하고, 슬라이딩 윈도우나 압축된 히스토리를 쓰면 먼 과거의 디테일을 잃게 된다. 기존 증류 기법들은 자기 롤아웃(self-rollout)에 대해 사전학습된 교사의 분포를 맞추려 하지만 별도의 초기화 단계가 추가로 필요하고 다양성(diversity)을 희생하는 경향이 있었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>Causal PDD</strong>: 인과적 교사와의 청크별 궤적 매칭(chunk-wise trajectory matching), 양방향 교사와의 윈도우별 분포 매칭(window-wise distribution matching)을 동시에 최적화하는 단일 단계(single-stage) 자기강제(self-forced) 증류 기법을 제안했다. 별도의 초기화 단계 없이 학생이 자신의 롤아웃에서 직접 학습한다.</li>
+<li><strong>학습 가능한 KV 압축 및 검색</strong>: 과거 프레임을 청크 단위로 압축하고, 학습된 선택기(selector)가 전체 히스토리에 대한 교사의 어텐션을 지도 신호로 삼아 관련성 높은 상위 k개 청크만 검색하도록 하여, 저장 및 어텐션 비용을 줄이면서도 장기 맥락 접근성을 유지한다.</li>
+<li><strong>실시간 최첨단 성능</strong>: 텍스트-투-비디오(T2V), 카메라 제어 이미지-투-비디오(I2V), 깊이 조건 비디오-투-비디오(V2V) 생성 전반에서 4단계(4-step) 학생 모델이 최첨단 성능과 장기 일관성을 실시간으로 달성했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>Causal PDD는 PDD(Parallel Decoding Distillation)를 기반으로 한다. 비디오를 길이 f의 청크들로 나누고, 디코더는 한 번의 평가로 블록(L개의 연속 타임스텝)의 속도들을 병렬로 예측한다. 학생은 인과적 교사(causal teacher, teacher forcing/resampling forcing/diffusion forcing 등으로 causal SFT된 블록-인과 트랜스포머)로부터 초기화되며, 두 가지 목적함수를 함께 최적화한다. 첫째, 청크별 궤적 매칭 손실(trajectory matching, $\mathcal{L}<em DM>{PD}$)은 학생이 자신의 히스토리(이전 청크들의 자기 롤아웃으로 생성된, detach된 clean 청크)를 조건으로 생성한 블록 속도를 동일 조건의 인과적 교사 속도에 회귀시킨다. 둘째, 윈도우별 분포 매칭(variational score distillation, VSD + GAN 판별기 head로 구성된 $\mathcal{L}</em>$)은 여러 연속 청크로 이루어진 윈도우의 끝점 분포를 사전학습된 양방향 교사의 주변분포(marginal)에 맞춘다. 두 손실 모두 교사의 깨끗한 예측이 아닌 중간 상태(intermediate state)에 작용한다는 점이 TDM/Phased DMD와 유사하면서도 다르다. 매 반복마다 전체 윈도우(C개 청크)를 학생 자신의 히스토리로 롤아웃한 뒤, 무작위로 선택한 하나의 블록만 학습하고 나머지는 그래디언트 없이 실행한다(LongLive 방식의 겹치는 윈도우 스케줄 확장).</p>
+<p>장기 영상에서 KV 캐시 비용을 억제하기 위해, 자기어텐션 레이어마다 히스토리를 세 부분(싱크 프레임, 최근 프레임의 슬라이딩 윈도우, 압축된 과거)으로 나눈다. 압축된 과거는 fine compressor(청크별 공간-시간 KV 패치를 학습 가능 쿼리 MLP로 풀링)와 coarse compressor(청크당 하나의 검색용 요약 토큰 생성)의 2단계로 처리되며, 학습 가능한 selector 토큰이 현재 청크 기준 검색 쿼리를 만들어 상위 k개 압축 청크만 causal attention에 참여시킨다. selector는 밀집 인과 어텐션에서 얻은 청크별 중요도 점수(dense attention 기반)를 목표로 KL 정렬 손실로 학습되며, 카메라 제어 설정에서는 카메라-절두체(frustum) 중첩 점수도 함께 섞는다. 이 압축/검색 모듈은 메모리 SFT 단계에서 먼저 학습된 뒤 고정되고, Causal PDD 증류 단계에서는 backbone만 업데이트된다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Wan2.1-T2V-1.3B/14B, MiniMax-H3(T2VA), Wan2.1-I2V-14B(카메라 제어), Wan2.1-VACE-14B(깊이 조건 V2V)를 4단계 청크(Wan 계열은 latent frame 3개, 16fps; H3 계열은 5개, 24fps) 학생으로 증류했다. T2V에서는 VBench 및 VBench-Long(60초)에서 동급 크기 베이스라인 대비 총점과 다양성(diversity) 모두 최고 수준을 기록했다. 카메라 제어 I2V에서는 WBench(내비게이션), WorldMemBench, 자체 구축한 Isekai3D-Real(재방문 평가) 등 3개 벤치마크에서 14개의 최근 카메라/행동 제어 월드 모델 대비 종합 점수 1위를 차지했으며, 메모리(KV 압축+검색) 적용 변형은 피크 KV 캐시 메모리를 15초 기준 58%, 30초 기준 72% 절감하면서도 성능을 거의 유지했다. 깊이 조건 V2V에서는 VACE-Bench-XL에서 Gemini 3.1 Pro 심사 점수, 모션 오차, 깊이 SI-RMSE, 다양성 모두 최고치를 보였다. Ablation 결과, 궤적 매칭 손실 단독으로는 미적 품질이 낮고, 궤적 매칭을 제외하면 역동성·미학·다양성이 붕괴하며, VSD를 제거하면 품질·일관성·매끄러움이 저하되고, GAN 항을 제거하면 역동성과 이미지 품질이 낮아지는 등 두 손실의 상호 보완성이 확인되었다. 추론 속도 측면에서 CUDA 그래프·시퀀스 병렬·디노이징 오버랩 등 스트리밍 엔진을 적용해, 카메라 제어 I2V 학생 모델이 단일 GPU에서 60초 영상을 실시간(16fps, Wan decoder 기준)으로 생성했다.</p>
+<h2>한계점</h2>
+<p>현재 스트리밍 학습은 교사 모델이 다루는 시간 범위(수십 초 수준) 내에서 검증되었으며, 논문은 더 긴 학습 영상이나 교사 범위를 넘어서는 외삽(extrapolation)으로의 확장을 향후 과제로 명시했다. 이러한 초장기 범위에서는 압축된 KV 캐시조차 청크당 연산량을 거의 고정한 채로 계속 커지므로, 추가적인 캐시 축출(eviction)이나 압축이 필요할 수 있다고 언급한다. 또한 현재 접근은 강건한 사전학습 인과 비디오 확산 교사가 존재해야 성립하는데, 이러한 교사가 보편화되면 추가 초기화나 causal SFT 없이도 단일 단계 레시피만으로 증류가 가능해질 것이라고 전망한다.</p>
+<h2>시사점</h2>
+<p>인과적 궤적 매칭과 양방향 분포 매칭을 하나의 증류 단계에서 결합함으로써, 별도의 초기화 단계 없이도 품질과 샘플 다양성을 동시에 확보할 수 있음을 보였다는 점에서, 기존의 다단계 증류 파이프라인(KD 초기화 후 DMD 등)을 단순화하는 방향을 제시한다. 또한 언어모델의 학습형 KV 압축/검색 기법을 비디오 생성에 도입해 장기 영상에서의 메모리·연산 비용과 원거리 장면 일관성(재방문) 사이의 트레이드오프를 완화한 점은, 실시간 상호작용형 월드 모델이나 스트리밍 비디오-투-비디오 응용(게임 시뮬레이션, 가상 환경 등)으로의 실용적 확장 가능성을 보여준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.27215" target="_blank" rel="noopener">huggingface.co/papers/2612.27215</a> · 2026-12-18</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

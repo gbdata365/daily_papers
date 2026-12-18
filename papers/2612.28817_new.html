@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>ARC-AGI-3D</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-19</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 69</span>
+    </div>
+    <h1 class="article-title">ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</h1>
+    <p class="article-title-ko">ARC-AGI-3D: 시뮬레이션 3D 환경에서 추상적 목표로부터의 과제 수행 벤치마킹</p>
+    <p class="article-sub">추상적인 목표 지시만으로 3D 환경에서 과제를 수행하는 에이전트의 능력을 측정하는 물리 기반 벤치마크로, 사람은 88.1%를 해결하지만 가장 뛰어난 에이전트도 45.8%에 그쳐 큰 격차를 보인다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.28817" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.28817" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</li>
+<li><strong>저자</strong>: Haoyuan Chen, Shuo Liang, Hexin Wang 외 (InfRec, 중국과학원대학, 싱가포르국립대학 등 다수 기관 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.28817v1 [cs.RO] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://www.cardinal-agi.com/benchmark/arc-agi-3d">https://www.cardinal-agi.com/benchmark/arc-agi-3d</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.28817">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>추상적인 목표 지시만으로 3D 환경에서 과제를 수행하는 에이전트의 능력을 측정하는 물리 기반 벤치마크로, 사람은 88.1%를 해결하지만 가장 뛰어난 에이전트도 45.8%에 그쳐 큰 격차를 보인다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존의 체화형(embodied) AI 벤치마크는 "컵을 치워라"와 같이 구체적 스킬 이름이 포함된 지시를 사용해 정답 단서를 문장에 노출시키거나, 정적인 계획 평가로 시각적 피드백을 배제하는 한계가 있었다. 저자들은 "다음 투숙객을 위해 호텔 방을 준비하라"처럼 목표만 제시되고 구체적 절차는 에이전트가 관찰과 추론을 통해 스스로 찾아내야 하는 상황을 평가하려 했으며, 이는 인지적 추론(계획·기억·규칙 발견)과 물리적 제어가 뒤섞인 실제 체화형 과제를 더 잘 반영한다고 보았다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>12개의 일상적 3D 공간(산업·상업·가정·의료·야외 5개 도메인)에 걸친 48개 과제 계열을 두 축(표준/추상 지시, 고수준/네이티브 제어)으로 설계해 96개 변형을 만들었다.</li>
+<li>추상 지시는 평균 66.49%의 구체적 정보(행동·대상·수량·규칙 등)를 생략하도록 정량화했으며, 시각적 탐색이 이러한 초기 이해 격차를 줄여주지만 완전히 없애지는 못함을 보였다.</li>
+<li>사람 20명과 10개의 모델·하네스 조합(기본 멀티모달 모델, Claude Code/Codex CLI 같은 CLI 에이전트, VISTA·Continual Harness 같은 시각 기억/자기진화형 하네스)을 비교 평가했다.</li>
+</ol>
+<h2>방법론</h2>
+<p>High-Level 트랙에서는 Unitree G1 휴머노이드를 MuJoCo 물리 엔진 위에서 이동·회전·상호작용(interact) 명령으로 제어하며, 1인칭/3인칭(CCTV) 두 카메라 뷰와 에너지 예산(시작 100, 이동·대기·실패한 상호작용마다 차감)으로 평가한다. Native 트랙은 5종의 로봇(Unitree G1, AlohaMini2, Quanta X1/X2 등)에 대해 기저 속도·관절·그리퍼 명령까지 노출하는 표준화된 전체 로봇 API를 제공한다. 각 과제는 L1(직접 실행)부터 L4(돌발 상황 대응)까지 난이도가 올라가며, 표준/추상 지시 쌍을 동일한 초기 상태에서 비교한다. 평가지표로는 과제 완료 여부, 최종 달성 마일스톤 비율, 지시 이행 범위(workflow coverage), 에너지 소모가 쓰인다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>High-Level 트랙에서 20명의 사람 참가자는 96개 독립 과제의 88.1%(846/960)를 해결한 반면, 최고 성능 에이전트인 VISTA(GPT-6 Astra 기반)는 45.8%(44/96)에 그쳤다. 하네스의 영향이 커서 동일 모델이라도 스캐폴딩에 따라 성능 차이가 크게 났다(예: GPT-6 Astra의 경우 기본 하네스 17.7% → VISTA 45.8%). 추상 지시는 초기 이해도를 크게 낮추지만 시각적 탐색을 통한 회복으로 격차가 줄어들며, 그럼에도 강한 에이전트일수록 추상 조건에서 수행 손실이 남는다. L3(장기 계획)에서 사전 경험 전이는 하네스 설계에 따라 결과가 갈렸고, L4(긴급 상황) 240회 시도 중 단 4회(1.67%)만 성공해 돌발 상황 대응이 가장 어려운 영역으로 드러났다. Native 트랙은 48개 과제 전부에서 물리적 해결 가능성과 평가기 신뢰성을 특권 상태 재생으로 검증했으며(48/48 해결 가능, 오탐 0/48), 변형 가능한 천(옷) 메쉬의 뒤집힘 문제를 수정해 완전히 제거했다.</p>
+<h2>한계점</h2>
+<p>막대한 연산 비용(1,200회의 전체 에피소드 멀티모달 실행) 때문에 공개 시드(seed 42) 하나로만 평가했으며, 향후에는 비공개 시드와 다중 시드 평가가 필요하다고 밝혔다. 또한 현재의 엔드투엔드 시각-운동(visuomotor) 정책 모델들이 Native 트랙의 48개 전체 과제(다중 방 이동, 다중 카메라 점검, 변형체 조작, 장기 추론을 모두 요구)를 아직 다루지 못해, 이 트랙의 자율 평가는 향후 커뮤니티가 채워야 할 공개 과제로 남겨두었다.</p>
+<h2>시사점</h2>
+<p>현재의 프런티어 멀티모달 모델과 에이전트 하네스는 명시적 스킬 메뉴 없이 추상적 목표로부터 규칙을 발견하고 계획하며 돌발 상황에 대응하는 능력에서 사람과 큰 격차가 있다. 특히 시각 기억이나 자기진화형 스캐폴딩이 기본 모델 성능을 크게 끌어올릴 수 있다는 점은, 향후 체화형 에이전트 개발에서 모델 자체보다 하네스·메모리 설계가 실질적 수행력에 미치는 영향이 크다는 점을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.28817" target="_blank" rel="noopener">huggingface.co/papers/2612.28817</a> · 2026-12-19</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

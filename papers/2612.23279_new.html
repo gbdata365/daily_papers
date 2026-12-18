@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>AASIST4</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-19</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 334</span>
+    </div>
+    <h1 class="article-title">AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</h1>
+    <p class="article-title-ko">AASIST4: 파운데이션 모델·데이터·벤치마크 전반에 걸친 음성 딥페이크 탐지 대규모 연구</p>
+    <p class="article-sub">W2V-BERT 2.0 프런트엔드와 확장된 AASIST 그래프 백엔드를 26,000시간·42개 코퍼스로 학습해, 기존 공개 탐지기 대비 4배 낮은 오류율로 일반화 성능을 달성한 음성 딥페이크 탐지기 및 대규모 비교 연구.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.23279" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.23279" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</li>
+<li><strong>저자</strong>: Kirill Borodin 외 7인 (lab260, Yerevan / BitmanagerAI, Dubai)</li>
+<li><strong>출처</strong>: arXiv:2612.23279v1 [cs.SD] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: Hugging Face 컬렉션(hf.co/collections/bitmanagerai-speech-lab/aasist4) 및 GitHub(github.com/lab260ai/AASIST4)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.23279">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>W2V-BERT 2.0 프런트엔드와 확장된 AASIST 그래프 백엔드를 26,000시간·42개 코퍼스로 학습해, 기존 공개 탐지기 대비 4배 낮은 오류율로 일반화 성능을 달성한 음성 딥페이크 탐지기 및 대규모 비교 연구.</p>
+<h2>배경 및 문제의식</h2>
+<p>음성 복제(voice cloning) 기술이 값싸고 쉬워지면서 딥페이크 음성 위협이 커졌지만, 기존 탐지기들은 자신이 학습한 벤치마크(예: ASVspoof 2019)에서는 EER 약 1% 수준으로 보이면서도, 학습에 쓰이지 않은 새로운 생성기·언어·채널의 음성에서는 성능이 10~44%까지 급락한다. 저자들은 이런 간극의 원인이 불명확한 이유로 (1) 프런트엔드·백엔드·데이터·증강을 한꺼번에 바꾸는 기존 연구 관행 때문에 어떤 요소가 일반화에 실제로 기여하는지 알기 어렵고, (2) 서로 다른 데이터 분할과 채점 코드로 인해 논문 간 수치 비교가 불가능하다는 점을 꼽는다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>AASIST4 모델</strong>: 15개 공개 테스트 벤치마크에서 pooled EER 4.05%를 달성, 모든 벤치마크에서 평가된 공개 탐지기 중 최고 성능 대비 4배 낮은 오류율이며 20개 테스트셋 중 16개에서 최고 성능.</li>
+<li><strong>원인 분석(What matters)</strong>: 80개 이상의 모델을 통제 실험으로 비교한 결과, 프런트엔드 선택이 가장 중요하고, 아키텍처보다 학습 데이터(코퍼스 다양성)가 공개 탐지기와의 격차를 설명하며, 데이터 증강은 필수적(증강 제거 시 pooled EER 59% 악화)이고, KAN(Kolmogorov–Arnold) 레이어는 이 규모에서는 도움이 되지 않음.</li>
+<li><strong>실패 지점 규명</strong>: 적대적 필터링(adversarial filtering), 단위 선택(unit-selection) 합성, 상용 생성기에서 여전히 성능이 취약함을 확인.</li>
+<li><strong>신규 데이터셋 3종 공개</strong>: 다국어 LRLspoof(66개 언어), 구음장애 음성 대상 EchoOfDysarthria, 현실적 채널 조건의 러시아어 RuASD.</li>
+<li><strong>Speech Anti-Spoofing Arena</strong>: 34개 데이터셋에 76개 시스템을 동일 조건에서 평가하는 오픈 리더보드 구축(검증된 결과 2,369건).</li>
+</ul>
+<h2>방법론</h2>
+<p>AASIST4는 ① W2V-BERT 2.0(24층 Conformer, 143개 이상 언어·450만 시간으로 사전학습) 프런트엔드로 25개 은닉층을 학습 가능한 가중합으로 결합하고, ② 2계층 MLP 브리지로 128차원 특징에 매핑한 뒤, ③ AASIST 계열 그래프 백엔드를 확장한 구조(6개 ConvNeXt 기반 잔차 블록 인코더, 8개의 병렬 HS-GAL(이종 스태킹 그래프 어텐션) 분기, 분기당 레이어를 기존보다 한 층 더 깊게 구성하고 element-wise max로 병합)를 사용한다. 전체 파라미터는 약 5억 8,140만 개이며 대부분 프런트엔드에 있다. 학습 데이터는 42개 코퍼스에서 모은 스푸핑 음성 20,848시간과 정상 음성 5,374시간(40개 이상 언어)으로 구성되며, 코덱 압축(MP3, Opus, G.722, AMR-NB 등)과 RawBoost, 배경 잡음, 잔향, 피치/속도 변형 등 9종의 파형 증강을 확률적으로 적용한다. 백엔드·프런트엔드·데이터·증강 각 요소를 하나씩 바꿔가며 80개 이상의 모델을 비교하는 통제 연구와, 생성기 계열을 통째로 제외하는 교차 아키텍처 전이 실험을 함께 수행했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>15개 공개 테스트셋(ASVspoof 2019/5, ADD 2022/2023, LibriSeVoc, EmoFake, In-the-Wild, VoiceWukong, 자체 제작 러시아어 RUHRD 등, 약 1,879시간 스푸핑/1,021시간 정상)과 5개 추가 벤치마크(RuASD, RuASD-Hard, EchoOfDysarthria, 아랍어 ArA-DF-2026 Track 1/2)로 평가했다. AASIST4는 pooled EER 4.05%로, 비교 대상 중 최고 공개 탐지기(16.3%)보다 4배 낮았고 10개 벤치마크에서는 EER 1% 미만을 기록했다. 백엔드를 동일 규모의 일반 헤드(ECAPA-TDNN)로 교체하면 pooled EER이 60%(7.07%→11.29%) 악화되어, 증강 제거(59% 악화)와 맞먹는 수준으로 백엔드 설계의 중요성을 보였다.</p>
+<h2>한계점</h2>
+<p>모든 평가는 발화당 4.04초의 단일 임의 구간만 사용하므로 긴 발화는 일부만 본다(다중 구간 평균은 보조 실험에서만 사용). Pooled EER은 가장 큰 테스트셋(ASVspoof 5, VoiceWukong)에 좌우되는 경향이 있다. AASIST4는 적대적으로 필터링된 공격, 단위 선택 합성, 상용 생성기에 여전히 취약하며, 단일 결정 임계값으로는 도메인 간 오탐/누락의 균형을 유지하지 못한다(특히 ASVspoof 5에서 점수 분포가 치우침). 부분 스푸핑, 노래 음성, 환경음, 재생(replay) 공격, 스트리밍/온디바이스 환경은 평가 범위 밖이다. EchoOfDysarthria의 러시아어 파트는 정상 음성 샘플이 적고, 합성 음성이 실제 구음장애 특성을 재현하는지는 임상 청취 평가 없이 객관적 지표로만 뒷받침된다.</p>
+<h2>시사점</h2>
+<p>이 연구는 딥페이크 탐지 성능 향상의 핵심이 더 정교한 아키텍처보다 "다양하고 방대한 학습 데이터"에 있음을 체계적으로 보여주며, 향후 탐지기 개발·평가 시 단일 벤치마크 점수보다 다양한 생성기·언어·채널에 대한 교차 평가가 필요함을 시사한다. 또한 탐지 기술의 이중 사용(dual-use) 위험을 인지하여, 실패 사례를 공격 기법 수준이 아닌 범주 수준으로만 보고하는 공개 전략을 취했다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.23279" target="_blank" rel="noopener">huggingface.co/papers/2612.23279</a> · 2026-12-19</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

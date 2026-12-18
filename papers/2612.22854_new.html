@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>텍스트 LLM은 오디오를 직접 읽고 쓸 수 있는가? 프런티어 모델을 위한 교차 도메인 청각 점검</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-19</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 19</span>
+    </div>
+    <h1 class="article-title">Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models</h1>
+    <p class="article-title-ko">텍스트 LLM은 오디오를 직접 읽고 쓸 수 있는가? 프런티어 모델을 위한 교차 도메인 청각 점검</p>
+    <p class="article-sub">텍스트 전용 인터페이스(수치 스펙트로그램 읽기 + 파이썬 프로그램으로 소리 합성하기)만으로 프런티어 LLM 23개의 "청각 지능"을 평가하는 벤치마크 AudioGram을 제안하고, 모델들이 음향 구조는 잘 다루지만 의미(언어/음악 내용) 복원에는 취약하다는 비대칭성을 밝혔다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.22854" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.22854" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models</li>
+<li><strong>저자</strong>: Changhao Pan, Xueyi Pu, Yifu Chen 외 (Zhejiang University)</li>
+<li><strong>출처</strong>: arXiv:2612.22854v1 [eess.AS] (2026년 12월)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 Code · Project Page · Dataset 링크가 언급되어 있으나 구체적 URL은 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.22854">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>텍스트 전용 인터페이스(수치 스펙트로그램 읽기 + 파이썬 프로그램으로 소리 합성하기)만으로 프런티어 LLM 23개의 "청각 지능"을 평가하는 벤치마크 AudioGram을 제안하고, 모델들이 음향 구조는 잘 다루지만 의미(언어/음악 내용) 복원에는 취약하다는 비대칭성을 밝혔다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LLM은 소리에 대한 풍부한 선언적 지식(트럼펫과 바이올린의 음색 차이를 설명하는 등)을 가지고 있지만, 이 지식이 실제로 소리를 "이해"하고 "생성"하는 능력으로 이어지는지는 불분명하다. 기존 오디오 벤치마크는 전용 오디오 인코더/디코더 경로를 전제로 하는 경우가 많아, 텍스트만으로 음향 지식을 얼마나 활용할 수 있는지를 별도로 분리해 측정하기 어려웠다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>음성·일반 오디오·음악 세 도메인, 12개 과제, 618개 테스트 케이스로 구성된 크로스 도메인 벤치마크 AudioGram 제안.</li>
+<li>이해(읽기)와 생성(쓰기)을 분리 평가하는 자동 평가 프로토콜 설계: 이해는 사람이 검증한 정답과 비교하고, 생성은 전문 오디오 평가기 + 규칙(rubric) 기반 채점으로 "지시 이행도"와 "지각 품질"을 독립적으로 측정.</li>
+<li>12개 모델 패밀리의 23개 프런티어 LLM을 평가하여, 도메인별로 읽기·쓰기 능력 간 비대칭 패턴과 음향 모델링-의미 복원 간 격차를 체계적으로 규명.</li>
+</ul>
+<h2>방법론</h2>
+<p>모든 과제는 공유된 "크기 스펙트로그램(magnitude spectrogram)" 인터페이스를 사용한다. 읽기(이해) 과제에서는 녹음을 STFT로 변환한 뒤 시간·주파수 축으로 풀링하고 정수 dB로 양자화한 CSV 행렬(64개 주파수 밴드 × 시간 블록)만을 텍스트로 모델에 제공한다. 쓰기(생성) 과제에서는 모델이 numpy만 사용해 513×T 크기의 스펙트로그램을 직접 그리는 draw() 함수(파이썬 코드)를 작성하고, 고정된 Griffin-Lim 알고리즘으로 파형을 복원한다. 과제는 음성(ASR, SQA, TTS, InstructTTS), 일반 오디오(SEC, SED, AQA, TTA), 음악(MT, TTM, S2I, SVS) 등 12가지로 구성되며, 이해 평가는 사람이 검증한 정답과 비교, 생성 평가는 지시 이행도(체크리스트·CLAP 등)와 지각 품질(NISQA, UTMOSv2 등 전문 평가 모델)을 각각 50점씩 배점해 합산한다. 추가로 스펙트로그램 이미지(PNG), 원본 오디오, Csound/MIDI 같은 구조화된 렌더러 등 대안 인터페이스도 비교 실험한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>GPT, Claude, Gemini를 포함한 12개 패밀리의 23개 프런티어 LLM을 텍스트 전용 프로토콜로 평가했다. GPT 6.3 Astra가 이해(69.97점)와 생성(61.92점) 모두에서 1위를 차지했다. 도메인별로 뚜렷한 비대칭이 관찰되었는데, 음성에서는 대부분 모델이 합성(TTS, 외부 인식기 기준 평균 영어 WER 27.1%)은 비교적 잘하지만 전사(ASR)는 거의 실패했고(GPT 6.3 Astra 제외 전원 WER 94% 이상), 반대로 음악에서는 채보(MT, pitch-onset F1 평균 53.0%)가 악보로부터의 연주 합성(S2I, 평균 42.4%)보다 쉬운 것으로 나타나 경향이 반전되었다. 일반 오디오에서는 생성과 인식 능력 간 상관이 강했다(TTA-SEC 피어슨 r=0.79, TTA-SED r=0.94). 노래 합성에서는 23개 모델 중 22개가 음높이 정확도 80% 이상을 기록해 음향 모델링은 공통적으로 강점을 보였으나, 가사 복원(의미 복원)에서는 모델 간 편차가 매우 컸다(예: Gemini 4 Neon 가사 CER 2.1% vs GPT 6 Luna 95.1%, 둘 다 비슷한 음높이 정확도를 보였음에도). 추가 분석에서는 구조화 렌더러(Csound, MIDI)가 지각 품질은 높이지만 내용 충실도를 희생시키는 경향(예: GPT 6.3 Astra의 영어 WER가 4.7%→32.5%로 상승)이 있었고, 고해상도 PNG 스펙트로그램이 오히려 수치 CSV보다 성능이 낮았으며, 원본 오디오 입력은 의미 이해(ASR 등)에는 유리하지만 세밀한 음향 정밀도(음악 채보)는 저하시켰다. Qwen3 계열 스케일링 실험에서는 4B 수준에서 이미 유효한 출력을 생성할 수준의 능력이 형성되지만, 음성 내용의 정확한 복원 능력은 32B까지도 크게 개선되지 않았다.</p>
+<h2>한계점</h2>
+<p>짧은 오디오 클립에 집중되어 있어 긴 녹음에서의 성능은 다루지 않았다. 읽기(양자화된 스펙트로그램 해석)와 쓰기(실행 가능한 프로그램 생성) 간 표현·과제 형식 차이로 인해 이해와 생성 능력을 직접 비교하는 데는 한계가 있다. 또한 LLM이 생성한 프로그램으로 합성된 오디오에 대해 자동 평가 지표가 사람의 판단과 얼마나 일치하는지는 충분히 검증되지 않았으며, 추후 사람이 직접 듣고 평가하는 실험이 필요하다고 언급된다.</p>
+<h2>시사점</h2>
+<p>LLM이 음향 구조를 모델링하는 능력(음높이, 음색, 전반적 신호 패턴)은 이미 상당 수준에 도달했지만, 음성·음악의 의미 내용을 정확히 복원하는 능력은 여전히 근본적 병목임을 보여준다. 이는 향후 LLM의 "청각 지능"을 균형 있게 발전시키려면 단순히 음향 표현력을 늘리는 것을 넘어, 언어적·음악적 의미 단위와 세밀한 음향 패턴을 정렬하는 능력을 강화해야 함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.22854" target="_blank" rel="noopener">huggingface.co/papers/2612.22854</a> · 2026-12-19</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

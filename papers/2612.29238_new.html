@@ -1,5 +1,5 @@
 <meta charset="UTF-8">
-<title>WorldAtlas</title>
+<title>월드아틀라스</title>
 <style>
   :root{
     --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
@@ -56,13 +56,13 @@
 <header class="article-head">
   <div class="wrap">
     <div class="kicker-row">
-      <span class="rank">#4 · Daily Papers 2026-12-19</span>
+      <span class="rank">#4 · Daily Papers 2026-12-21</span>
       <span class="cat-tag">벤치마크</span>
-      <span class="upvote-tag">▲ 56</span>
+      <span class="upvote-tag">▲ 59</span>
     </div>
     <h1 class="article-title">WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence</h1>
-    <p class="article-title-ko">WorldAtlas: 월드 지능을 향한 세계 생성 통합 대규모 벤치마크</p>
-    <p class="article-sub">비디오·3D·4D·인터랙티브 모델을 하나의 "다음 상태(next-state)" 프로토콜로 통합 평가하여, 시각적으로 그럴듯한 월드 생성 결과가 실제로는 지속적이고 물리적으로 일관된 세계를 유지하지 못한다는 점을 드러낸 대규모 벤치마크.</p>
+    <p class="article-title-ko">월드아틀라스: 월드 지능을 향한 월드 생성을 위한 통합 대규모 벤치마크</p>
+    <p class="article-sub">비디오, 카메라 조건부 생성, 명시적 3D/4D, 상호작용형 월드 모델까지 서로 다른 패러다임의 "월드 생성" 모델들을 하나의 next-state(다음 상태 예측) 프로토콜 아래 통합 평가하는 대규모 벤치마크 WorldAtlas를 제시하고, 44개 모델에 대한 113건의 리더보드 실험을 통해 시각적 품질과 "세계의 일관성(지속성·물리적 타당성·제어성)" 사이에 반복적인 트레이드오프가 존재함을 밝힌다.</p>
     <div class="meta-links">
       <a href="https://huggingface.co/papers/2612.29238" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
       <a href="https://arxiv.org/abs/2612.29238" target="_blank" rel="noopener">arXiv 원문 →</a>
@@ -74,25 +74,43 @@
   <div class="wrap">
 <ul>
 <li><strong>제목</strong>: WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence</li>
-<li><strong>저자</strong>: Juanxi Tian, Jiadong Hou 외 (OpenEnvision 프로젝트, 다수 기관 공동 연구)</li>
-<li><strong>출처</strong>: arXiv:2612.29238v1 [cs.CV] (2026년 12월)</li>
-<li><strong>프로젝트 페이지</strong>: <a href="https://openenvision.org/WorldAtlas">OpenEnvision WorldAtlas</a> (코드: GitHub OpenEnvision/WorldAtlas, 리더보드 별도 제공)</li>
+<li><strong>저자</strong>: Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, Enze Xie, Wanhua Li 등 OpenEnvision 소속 연구진 (프린스턴, UCSD, NVIDIA, Adobe 등 여러 기관 공동 저자 포함)</li>
+<li><strong>출처</strong>: arXiv:2612.29238v1 [cs.CV] (2026년 12월 18일 제출)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://openenvision.org/WorldAtlas">https://openenvision.org/WorldAtlas</a></li>
 <li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.29238">arXiv PDF 보기</a></li>
 </ul>
 <h2>한 줄 요약</h2>
-<p>비디오·3D·4D·인터랙티브 모델을 하나의 "다음 상태(next-state)" 프로토콜로 통합 평가하여, 시각적으로 그럴듯한 월드 생성 결과가 실제로는 지속적이고 물리적으로 일관된 세계를 유지하지 못한다는 점을 드러낸 대규모 벤치마크.</p>
+<p>비디오, 카메라 조건부 생성, 명시적 3D/4D, 상호작용형 월드 모델까지 서로 다른 패러다임의 "월드 생성" 모델들을 하나의 next-state(다음 상태 예측) 프로토콜 아래 통합 평가하는 대규모 벤치마크 WorldAtlas를 제시하고, 44개 모델에 대한 113건의 리더보드 실험을 통해 시각적 품질과 "세계의 일관성(지속성·물리적 타당성·제어성)" 사이에 반복적인 트레이드오프가 존재함을 밝힌다.</p>
 <h2>배경 및 문제의식</h2>
-<p>월드 생성(world generation)은 단순히 그럴듯한 한 장면을 만드는 것을 넘어, 시점이 바뀌거나 시간이 흘러도 같은 세계로 인식될 수 있는 지속적인 상태를 유지해야 한다. 그러나 비디오 생성, 카메라 조건부 생성, 명시적 3D/4D 장면 생성, 인터랙티브 월드 모델 등 서로 다른 패러다임은 각기 다른 태스크·인터페이스·지표로 평가되어 왔고, 이로 인해 시각적 품질이 실제로 일관된 세계를 반영하는지 비교하기 어려웠다. 기존 벤치마크들은 지각적 품질, 물리적 타당성, 카메라 제어 등 개별 능력만 부분적으로 다루며, MLLM을 평가자로 쓰는 방식도 환각(hallucination)과 평가 편향에 취약하다는 한계가 있었다.</p>
+<p>최근 생성 모델 연구는 고립된 클립이나 자산을 만드는 것에서 나아가, 관찰하고 진화시키고 조작할 수 있는 "월드(world)"를 생성하는 방향으로 이동하고 있다. 이상적인 월드 생성 모델은 시점이 바뀌거나 시간이 흘러도 동일한 세계 상태를 유지하고, 물리적으로 타당한 동역학에 따라 진화하며, 카메라·행동 제어에 의도한 대로 반응해야 한다. 그러나 이 목표를 추구하는 연구들은 일반 비디오 합성, 카메라 조건부 비디오 생성, 명시적 3D/4D 장면 생성, 상호작용형 비디오 월드 모델 등 서로 다른 태스크·인터페이스·평가지표를 사용하고 있어, 겉보기에 그럴듯한 출력이 실제로 지속되는 세계를 반영하는지 아니면 국소적으로만 그럴듯한 뷰들의 연속인지 구분하기 어렵다. 기존 평가 방식 대부분은 품질·조건 정합성·시간적 일관성을 프레임 단위로 채점하여, 모델이 내부적으로 세계를 일관되게 유지하지 않고도 프레임 단위 기준을 통과할 수 있다는 한계가 있다. 또한 물리적 타당성이나 카메라 제어를 평가하는 최신 벤치마크들도 짧은 클립에 국한되거나, 특정 표현·모델군·제어 인터페이스에 종속되어 있어 서로 다른 패러다임 간 능력을 직접 비교하기 어렵다.</p>
 <h2>핵심 기여</h2>
-<p>저자들은 세 가지를 제시한다. 첫째, 비디오·3D·4D·인터랙티브 시스템을 하나의 공유된 "다음 상태 생성" 프로토콜로 통합 평가하는 WorldAtlas를 제안한다. 둘째, 5,000개의 핵심 월드 명세(이미지 조건), 960개의 장기 기억(memory) 입력, 4,961개의 평가자 전용 참조 비디오 등 총 10,000개 이상의 대규모 진단 자산을 구축했다. 셋째, 44개 생성 모델/변형, 113개 리더보드 실행 결과를 분석하여, 어떤 모델도 모든 차원에서 우수하지 않으며 시각적 품질과 세계 일관성 사이에 반복적인 괴리가 존재함을 밝혔다.</p>
+<p>논문이 제시하는 주요 기여는 다음과 같다.
+- <strong>통합 평가 프로토콜</strong>: 모든 월드 생성 모델이 결국 외부 조건 하에서 진화하는 동적 세계를 모델링하며 비디오로 관찰 가능하다는 전제 아래, 공유된 next-state(다음 상태) 프로토콜로 비디오/3D/4D/상호작용형 출력을 동일한 관찰 공간에서 비교한다.
+- <strong>대규모 진단용 데이터셋</strong>: 5,000개의 핵심 world specification, 960개의 장기 기억(long-horizon memory) 평가용 입력, 4,961개의 평가자 전용 참조 비디오 등 1만 개 이상의 평가 자산을 구축했다.
+- <strong>다차원 지표 체계</strong>: 생성 품질(generative quality), 시공간적 일관성(spatiotemporal consistency), 물리적 타당성(physical plausibility), 제어성(controllability)의 네 차원과, 이와 직교하는 장기 기억(memory) 축을 함께 측정하며, 각 지표는 변별력·강건성·중복성·인간 평가와의 일치도를 기준으로 검증되었다.
+- <strong>44개 모델에 대한 통합 비교</strong>: 비디오 파운데이션 모델, 카메라/기하 조건부 비디오 모델, 명시적 3D 장면 생성기, 상호작용형 비디오 월드 모델 등 4개 패러다임, 44개 모델/변형, 113건의 리더보드 실행 결과를 공개하고, 시각 품질이 세계의 일관성·물리성·제어성을 보장하지 않는다는 점을 실증적으로 보여준다.</p>
 <h2>방법론</h2>
-<p>각 평가 과제는 ω_i = (C_i, N_i, L_i) 형태의 명세로 정의된다. C_i는 현재 관측(이미지+텍스트 설명), N_i는 다음 상태를 설명하는 텍스트 프롬프트, L_i는 카메라 궤적과 선택적 행동/개입 제어를 담은 레이아웃이다. 이 명세는 모델별 어댑터를 통해 각 시스템의 고유 인터페이스로 변환되고, 모든 출력은 비디오로 환원되어 평가된다. 과제는 정적 세계 생성(고정 세계 상태에서 시점만 변화)과 동적 세계 생성(고정 시점에서 상태가 시간에 따라 변화)으로 구분된다. 평가는 생성 품질(generative quality), 시공간 일관성(spatiotemporal consistency), 물리적 타당성(physical plausibility), 제어 가능성(controllability)의 4개 차원과, 장기 재방문 시 세계 상태가 보존·복원되는지를 보는 별도의 기억(memory) 축으로 구성된다. 각 차원은 FVMD, MEt3R, TRAJAN, CLIPScore 기반 프롬프트 정합도, MegaSaM 기반 카메라 제어 점수 등 다수의 세부 지표로 측정되며, 모든 후보 지표는 판별력·강건성·중복성·인간 판단과의 일치도를 사전에 검증한 뒤 채택되었다.</p>
+<p>WorldAtlas Arena는 월드 생성을 일련의 "next-state generation" 과제로 정식화한다. 각 과제는 triplet ω_i = (C_i, N_i, L_i)로 정의되며, C_i = (I_i, P_i)는 관찰된 이미지와 선택적 텍스트 설명으로 구성된 현재 관찰, N_i는 다음 상태를 설명하는 텍스트 프롬프트(next-state prompt), L_i = (T_i, Y_i, U_i)는 카메라 궤적 T_i, 그 움직임을 설명하는 텍스트 Y_i, 그리고 선택적인 상태 변화 제어 U_i(행동 개입)로 구성된 레이아웃/제어 정보이다. 평가 대상 모델은 각자의 모델별 전처리(interface adapter) w_proc를 통해 이 공통 사양을 자신의 네이티브 입력으로 변환한 뒤 비디오 V_i를 생성하며, 모든 출력은 네이티브 영상이든 렌더링된 영상이든 동일한 next-state 프로토콜 하에서 평가된다.</p>
+<p>과제는 세 가지 체제(task regime)로 나뉜다: (1) <strong>spatial continuation</strong>(공간적 연속) — 세계 상태는 고정한 채 카메라 궤적 T_i만 따라 이동시켜 정적 세계의 공간적 지속성을 평가, (2) <strong>autonomous evolution</strong>(자율적 진화) — 고정 시점에서 시간에 따른 세계의 자연스러운 변화(동역학)를 평가, (3) <strong>intervention-conditioned</strong>(개입 조건부) — 명시적 행동/개입 U_i에 따른 결과를 평가. 데이터셋은 10개 실내/외 장면 카테고리, 5개 동작 카테고리(강체·관절체·변형체·유체·복합 운동)를 포괄하며, 사실적(photorealistic) 및 스타일화(stylized) 영상을 모두 포함한다(사실적 56.9%, 스타일화 34.3%). next-state 프롬프트는 멀티모달 LLM을 이용해 각 world sequence 내에서 순차적(autoregressive)으로 생성되고 사람이 검증했으며, 카메라 레이아웃은 push in/out, pan left/right, move left/right, orbit left/right 등 8가지 기본 카메라 움직임 조합으로 큐레이션되었다.</p>
+<p>평가는 네 차원과 하나의 기억 축으로 구성된다. <strong>생성 품질</strong>은 이미지 품질(MUSIQ), 지각 품질(CLIP-IQA+, LAION aesthetic), HPSv3, JEDi(참조 비디오와의 분포 정합), 스타일/밝기/색온도/선명도 일관성 등 14개 지표로 측정한다. <strong>시공간적 일관성</strong>은 MEt3R, Depth Anything 3 기반 기하/광도 일관성, 에피폴라 기하 오차, DROID-SLAM 기반 재투영 오차, 광학 흐름 기반 motion smoothness, TRAJAN(궤적 재구성) 등으로 측정한다. <strong>물리적 타당성</strong>은 Fréchet Video Motion Distance(FVMD), 모션 크기·정확도, Physical FPS 오차(Visual Chronometer로 추정) 등 6개 지표로 측정한다. <strong>제어성</strong>은 CLIPScore 기반 프롬프트 정합성, MegaSaM 기반 카메라 포즈 복원과 방향 정합성 점수(direction-confidence policy), 그리고 상호작용 모델을 위한 strict/partial 행동 정확도, 정규화된 변환/회전 오차(nATEt/nATEr) 등으로 측정한다. <strong>장기 기억</strong>은 30초/60초 롤아웃에서 복귀 게이트(return gate) 통과율, 장면 재방문 시 기하학적/외형적 일치(geometric closure, rendering recovery), 메모리 반감기(half-life) 등으로 측정한다. 모든 지표는 사전 정의된 보정 앵커로 [0,1] 또는 [0,100] 구간으로 정규화되며, 200명의 전문가(그중 30명 시니어)를 대상으로 한 블라인드 인간 선호 평가를 통해 각 지표의 타당성을 검증했다.</p>
 <h2>실험 설정 및 결과</h2>
-<p>44개 모델/변형에 대해 113회의 리더보드 실행을 수행한 결과, 정적 생성에서 2~10위 모델들은 전체 점수 차이가 2.57점에 불과했지만 제어 가능성 점수는 39.21~56.38까지 크게 벌어졌고, 카메라 추종이 가장 뛰어난 두 모델은 전체 순위에서 31위와 34위에 그쳤다. 동적 생성에서는 가장 일관성 높은 두 모델(94.40, 90.10점)이 물리적 타당성에서는 각각 32.93점, 37.88점에 불과해 일관성과 물리적 타당성이 서로 분리되는 경향을 보였다. 30초에서 60초로 롤아웃을 늘렸을 때, 국소적 매끄러움은 거의 변하지 않았지만(중앙값 변화 -0.02) 19개 공통 모델 중 18개에서 엄격한 행동 정확도가, 17개에서 장면 복원력이 하락했다. 기억 축에서도 되돌아오기(return) 게이트를 가장 자주 통과하는 모델이 기하학적 폐합이나 렌더링 복원에서는 선두가 아니었다.</p>
+<p>44개 모델/변형(비디오 파운데이션 모델 10종, 카메라/기하 조건부 비디오 모델 6종, 명시적 3D 장면 생성기 3종, 상호작용형 비디오 월드 모델 25종)을 대상으로 정적 세계 생성(41개 모델, 3,372개 인스턴스), 동적 세계 생성(33개 모델, 1,628개 인스턴스), 30초/60초 장기 시퀀스 생성(각각 19/20개 모델, 480개 인스턴스)의 네 개 스위트로 평가했다.</p>
+<ul>
+<li><strong>정적 세계 생성</strong>: 전체 순위는 생성 품질·시공간 일관성과 강하게 상관(Spearman ρ=0.92, 0.88)되는 반면 카메라 제어와는 거의 무관(ρ=-0.03)했다. 명시적 3D 생성기인 FlashWorld가 카메라 제어(85 이상)와 일관성(90.28)을 동시에 달성한 유일한 모델로 1위를 차지했으며, 대부분의 모델은 품질/일관성과 카메라 제어 중 한쪽만 강점을 보였다(예: LucidDreamer는 카메라 제어 52.35로 26위, Lyra 2.0은 카메라 제어 88.38이지만 전체 28위).</li>
+<li><strong>동적 세계 생성</strong>: 상위 3개 모델(Wan 2.2 TI2V-5B, MiniMax-H3-FL2VA, Infinite-World)의 전체 점수는 1.12점 차이 이내로 근접했지만, 일관성과 물리적 타당성은 서로 음의 상관관계(ρ=-0.43)를 보였다. 가장 일관된 4개 모델(AlayaWorld, Zing-0.5, Cosmos3-Nano, Matrix-Game 3.5)은 모두 물리 점수 중앙값(46.65) 이하였으며, 이는 "내적으로는 매끄럽지만 시간축이 잘못 보정된" 동작(예: Matrix-Game 2.0의 FVMD 0.34, Physical FPS 정합도 0.47/0.08)이라는 구체적 실패 양상으로 나타났다.</li>
+<li><strong>장기 시퀀스 생성(30초/60초)</strong>: 30초 기준 상위 3개 모델(Infinite-World, Echo-WM, Matrix-Game 2.0)은 1.30점 이내로 근접하지만 제어·기억 프로파일은 크게 달랐다. 복귀 게이트 통과율은 전반적으로 낮고(50% 넘는 모델이 둘뿐), 행동 정확도와 복귀 성공은 약한 상관(ρ=0.27)만 보였다. 30초에서 60초로 시간이 늘어나면 19개 공유 모델 중 18개 모델에서 엄격한 행동 정확도가, 17개 모델에서 렌더링 복구력이 저하된 반면, 모션 스무스니스는 거의 변하지 않아(중앙값 변화 -0.02) "매끄러움"과 "실제 상호작용 충실도"가 분리됨을 보여준다.</li>
+</ul>
+<p>종합적으로, 44개 모델 중 모든 차원에서 선두를 차지한 모델은 없었으며, 논문은 시각적 그럴듯함이 세계의 지속성·물리성·제어성을 보장하지 않는다는 핵심 결론을 제시한다.</p>
 <h2>한계점</h2>
-<p>논문에 명시된 바로는, 카메라 제어나 행동 정확도 등 일부 지표는 모델이 기본적으로 지원하지 않는 제어 채널(proxy conditioning)을 사용할 경우 인터페이스 한계와 생성 능력이 뒤섞여 해석될 수 있다. 또한 다수의 자동 지표가 포즈 추정기(MegaSaM), 깊이 추정기(DA3) 등 사전학습된 추정 모델에 의존하므로, 이들 추정기 자체의 오차가 평가에 영향을 줄 수 있다. 구체적인 실패 사례의 근본 원인(예: 특정 아키텍처적 결함)에 대한 분석은 본문에서 상세히 다루지 않는다.</p>
+<p>논문에서 명시적으로 언급된 한계 및 주의사항은 다음과 같다.
+- 모델별 가용성과 인터페이스 지원이 달라 참가 모델 집합이 스위트마다 동일하지 않으므로, 점수는 동일 스위트 내에서만 비교 가능하며 스위트 간 비교는 불가능하다.
+- 인스턴스별 불확실성 추정치가 없어 작은 점수 차이를 실제 성능 격차로 해석해서는 안 된다고 반복적으로 경고한다.
+- 장기 시퀀스 결과(30초→60초)에서 나타난 경향(예: 복귀 게이트 통과율의 큰 변동폭, -18.74~+25.00점)은 통계적으로 확립된 길이 추세가 아니라 기술적(descriptive) 관찰에 그친다고 명시한다.
+- 메모리 반감기(half-life) 점수는 복귀 게이트 통과율과만 상관되고 재방문 충실도·렌더링 복구력과는 독립적이어서, 메모리 지표 자체가 서로 다른 것을 측정하며 "검증된 복귀"를 전제로 조건부로 해석해야 한다.
+- 카메라 제어 점수는 고정 참조 궤적 정합 대신 방향-신뢰도(direction-confidence) 정책을 사용하는 등 근사적 측정 방식에 의존하며, 모델 수준 평균만으로는 동일 궤적 내에서 품질과 제어가 동시에 성공했는지 확인할 수 없다.
+- 논문에 명시되지 않음(세부 계산 비용, 벤치마크 자체의 편향 등 추가 한계는 본문에서 구체적으로 다루지 않음).</p>
 <h2>시사점</h2>
-<p>이 연구는 "세계 지능(world intelligence)"으로 나아가기 위해서는 개별 프레임의 시각적 품질이 아니라, 세계가 시점·시간·개입에 걸쳐 지속되고 일관되게 진화하며 의도한 대로 반응하는지를 평가해야 한다는 점을 강조한다. 포토리얼리즘은 외형의 그럴듯함을 보장할 뿐 지속적인 세계 상태의 존재를 보장하지 않으며, 향후 월드 모델 연구는 고립된 프레임이 아닌 완전한 궤적 단위의 행동 실행·장면 보존·물리적 진화·재방문 복원을 함께 평가해야 한다는 방향을 제시한다.</p>
+<p>WorldAtlas는 "월드 지능(world intelligence)"을 향한 진전을 렌더링 품질이 아니라 완전한 궤적 단위에서 행동 충실도, 장면 보존, 타당한 진화, 성공적인 재방문을 동시에 만족하는지로 측정해야 한다는 관점을 제시한다. 이는 비디오 생성, 카메라 조건부 생성, 3D/4D 생성, 상호작용형 월드 모델이라는 서로 분리되어 발전해 온 연구 커뮤니티들을 하나의 공통 평가 틀로 묶어, 패러다임을 넘나드는 공정한 비교와 상호 학습을 가능하게 한다. 또한 "사실적인 외형(photorealism)"과 "지속되고 일관되게 진화하며 신뢰성 있게 제어에 반응하는 세계"는 별개의 목표임을 보여줌으로써, 향후 월드 모델 연구가 단순히 시각 품질을 높이는 데 그치지 않고 물리적 타당성·제어 충실도·장기 기억을 함께 개선해야 함을 시사한다.</p>
     <div class="back-bottom">
       <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
     </div>
@@ -101,7 +119,7 @@
 
 <footer>
   <div class="wrap">
-    <span>출처: <a href="https://huggingface.co/papers/2612.29238" target="_blank" rel="noopener">huggingface.co/papers/2612.29238</a> · 2026-12-19</span>
+    <span>출처: <a href="https://huggingface.co/papers/2612.29238" target="_blank" rel="noopener">huggingface.co/papers/2612.29238</a> · 2026-12-21</span>
     <span>my-design 시스템 적용</span>
   </div>
 </footer>

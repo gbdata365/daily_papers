@@ -96,12 +96,8 @@
 <li>Collection Guideline Generator가 벤치마크 설명(논문 등)에서 실험 결과·분석 등 정보 유출 가능 부분은 제외하고 태스크 정의, 평가 절차 등만 추출해 고정된 수집 가이드라인을 생성한다.</li>
 <li>Query Generator가 이 가이드라인을 바탕으로 YouTube 검색 질의를 생성하고, 질의당 다수의 영상을 검색해 N×M개의 후보 영상을 확보한다.</li>
 <li>Video Verifier가 각 영상이 주석에 필요한 근거와 맥락을 포함하는지 평가하고, Video Editor가 적합한 구간을 잘라낸 뒤 Verifier가 재평가하여 채택/반려를 결정한다.</li>
-<li>
-<p><strong>Self-evolving search query</strong>: 매 수집 라운드 후 Verifier가 채택/반려 영상에 대한 피드백(과소표현된 내용, 반려 사유 등)을 생성하면 Query Generator가 이를 반영해 다음 라운드의 검색 질의를 갱신한다.</p>
-</li>
-<li>
-<p><strong>Video Annotator</strong> (4개 에이전트: Annotation Guideline Generator, Annotation Policy Generator, Annotation Generator, Annotation Verifier)</p>
-</li>
+<li><p><strong>Self-evolving search query</strong>: 매 수집 라운드 후 Verifier가 채택/반려 영상에 대한 피드백(과소표현된 내용, 반려 사유 등)을 생성하면 Query Generator가 이를 반영해 다음 라운드의 검색 질의를 갱신한다.</p></li>
+<li><p><strong>Video Annotator</strong> (4개 에이전트: Annotation Guideline Generator, Annotation Policy Generator, Annotation Generator, Annotation Verifier)</p></li>
 <li>Annotation Guideline Generator가 벤치마크 설명에서 태스크 정의·정답 기준·출력 스키마 등 고정 가이드라인을 생성한다.</li>
 <li>Annotation Generator가 고정 가이드라인과 현재 주석 정책 $P$를 결합해 영상별 QA쌍과 근거(시간 구간)를 생성한다(평균 영상당 12개 QA).</li>
 <li><strong>주석 정책 검증</strong>: 정책 $P$ 하에서 생성된 학습 데이터로 타겟 VideoLLM을 별도로 학습시키고, 검증용 영상·질문에 대한 모델 응답을 Annotation Verifier가 과제별 기준으로 [0,1] 점수화하여 평균한 정책 점수 $S(P)$를 산출한다. 검증용 주석은 정책마다 재생성하지 않고 고정하여(최초 정책 $P_0$ 기준) 특정 정책이 "쉬운" 검증 문항을 만들어 점수를 유리하게 만드는 편향을 방지한다.</li>

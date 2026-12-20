@@ -92,8 +92,8 @@
 <h2>방법론</h2>
 <p><strong>에이전트 루프(Agent Loop)</strong>: 시스템 프롬프트, 과업 지시, 상호작용 히스토리로 구성된 컨텍스트를 유지하며, MLLM은 매 단계에서 "관찰(Observe)", "이동(Move)", "목표 상태 갱신", "관련 Skill 읽기" 중 하나를 선택한다. 툴 실행 결과와 불러온 지침은 다음 결정의 컨텍스트로 들어가 실행 피드백이 계획을 바꿀 수 있게 한다. 목표 레코드(pending/found)는 남은 목표와 완료된 목표를 추적하고, 텍스트 기록은 탐색한 영역, 후보 단서, 실패한 시도를 보존한다. 컨텍스트 크기 제어를 위해 이미 처리되어 최신 관측으로 대체된 이미지는 "미디어 페이로드만" 제거하고 텍스트 기록·이미지 경로는 유지하는 미디어 전용 프루닝(media-only pruning)을 적용한다.</p>
 <p><strong>Agent-oriented Tools</strong>: 초기화, 관찰(전/후/좌/우 4방향 RGB 반환), 회전, 시각-포인트 내비게이션, 목표 진행 관리, 종료 등을 포함한다. 핵심은 <code>PointNav(d, [u, v])</code>로, 모델이 4방향 뷰 중 하나(d)와 그 이미지의 정규화 좌표(u, v ∈ [0,1])로 목적지를 직접 이미지 위에 지정하면 툴이 실제 이동을 수행하고 새로운 4방향 이미지·실행 상태·진단 정보를 반환한다. 이 인터페이스는 <strong>두 가지 교체 가능한 모션 백엔드</strong>를 지원한다.
-- <strong>Geo-based Executor</strong>: 깊이, 카메라 캘리브레이션, 포즈를 이용해 선택된 점을 환경 내 실제 위치로 역투영한 뒤 경로를 계획·추종(시뮬레이션은 Recast/Detour PathFinder + GreedyGeodesicFollower, 실로봇은 LiDAR 기반 voxel map + A<em> 플래너 + 추종기 사용).
-- </em><em>Learned Executor</em>*: NoMaD의 목표조건부 생성 정책 설계에서 착안해 목적지 이미지 대신 표시된 포인트를 목표로 사용하며, DINOv2 인코더와 flow 기반 action head로 로컬 변위 증분과 정지 신호를 예측한다(깊이·내비게이션 메시 불필요, RGB만 사용).</p>
+- <strong>Geo-based Executor</strong>: 깊이, 카메라 캘리브레이션, 포즈를 이용해 선택된 점을 환경 내 실제 위치로 역투영한 뒤 경로를 계획·추종(시뮬레이션은 Recast/Detour PathFinder + GreedyGeodesicFollower, 실로봇은 LiDAR 기반 voxel map + A* 플래너 + 추종기 사용).
+- <strong>Learned Executor</strong>: NoMaD의 목표조건부 생성 정책 설계에서 착안해 목적지 이미지 대신 표시된 포인트를 목표로 사용하며, DINOv2 인코더와 flow 기반 action head로 로컬 변위 증분과 정지 신호를 예측한다(깊이·내비게이션 메시 불필요, RGB만 사용).</p>
 <p><strong>Navigation Skills</strong>: Search(탐색 지역·후보·불확실한 분기 기록), Recheck(후보 재확인), Recover(실패한 이동 후 경로/지점 변경, 막힌 통로 시 우회), Complete(후보 외관·요청 조건·주변 맥락 확인 후 완료 기록) 네 가지로 구성된 Markdown 패키지이며, 필요 시 모델이 능동적으로 로드한다. Skill은 환경 조작 능력을 추가하거나 행동 순서를 강제하지 않고 컨텍스트에 정보로만 들어간다.</p>
 <p><strong>구현</strong>: 에이전트 루프는 Codex CLI로 구현되며 Model Context Protocol(MCP)을 통해 환경 오퍼레이션을 노출한다. 주 평가 모델은 GPT-5.6 Terra(high)이며, ablation에서는 GPT-6 Astra(medium)로도 테스트해 하네스가 다른 의사결정 모델에도 호환됨을 보인다.</p>
 <h2>실험 설정 및 결과</h2>

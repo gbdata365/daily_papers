@@ -92,15 +92,9 @@
 <h2>방법론</h2>
 <p>CausGround는 크게 두 단계로 구성된다.</p>
 <ol>
-<li>
-<p><strong>분해된 세계 상태 표현(Factorized World-State Representation)</strong>: 시점 t의 세계 상태를 객체 집합 O_t와 객체 간 관계 집합 R_t로 표현한다. 각 객체는 의미 범주(category)와 속성-값 쌍(attribute-value pair) 집합으로 구성되며, 각 관계는 두 객체 사이의 형식화된(typed) 엣지(예: ON(cup, table), INSIDE(cup, fridge))로 표현된다. 이 표현은 현재 관찰, 행동 전제조건, 행동 효과를 동일한 스키마로 다룰 수 있게 하여 지식 구축과 실시간 접지 사이의 다리 역할을 한다.</p>
-</li>
-<li>
-<p><strong>행동 중심 인과 지식 구축(Action-Centered Causal Knowledge Construction)</strong>: 특정 행동(예: GRAB, OPEN)에 대해 사전/사후 상태와 실행 결과로 이루어진 상호작용 궤적 집합을 수집한다. 성공과 실패를 가르는 상태 요인만을 일관되게 전제조건 집합으로 남기고, 실행 결과와 무관한 요인은 우연적(incidental)인 것으로 버린다. 마찬가지로 성공한 실행의 사전/사후 상태를 비교해 일관되게 뒤따르는 변화만 효과 집합으로 남긴다. 한 행동의 효과가 다른 행동의 전제조건을 만족시키면 두 행동 사이에 인과 의존성(causal dependency)을 연결하여 다단계 상호작용을 구성할 수 있게 한다. 이 지식은 여러 객체에 공통되는 일반 지식(generic knowledge)과 특정 객체에만 유효한 특수 지식(instance-specific knowledge)으로 구분되어 CausGround 라이브러리에 저장된다.</p>
-</li>
-<li>
-<p><strong>과제 접지 계획(Task-Grounded Planning)</strong>: 주어진 과제 설명과 초기 세계 상태로부터, (a) 목표 상태를 해석해 효과와 전제조건에 대한 역방향 추론(backward reasoning)으로 목표 지향적 인과 의존성을 얻고, (b) CausGround 라이브러리에서 관련 일반/특수 인과 지식을 의미적으로 검색하여, 두 경로를 결합해 과제 지식 K_task를 구성한다. 이 지식은 에피소드 시작 시 한 번 구성되며, 매 단계마다 현재 시각 관찰과 결합되어 고정된(frozen) 플래너가 다음 행동을 선택하도록 돕는다. 역방향 추론은 실행 가능한 행동을 식별하고, 전방향(forward) 추론은 상태 전이를 예측하며, 행동 간 교차 의존성은 장기 계획에 구조적 지침을 제공한다.</p>
-</li>
+<li><p><strong>분해된 세계 상태 표현(Factorized World-State Representation)</strong>: 시점 t의 세계 상태를 객체 집합 O_t와 객체 간 관계 집합 R_t로 표현한다. 각 객체는 의미 범주(category)와 속성-값 쌍(attribute-value pair) 집합으로 구성되며, 각 관계는 두 객체 사이의 형식화된(typed) 엣지(예: ON(cup, table), INSIDE(cup, fridge))로 표현된다. 이 표현은 현재 관찰, 행동 전제조건, 행동 효과를 동일한 스키마로 다룰 수 있게 하여 지식 구축과 실시간 접지 사이의 다리 역할을 한다.</p></li>
+<li><p><strong>행동 중심 인과 지식 구축(Action-Centered Causal Knowledge Construction)</strong>: 특정 행동(예: GRAB, OPEN)에 대해 사전/사후 상태와 실행 결과로 이루어진 상호작용 궤적 집합을 수집한다. 성공과 실패를 가르는 상태 요인만을 일관되게 전제조건 집합으로 남기고, 실행 결과와 무관한 요인은 우연적(incidental)인 것으로 버린다. 마찬가지로 성공한 실행의 사전/사후 상태를 비교해 일관되게 뒤따르는 변화만 효과 집합으로 남긴다. 한 행동의 효과가 다른 행동의 전제조건을 만족시키면 두 행동 사이에 인과 의존성(causal dependency)을 연결하여 다단계 상호작용을 구성할 수 있게 한다. 이 지식은 여러 객체에 공통되는 일반 지식(generic knowledge)과 특정 객체에만 유효한 특수 지식(instance-specific knowledge)으로 구분되어 CausGround 라이브러리에 저장된다.</p></li>
+<li><p><strong>과제 접지 계획(Task-Grounded Planning)</strong>: 주어진 과제 설명과 초기 세계 상태로부터, (a) 목표 상태를 해석해 효과와 전제조건에 대한 역방향 추론(backward reasoning)으로 목표 지향적 인과 의존성을 얻고, (b) CausGround 라이브러리에서 관련 일반/특수 인과 지식을 의미적으로 검색하여, 두 경로를 결합해 과제 지식 K_task를 구성한다. 이 지식은 에피소드 시작 시 한 번 구성되며, 매 단계마다 현재 시각 관찰과 결합되어 고정된(frozen) 플래너가 다음 행동을 선택하도록 돕는다. 역방향 추론은 실행 가능한 행동을 식별하고, 전방향(forward) 추론은 상태 전이를 예측하며, 행동 간 교차 의존성은 장기 계획에 구조적 지침을 제공한다.</p></li>
 </ol>
 <h2>실험 설정 및 결과</h2>
 <p>VirtualHome(비전 기반 폐루프 고수준 플래닝, 75개 과제, 단/중/장기로 구분), RoboCasa(가정 조작 과제를 고수준 스킬 단계로 재구성, 원샷/폐루프 리플래닝 평가), 실세계 에고센트릭 장기 상호작용 벤치마크 SWITCH(행동 선택, 오류 복구, 상태 검증, 검증 행동의 4개 카테고리), 그리고 실제 듀얼암 로봇 조작 실험에서 평가되었다. 플래너 백본으로는 Qwen3.5-9B/27B/35B-A3B를 주로 사용하였고, 추가로 Gemma4, InternVL3.5 등 서로 다른 모델 계열과 규모에서도 검증하였다. 비교 대상은 Vanilla 플래너, SelfReVision, LookPlanGraph였다.</p>

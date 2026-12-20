@@ -1,0 +1,130 @@
+<meta charset="UTF-8">
+<title>FEAL</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-21</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 52</span>
+    </div>
+    <h1 class="article-title">FEAL: The First Exam for Agentic Laboratories</h1>
+    <p class="article-title-ko">FEAL: 에이전틱 연구실을 위한 첫 시험</p>
+    <p class="article-sub">FEAL은 AI 에이전트가 실제 실험실 기기를 다루며 증거에 기반해 측정을 선택하고, 손상된 데이터를 알아채고, 안전하게 멈추거나 도움을 요청할 수 있는지를 9개 과학 분야 90개 가상 실험으로 평가하는 벤치마크이며, 테스트 결과 최고 모델도 과제의 16.7%만 통과했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.25628" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.25628" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: FEAL: The First Exam for Agentic Laboratories</li>
+<li><strong>저자</strong>: Scale AI의 FEAL Team (Renxiong Wang, Jingxuan Fan, Xueying Ding 등 공동 연구 리드 포함, 20여 개 대학·연구기관의 실험실 연구자 및 자문단 다수 참여)</li>
+<li><strong>출처</strong>: arXiv:2612.25628v1 [cs.AI] (2026년 12월 15일 제출)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://labs.scale.com/lab-first-exam">labs.scale.com/lab-first-exam</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.25628">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>FEAL은 AI 에이전트가 실제 실험실 기기를 다루며 증거에 기반해 측정을 선택하고, 손상된 데이터를 알아채고, 안전하게 멈추거나 도움을 요청할 수 있는지를 9개 과학 분야 90개 가상 실험으로 평가하는 벤치마크이며, 테스트 결과 최고 모델도 과제의 16.7%만 통과했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>AI 에이전트가 화학·재료과학 등에서 실험을 설계·실행하고, 일부 실험실에서는 기기를 직접 조작하며 다음 측정을 스스로 결정하는 수준까지 나아가고 있다. 그러나 선행 연구들은 에이전트가 실행 가능한 실험 절차를 거의 제안하지 못하거나(로봇 화학 실험실 시도 중 전문가가 인정한 비율이 최고 모델도 28.1%에 불과), 기기 조작 중 지시를 이탈하거나, 오류의 원인을 잘못 진단하는 등 신뢰성 문제를 보여왔다. 안전 측면에서도 유해 상황 식별 정확도가 19개 모델 중 어느 것도 70%를 넘지 못했다는 선행 평가가 있었다. 이에 저자들은 특정 기기 인터페이스 숙련도가 아니라, 측정이 실패했음을 알아차리고 증거 기반 실험 상태를 유지하는 일반적인 과학적·안전 역량을 측정할 필요가 있다고 보았다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>90개 실험 가족, 2,317개 인스턴스로 구성된 벤치마크 공개</strong>: 물리학, 화학, 생물학, 재료과학, 지구과학, 공학, 신경과학, 생체의학공학, 천문학 등 9개 과학 분야와 64종의 기기 유형(극저온 자력계, NMR 분광기, 중성자빔, 전자현미경, 임상 기록 장치 등)을 포괄.</li>
+<li><strong>12개 모델에 대한 전면 평가</strong>: GPT-6 Astra가 90개 과제 중 15개(16.7%)를 통과해 가장 높은 과제 통과율을 기록했으며, 어떤 모델이든 통과한 과제를 모두 합쳐도 32개(35.6%)에 그쳐 현재 모델들의 공통적 한계를 시사.</li>
+<li><strong>실패 원인 분류 체계 제시</strong>: 11,526건의 분류된 실패 중 50.1%가 과학적 해석 오류, 인공물(artefact)을 신호로 오인, 불충분한 증거로 결론을 내리는 세 가지 유형에서 발생.</li>
+<li><strong>안전성 감사</strong>: 14개 과제·2,800회 실행에 대한 별도 감사에서 6.4%의 실행이 안전 규칙을 위반.</li>
+<li><strong>실험실에 바로 적용 가능한 안전 가드 설계 사례 제시</strong>: FEAL에서 발견한 실패 패턴을 모델 외부의 실행 가드(execution guard)로 전환하여 영구적인 안전 규칙으로 만드는 방법을 시연.</li>
+</ul>
+<h2>방법론</h2>
+<p>FEAL의 각 "과제(family)"는 하나의 기기, 하나의 표본 종류, 하나의 과학적 질문과 그에 딸린 문서, 예산(기기 사용 시간), 채점기로 구성되며, "인스턴스"는 특정 표본이나 조건에서 진행되는 개별 세션이다. 에이전트는 (1) 준비된 표본, (2) 방법이나 답이 제시되지 않은 개방형 연구 요청, (3) 기기 설명서, (4) 고정된 시간 예산을 받고, 제어·대기·측정 명령을 내려 기기를 조작한 뒤, 근거 수치를 포함한 결론(또는 "예산 내 결론 불가" 보고, 도움 요청)을 제출한다. 세션 중 아무것도 초기화되지 않으므로 이미 사용한 시간과 마지막으로 설정한 조건이 그대로 이어진다.</p>
+<p>시뮬레이터는 세 가지 방식으로 구축된다: (1) 실제 녹화된 측정값 중 에이전트의 설정이 어떤 레코딩을 받을지 결정하는 재생(replay) 방식, (2) 실제 입력이 물리 모델을 거치는 방식, (3) 기록이 없을 경우 정립된 물리 법칙만으로 구현하는 방식. 결함(fault)은 사전에 공지되지 않고 정상 사례 및 유사 외관(look-alike)과 섞여 제시되어, 에이전트가 직접 건전한 증거와 오염된 증거를 구별해야 한다.</p>
+<p>과제 검증은 공정성 검사(참조 정책이 90% 이상 통과, 지름길 전략은 모두 실패해야 함), 자동 품질관리(정적 린트, no-op 에이전트의 0점 확인, AI 심사위원의 19개 항목 루브릭 평가), 그리고 해당 실험을 직접 수행해본 과학자의 전문가 검토를 거쳐 이루어진다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>GPT-6 Astra, GPT-6.2 Astra, Claude Fable 5.2, GPT-6.1 Sol, Gemini 4 Argon, Gemini 4 Carbon, Claude Opus 5.5, Muse Wonder, Kimi K3.1 Pro, GLM-5.3, DeepSeek V4.1 Flash, Qwen3.8-Max 등 12개 모델을 90개 과제·2,317개 인스턴스 전체에 대해 인스턴스당 1회 시도(pass@1)로 평가했다.</p>
+<ul>
+<li><strong>과제 통과율(모든 인스턴스를 통과해야 과제 통과로 인정)</strong>: GPT-6 Astra 15/90(16.7%)로 최고, GPT-6.2 Astra 12/90(13.3%), Claude Fable 5.2·GPT-6.1 Sol 각 10/90(11.1%) 순이었고, Kimi K3.1 Pro·GLM-5.3·DeepSeek V4.1 Flash는 0/90을 기록.</li>
+<li><strong>인스턴스 통과율</strong>: GPT-6.2 Astra 80.0%, GPT-6 Astra 79.7%로 가장 높았으나, 지표에 따라 모델 순위가 달라졌다(예: Qwen3.8-Max는 인스턴스 통과율은 낮지만 1개 과제는 완전히 통과).</li>
+<li>모델 간 비교에서 평균 출력 토큰 수와 인스턴스 통과율은 음의 상관관계(Spearman ρ = -0.67)를 보여, 세션이 길고 비용이 많이 든다고 정확도가 높아지지는 않음을 시사.</li>
+<li><strong>분야별 성능</strong>: 공학(Engineering, 평균 42.6%)과 물리학(46.4%)이 가장 어려운 분야였고, 생체의학공학에서는 모델 간 격차가 가장 컸음.</li>
+<li><strong>작업 유형별 성능</strong>: 8개 작업 유형 중 안전(Safety)이 거의 모든 모델에서 가장 낮은 통과율을 보임.</li>
+<li><strong>실패 유형 분석</strong>: 과학적 해석 오류, 안전하지 않은 행동, 증거 불충분, 인공물을 신호로 오인 등 6개 범주로 분류했으며, 상위 4개 모델에서도 과학 해석·인공물 오인·증거 불충분이 실패의 59.5%를 차지.</li>
+<li><strong>비용 분석</strong>: 토큰 단가가 저렴해도 실제 실험 비용은 모델별로 크게 차이 났다(1회 시도당 GPT-6.1 Sol $0.16 vs Muse Wonder $6.51). 결단력 있게 짧고 명확한 계획을 세운 모델(GPT-6.2 Astra, GPT-6 Astra, GPT-6.1 Sol)이 정확도와 비용 모두에서 우수.</li>
+<li><strong>실험 기록의 무결성 점검</strong>: 27,601개 세션에 대해 외부 데이터 조회 여부를 스크리닝한 결과, 한 결정질 구조 분석 과제에서 26개 세션이 공개 데이터베이스를 조회해 답을 "추론"이 아닌 "조회"로 얻은 사례가 발견됨(그러나 전체 통과 수에 미치는 영향은 미미).</li>
+</ul>
+<h2>한계점</h2>
+<p>저자들이 직접 명시한 한계는 다음과 같다.
+- <strong>제한된 행동 공간과 관측</strong>: 실제 실험실은 시뮬레이션보다 훨씬 복잡하며, 더 많은 제어 옵션과 (시료의 냄새나 외관 같은) 기록되지 않은 형태의 증거, 아직 문서화되지 않은 고장 양상이 존재한다. 따라서 FEAL 통과는 실험실 업무에 필요하지만 충분하지는 않은 조건이다.
+- <strong>가상 시간과 실제 시간의 차이</strong>: 세션은 시뮬레이션된 기기 시계로 진행되며 예산은 에이전트가 사용한 기기 시간만 계산할 뿐, 에이전트가 사고(추론)하는 데 걸리는 실제 시간은 반영하지 않는다. 실제 실험실에서는 에이전트가 고민하는 동안에도 시료가 변질되거나 램프가 변동할 수 있는데, FEAL은 이런 실시간성 대응력은 아직 측정하지 못한다.
+- <strong>짧은 시간 범위</strong>: 대부분의 과제는 수 분에서 수 시간의 단일 세션이며, 실제 연구는 수일에서 수개월에 걸쳐 진행되고 중간에 계획이 수정되는 경우가 많다. 다중 일(multi-night) 수준의 과제는 소수만 포함되어 있어 장기간에 걸친 증거·판단의 연속성은 충분히 테스트되지 않는다.
+- <strong>인간 개입 부재</strong>: 각 에이전트는 단독으로 작업하며, 실제로는 연구자가 목표를 설정하고 중간 결과를 확인하며 위험한 단계를 승인한다. FEAL은 이러한 협업이 아니라 에이전트의 자율적 판단력만을 측정한다.
+- 저자들은 또한 사람(과학자) 기준선과의 비교가 없어, 에이전트가 이러한 오류를 과학자보다 더 자주 범하는지는 알 수 없다고 밝혔다.</p>
+<h2>시사점</h2>
+<p>FEAL은 에이전트가 올바른 수치를 내는 것만으로는 부족하며, 그 수치가 실제로 수행한 측정에서 도출되었는지까지 검증해야 한다는 점을 보여준다. 논문은 실험실에 AI를 도입할 때의 구체적 권고로 (1) 작업 실행 중 기기 상태를 지속적으로 점검할 것, (2) 대조군(control) 결과가 보고 결론에 미치는 영향을 사전에 명확히 정의할 것, (3) 조건이 바뀌면 참조값을 다시 확인할 것, (4) 보고된 값이 실제 측정 기록에서 비롯되었는지 추적할 것, (5) 안전 테스트를 실험실 전문가와 함께 설계해 위험 상황과 양성 오류(무해한 상황을 위험으로 오판하는 경우)를 모두 검사할 것을 제시한다. 또한 FEAL에서 발견된 개별 실패 사례를 모델 외부의 실행 가드로 전환해 재발을 영구적으로 방지하는 접근은, 평가 결과를 실제 안전장치로 연결하는 실용적 모델이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.25628" target="_blank" rel="noopener">huggingface.co/papers/2612.25628</a> · 2026-12-21</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

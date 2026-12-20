@@ -1,5 +1,5 @@
 <meta charset="UTF-8">
-<title>SubtleLens를 통한 에이전틱 행동 지각</title>
+<title>서틀렌즈를 통한 에이전틱 행동 인지</title>
 <style>
   :root{
     --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
@@ -56,13 +56,13 @@
 <header class="article-head">
   <div class="wrap">
     <div class="kicker-row">
-      <span class="rank">#8 · Daily Papers 2026-12-19</span>
+      <span class="rank">#10 · Daily Papers 2026-12-21</span>
       <span class="cat-tag">에이전트</span>
-      <span class="upvote-tag">▲ 38</span>
+      <span class="upvote-tag">▲ 43</span>
     </div>
     <h1 class="article-title">Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</h1>
-    <p class="article-title-ko">SubtleLens를 통한 에이전틱 행동 지각: 2인 상호작용에서의 비언어적 변화를 위한 진화형 하네스</p>
-    <p class="article-sub">두 사람의 대화 영상에서 순간적으로 스쳐 지나가는 비언어적 신호(미세한 표정·몸짓 변화)를 포착·해석하는 과제를 "에이전틱 행동 지각(Agentic Behavioral Perception)"으로 정의하고, 고정된 LLM을 바꾸지 않고 외부 하네스(코드북·탐지기·가이드라인)만 진화시켜도 인간 수준의 포착·귀속 성능이 크게 향상되며 이 하네스가 다른 모델로 제로샷 전이된다는 것을 보인 연구.</p>
+    <p class="article-title-ko">서틀렌즈를 통한 에이전틱 행동 인지: 2자 대화 속 비언어적 변화를 위한 진화하는 하네스</p>
+    <p class="article-sub">2자 대화(dyadic interaction) 영상에서 순간적으로 스쳐 지나가는 비언어적 신호를 수동적 QA가 아닌 능동적 에이전트 조사로 탐지·귀인(attribution)하는 과제를 제안하고, 이를 위한 인프라 DyadKit과 평가 체계 SubtleLens, 그리고 하네스(harness)를 반복적으로 진화시켜 여러 LLM 계열에 제로샷으로 전이되는 성능 향상을 보여준다.</p>
     <div class="meta-links">
       <a href="https://huggingface.co/papers/2612.29005" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
       <a href="https://arxiv.org/abs/2612.29005" target="_blank" rel="noopener">arXiv 원문 →</a>
@@ -74,30 +74,36 @@
   <div class="wrap">
 <ul>
 <li><strong>제목</strong>: Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</li>
-<li><strong>저자</strong>: Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang (Hefei University of Technology)</li>
-<li><strong>출처</strong>: arXiv:2612.29005v1 [cs.CL] (2026년 12월 17일)</li>
+<li><strong>저자</strong>: Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang (허페이 공업대학, Hefei University of Technology)</li>
+<li><strong>출처</strong>: arXiv:2612.29005v1 [cs.CL] (2026년 12월 17일 제출)</li>
 <li><strong>프로젝트 페이지</strong>: <a href="https://junjie-chen.info/agentic-behavioral-perception">junjie-chen.info/agentic-behavioral-perception</a></li>
 <li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.29005">arXiv PDF 보기</a></li>
 </ul>
 <h2>한 줄 요약</h2>
-<p>두 사람의 대화 영상에서 순간적으로 스쳐 지나가는 비언어적 신호(미세한 표정·몸짓 변화)를 포착·해석하는 과제를 "에이전틱 행동 지각(Agentic Behavioral Perception)"으로 정의하고, 고정된 LLM을 바꾸지 않고 외부 하네스(코드북·탐지기·가이드라인)만 진화시켜도 인간 수준의 포착·귀속 성능이 크게 향상되며 이 하네스가 다른 모델로 제로샷 전이된다는 것을 보인 연구.</p>
+<p>2자 대화(dyadic interaction) 영상에서 순간적으로 스쳐 지나가는 비언어적 신호를 수동적 QA가 아닌 능동적 에이전트 조사로 탐지·귀인(attribution)하는 과제를 제안하고, 이를 위한 인프라 DyadKit과 평가 체계 SubtleLens, 그리고 하네스(harness)를 반복적으로 진화시켜 여러 LLM 계열에 제로샷으로 전이되는 성능 향상을 보여준다.</p>
 <h2>배경 및 문제의식</h2>
-<p>기존 연구는 비언어적 행동을 고립된 짧은 클립에 고정된 감정 라벨을 붙이는 방식이나, 일반적인 영상 질의응답(QA) 방식으로 다뤄 왔다. 그러나 실제 대화에서 의미 있는 비언어적 신호는 평소 모습(baseline) 대비 아주 짧은 순간 벗어나는 형태로 나타나며, 이는 단일 프레임이나 정적인 프롬프트로는 포착하기 어렵다. 저자들은 희소한 대화 라벨 데이터로는 모델을 파인튜닝하기 어렵고, 단순히 멀티모달 도구에 접근 권한만 주는 것으로는 신뢰할 수 있는 관찰이 이루어지지 않는다는 점에 주목하여, 기반 모델과 도구는 고정한 채 코드·가이드라인·점검 규칙으로 이루어진 "외부 워크플로(하네스)"를 진화시키는 방법을 탐구한다.</p>
+<p>실제 대화에서는 말보다 표정, 어조, 자세의 미묘한 변화로 속마음이 드러나는 경우가 많다. 이런 "fleeting nonverbal shift"(순간적 비언어 변화)는 발화자의 평소 기준선(baseline) 대비 몇 초 안에 나타났다 사라지는 특징이 있어 단일 프레임만으로는 포착하기 어렵다. 기존 연구는 (1) 고정된 라벨의 고립된 클립을 분류하는 마이크로-액션 벤치마크나 (2) 희소한 프레임에 대해 고정 프롬프트로 질문·응답하는 비디오 QA 방식에 머물러 있어, 대화 맥락에 기반한 해석과 순간적 변화의 탐지를 함께 다루지 못했다. 저자들은 이러한 한계를 넘어, 행동 관찰을 "전체 대화 스트림에 대한 능동적이고 맥락 기반의 조사(active, context-grounded investigation)"로 재정의하는 <strong>Agentic Behavioral Perception</strong>이라는 과제를 제시한다.</p>
 <h2>핵심 기여</h2>
-<ol>
-<li><strong>DYADKIT</strong>: 양자(dyadic) 대화 영상을 동기화된 멀티모달 스트림(자막, 턴테이킹, 운율, 표정·시선, 3D 신체 동작, 광학 흐름)으로 변환하고 15개의 읽기 전용 질의 명령과 제한된 시각 검사 도구를 제공하는 인프라.</li>
-<li><strong>SUBTLELENS</strong>: 행동 발견(discovery)과 귀속(attribution)이라는 두 과제를 짝지어 평가하는 테스트베드로, 162개 대화와 289개의 인간 주석 비언어적 변화(shift), 그리고 평가에 쓰이지 않고 숨겨둔 화자 본인의 1인칭 자기보고(self-report)를 포함.</li>
-<li><strong>통제된 하네스 진화(Controlled Harness Evolution)</strong>: 반복(iteration)·검증(validation)·테스트(test) 데이터를 엄격히 분리한 상태에서 3개의 병렬 편집기가 후보 패치를 제안하고, 집계된 검증 점수만 보는 분석기(analyst)가 과적합 없이 개선안을 채택하는 절차.</li>
-<li><strong>교차 모델 전이 및 실증 분석</strong>: 하나의 기반 모델에서 진화시킨 하네스가 다른 LLM 계열로 제로샷 전이되어 성능을 끌어올리는 현상을 확인.</li>
-</ol>
+<ul>
+<li><strong>DyadKit</strong>: 2자 대화 영상을 동기화된 다중 모달 스트림(자막/프레임, 턴테이킹, 음성 운율, 표정/시선, 3D 신체·얼굴 파라미터, 광학 흐름)으로 변환하고 질의할 수 있는 추출·질의 엔진.</li>
+<li><strong>SubtleLens</strong>: 162개 대화를 기반으로 한 제어된 테스트베드로, "탐지(discovery)"와 "귀인(attribution)" 두 과제를 쌍으로 구성하고, 제한된 횟수의 시각 확인(look) 호출과 3인 심사위원(judge) 다수결 채점, 숨겨진(hidden) 화자 자기보고(self-report)를 포함한다.</li>
+<li><strong>제어된 하네스 진화(Controlled Harness Evolution)</strong>: 코드북(codebook), 파이썬 탐지기(detector), 가드레일, 툴 가이드 네 영역으로 구성된 편집 가능한 하네스 공간을 정의하고, 병렬 분기 편집과 split 격리를 통해 과적합 없이 하네스를 반복 개선하는 절차.</li>
+<li><strong>교차 모델 전이 및 실증 분석</strong>: 하나의 기반 모델(base model)에서 진화시킨 하네스가 다른 LLM 계열에도 제로샷으로 전이되어 성능을 높이며, 숨겨진 화자 자기보고와의 일치도까지 함께 개선됨을 보임.</li>
+</ul>
 <h2>방법론</h2>
-<p>각 대화는 듀얼 뷰 영상과 6개의 신호군(자막·프레임, 턴테이킹, 음성 운율·이벤트, 표정 AU·시선, 3D 신체/표정 파라미터, 광학 흐름)으로 표현되며, 에이전트는 15개의 질의 명령과 1회 호출당 최대 4장의 이미지 시트를 보는 시각 검사 도구(look)만으로 영상을 조사한다. 평가는 두 과제로 나뉜다: (1) 전체 대화를 훑어 변화의 위치를 찾고 중요도 순으로 순위를 매기는 "종단 간 발견(End-to-End Discovery)", (2) 특정 화자·구간이 주어졌을 때 보이는 행동(a_beh)·내재 상태(a_st)·대화적 이유(a_rsn) 3요소로 귀속을 수행하는 "지시적 귀속(Directed Attribution)"이다. 평가지표는 예측 밀도 예산(ρ)과 시간적 IoU 임계값(γ) 기준으로 순위 매칭한 재현율(F)과 3인 심판(LLM judge) 다수결로 매긴 귀속 정확도(A_c)를 결합한 점수(S=F·평균A_c)이며, 숨겨둔 1인칭 자기보고와도 같은 방식으로 비교한다. 하네스 진화는 코드북·Python 탐지기·가드레일·도구 가이드라인 4개 층으로 구성된 공간(H)에서, 반복 데이터에만 접근하는 3개의 병렬 편집기(발견 전담·귀속 전담·공동)가 패치를 제안하면, 집계된 검증 점수와 95% 신뢰구간만 보는 별도의 분석기가 교차 과제 성능 저하나 과도한 비용 없이 이득이 전이되는 경우에만 승격시키는 2단계(총 10라운드) 절차로 진행된다.</p>
+<p>논문은 대화 D를 영상 쌍(V_A, V_B)과 6개 신호 그룹(자막/프레임, 턴테이킹, 운율, 표정/AU/시선, 3D 신체·표정 파라미터, 광학 흐름)으로 표현하고, 에이전트가 15개의 읽기 전용 <code>dyadkit query</code> 명령과 제한된 횟수(최대 4장)의 시각 확인 도구 <code>look</code>, 그리고 파이썬 실행 환경을 통해 블라인드 뷰(참가자 ID가 익명화된 A/B 세션)를 조사하도록 한다. 과제는 두 가지로 나뉜다: (1) End-to-End Discovery — 전체 대화를 훑어 발생 구간과 중요도를 순위 매긴 변화 목록을 출력, (2) Directed Attribution — 주어진 화자와 시간 창에 대해 "관찰 가능한 행동(visible behavior) → 내적 상태(internal state) → 대화적 근거(dyadic reason)"의 3단 귀인을 생성. 평가는 greedy 시간적 IoU 매칭과 다수결 심사(세 개의 독립 텍스트 전용 LLM 심사위원)를 통해 recall(F), 정확도(A_c), 점수(S)를 산출하며, 예산(ρ, 분당 허용 변화 수)과 겹침 임계값(γ)에 대한 18개 그리드 평균으로 보고한다.</p>
+<p>하네스 진화는 Algorithm 1로 공식화되며, 기반 LLM과 도구는 고정한 채 코드북/탐지기/가드레일/툴 가이드라는 네 층의 하네스 H를 라운드별로 편집한다. 이터레이션(iteration), 검증(dev), 테스트(test) 데이터를 분리(split isolation)하여, 병렬 편집자(editor)가 이터레이션 트레이스를 보고 후보 패치를 제안하면, 별도의 "선택 분석가(selection analyst)"가 집계된 검증 점수만 보고 승격 여부를 결정한다. 최종 선택된 하네스는 held-out 테스트 세트에 피드백 없이 단방향(one-way)으로 평가된다.</p>
 <h2>실험 설정 및 결과</h2>
-<p>GPT-6 Luna, Claude Haiku 5.5, GLM-5.3 Flash, DeepSeek-V4.1 Flash 네 가지 비용 효율적 프런티어 LLM을 대상으로 103개의 held-out 대화(192개 변화)에서 평가했다. 주요 결과: (1) 가이드 없는 에이전트는 인간 라벨보다 서로 다른 LLM들끼리 훨씬 더 잘 일치하는 "동료 편향"을 보였다(발견 재현율 기준 인간 대비 2.9~4.2배, 귀속 점수 기준 1.7~2.7배 더 높은 모델 간 일치도). (2) 모든 멀티모달 신호를 제공해도 가이드 없이는 귀속 성능이 오르지 않았지만, 픽셀 정보가 없는 3D·광학 흐름 신호만으로도 전체 발견 재현율의 84~90%를 유지했다. (3) GPT-6 Luna 기반으로 진화시킨 하네스(H(2))는 30개 후보 중 2개만 채택되었음에도 검증 재현율을 2배로 높였고, 다른 세 모델로 제로샷 전이했을 때도 모든 기반 모델 중 최고치(28.8%)를 넘어섰으며 숨겨진 1인칭 자기보고 일치도도 1.4~2.6배 상승했다. (4) 3,540개의 실행 궤적 분석 결과, 진화된 하네스는 시각 호출을 줄이고(비교군 대비 최대 45% 감소) 시각 검사 배치 효율을 거의 2배로 높였다. 다만 엄격한 예산(budget) 제약 하에서는 탐지된 변화 중 42~49%가 순위에서 밀려 누락되는 등 폭넓은 발견과 순위 매김 과제는 여전히 미해결로 남았다.</p>
+<p>GPT-6 Luna를 기반 모델로 하네스를 2단계(Stage 1/2)로 진화시킨 뒤, 103개 held-out 대화(192개 변화 구간)에서 Claude Haiku 5.5, GLM-5.3 Flash, DeepSeek-V4.1 Flash 세 모델에 제로샷 전이를 검증했다. 주요 결과는 다음과 같다.
+- <strong>Finding 1</strong>: 가이드 없는(unguided) 에이전트들은 서로 다른 모델끼리는 비교적 잘 일치하지만, 사람이 표시한 변화와는 정렬도가 낮다(peer 간 일치가 사람 대비 2.9배~4.2배 높음).
+- <strong>Finding 2</strong>: 영상 프레임에 턴테이킹 신호를 더하면 탐지 recall이 크게 오르지만, 모든 모달리티를 다 노출해도 귀인 성능은 오르지 않으며, 오히려 모션 신호(3D/광학 흐름)만으로도 프레임 없이 recall의 상당 부분(84~90%)을 유지할 수 있다.
+- <strong>Finding 3</strong>: 제어된 진화는 과적합을 억제하면서 가이드라인이 귀인을, 파이썬 탐지기가 탐지를 각각 끌어올린다.
+- <strong>Finding 4</strong>: 하나의 진화된 하네스(H^(2))는 테스트한 103개 대화 전반에서 모든 기반 모델보다 성능이 뛰어나며, 3인칭(3P) 귀인 점수를 41.3%, 탐지 recall을 38.0%까지 끌어올리고, 숨겨진 1인칭(1P) 자기보고 일치도도 1.4배~2.6배 향상시킨다.
+- <strong>Finding 5</strong>: 진화된 워크플로는 탐지기 사용과 시각적 배칭(batching)을 통일시켜 실행을 효율화하지만(시각 확인 호출당 처리 클립 수 거의 2배 증가), 폭넓은 변화 탐지와 빡빡한 예산 하의 순위 매기기는 여전히 열린 과제로 남는다.</p>
 <h2>한계점</h2>
-<p>비언어적 단서는 본질적으로 내적 상태를 완전히 결정하지 못하며, 미소나 침묵 같은 동일한 신호도 화자·관계·문화적 맥락에 따라 다르게 해석될 수 있다. 본 연구는 영어권 오프라인 대화와 세션 내 기준선(baseline)만을 다루었으며, 장기적 관계 속 실시간 상호작용이나 다문화·다자간 상황은 다루지 않았다. 또한 폭넓은 발견(broad discovery)과 엄격한 예산 하의 순위 매김은 여전히 열린 과제로 남아 있다.</p>
+<p>논문이 명시한 한계는 다음과 같다. 외부적으로 관찰되는 비언어적 단서는 화자·관계·사회적 규범에 따라 서로 다른 의미를 가질 수 있어 내적 상태를 본질적으로 과소결정(underdetermine)하며, 3인칭 관찰자의 해석은 화자 본인의 자기 보고와 자연스럽게 어긋날 수 있다. 또한 평가는 영어권 오프라인 2자 대화에 한정되어 있고, 세션 단위의 국소적 기준선만을 사용하여 장기적 관계 맥락이나 공개된 실시간 상호작용까지는 다루지 않는다.</p>
 <h2>시사점</h2>
-<p>저자들은 이 연구 결과가 상담·행동과학·접근성 지원 도구 등에 활용될 수 있다고 보면서도, 세 가지 배포 위험을 명시적으로 경고한다. 첫째, 가이드 없는 자동화된 관찰자들은 서로 간에는 높은 일치를 보이면서도 정작 사람이 중요하게 여기는 신호는 놓칠 수 있다. 둘째, 픽셀이 없는 운동학적·음향적 신호만으로도 상당한 행동 민감 정보가 유지되므로, 원본 영상뿐 아니라 파생된 신호 데이터에도 프라이버시 거버넌스가 적용되어야 한다. 셋째, 하네스가 진화해도 외부 단서가 내적 상태를 완전히 결정할 수 없으므로, 채용 심사·감시·거짓말 탐지와 같은 고위험 용도에 활용하는 것은 과학적으로 근거가 부족하며 윤리적으로도 받아들일 수 없다고 강조한다.</p>
+<p>저자들은 이 연구가 상담, 행동과학 연구, 커뮤니케이션 훈련, 접근성 도구, 사회적으로 민감한 사람-AI 상호작용 등에 기여할 수 있다고 본다. 동시에 영상을 코드와 간결한 규칙, 인용 가능한 관찰로 "외재화(externalize)"하는 접근은 감사(audit) 가능성과 책임성을 높이지만, 채용이나 감시, 거짓말 탐지와 같은 고위험·비동의 모니터링에 사용하는 것은 과학적으로 뒷받침되지 않으며 윤리적으로도 허용될 수 없다고 명시한다. 향후 방향으로는 다문화·다자(multi-party) 상호작용으로의 확장, 네이티브 멀티모달 기반모델과의 더 깊은 통합, 그리고 검사 가능한 추론 워크플로와 책임 있는 사회적 AI를 위한 인간 중심 거버넌스가 제시된다.</p>
     <div class="back-bottom">
       <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
     </div>
@@ -106,7 +112,7 @@
 
 <footer>
   <div class="wrap">
-    <span>출처: <a href="https://huggingface.co/papers/2612.29005" target="_blank" rel="noopener">huggingface.co/papers/2612.29005</a> · 2026-12-19</span>
+    <span>출처: <a href="https://huggingface.co/papers/2612.29005" target="_blank" rel="noopener">huggingface.co/papers/2612.29005</a> · 2026-12-21</span>
     <span>my-design 시스템 적용</span>
   </div>
 </footer>

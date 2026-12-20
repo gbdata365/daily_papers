@@ -94,24 +94,12 @@
 </ul>
 <h2>방법론</h2>
 <ol>
-<li>
-<p><strong>불확실성 분류체계(taxonomy)</strong>: Parsons(1996)의 불완전 정보 분류를 참고하여 ambiguity(모호함), incompleteness(정보 부족), conflicting evidence(상충되는 근거), general uncertainty(특정 원인을 지목하지 않는 일반적 의심) 4가지 범주를 정의했다. 이 4개는 3차원 단체(simplex)의 꼭짓점으로 표현될 수 있다.</p>
-</li>
-<li>
-<p><strong>U-Space 기저 구성</strong>: 각 범주마다 불확실성을 나타내는 단어 집합(positive anchor)과 그에 대응하는 확신을 나타내는 단어 집합(negative anchor)을 기존 어휘 자원(Chen et al., 2018; Rocklage et al., 2023)에서 가져온다. 각 앵커 단어의 unembedding 방향을, 평균화된 Jacobian(J-Lens pullback)을 통해 특정 레이어의 residual stream 방향으로 역투영한다. 같은 극(pole)에 속하는 벡터들을 정규화 후 평균(centroid)내고, 불확실 쪽 centroid에서 확신 쪽 centroid를 빼는 "차이-평균(diff-in-means)" 방식으로 범주별 양극 방향 b_c를 얻는다. 4개의 b_c를 직교화하여 U-Space의 정규직교 기저 U_ℓ를 구성한다. 이 과정은 과제 예시, 정답 레이블, 파라미터 학습이 전혀 필요 없다.</p>
-</li>
-<li>
-<p><strong>U-Lens 토큰 판독</strong>: 추론 트레이스의 각 토큰에서 정규화된 hidden state를 U_ℓ에 사영하여 범주별 좌표 α_t를 얻는다. 이를 softplus 기반의 매끄러운 정류(rectification)를 통해 양의 콘(positive cone) 안으로 보내고, 그 길이를 A_cone으로 정의한다. 이는 여러 범주 중 어떤 것이든 양의 방향으로 정렬되어 있으면 커지는, "2차적·언어화 가능한" 불확실성 신호로 해석된다.</p>
-</li>
-<li>
-<p><strong>트레이스 수준 점수</strong>: 전체 추론 과정을 요약하기 위해 "end-of-thinking" 마커 시점의 A_cone 값을 사용한다. 여기에 추론 트레이스 전체에 걸친 평균 예측 엔트로피 H(r)(1차·분포 기반 신호, 길이에 대해 정규화됨)를 곱하여 최종 점수 S(r) = A_cone(h_teot) · H(r)을 얻는다. 곱셈 결합은 두 신호 중 하나를 양의 배율로 재조정해도 순위가 보존되는 장점이 있다.</p>
-</li>
-<li>
-<p><strong>토큰별 해석 및 시각화</strong>: 각 토큰의 양의 콘 좌표를 비율로 정규화하면, 토큰을 4개 범주 꼭짓점을 가진 3차원 단체 안의 한 점으로 나타낼 수 있어, 추론 트레이스 전체를 이 단체 안의 경로로 시각화할 수 있다(예시로 "햄릿은 왼손잡이였고 오필리아를 사랑했는가?"라는 질문에 대한 Qwen3.5의 답변이 정보 부족→모호함→상충되는 근거→일반적 불확실성 순으로 이동하는 양상을 제시).</p>
-</li>
-<li>
-<p><strong>인과성 검증(활성화 스티어링)</strong>: 범주 방향 하나를 골라, 특정 토큰 구간·레이어 범위에서 residual state에 해당 방향을 (hidden state 노름에 비례하는 크기로) 더해주는 개입을 수행한다. 이를 통해 프롬프트 단계에서 범주별로 다른 양상의 망설임을 유도하거나, 추론 중간에 ambiguity 방향을 주입해 모델이 스스로 "이 질문에 트릭이 있는가?"를 재검토하게 만드는 등, 방향과 행동 간의 인과관계를 보여준다.</p>
-</li>
+<li><p><strong>불확실성 분류체계(taxonomy)</strong>: Parsons(1996)의 불완전 정보 분류를 참고하여 ambiguity(모호함), incompleteness(정보 부족), conflicting evidence(상충되는 근거), general uncertainty(특정 원인을 지목하지 않는 일반적 의심) 4가지 범주를 정의했다. 이 4개는 3차원 단체(simplex)의 꼭짓점으로 표현될 수 있다.</p></li>
+<li><p><strong>U-Space 기저 구성</strong>: 각 범주마다 불확실성을 나타내는 단어 집합(positive anchor)과 그에 대응하는 확신을 나타내는 단어 집합(negative anchor)을 기존 어휘 자원(Chen et al., 2018; Rocklage et al., 2023)에서 가져온다. 각 앵커 단어의 unembedding 방향을, 평균화된 Jacobian(J-Lens pullback)을 통해 특정 레이어의 residual stream 방향으로 역투영한다. 같은 극(pole)에 속하는 벡터들을 정규화 후 평균(centroid)내고, 불확실 쪽 centroid에서 확신 쪽 centroid를 빼는 "차이-평균(diff-in-means)" 방식으로 범주별 양극 방향 b_c를 얻는다. 4개의 b_c를 직교화하여 U-Space의 정규직교 기저 U_ℓ를 구성한다. 이 과정은 과제 예시, 정답 레이블, 파라미터 학습이 전혀 필요 없다.</p></li>
+<li><p><strong>U-Lens 토큰 판독</strong>: 추론 트레이스의 각 토큰에서 정규화된 hidden state를 U_ℓ에 사영하여 범주별 좌표 α_t를 얻는다. 이를 softplus 기반의 매끄러운 정류(rectification)를 통해 양의 콘(positive cone) 안으로 보내고, 그 길이를 A_cone으로 정의한다. 이는 여러 범주 중 어떤 것이든 양의 방향으로 정렬되어 있으면 커지는, "2차적·언어화 가능한" 불확실성 신호로 해석된다.</p></li>
+<li><p><strong>트레이스 수준 점수</strong>: 전체 추론 과정을 요약하기 위해 "end-of-thinking" 마커 시점의 A_cone 값을 사용한다. 여기에 추론 트레이스 전체에 걸친 평균 예측 엔트로피 H(r)(1차·분포 기반 신호, 길이에 대해 정규화됨)를 곱하여 최종 점수 S(r) = A_cone(h_teot) · H(r)을 얻는다. 곱셈 결합은 두 신호 중 하나를 양의 배율로 재조정해도 순위가 보존되는 장점이 있다.</p></li>
+<li><p><strong>토큰별 해석 및 시각화</strong>: 각 토큰의 양의 콘 좌표를 비율로 정규화하면, 토큰을 4개 범주 꼭짓점을 가진 3차원 단체 안의 한 점으로 나타낼 수 있어, 추론 트레이스 전체를 이 단체 안의 경로로 시각화할 수 있다(예시로 "햄릿은 왼손잡이였고 오필리아를 사랑했는가?"라는 질문에 대한 Qwen3.5의 답변이 정보 부족→모호함→상충되는 근거→일반적 불확실성 순으로 이동하는 양상을 제시).</p></li>
+<li><p><strong>인과성 검증(활성화 스티어링)</strong>: 범주 방향 하나를 골라, 특정 토큰 구간·레이어 범위에서 residual state에 해당 방향을 (hidden state 노름에 비례하는 크기로) 더해주는 개입을 수행한다. 이를 통해 프롬프트 단계에서 범주별로 다른 양상의 망설임을 유도하거나, 추론 중간에 ambiguity 방향을 주입해 모델이 스스로 "이 질문에 트릭이 있는가?"를 재검토하게 만드는 등, 방향과 행동 간의 인과관계를 보여준다.</p></li>
 </ol>
 <p>이 구성법은 불확실성에만 한정되지 않으며, 앵커 집합만 바꾸면 감정 분류나 보상 해킹(reward hacking) 탐지 등 다른 속성에도 적용 가능하다는 예비 증거도 부록에서 제시한다.</p>
 <h2>실험 설정 및 결과</h2>

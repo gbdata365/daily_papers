@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>트윈엔브-벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-22</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 45</span>
+    </div>
+    <h1 class="article-title">TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</h1>
+    <p class="article-title-ko">트윈엔브-벤치: 반사실적 평가를 통해 온실 샌드박스를 넘어선 소프트웨어 에이전트의 반응적·능동적 환경 적응 평가</p>
+    <p class="article-sub">소프트웨어/터미널 에이전트가 균일한 "온실(greenhouse)" 샌드박스에서만 학습·평가되어 실제 이질적인 호스트 환경에 적응하는 능력이 가려져 있음을 밝히고, 동일 과제를 기본 환경과 변형된 환경 쌍으로 비교 평가하는 반사실적(counterfactual) 벤치마크 TwinEnv-Bench를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.28863" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.28863" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</li>
+<li><strong>저자</strong>: Hengjie Zhu, Yongxin Wang 등 (TraceLite AI, 중국과학원 정보공학연구소, 중국과학원대학 등 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.28863v1 [cs.AI] (2026년 12월 17일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/TraceLite-AI/TwinEnv-Bench">TraceLite AI GitHub</a>, <a href="https://tracelite.ai">프로젝트 사이트</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.28863">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>소프트웨어/터미널 에이전트가 균일한 "온실(greenhouse)" 샌드박스에서만 학습·평가되어 실제 이질적인 호스트 환경에 적응하는 능력이 가려져 있음을 밝히고, 동일 과제를 기본 환경과 변형된 환경 쌍으로 비교 평가하는 반사실적(counterfactual) 벤치마크 TwinEnv-Bench를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>현재 주류 에이전트 강화학습 롤아웃 환경과 코드 벤치마크는 표준 UTF-8 인코딩, 관리자 권한, 넉넉한 리소스 한도 등 관대한 기본값을 가진 획일적인 "온실" 컨테이너에서만 구성된다. 저자들은 이를 "온실 착시(Greenhouse Illusion)"라 명명하며, 이 때문에 (1) 알고리즘적 문제 해결 능력과 환경 적응 능력이 뒤섞여 평가되고, (2) 레이어별 균형 잡힌 환경 변이 검증 체계가 부족하며, (3) 벤치마크가 에러가 바로 드러나는 반응적 패치 행동만 과도하게 보상한다는 세 가지 구조적 문제가 생긴다고 지적한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>93개의 스크립팅·시스템·데이터 엔지니어링 과제를 기준 환경과 단일 변수만 바뀐 대응 환경(Linux 샌드박스) 쌍으로 구성한 반사실적 벤치마크 TwinEnv-Bench 제시 (총 186개의 과제-환경 쌍, 31개 OS 변이 메커니즘에 대해 과제당 3개씩 배정하는 Balanced-3 설계).</li>
+<li>변이를 즉시 에러로 드러나는 "노출형(interactive-exposed)"과 샘플 테스트는 통과하지만 실제 배포 시에만 드러나는 "잠재형(deployment-latent)"으로 구분하는 E1~E5 5계층 분류 체계 도입.</li>
+<li>9개 프론티어 모델, 5,022개의 쌍을 이룬 궤적에 대한 대규모 실증 분석과, 사전 안내 프롬프트 개입에 대한 인과적 통제 실험 수행.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 과제는 자연어 지시, 초기 코드베이스, 채점 기준은 동일하게 유지한 채 (a) 통상적인 온실 기본값의 기준 컨테이너와 (b) 하나의 변수만 바뀐 대응 샌드박스에서 각각 실행된다. 이중 메커니즘 검증 계약(Contract I/II)으로 환경 변경이 의도된 단일 변수 효과만 내는지, 과제가 실제로 풀 수 있는 상태인지를 자동 검증한다. 또한 호스트 격리 채점기를 사용해 모델이 호스트를 능동적으로 탐색(probing)했는지 여부와 그 효과를 측정하고, 과제 비의존적 사전 안내(pre-flight) 시스템 프롬프트를 개입 변수로 하여 매개 분석(mediation analysis)과 외부 스캐폴드(Terminus-2, Codex CLI) 비교 실험을 진행한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Claude Opus 5.5, GPT-6.1 Sol, Qwen 3.8 Max, Gemini 4 Argon 등 9개 프론티어 모델을 대상으로 평가한 결과, 기준 환경에서는 99.0%였던 Pass@1이 End-to-End Target Pass@1 48.3%, 엄격한 3회 반복 신뢰도 33.6%로 급락했다. 실패한 잠재형 과제의 상당수에서 모델이 기본 노력 수준에서 조기 종료했으며, 호스트 제약을 경계에 안전한(boundary-safe) 코드로 전환하지 못하는 비율이 57.0%에 달했다. 과제 비의존적 사전 안내 프롬프트는 잠재형 정확도를 최대 29.5%p 끌어올렸지만, 토큰 오버헤드가 62~149% 증가하고 노출형 과제에서는 강한 모델의 성능이 오히려 11.7점 하락하는 등 근본적 해결책이 아님을 확인했다. 탐색이 100%로 포화된 상태에서도 전체 93개 과제 평균 Pass@1은 72.8%에 그쳤고, 47개 과제는 80% 미만이었다.</p>
+<h2>한계점</h2>
+<p>결정론적이고 재현 가능한 실행을 위해 표준 Docker 컨테이너 기반의 비교적 소규모 Linux 엔지니어링 과제에 초점을 맞추었다. 저자들은 향후 인간 엔지니어 기준선과의 비교, 다중 파일 저장소·macOS/Windows 호스트로의 확장, 여러 변수가 동시에 바뀌는 복합 변이 상황에 대한 평가, 오염 방지를 위한 비공개 홀드아웃 세트 구축 등을 향후 과제로 제시한다.</p>
+<h2>시사점</h2>
+<p>벤치마크 리더보드의 높은 점수가 실제 production 환경에서의 신뢰성을 보장하지 않으며, 프롬프트 수준의 임시방편보다 환경 탐색과 경계 안전 코드 합성을 에이전트 정책 자체에 내재화하는 학습(예: OS 수준 도메인 무작위화를 통한 강화학습)이 필요함을 시사한다. 또한 프롬프트 미개입 상태의 평가가 에이전트의 진짜 환경 적응력을 재는 표준 척도가 되어야 한다고 제안한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.28863" target="_blank" rel="noopener">huggingface.co/papers/2612.28863</a> · 2026-12-22</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

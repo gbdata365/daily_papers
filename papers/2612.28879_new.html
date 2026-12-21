@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>네이티브루아</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-22</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 21</span>
+    </div>
+    <h1 class="article-title">Native-RUA: Learning to Use Robots Beyond Action Policies</h1>
+    <p class="article-title-ko">네이티브루아: 행동 정책을 넘어 로봇 사용법을 배우다</p>
+    <p class="article-sub">RGB 영상과 로봇 상태만으로 3D 공간 인식, 온라인 추론, 폐루프 제어를 하나의 오픈웨이트 VLM 안에서 통합해 실행 가능한 파이썬 서브골을 작성하는 로봇 사용 에이전트 Native-RUA를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.28879" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.28879" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Native-RUA: Learning to Use Robots Beyond Action Policies</li>
+<li><strong>저자</strong>: Zidong Wang, Bolun Wang 외 (Riemann Dynamics, CUHK, SJTU, THU, NTU 소속 공동 연구진)</li>
+<li><strong>출처</strong>: arXiv:2612.28879v1 [cs.RO] (2026년 12월 17일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/WZDTHU/NativeRUA">GitHub</a>, <a href="https://huggingface.co/collections/Good-Fellow/nativerua">Hugging Face</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.28879">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>RGB 영상과 로봇 상태만으로 3D 공간 인식, 온라인 추론, 폐루프 제어를 하나의 오픈웨이트 VLM 안에서 통합해 실행 가능한 파이썬 서브골을 작성하는 로봇 사용 에이전트 Native-RUA를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>비전-언어-액션(VLA) 모델과 월드-액션 모델(WAM)은 짧은 구간의 동작만 학습해 장기적인 계획 수정이나 미지의 다단계 과제 조합에 약하다. 한편 VLM 기반 로봇 사용 에이전트(RUA)는 외부 분할 모듈이나 고정된 스킬 라이브러리에 의존하거나, 보정된 3D 기하 정보 없이 2D 궤적만 예측해 시점 변화에 취약하다는 한계가 있다. 저자들은 2D 인식과 3D 카메라 기하의 결합, 좌표 의존성의 취약성, 가변 길이 다턴 실행에서의 상태 불일치라는 세 가지 핵심 난제를 지적한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>RGB 뷰에서 2D로 대상 위치를 찾고, 보정된 카메라 기하로 이를 3D 앵커로 변환해 객체 상대적 모션을 생성하는 네이티브 로봇 사용 에이전트 아키텍처 제안.</li>
+<li>서브골 완료나 모션 이상 시 새로운 관측과 구조화된 결과를 반환하는 가드 실행(guarded execution) 및 장면 변화 시 오래된 관측을 갱신 표시하는 상태 버전 관리 메모리 설계.</li>
+<li>지속적 사전학습, 지도 미세조정(SFT), 통합 SFT를 결합한 반복적 온라인 강화학습으로 구성된 3단계 학습 파이프라인.</li>
+</ul>
+<h2>방법론</h2>
+<p>Native-RUA는 로봇 궤적 데이터를 선별해 VLM이 일반 로봇 원시 동작(primitive)을 사용하도록 학습시킨다. 모델은 좌표-그리드 기반 위치 인식과 다중 뷰 광선 삼각측량으로 2D 관측을 3D 공간에 결속시키고, 등변성(equivariance)과 가드형 정지 조건을 활용해 안전한 실행을 보장한다. 학습은 지속 사전학습 → SFT(복구 보존 손실 마스킹, 디지트 단위 Wasserstein-1 수치 토큰 손실 포함) → 가드형 턴 단위 어드밴티지를 사용하는 온라인 RL과 통합 SFT의 3단계로 진행된다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Native-RUA-9B는 RoboDojo에서 51.3%, 무작위화된 RoboTwin 2.0 장면(클린 데이터만으로 학습)에서 55.6%, LIBERO·LIBERO-PRO·LIBERO-Plus 평균 84.4%의 성공률을 달성했으며, 기존 액션 정책 및 로봇 에이전트 대비 우수한 성능을 보였다고 보고한다. 또한 LIBERO에서 서브초(sub-second) 수준의 양자화된 호출 지연시간을 보이며, Tianji Marvin M6 듀얼암 하드웨어에서의 물리적 시연도 제시한다.</p>
+<h2>한계점</h2>
+<p>빠른 동적 조작(예: 물체 받기)에서는 자기회귀적 추론 지연이 한계로 작용하며, 변형 가능한 재질(예: 천)에는 강체 키포인트 표현이 적합하지 않고, 조밀한 영상 시퀀스 과제에서는 슬라이딩 윈도우 프레임 제거 방식의 한계가 있다. 온라인 RL 단계는 현재 자동 리셋이 가능한 시뮬레이터에 의존하며 실제 하드웨어로의 대규모 확장은 향후 과제로 남는다. 또한 단일·양팔·이동형·휴머노이드 로봇을 아우르는 통합 크로스-임바디먼트 체크포인트는 아직 벤치마크별로 특화되어 있다.</p>
+<h2>시사점</h2>
+<p>행동 정책과 모듈형 에이전트 프레임워크의 중간 지점에서, 물리적 상호작용의 구조(어디에, 어떻게)에 맞춘 인터페이스를 학습하는 단일 파운데이션 모델이 장기 과제 구성과 분포 외 일반화에서 더 유망한 방향이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.28879" target="_blank" rel="noopener">huggingface.co/papers/2612.28879</a> · 2026-12-22</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

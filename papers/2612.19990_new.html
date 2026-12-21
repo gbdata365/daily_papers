@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>비디오 생성 모델은 정말로 추론을 배울 수 있는가?</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-22</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 51</span>
+    </div>
+    <h1 class="article-title">Can Video Generation Models Really Learn to Reason?</h1>
+    <p class="article-title-ko">비디오 생성 모델은 정말로 추론을 배울 수 있는가?</p>
+    <p class="article-sub">비디오 생성 모델에 사후학습(post-training)을 적용해도 실제로 "추론"을 배우는 것이 아니라 익숙한 과제 패턴을 재생(replay)할 뿐임을, 7단계 일반화 평가 프레임워크 VideoGym으로 체계적으로 입증했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.19990" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.19990" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Can Video Generation Models Really Learn to Reason?</li>
+<li><strong>저자</strong>: Hongji Chen, Jingqi Tong, Hangcheng Li 외 (Fudan University, Shanghai Innovation Institute, OpenMOSS Team, CMU, CUHK, ZJU 등 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.19990v1 [cs.CV] (2026년 12월 12일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 코드·데이터셋·벤치마크·모델 링크가 언급되나 구체 URL은 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.19990">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>비디오 생성 모델에 사후학습(post-training)을 적용해도 실제로 "추론"을 배우는 것이 아니라 익숙한 과제 패턴을 재생(replay)할 뿐임을, 7단계 일반화 평가 프레임워크 VideoGym으로 체계적으로 입증했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 연구들은 대규모 비디오 사전학습이 시각·물리·시공간적 사전지식을 제공해 비디오 모델이 "네이티브 시각적 추론자"가 될 잠재력이 있다고 보고, 사후학습으로 이를 끌어낼 수 있다고 주장해왔다. 그러나 저자들은 비디오 사전학습이 "무슨 일이 일어나는지"를 처음부터 끝까지 설명하는 캡션과 함께 학습되기 때문에, 답을 스스로 추론해야 하는 LLM의 다음 토큰 예측과는 근본적으로 다르다고 지적한다. 즉 기존 평가는 학습된 과제의 변형(스케일, 기호 변경 등)만 테스트해 "패턴 재생"과 "진짜 추론"을 구분하지 못했다는 문제의식에서 출발한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>VideoGym 프레임워크</strong>: 절차적 과제 생성, 사후학습, 프레임 단위 전체 비디오 검증, 7단계 일반화 평가를 통합.</li>
+<li><strong>대규모 데이터셋</strong>: 11개 과제군(기하학, 그래프 이론, 소코반류 퍼즐 등) 246개 과제에 걸친 245,884개 비디오로 구성된 VideoGym-Train, 그리고 이를 학습한 VideoGym-LTX-2.3 모델.</li>
+<li><strong>7단계 일반화 벤치마크</strong>: In-Domain → Text/Vision Paraphrase → Extrapolation(동일 패턴 내 일반화) → Composition → Cross-Task → Cross-Benchmark(패턴을 벗어난 일반화)로 구성된 VideoGym-Test(3,220문항) + 외부 VBVR-Pro Bench(500문항) 통합 평가.</li>
+<li>8,880개의 양성/음성 테스트 비디오에서 100% 정확도를 보이는 결정론적 전체 비디오 검증기 설계.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 과제는 초기 이미지와 규칙을 담은 프롬프트에 대해 정답 해결 비디오를 생성하는 절차적 생성기와, 디코딩된 비디오를 프레임 단위로 검사하는 결정론적 검증기로 구성된다. VideoGym-LTX-2.3은 LTX-2.3(22B) 베이스 모델에서 Gemma 3 텍스트 인코더와 Video VAE를 고정한 채 246개 과제 전체에 대해 풀 DiT(Diffusion Transformer) SFT로 학습되었다(H200 GPU 32장, 약 48시간, 10 epoch). 직접 RLVR은 보상 희소성으로 0% pass@1을 보여 적용이 어려웠으며, 대신 외부 VBVR-Pro의 매칭된 SFT 및 SFT+RLVR 체크포인트 쌍으로 비교 실험을 수행했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>베이스 모델들은 VideoGym-Test에서 0%, VBVR-Pro Bench에서 최대 1%(가장 강한 모델인 MiniMax-H3도 각각 0.84%, 5.00%)에 그쳐 추론 능력이 사실상 전무함을 보였다. 사후학습된 모델들은 익숙한 패턴 내(In-Domain, 특히 정적 장면에서 한 번에 답을 표시하는 Single-Step Group)에서는 뚜렷한 성능 향상을 보였지만, 기호를 바꾸거나 스케일을 키우는 등 패턴은 같지만 표현이 다른 경우(Multi-Step Group)에서는 0%로 추락했다. 더 나아가 이미 개별적으로 100% 정확도를 보이는 두세 개 규칙을 결합(Composition)하거나 새로운 규칙(Cross-Task), 외부 벤치마크(Cross-Benchmark)로 전이할 때는 모든 모델이 거의 0%로 붕괴했다. 이 경향은 모델 백본, 학습 데이터, SFT/RLVR 방식에 관계없이 일관되게 나타났다.</p>
+<h2>한계점</h2>
+<p>저자들이 평가한 모델은 5B~33B 규모의 오픈웨이트 베이스 모델과 사후학습 모델(최대 27B 총 파라미터)에 국한되며, 시각적 추론을 위한 대규모 사전학습을 직접 수행하지는 않았다. 또한 비공개 상용 시스템은 통제된 사후학습 환경에서 테스트되지 않았다. 다만 480B 파라미터·4T 토큰 규모로 사전학습된 MAGI-2 모델에서 대칭 완성, 미로, 스도쿠 등에 대한 초기 수준의 창발적 시각 추론이 관찰된다는 점은 고무적 신호로 언급된다.</p>
+<h2>시사점</h2>
+<p>비디오 생성 모델에 사후학습만 적용하는 현재 접근으로는 진정한 시각적 추론자를 만들기 어려우며, "시각적 렌더러"에서 "시각적 추론자"로의 전환을 위해서는 LLM처럼 대규모의 시각적 추론 지향 사전학습이 필요할 수 있음을 시사한다. 이는 비디오 생성 모델의 일반화 능력을 평가할 때 단순 변형이 아닌 패턴 결합·신규 규칙 전이까지 엄밀하게 검증해야 한다는 방법론적 시사점도 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.19990" target="_blank" rel="noopener">huggingface.co/papers/2612.19990</a> · 2026-12-22</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>LQ-Molecule</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-22</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 13</span>
+    </div>
+    <h1 class="article-title">LQ-Molecule: Modeling all-atom biomolecular dynamics</h1>
+    <p class="article-title-ko">LQ-Molecule: 전원자 생체분자 동역학 모델링</p>
+    <p class="article-sub">단백질·단백질-리간드 복합체·핵산을 아우르는 전원자(all-atom) 수준의 생체분자 동역학 궤적을, 용매 자유도를 적분해 없앨 때 생기는 "기억 효과"를 반영한 비마르코프적 시공간 확산 모델로 생성하여, 명시적 용매 분자동역학 시뮬레이션 대비 100배 이상 빠르게 재현하는 생성 모델 LQ-Molecule을 제시한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.11317" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.11317" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LQ-Molecule: Modeling all-atom biomolecular dynamics</li>
+<li><strong>저자</strong>: Yi Wang, Xincheng Zeng, Sihao Yuan, Shimian Li, Tianyu Zhao, Yilin Han, Zhixiang Ren (LingQiong AI Lab, Shanghai Smart Logic Technology)</li>
+<li><strong>출처</strong>: arXiv:2612.11317v1 [q-bio.BM] (2026년 12월 7일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/LingQiong-AI-Lab/LQ-Molecule">GitHub</a>, <a href="https://huggingface.co/LingQiongAILab/LQ-Molecule">Hugging Face</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.11317">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>단백질·단백질-리간드 복합체·핵산을 아우르는 전원자(all-atom) 수준의 생체분자 동역학 궤적을, 용매 자유도를 적분해 없앨 때 생기는 "기억 효과"를 반영한 비마르코프적 시공간 확산 모델로 생성하여, 명시적 용매 분자동역학 시뮬레이션 대비 100배 이상 빠르게 재현하는 생성 모델 LQ-Molecule을 제시한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 구조 예측 모델들은 단백질 등 생체분자의 정적인 3차원 구조를 높은 정확도로 예측할 수 있게 되었지만, 분자 인식이나 기능적 상태 전이와 같은 생물학적 현상은 유한 온도에서의 동적인 변화 과정에서 비롯되며 정적 구조만으로는 설명되지 않는다. 명시적 용매(explicit-solvent) 분자동역학(MD) 시뮬레이션은 원자 수준의 전이를 재현할 수 있지만 펨토초 단위의 적분 스텝 때문에 긴 궤적을 얻으려면 막대한 계산 비용이 든다. 기존의 궤적 생성 모델이나 평형 샘플링 모델들은 특정 분자 종류(단백질 단량체 등)에 국한되거나, 시간축에 대한 보정이 없어 생성된 구조들 사이의 경과 시간을 알 수 없다는 한계가 있었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>단백질, 비공유결합 단백질-리간드 복합체, 핵산이라는 세 가지 생체분자 종류를 하나의 프레임워크로 다루는 전원자 동역학 생성 모델을 제시했다.</li>
+<li>Mori-Zwanzig 형식론에서 착안해, 용매 자유도를 없앨 때 발생하는 "기억(memory)" 효과를 다중스케일 Prony 메모리 메커니즘으로 모델링하고 이를 이중-트랙 시공간 확산 구조에 결합했다.</li>
+<li>단일 구조(혹은 다중 시차의 과거 궤적)만으로 외부 평형화나 다중서열정렬(MSA) 입력 없이 수백 나노초 규모의 궤적을 생성할 수 있다.</li>
+<li>동일한 동결된 백본에 경량 조건화 모듈만 바꿔 끼우는 방식으로, 순방향 시뮬레이션뿐 아니라 두 상태 사이의 전이 경로 생성, 희소 궤적 복원, 속도 정보 없는 과거 상태 역추정(retrodiction)까지 통합적으로 수행한다.</li>
+</ul>
+<h2>방법론</h2>
+<p>아미노산·뉴클레오타이드는 최대 24개의 중원자를 포함하는 하나의 토큰으로, 작은 분자 리간드는 중원자 하나당 하나의 토큰으로 표현하며, SE(3)-등변 그래프 인코더로 원소 종류·전하·입체화학·결합 차수를 반영한다. 전체 약 5억 6,800만 개 파라미터 규모로, 시스템의 화학적 위상 구조를 한 번만 계산하는 1억 6,600만 파라미터의 정적 인코더(Pairformer)와, 공간 방향 SE(3) 블록 24개·시간 방향 블록 8개를 교차 배치한 4억 200만 파라미터의 4D 백본으로 구성된다. 윈도우별로 기하 정보를 캐싱해 반복되는 디노이징 단계의 연산량을 4.7배 줄였고, 최대 6개의 과거 시차(0.08~240ns)에서 읽어오는 Prony 메모리를 백본의 네 지점에 주입한다. 학습 데이터는 mdCATH, ATLAS, MISATO, DESRES, RNADynBench 등 공개 명시적-용매 MD 궤적과, 자체 구축한 8,796개의 단백질-리간드 궤적(100~500ns)을 결합해 구성했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>단백질(mdCATH 86개, ATLAS 82개), 단백질-리간드(MISATO·PDBbind 각 32개), 핵산(RNADynBench 30개) 등 5개 벤치마크, 총 262개 시스템에서 평가한 결과, LQ-Molecule은 Cα RMSF 순위 상관(mdCATH 0.860, ATLAS 0.838), 리간드 앙상블 거리(RMWD), 핵산 C1′ RMSF 오차 등 표에 제시된 10개 지표 전부에서 BioEmu2, BioKinema, AlphaFold 3, Boltz-2 등 비교 모델 대비 가장 우수한 점수를 기록했다(다만 BioKinema와의 단백질 순위 상관 차이는 통계적으로 유의하지 않음). 단일 GPU 기준으로 20프레임 생성에 2.6초(국소 이완 포함 18.9초)가 걸려, 명시적 용매 증강 샘플링(OpenMM GaMD) 대비 132~585배 높은 처리량을 보였다. 또한 KRAS G12D 돌연변이 단백질의 500ns 궤적 생성에서 실제 결정 구조보다 더 열린 Switch-II 포켓 형태를 포착하는 등, 잠재적 약물 결합 부위(cryptic pocket) 탐색에도 활용 가능함을 보였다.</p>
+<h2>한계점</h2>
+<p>RNA 검증은 중간 크기의 구조화된 RNA 30개에 국한되며 2가 양이온(Mg2+)을 명시적으로 다루지 않고, 거대 분자 복합체나 지질 이중층은 학습 범위 밖이다. 리간드는 원자 단위로 토큰화되어 있어 강체(rigid-body) 업데이트가 아닌 전원자 디노이저에 의존하며, 결합 형성·양성자 전이·효소 촉매 같은 공유결합 변화는 다루지 못하고 고정된 공유결합 그래프 위에서만 작동한다. 작은 held-out 전이 테스트(6개 복합체)에서는 생성된 궤적이 시간 순서를 무작위로 섞은 대조군과 뚜렷이 구분되지 않았으며, 용매가 직접 관여하는 미세 포켓 개방(예: TEM-1 β-lactamase)에는 명시적 용매 MD가 여전히 더 적합하다.</p>
+<h2>시사점</h2>
+<p>정적 구조 예측과 시간 분해 동역학을 하나의 생성 모델 프레임워크로 통합함으로써, 명시적 용매 MD가 감당하기 어려운 규모의 빠른 궤적 탐색·전이 경로 생성·희소 관측 보간을 가능하게 한다. 저자들은 이를 표면 플라즈몬 공명, 수소-중수소 교환 질량분석, 저온전자현미경 등 실험 기법과 결합한 능동 학습(active learning) 루프로 확장할 수 있다고 전망한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.11317" target="_blank" rel="noopener">huggingface.co/papers/2612.11317</a> · 2026-12-22</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

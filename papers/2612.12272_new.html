@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>이미지로 생각하기(TWI) 해부하기</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-22</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 133</span>
+    </div>
+    <h1 class="article-title">Demystifying Thinking With Images</h1>
+    <p class="article-title-ko">이미지로 생각하기(TWI) 해부하기: 그 효과는 어디서 오는가</p>
+    <p class="article-sub">이미지의 특정 영역을 짚고(grounding), 그 부분을 확대해(focus) 다시 추론(referring)하는 '이미지로 생각하기(Thinking With Images, TWI)' 기법이 실제로 왜 성능을 높이는지, 그 요소들을 하나씩 제거·대체하는 체계적 실험으로 분석한 논문이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.12272" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.12272" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Demystifying Thinking With Images</li>
+<li><strong>저자</strong>: Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo, Di Fu, Nuno Vasconcelos, Yijiang Li (Georgia Tech, USC, Northwestern, UC San Diego 등 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.12272v1 [cs.CV] (2026년 12월 8일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://irisicy4.github.io/DemistifyTWI">irisicy4.github.io/DemistifyTWI</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.12272">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>이미지의 특정 영역을 짚고(grounding), 그 부분을 확대해(focus) 다시 추론(referring)하는 '이미지로 생각하기(Thinking With Images, TWI)' 기법이 실제로 왜 성능을 높이는지, 그 요소들을 하나씩 제거·대체하는 체계적 실험으로 분석한 논문이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>TWI는 Thyme, DeepEyes, Chain-of-Focus 같은 최신 멀티모달 모델에서 SFT·강화학습으로 널리 쓰이며 다양한 벤치마크 성능을 끌어올려왔지만, 어떤 구성요소가 실제로 효과를 내는지는 잘 알려져 있지 않았다. 저자들은 "grounding(영역 지정)", "focus(크롭 확대)", "referring(재추론)"이라는 세 단계와 다중 라운드 상호작용을 각각 분리해 그 기여도를 밝히고자 했다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>TWI의 세 구성요소와 다중 라운드 상호작용을 테스트 시점, SFT 학습, RL 학습 단계에서 각각 체계적으로 ablation(제거/대체) 실험함.</li>
+<li>13개 벤치마크와 통제된 해상도 조건에서 TWI 효과가 발생하는 조건을 규명함.</li>
+<li>TWI를 범용적인 추론 보조 장치가 아니라, 입력 이미지가 가진 해상도 손실을 보완하는 "해상도 격차 보완 전략"으로 재해석함.</li>
+</ul>
+<h2>방법론</h2>
+<p>Qwen2.5-VL-7B 기반의 Thyme SFT, DeepEyes, Chain-of-Focus(HART 포함) 세 프레임워크에 대해, grounding·focus·referring을 각각 유지/대체/제거하는 7가지 조건(전체 TWI 파이프라인부터 단순 VQA까지)을 설계했다. focus 단계에서 돌려주는 크롭 이미지를 원본 전체 이미지, 배경이 가려진 이미지, 검은 이미지 등으로 바꿔치기하며 "크롭이 실제로 추가 정보를 주는가"를 검증했고, 입력 이미지와 크롭의 해상도를 각각 조절해 해상도 격차에 따른 성능 변화를 측정했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>13개 벤치마크를 9개의 일반 벤치마크와 4개의 고해상도 벤치마크로 나누어 평가한 결과: (1) 일반 벤치마크에서는 TWI 없이 단일 패스로 답하는 것이 평균적으로 TWI 전체 파이프라인보다 1.38%p 더 정확했다. (2) 고해상도 벤치마크에서는 grounding(영역 지정)만으로도 TWI 전체 효과의 대부분을 유지했으며, 실제 크롭 내용과는 크게 무관했다. (3) TWI의 이득은 입력 이미지와 크롭 간 해상도 격차가 클수록 커졌다. (4) 현재 모델들은 이미 정답을 맞힐 수 있는 질문에서도 불필요하게 grounding을 수행하는 경우가 많았으며, grounding이 실제로 필요한 질문에서만 입력 해상도를 낮춰 학습시키면 정확도 손실 없이 grounding 횟수를 크게 줄일 수 있었다(예: 0.70회→0.32회).</p>
+<h2>한계점</h2>
+<p>논문에 별도의 '한계점' 절은 없으나, 분석 대상이 Qwen2.5-VL-7B 기반의 특정 세 프레임워크로 한정되어 있어 다른 모델 규모나 아키텍처에 결론이 그대로 적용되는지는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>TWI가 복잡한 추론 능력 자체를 부여한다기보다는 해상도 손실을 보완하는 수단에 가깝다는 결과는, 향후 멀티모달 추론 시스템 설계 시 무분별한 grounding 대신 실제로 해상도 보완이 필요한 경우에만 선택적으로 적용하도록 학습시키는 것이 효율성과 정확도 모두에 유리할 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.12272" target="_blank" rel="noopener">huggingface.co/papers/2612.12272</a> · 2026-12-22</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

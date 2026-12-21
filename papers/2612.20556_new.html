@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>브이하네스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-22</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 13</span>
+    </div>
+    <h1 class="article-title">vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</h1>
+    <p class="article-title-ko">브이하네스: 마이크로커널 아키텍처를 통한 AI 에이전트 하네스의 정형 검증</p>
+    <p class="article-sub">LLM 에이전트 하네스(에이전트가 보는 정보와 실행 가능한 행동을 제어하는 런타임)의 비동기 처리 과정에서 발생하는 상태 오염·권한 오남용 버그를, 마이크로커널 구조로 핵심 제어 로직만 분리해 정형 검증(formal verification)으로 원천 차단하는 시스템 vHarness를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.20556" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.20556" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</li>
+<li><strong>저자</strong>: Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen (상하이교통대학 병렬분산시스템연구소, Huawei Fields Lab)</li>
+<li><strong>출처</strong>: arXiv:2612.20556v1 [cs.OS] (2026년 12월 13일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음 (논문 게재 시 소스코드 공개 예정)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.20556">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>LLM 에이전트 하네스(에이전트가 보는 정보와 실행 가능한 행동을 제어하는 런타임)의 비동기 처리 과정에서 발생하는 상태 오염·권한 오남용 버그를, 마이크로커널 구조로 핵심 제어 로직만 분리해 정형 검증(formal verification)으로 원천 차단하는 시스템 vHarness를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>에이전트 하네스(Pi, DeepSeek Harness 등)는 LLM이 보는 대화 이력과 로컬 머신에서 실행할 수 있는 도구 호출을 중계하는 "에이전트용 OS" 역할을 한다. 그런데 이 하네스들은 수십만 줄 규모의 JavaScript/TypeScript 코드에서 비동기(await) 처리 중 공유 상태가 그대로 노출되는 구조라서, 취소(Ctrl-C)·콜백 지연·플러그인 핫리로드 같은 비동기 이벤트가 겹치면 도구 호출-결과 쌍이 깨지거나, 취소된 작업에 대한 실행 권한이 회수되지 않은 채 그대로 실행되는 등의 버그가 반복적으로 발생한다. 저자들은 Pi와 DSH의 커밋 이력 22,346건을 분석해 전체 핵심 버그 수정의 88.8%가 이런 "비동기 안전성(async safety)" 위반에서 비롯됨을 확인했다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>에이전트 하네스가 지켜야 할 비동기 안전성을 (1) 인과적 프롬프트 무결성, (2) 매개된 도구 실행, (3) 플러그인 생명주기 일관성의 세 가지 속성으로 정식화했다.</li>
+<li>마이크로커널 원칙에 따라 UI·플러그인·네트워크 클라이언트 같은 방대하고 자주 바뀌는 코드는 검증하지 않은 "하네스 서비스"로 남기고, 상태를 다루는 핵심 제어 로직만 작고 안정적인 "검증된 커널"로 분리했다.</li>
+<li>Rust와 Verus를 이용해 약 14,320줄 규모의 커널을 정형 검증했으며, 이를 실제 하네스 Pi와 DeepSeek Harness(DSH)에 적용한 veriPi, veriDSH를 구현했다.</li>
+</ul>
+<h2>방법론</h2>
+<p>vHarness는 AgentTask(작업/서브에이전트 추적), ContextSpace(대화 이력과 활성 프롬프트 분리), ActionCap(1회용 실행 권한 토큰), ExtensionDomain(플러그인 생명주기 관리)이라는 네 가지 OS에서 착안한 추상화로 안전에 중요한 상태를 커널 내부에 격리한다. 외부 I/O를 기다리는 동안에도 커널 호출 자체는 논블로킹으로 완결되도록 설계했고, 대기 중인 도구 호출은 커널 내부의 전용 연속(continuation) 슬롯으로 추적해 여러 번의 비동기 콜백에 걸쳐도 상태가 새지 않도록 했다. 검증은 (1) 단일 커널 호출에 대한 인터럽트 안전 인과적 정제, (2) 호출 시퀀스 전체에 대한 귀납적 증명, (3) 비동기 호스트 환경과의 합성 검증이라는 3단계 구조로 수행했으며, Pi와 DSH 공통 로직은 공유 커널로, 각 하네스 고유의 정책은 얇은 전용 커널로 분리해 증명 중복을 줄였다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>veriPi와 veriDSH는 수정 없이 기존 Pi·DSH의 17,719개 테스트를 모두 통과했고, 실제로 발생했던 63개의 실패 시나리오를 모두 차단했다. 과거에 수정된 846건의 상태 관련 버그 중 440건(52.0%)을 vHarness가 사전에 방지할 수 있음을 소급 분석으로 확인했으며, 턴당 추가 지연은 약 1ms(전체 턴 시간의 0.5% 미만)에 불과했다.</p>
+<h2>한계점</h2>
+<p>현재 검증 대상은 단일 이벤트 루프 스레드에서 동작하는 세션으로 한정되며, 악성 플러그인이나 서브프로세스가 OS 시스템 콜을 직접 호출하는 경우의 방어는 기존 OS 샌드박스에 맡기는 별개의 문제로 다룬다. 또한 Claude나 Codex처럼 소스코드가 공개되지 않은 상용 하네스에는 직접 적용해 검증하지 못했고, 공개 문서를 근거로 동일한 속성이 적용될 것이라 추정하는 수준에 머문다.</p>
+<h2>시사점</h2>
+<p>에이전트 하네스를 대규모로 통째로 재작성하거나 검증하는 대신, 안전에 결정적인 핵심 상태 관리 로직만 분리해 정형 검증하는 마이크로커널식 접근이 실용적인 대안이 될 수 있음을 보여준다. 이는 향후 다양한 에이전트 런타임이 신뢰성 있는 공통 "커널"을 재사용하는 생태계로 이어질 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.20556" target="_blank" rel="noopener">huggingface.co/papers/2612.20556</a> · 2026-12-22</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

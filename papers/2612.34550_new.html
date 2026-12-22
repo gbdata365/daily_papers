@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>이크니아</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-23</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 44</span>
+    </div>
+    <h1 class="article-title">Ichnia: From General to Medical Deep Research</h1>
+    <p class="article-title-ko">이크니아: 범용에서 의료 딥 리서치로</p>
+    <p class="article-sub">Qwen3.6-35B-A3B 기반의 경량(35B 전체/3B 활성 파라미터) 딥 리서치 에이전트 Ichnia는 구조화된 연구 상태(research state)를 끝까지 추적·검증하는 설계와 범용→의료 특화 2단계 학습을 통해, 40B 미만 모델 중 범용 6개 벤치마크와 의료 3개 벤치마크 모두에서 선두를 차지했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.34550" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.34550" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Ichnia: From General to Medical Deep Research</li>
+<li><strong>저자</strong>: The Ichnia Project Team (Ant Group)</li>
+<li><strong>출처</strong>: arXiv:2612.34550v1 [cs.AI] (2026년 12월 21일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음 (Ichnia-base 및 일부 학습 데이터 오픈소스 공개 예정)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.34550">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>Qwen3.6-35B-A3B 기반의 경량(35B 전체/3B 활성 파라미터) 딥 리서치 에이전트 Ichnia는 구조화된 연구 상태(research state)를 끝까지 추적·검증하는 설계와 범용→의료 특화 2단계 학습을 통해, 40B 미만 모델 중 범용 6개 벤치마크와 의료 3개 벤치마크 모두에서 선두를 차지했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>딥 리서치 에이전트는 여러 출처에 흩어진 정보로부터 사실적 답변을 끌어내거나 증거를 종합한 보고서를 작성해야 한다. 의료 분야에서는 여기에 더해 증거의 강도와 적용 가능성을 평가하고, 새로운 연구 결과가 기존 임상 권고안의 변경을 정당화하는지 판단해야 하는 더 어려운 요구가 추가된다. 장기간에 걸친 탐색 과정에서 맥락이 압축될 때 검증된 사실과 미해결 질문이 유실되는 문제, 그리고 신뢰할 수 있는 증거를 흩어진 출처에서 찾아내야 하는 문제가 핵심 과제로 제시된다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>범용 딥 리서치용 Ichnia-base와 의료 특화 Ichnia-med로 구성된 경량(35B-A3B) 에이전트 패밀리 제안.</li>
+<li>후보 답안, 지지/상충 증거, 미해결 질문을 추적하는 버전 관리형 구조화 연구 상태(research state)를 도입하고, 모든 업데이트를 도구 출력과 대조해 구조적 일관성·출처 추적성을 검증하는 하니스 설계(commit_research_state).</li>
+<li>의료 문헌과 임상 가이드라인을 표준화된 발행일·버전 계보·근거 등급으로 주석 처리한 전용 코퍼스와 검색 도구를 Ichnia-med에 통합.</li>
+<li>다단계 연구 과제에 대한 지도 미세조정(SFT) + 비동기 강화학습(GRPO 스타일, 토큰 수준 오프폴리시 보정) + 가중 모델 병합(weighted model merging)으로 구성된 학습 레시피 구축.</li>
+<li>가이드라인 개정 평가를 위한 내부 벤치마크 GuideEvo-Bench를 새로 구축해, 과거 시점 기준 증거만으로 권고안을 유지/수정/추가/철회하는 판단 능력을 평가.</li>
+</ul>
+<h2>방법론</h2>
+<p>Ichnia는 유한한 턴 예산 내에서 단일 에이전트 ReAct 루프로 동작하며, 각 턴마다 검색 호출, 연구 상태 업데이트, 최종 답변 중 하나를 선택한다. 연구 상태 업데이트 시에는 전체를 다시 쓰는 대신 기존 버전(base_version)에 증분 패치(Δt)만 제출하고, 하니스가 버전/스키마 무결성, 교차 레코드 일관성(요구사항-후보답안-증거 간 참조 유효성), 출처 provenance(모든 인용이 기록된 관찰 ID에 대응하는지)를 결정론적으로 검증한 뒤에만 커밋한다. 학습 데이터는 백과사전·퀴즈·시험 기록 등에서 수집한 시드 질문-답변 쌍을 패턴 전이(pattern transfer)와 답 역추론(answer derivation) 두 방식으로 멀티홉 질문으로 합성하고, 폐쇄형(closed-book) 시도로 풀리지 않으면서 10턴 이내에 풀리지 않는 질문만 남기는 난이도 필터를 거친다. 학습은 (1) 장기 연구 궤적에 대한 전체 파라미터 SFT, (2) 비동기 롤아웃과 마스킹된 중요도 샘플링(MIS)·점수 중심화(score centering)를 결합한 GRPO 스타일 RL, (3) 서로 다른 RL 변형 3개를 가중 평균으로 병합(weight merging)하는 단계로 이루어지며, Ichnia-med는 Ichnia-base에서 시작해 의료 연구 궤적으로 추가 SFT를 거친다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Ichnia-base는 BrowseComp(88.1%), BrowseComp-ZH(84.8%, Iris-mini와 공동 1위), HLE 텍스트 전용(63.5%), DeepSearchQA(94.3%), LiveBrowseComp(57.6%), WideSearch(Item F1 Max@4, 84.0%) 등 40B 미만 모델 중 6개 범용 벤치마크 전부에서 1위 또는 공동 1위를 기록했으며, 가장 강력한 경량 비교 모델 대비 BrowseComp에서 4.1점, HLE에서 10.9점 앞섰다. Ichnia-med는 HLE 생물·의학 서브셋에서 52.7%, 가이드라인 생성용 MedProbeBench에서 52.4/100, 가이드라인 개정용 GuideEvo-Bench에서 20.8/100을 기록했으며, 이는 각각 미세조정 전 베이스 모델 대비 14.2점, 10.3점 높은 수치이고, 비교 대상인 3개의 더 큰 오픈웨이트 모델 중 2개를 능가했다. MedProbeBench의 사실 일관성(factual consistency) 점수는 91.7로 미세조정 전(36.0) 대비 크게 향상되었다. 실행 궤적 분석에서는 Ichnia가 과제 구조에 따라 탐색(search)과 읽기(exploitation)의 비중을 조절했는데, 깊이 중심 벤치마크(BrowseComp 계열)에서는 탐색 비중이 70~75%로 높았고 폭 중심 벤치마크(WideSearch, DeepSearchQA)에서는 소스 검토(exploitation) 비중이 더 높았다.</p>
+<h2>한계점</h2>
+<p>논문은 별도의 "한계점" 절 대신 논의(Discussion)에서 향후 과제로 다룬다: 더 큰 백본이 어려운 연구 과제에서 추가 이득을 주는지 아직 검증되지 않았고, 의료 코퍼스의 조직화와 검색 타겟팅을 더 정교화할 필요가 있으며, 가이드라인 권고사항과 연구 논문의 주장을 구조화된 레코드로 추출해 주제별로 색인하는 작업이 아직 이루어지지 않았다. 또한 현재 RL 학습 파이프라인의 안정성 개선과, 더 다양한 멀티홉 합성 과제 및 탐색 품질 기반 궤적 선택이 추가 성능 향상에 필요하다고 명시한다.</p>
+<h2>시사점</h2>
+<p>경량(활성 파라미터 3B) 에이전트도 구조화된 연구 상태 관리와 검증 메커니즘, 그리고 범용→도메인 특화의 단계적 학습을 결합하면 훨씬 큰 오픈웨이트 모델과 견줄 만한 딥 리서치 성능을 낼 수 있음을 보여주며, 특히 의료처럼 증거의 신뢰성과 시의성이 중요한 도메인에서 "근거 기반 상태 추적 및 검증"이 환각을 줄이고 추론 과정을 검토 가능하게 만드는 핵심 설계 요소가 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.34550" target="_blank" rel="noopener">huggingface.co/papers/2612.34550</a> · 2026-12-23</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

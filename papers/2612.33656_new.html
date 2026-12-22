@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>숨겨진 양성</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-23</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 66</span>
+    </div>
+    <h1 class="article-title">Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality</h1>
+    <p class="article-title-ko">숨겨진 양성: 코드 검색 벤치마크가 모델 품질을 과소평가하는 이유</p>
+    <p class="article-sub">기존 코드 검색 벤치마크들은 질의 하나당 정답을 하나로만 한정해 라벨링하는 바람에, 실제로는 유효한 대안 구현(코드)들이 대거 "숨겨진 양성(hidden positive)"으로 틀렸다고 처리되어 모델 성능을 체계적으로 과소평가하고 있었음을 밝히고, LLM 심판 기반의 통일된 평가 프로토콜과 193M 쌍 규모의 MegaCode 데이터셋·임베딩 모델 패밀리를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.33656" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.33656" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality</li>
+<li><strong>저자</strong>: Maria Ivanova (YSDA, Applied AI Institute), Vitaly Kadulin, Dmitrii Babaev (GigaCode Research Center)</li>
+<li><strong>출처</strong>: arXiv:2612.33656v1 [cs.AI] (2026년 12월 20일, NeurIPS 2026 Track on Evaluations and Datasets)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://huggingface.co/collections/GigaCode/megacode">HuggingFace 컬렉션</a>, <a href="https://github.com/GigaCode-AI/MegaCode-Embeddings">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.33656">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>기존 코드 검색 벤치마크들은 질의 하나당 정답을 하나로만 한정해 라벨링하는 바람에, 실제로는 유효한 대안 구현(코드)들이 대거 "숨겨진 양성(hidden positive)"으로 틀렸다고 처리되어 모델 성능을 체계적으로 과소평가하고 있었음을 밝히고, LLM 심판 기반의 통일된 평가 프로토콜과 193M 쌍 규모의 MegaCode 데이터셋·임베딩 모델 패밀리를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>텍스트-코드 임베딩은 코드 검색, 저장소 탐색, RAG 등 여러 코드 지능 시스템의 기반이지만, 최근 발전은 모델 규모 확장보다 점점 더 미미해지고 있다. 저자들은 그 병목이 모델 용량이 아니라 (1) 대규모 학습 쌍에 섞인 의미적 노이즈와 (2) 벤치마크 간 평가 프로토콜의 불일치에 있다고 본다. 특히 표준적인 코드 검색 벤치마크는 각 질의를 단 하나의 정답 스니펫과만 짝짓고 나머지는 모두 무관한 것으로 처리하는데, 실제로는 같은 기능을 하는 여러 올바른 구현이 후보 풀에 존재하는 경우가 많다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>CoSQA, CoSQA+, CSN-Adv, CSN-Orig, CSN-Query, RepoQA 등 6개 코드 검색 벤치마크에서 샘플링한 11,861개 질의-코드 쌍을 GPT-5.4로 재심사한 결과, 벤치마크별로 58.9%~92.6%의 "관련" 후보가 원본 정답 라벨에 없는 숨겨진 양성임을 정량적으로 입증.</li>
+<li>모든 벤치마크에 동일한 프롬프트와 단일 LLM 심판(Claude-Opus-4.6)을 적용해 상위 10개 검색 결과를 재주석하는 통일된(unified) LLM-judged 평가 프로토콜 제안.</li>
+<li>학습 시점에도 동일한 아이디어를 적용해, 소형 LLM 지도 리랭커로 3억 쌍의 휴리스틱 (주석, 코드) 쌍을 의미적으로 필터링한 뒤 193M 개의 긍정 쌍을 추출한 최대 규모의 의미적으로 정제된 코드 검색 데이터셋 MegaCode 구축.</li>
+<li>0.5B~7B 네 가지 규모의 임베딩 모델 패밀리를 대조학습으로 훈련, 통일된 평가 프로토콜 하에서 0.5B 모델이 기존 최대 8B 파라미터 오픈 코드 임베딩보다 평균 MRR@10이 높고, 7B 모델은 최강 베이스라인 대비 4.6점 높은 성능을 기록.</li>
+</ul>
+<h2>방법론</h2>
+<p>평가 측면에서는 6개 벤치마크의 상위 10개 검색 결과를 모두 동일한 지시문과 Claude-Opus-4.6 심판으로 재라벨링해 일관된 이진 관련성 기준을 만든다. 데이터 구축은 3단계 파이프라인으로 진행된다: (A) 리랭커 학습 — 임시 임베더로 상위-20 후보를 추출하고 Qwen3-32B로 10만 쌍을 라벨링해 qwen2.5-coder-1.5B 기반 리랭커를 학습; (B) 사전학습 — 이 리랭커로 3억 개 휴리스틱 (주석, 함수) 쌍을 필터링해 고신뢰도 임계값 이상만 남긴 193M 긍정 쌍을 얻고, qwen2.5-coder-0.5B 백본에 대칭적 대조손실(CLIP 스타일, 온도 τ=0.02)로 학습; (C) 파인튜닝 — 리랭커로 상위-10 후보를 재점수해 강한 네거티브와 긍정을 모두 포함한 68만 개 질의 세트를 구성, 트리플릿 스타일 대조학습으로 파인튜닝. 함수 시그니처를 50% 확률로 제거하는 데이터 증강을 적용해 표면적 어휘 단서 의존을 줄였다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>통일된 LLM-judged 프로토콜(Claude-Opus-4.6 심판) 하에서 MRR@10을 측정한 결과, megacode-emb-0.5b-ft(0.5B)가 평균 88.2점으로 기존 최대 8B급 오픈 코드 임베딩(예: Qwen3-Embedding-8B 85.3점)을 능가했고, megacode-emb-7b-ft(7B)는 90.5점으로 가장 강력한 베이스라인 대비 4.6점 높았다. 11,861개 샘플 감사에서는 GPT-5.4가 1,824개를 관련으로 판정했고 이 중 1,543개(84.6%)가 원본에서 음성(0) 라벨이었다; 수동 검토로 이 중 93.1%가 실제로 관련 있다고 확인되었다. 또한 자연어 사용자 질의 기반 벤치마크(CoSQA, CoSQA+, CSN-Query)가 docstring 기반 벤치마크(CSN-Orig, CSN-Adv, RepoQA)보다 훨씬 어렵다는 점도 확인했는데, docstring 기반에서는 종종 0.90 MRR을 넘지만 사용자 질의 기반에서는 점수가 낮고 개선 여지가 크다. 애블레이션에서는 의미적 필터링이 평균 MRR@10을 1.7점, 하드 네거티브 파인튜닝이 2.5점 올려, 이는 0.5B에서 7B로의 파라미터 확장(2.3점)과 비슷하거나 더 큰 기여임을 보였다.</p>
+<h2>한계점</h2>
+<p>저자들은 LLM 심판이 완벽한 정답(ground truth)이 아니며, 기존 벤치마크 라벨이 체계적으로 불완전하다는 사실 자체가 한계임을 인정한다. 수동 검토는 원본 라벨이 0이고 GPT-5.4가 1로 판정한 1,543쌍에만 한정되었고, Claude-Opus-4.6을 고정 프롬프트로 사용한 것은 검증된 인간 정답이 아니라 일관된 비교 프로토콜로서 채택한 것이며, 프롬프트 패러프레이즈에 대한 민감도는 향후 연구 과제로 남겼다. 평가도 상위 10위로 절단(truncate)되어 있어 그 이하 순위에 존재할 수 있는 관련 문서는 반영되지 않는다.</p>
+<h2>시사점</h2>
+<p>코드 검색 연구에서 모델 파라미터 확장 못지않게 "의미적으로 정제된 학습 데이터 구축"과 "하드 네거티브 마이닝"이 중요한 성능 지렛대이며, 벤치마크 평가 자체가 불완전한 라벨로 인해 모델의 실제 품질을 왜곡할 수 있으므로 LLM-as-a-judge 기반의 통일된 평가 프로토콜 채택이 공정한 모델 간 비교를 위해 필요함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.33656" target="_blank" rel="noopener">huggingface.co/papers/2612.33656</a> · 2026-12-23</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

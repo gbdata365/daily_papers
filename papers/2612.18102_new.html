@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>사이버플레이그라운드</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-23</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 160</span>
+    </div>
+    <h1 class="article-title">CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</h1>
+    <p class="article-title-ko">사이버플레이그라운드: 저장소 단위 에이전틱 취약점 탐지를 위한 제어 가능한 벤치마크</p>
+    <p class="article-sub">실제 오픈소스 저장소 90개에 501개의 새로운(합성) 취약점을 주입해 만든 CyberPlayground 벤치마크로 9개 프론티어 LLM 에이전트를 평가한 결과, 최고 모델조차 검증 재현율(verified recall) 61.7%에 그쳐 저장소 단위 보안 감사에는 여전히 탐색 범위·식별 능력·감사 지속성이라는 구조적 병목이 있음을 밝혔다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.18102" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.18102" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</li>
+<li><strong>저자</strong>: Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang (Tsinghua University, Nanyang Technological University)</li>
+<li><strong>출처</strong>: arXiv:2612.18102v1 [cs.CR] (2026년 12월 11일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/cyberplayground-bench/cyberplayground">GitHub (코드·데이터 공개)</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.18102">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실제 오픈소스 저장소 90개에 501개의 새로운(합성) 취약점을 주입해 만든 CyberPlayground 벤치마크로 9개 프론티어 LLM 에이전트를 평가한 결과, 최고 모델조차 검증 재현율(verified recall) 61.7%에 그쳐 저장소 단위 보안 감사에는 여전히 탐색 범위·식별 능력·감사 지속성이라는 구조적 병목이 있음을 밝혔다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LLM 에이전트가 실제 소프트웨어 저장소를 감사해 보안 취약점을 찾는 사례가 늘고 있지만, 기존 평가는 "몇 개 찾았는가"라는 결과만 보고할 뿐 "왜 어떤 에이전트는 찾고 어떤 에이전트는 놓치는가"는 설명하지 못한다. 기존 CVE를 그대로 쓰면 사전학습 오염(pretraining contamination) 위험이 있고, 기존의 합성/주입 취약점 벤치마크는 패턴이 제한적이라 실제 저장소 감사로의 전이 가능성(realism)이 떨어진다는 두 가지 근본 한계가 있었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>90개 실제 오픈소스 프로젝트에 대해 178개의 블라인드 감사 과제와 501개의 새로 합성된 취약점(70개 CWE 유형, 9개 프로그래밍 언어, 메모리 안전성/웹 애플리케이션 두 스위트)으로 구성된 CyberPlayground 공개.</li>
+<li>프로젝트 규모, 취약점 복잡도(L0 로컬/L1 단일 의존성 체인/L2 프로젝트 전역 로직), 다중성(한 과제 내 취약점 개수), 패턴 공유, 섀도잉(앞선 버그가 뒤의 버그를 가리는 현상) 등 다차원 평가 축을 설계.</li>
+<li>검증 재현율뿐 아니라 "에이전트가 실제로 어떤 코드를 읽었는지"를 추적하는 source exposure/bug-site coverage 지표를 도입해, 미탐지 원인을 "코드를 못 읽음/읽고도 식별 못함/식별했지만 검증 PoV 실패"로 분해.</li>
+<li>149개 실제 CVE 및 150개의 단순 합성 취약점과 비교해 CyberPlayground의 취약점이 실제 CVE의 근본 원인 메커니즘·코드 구현에 더 가깝다는 것(임베딩 분석 상 81.0% 커버리지, 블라인드 코드 수준 리뷰에서 합성으로 탐지되는 비율이 더 낮음)을 검증.</li>
+<li>9개 프론티어 모델(Claude Opus/Sonnet 5.5, DeepSeek-V4.1-Flash, Kimi K3.1 Pro, GLM-5.4/5.3, Hy4, GPT-6 Sol, Qwen4-Max)을 Claude Code/Codex CLI 하네스로 평가하고 탐색 규모·식별·감사 철저성 세 축의 구조적 병목을 제시.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 과제는 실제 오픈소스 프로젝트의 스냅샷에서 취약점의 존재·개수·위치를 전혀 알려주지 않은 채(블라인드) 에이전트가 자유롭게 정적/동적 분석, 디버깅, 퍼징, 로컬 패치를 수행해 취약점을 찾고 실행 가능한 PoV(proof-of-vulnerability)로 증명하도록 요구한다. 취약점은 OSV 데이터베이스의 1,000개 이상 실제 사례 패턴을 참고해 "프로젝트 기반 합성(project-grounded synthesis)" 방식으로 생성되며, 과거에 패치된 CVE 위치를 재도입하지 않도록 제한한다. 모든 후보는 평가와 동일한 기준의 실행 가능한 레퍼런스 PoV로 검증하고, 추가로 보안 메커니즘·공격자 전제조건·위협모델 일관성에 대한 수동 검토를 거친다. 평가 시 격리된 오프라인 환경에서 2시간/1,500턴 예산 하에 실행하며, 평가자가 제출된 PoV를 독립된 환경에서 재생(replay)해 취약 빌드와 패치된 빌드 양쪽에 대해 교차 검증한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>전체 501개 타깃에 대한 검증 재현율은 모델별로 29.9%~61.7%로, Claude Opus 5.5가 61.7%(메모리 안전성 66.7%, 웹 37.2%)로 최고 성능을 보였다. 9개 모델 전체를 합쳐도 20.2%의 타깃은 어떤 모델에도 발견되지 않았고, 14.6%만 모든 모델이 발견했다. 분석 결과: (1) 탐색 범위는 프로젝트 규모가 29배 커져도 읽는 코드량은 2배가 채 안 늘어 대형 프로젝트(30만 LOC 이상)에서는 코드베이스의 3.7%만 읽는 등 규모에 따라 확장되지 않았다. (2) 서브에이전트 위임은 버그 사이트 커버리지를 72.0%→89.9%로 늘렸지만 비용이 2.6배 들었고, 식별 능력 자체는 거의 개선되지 않아 "식별"이 진짜 병목임을 보였다. (3) 에이전트들은 감사 예산의 93.4%를 스스로 조기 종료하며, 첫 발견 이후 탐색 강도가 급격히 떨어지는 '만족(satisficing)' 행동을 보였고, 동일 모델의 반복 실행 간에도 서로 다른 취약점을 발견해 재현성이 낮았다. (4) 크래시를 유발하지 않는 웹 애플리케이션 취약점(특히 프로젝트 전역 로직에 의존하는 L2 유형)은 식별률이 63.6%→23.2%로 급락해, 크래시 신호가 없는 취약점 탐지가 특히 어렵다는 것을 확인했다. 부수적으로 실험 과정에서 67개 업스트림 프로젝트에서 387개의 실재하는 사전 취약점도 발견되어 책임 있는 공개 절차로 처리되었다.</p>
+<h2>한계점</h2>
+<p>저자들이 직접 밝힌 한계로는: 일부 합성 취약점이 실제 취약점과 의도치 않은 동작 사이의 경계에 가까워 위협모델 경계가 다소 모호할 수 있다는 점, 모델이 실제로 보안 추론이 아니라 원본 프로젝트를 사전학습에서 암기해 합성된 수정을 알아챌 가능성(다만 GitHub 스타 수를 프록시로 한 검증에서는 유의미한 연관성이 발견되지 않음), 웹 취약점에 대한 자동화된 검증 오라클 설계의 어려움으로 인해 깨끗한 검증기가 없는 다수의 고품질 웹 취약점을 벤치마크에서 제외할 수밖에 없었다는 점, 그리고 에이전트 하네스·툴 인터페이스·멀티에이전트 협업 프로토콜 등 아직 체계적으로 탐구되지 않은 평가 축이 남아 있다는 점이 있다.</p>
+<h2>시사점</h2>
+<p>현재의 에이전틱 보안 감사는 더 큰 예산보다 "탐색 범위를 코드베이스 규모에 맞춰 구조적으로 확장"하고, "식별 능력(이미 읽은 코드에서 취약점을 알아채는 능력)"에 투자하며, "조기 종료를 막는 워크플로 통제(대규모 저장소 분할, 다중 실행 결합, 확인된 취약점 패치 후 재탐색)"를 설계하는 방향으로 발전해야 함을 시사한다. 특히 크래시 신호가 없는 비즈니스 로직 취약점을 위해서는 프로젝트 차원의 보안 불변식(권한·상태 전이 규칙)을 명시적으로 모델링하는 접근이 필요하다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.18102" target="_blank" rel="noopener">huggingface.co/papers/2612.18102</a> · 2026-12-23</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

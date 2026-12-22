@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>엘엘신</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-23</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 39</span>
+    </div>
+    <h1 class="article-title">LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans</h1>
+    <p class="article-title-ko">엘엘신: 실세계 스캔으로부터 에이전트가 모델링한 고품질 3D 장면 데이터셋</p>
+    <p class="article-sub">코딩 에이전트가 실제 사진·영상으로부터 Blender 기반의 편집 가능한 3D 장면 2,000개를 자동으로 재구성하고 사람이 검수한 데이터셋, LLScenes를 공개했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.34577" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.34577" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans</li>
+<li><strong>저자</strong>: Yuheng Liu, Yuelin Xin 등 (UC Irvine, UC San Diego, University of Pennsylvania, LLLab)</li>
+<li><strong>출처</strong>: arXiv:2612.34577v1 [cs.CV] (2026년 12월 21일)</li>
+<li><strong>프로젝트 페이지</strong>: https://spatial-agi.github.io/ 형태의 공식 Project/Code/Data 링크가 논문에 표기되어 있으나 구체적 URL은 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.34577">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코딩 에이전트가 실제 사진·영상으로부터 Blender 기반의 편집 가능한 3D 장면 2,000개를 자동으로 재구성하고 사람이 검수한 데이터셋, LLScenes를 공개했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇이 문을 밀면 얼마나 열릴지 시뮬레이션하려면 어떤 부품이 함께 움직이는지, 방 안의 다른 물체가 어떻게 간섭하는지를 알아야 한다. 그러나 NeRF나 3D Gaussian Splatting 같은 최근 뷰 합성 기법은 사실적인 렌더링은 가능하지만 객체 단위 편집이나 물리 시뮬레이션에는 적합하지 않다. 저자들은 예술가들이 3D 소프트웨어로 장면을 만드는 방식을 본떠, 실제 장소를 매끄럽게 편집 가능한 모델로 재구성하고자 했다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>멀티모달 코딩 에이전트가 다중 뷰 사진을 보고 Blender Python 스크립트를 작성해 기하, 재질, 조명을 구성하는 파이프라인 제안</li>
+<li>DL3DV 실외 장면 1,000개, ScanNet++ 실내 장면 1,000개 등 총 2,000개의 편집 가능한 Blender 장면 공개 (약 75,000개 객체 인스턴스, 1.9M 메시 파츠, 2.4B 폴리곤)</li>
+<li>모든 장면에 대해 사람이 최종 검수를 수행해 품질을 보증</li>
+</ul>
+<h2>방법론</h2>
+<p>GPT-6.3 Astra 기반 Codex 에이전트가 (1) 여러 시점의 이미지로 장면의 공간 레이아웃을 추정하고, (2) 카메라 좌표계에서 메시를 생성하는 Python 코드를 작성하며, (3) Cycles 프리뷰 렌더링을 원본 사진과 비교해 형태·재질·조명을 반복적으로 수정한다. 전체 카메라 궤적을 렌더링한 뒤 다시 자가 검토하고, 최종적으로 사람이 전체 영상을 원본과 나란히 재생하며 승인한다. 장면당 평균 추론 비용은 약 10달러다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>ScanNet++ 1,000개 장면, 1,055,371개 렌더링 프레임을 입력 사진과 비교한 결과 평균 PSNR 17.96dB, SSIM 0.70, LPIPS 0.28을 기록했다. 공개 스캔이 있는 951개 장면에서는 표면 간 평균 거리(CD-scene) 2.02cm, 5cm 이내 깊이 일치율 77.80%를 달성했다. 또한 재조명, 재질 변경, 객체 제거 등 3D 상에서 직접 편집한 결과가 시점 변화에 걸쳐 일관되게 반영됨을 시각적으로 보였다.</p>
+<h2>한계점</h2>
+<p>현재 데이터셋은 정적인 기하와 외형만 평가하며, 일부 장면에 움직임을 위한 피벗(pivot)이 포함되어 있지만 관절, 운동 범위, 물리적 속성에 대한 체계적인 주석은 아직 없다. 물체가 힘에 어떻게 반응하는지 예측하려면 이러한 물리적 속성의 검증과 접촉 동작 테스트가 추가로 필요하다.</p>
+<h2>시사점</h2>
+<p>에이전트가 직접 장면을 코드로 구성함으로써 재질·조명·기하가 분리된 완전히 편집 가능한 3D 자산을 대규모로 확보할 수 있음을 보여준다. 이는 시각적 시뮬레이션뿐 아니라 로봇 조작을 위한 물리 시뮬레이션의 출발점으로 활용될 수 있어, 실세계 장면 기반의 로보틱스·3D 비전 연구에 유용한 기반 자원이 될 전망이다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.34577" target="_blank" rel="noopener">huggingface.co/papers/2612.34577</a> · 2026-12-23</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

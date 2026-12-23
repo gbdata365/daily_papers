@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>비욘드디알씨</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-24</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 35</span>
+    </div>
+    <h1 class="article-title">BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout</h1>
+    <p class="article-title-ko">비욘드디알씨: 아날로그 IC 레이아웃에서 LLM 에이전트와 인간 전문가의 스트레스 테스트 비교</p>
+    <p class="article-sub">LLM 에이전트가 생성한 아날로그 집적회로(IC) 레이아웃은 기본 검증(DRC/LVS/PEX)은 쉽게 통과하지만, 숨겨진 물리적 스트레스 테스트에서는 94.5%가 사람 전문가 레이아웃에 뒤처진다는 것을 보여주는 벤치마크, BeyondDRC(비욘드디알씨)를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.35410" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.35410" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout</li>
+<li><strong>저자</strong>: Xintian Li, Zhishuai Zhang, Lu Jie (Tsinghua University, ETH Zurich)</li>
+<li><strong>출처</strong>: arXiv:2612.35410v1 [cs.AI] (2026년 12월 21일)</li>
+<li><strong>프로젝트 페이지</strong>: 코드 및 벤치마크 공개: https://github.com/LiixTT/BeyondDRC</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.35410">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>LLM 에이전트가 생성한 아날로그 집적회로(IC) 레이아웃은 기본 검증(DRC/LVS/PEX)은 쉽게 통과하지만, 숨겨진 물리적 스트레스 테스트에서는 94.5%가 사람 전문가 레이아웃에 뒤처진다는 것을 보여주는 벤치마크, BeyondDRC(비욘드디알씨)를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 LLM 코딩 에이전트는 소프트웨어 공학을 넘어 아날로그 IC 레이아웃 설계까지 확장되고 있으나, 기존 벤치마크들은 DRC(설계 규칙 검사), LVS(레이아웃-회로도 일치), 기생 성분 추출(PEX), PVT(공정-전압-온도) 코너 시뮬레이션 등 기본 검증이나 표면적인 기하학적 휴리스틱에만 의존한다. 이는 에이전트가 눈에 보이는 체크 항목에만 최적화하도록 유도하여, 실리콘에서 실제로 발생하는 비아 신뢰성, 전자이동(electromigration), 기판 결합 등 레이아웃 의존적 물리 효과를 놓치게 만든다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 (1) SkyWater SKY130A 공정 기반 30개 아날로그 회로와, 동일한 검증 툴체인으로 검증된 248시간 분량의 사람 전문가 레퍼런스 레이아웃을 공개하고, (2) 검증 통과 레이아웃만을 대상으로 다섯 가지 물리 스트레스 테스트에서의 엄격한 파레토 우위를 측정하는 Stress-Win%(스트레스 승률) 지표를 제안하며, (3) 9개 LLM 에이전트에 대한 270회 실행 평가를 통해 비프런티어 모델은 큰 회로에서 전멸(0/7)하고 프런티어 모델도 사람 전문가에 15.0%p 뒤처짐을 보이고, (4) 실패 원인 분석과 테스트 시점 개입(비주얼 피드백, 인루프 진단, 레이아웃 가이드라인) 효과를 평가한다.</p>
+<h2>방법론</h2>
+<p>BeyondDRC는 2단계 평가로 구성된다. 1단계(기본 검증)에서는 DRC, 안테나 규칙, LVS, RC/결합 커패시턴스 추출, 지정된 PVT 코너에서의 ngspice 시뮬레이션을 통과해야 한다. 2단계(숨겨진 물리 스트레스 테스트)는 에이전트와 사람 모두에게 설계 시점에는 공개되지 않으며, 비아 중복성(via redundancy), 전자이동, 저항성 기판 결합, 공정 구배(process gradient), 웰 근접 효과(WPE) 등 5가지 결정론적 1차 물리 효과를 측정한다. 평가 지표 Stress-Win%는 각 쌍별 비교에서 5개 테스트 전체에 대해 엄격한 파레토 우위를 만족해야 승리로 인정하고(동점/트레이드오프는 0.5점), 1단계 통과 여부를 곱셈적으로 반영한다. 사람 전문가 2명은 동일한 1단계 환경에서, 2단계 존재를 모른 채 248시간에 걸쳐 30개 회로를 분담해 수작업으로 레이아웃을 제작했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>GPT-6.2-Astra, Gemini-4-Neon, GPT-6.2-Sol 등 프런티어 모델 3종과 비프런티어 모델 6종을 동일한 Docker 컨테이너·180분 예산 하에서 평가했다(270회 실행). 1단계에서는 프런티어 모델이 86.7~100% 통과율을 보였지만, 비프런티어 6개 모델은 60개 이상 소자를 가진 대형 회로에서 전부(0/7) 실패했다. 2단계에서는 1단계를 통과한 146개 에이전트 레이아웃 중 94.5%가 사람 전문가 대비 적어도 하나의 스트레스 테스트에서 뒤처졌으며, 비아 중복성 누락이 93.8%로 거의 보편적이었고, 비아를 제외해도 45.9%가 여전히 나머지 4개 테스트 중 하나 이상에서 열세였다. 사람 전문가는 Stress-Win%에서 최고 성능 에이전트보다 15.0%p 앞섰다. 개입 실험에서는 시각적 피드백만으로는 손실이 줄지 않았고(VLM 심사자들은 오히려 사람 레이아웃을 59.4%의 비율로 최하위로 평가하는 미학적 편향을 보임), 인루프 진단은 효과적이지만 솔버 실행 시간이 과도했던 반면, 간결한 물리 설계 가이드라인 제공은 솔버 비용 없이 스트레스 손실을 크게 줄였다(비아 손실 93.8%→37.5%, 기타 4개 테스트 손실 31.3%→6.3%).</p>
+<h2>한계점</h2>
+<p>다섯 가지 스트레스 테스트는 결정론적 1차 물리 모델에 기반하며, 실제 파운드리 사인오프나 웨이퍼 테이프아웃 수준의 정밀도는 아니다. 또한 화학적 기계 연마(CMP) 디싱, 광학 리소그래피 회절, 열-전기 결합 열화, ESD/래치업 등 전칩(full-chip) 수준 효과는 평가 범위 밖이다. 저자들은 다중 시드 실행, 회로당 다수의 사람 전문가, API 지연/시간 예산 비대칭 통제, 교류/과도 용량성 기판 결합, 첨단 공정 노드로의 확장을 향후 과제로 제시한다.</p>
+<h2>시사점</h2>
+<p>이 연구는 가시적 검증 통과만으로는 에이전트 레이아웃의 견고성을 과대평가하게 되며, 숨겨진 물리 기반 테스트가 실제로 내재화된 설계 역량을 더 잘 측정한다는 점을 보여준다. 또한 느린 전수 인루프 솔버보다 사전적인 물리 설계 원칙(가이드라인) 제공이 훨씬 저비용으로 효과적인 개입이 될 수 있으며, 복잡한 아날로그 블록 설계에는 국소적 수정이 아닌 전역적 대칭·격리 인식 플로어플래닝이 필요함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.35410" target="_blank" rel="noopener">huggingface.co/papers/2612.35410</a> · 2026-12-24</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

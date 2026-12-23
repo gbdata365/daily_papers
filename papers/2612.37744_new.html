@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>네스티드모이</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-24</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 36</span>
+    </div>
+    <h1 class="article-title">Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE</h1>
+    <p class="article-title-ko">네스티드모이: 사전학습된 단일 MoE로부터 메모리 예산별 모델 패밀리 학습하기</p>
+    <p class="article-sub">Nested-MoE(네스티드모이)는 하나의 사전학습된 MoE(전문가 혼합) 모델로부터, 전문가 가중치 형태를 바꾸지 않은 채 여러 메모리 예산에 대응하는 중첩된(nested) 서브모델 패밀리를 가볍게 만들어내는 2단계 사후학습 기법이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.37744" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.37744" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE</li>
+<li><strong>저자</strong>: Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen (Fudan University, StepFun, CUHK, Shanghai Innovation Institute)</li>
+<li><strong>출처</strong>: arXiv:2612.37744v1 [cs.LG] (2026년 12월 22일)</li>
+<li><strong>프로젝트 페이지</strong>: 코드 https://github.com/Transl9/Nested-MoE, 모델 https://huggingface.co/collections/Transl/nested-moe</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.37744">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>Nested-MoE(네스티드모이)는 하나의 사전학습된 MoE(전문가 혼합) 모델로부터, 전문가 가중치 형태를 바꾸지 않은 채 여러 메모리 예산에 대응하는 중첩된(nested) 서브모델 패밀리를 가볍게 만들어내는 2단계 사후학습 기법이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>MoE 모델은 토큰마다 일부 전문가만 활성화하지만, 모든 라우팅 전문가를 GPU 메모리에 올려두어야 하므로 하나의 고정 체크포인트로는 엣지·데스크톱·서버·클라우드 등 서로 다른 메모리 한계를 가진 다양한 하드웨어를 동시에 만족시키기 어렵다. 예산별로 별도 체크포인트를 학습시키는 방법은 저장·적응 비용을 배로 늘리며, 기존의 폭(width) 슬라이싱 기반 슈퍼넷은 사전학습된 선형 투영을 왜곡해 추론 사슬을 끊어버리고, 단순한 전문가 가지치기나 다중 예산 공동 증류(joint distillation)는 작은 서브모델의 정답 예측을 큰 서브모델의 업데이트가 방해하는 문제를 낳는다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 (1) 가중치를 갱신하지 않고도 모든 메모리 예산에 적용되는 단일 전문가 순서를 레이어마다 산출하는 "재보정 역방향 전문가 정렬(recalibrated backward expert ordering)" 기법, (2) 작은 서브모델의 검증된 응답을 이용해 큰 서브모델의 중첩 전문가에 대한 그래디언트만 선택적으로 차단하는 "검증기 보호 공동 증류(verifier-protected joint distillation)" 기법, (3) Qwen·GLM·DeepSeek 계열 7개 멀티모달 MoE 백본과 9개 벤치마크에 걸친 교차 아키텍처 일반화 검증을 제시한다.</p>
+<h2>방법론</h2>
+<p>Nested-MoE는 레이어별로 하나의 전문가 순서 π_ℓ을 정의해, 예산 b가 커질수록 순서상 앞쪽 전문가 집합이 포함관계(S_ℓ(b)⊂S_ℓ(b'))를 이루도록 한다. 1단계에서는 큰 예산에서 작은 예산으로 점진적으로 전문가를 제거하되, 이전에 제거된 전문가와의 부호 있는 상호작용(signed interaction)을 반영한 그람 행렬 기반 재구성 오차를 최소화하는 방향으로 삭제 순서를 정하고, 예산 경계마다 레이어 입력을 재보정한다. 또한 추론 종료(<code>&lt;/think&gt;</code>)나 응답 종료(<code>&lt;|im_end|&gt;</code>) 토큰 위치에서의 출력 보존율이 전체 응답 평균보다 낮아지지 않도록 하는 "종결 위치 보존 제약"을 추가해 추론 사슬이 끊기지 않게 한다. 2단계에서는 동일한 오프라인 교사(teacher) 응답으로 두 개의 서로 다른 예산 서브모델을 함께 증류하되, 작은 서브모델이 독립적으로 생성한 응답이 결정론적 검증기를 통과하면 그 프롬프트에 대해서만 큰 서브모델의 중첩 전문가 직접 가중치 그래디언트를 차단한다(작은 서브모델과 라우터의 그래디언트는 유지).</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen3-VL-30B, Qwen3.5-35B, Qwen3.6-35B, Qwen3.5-122B, Qwen3.8-Flash-Next, GLM-5.3-Flash, DeepSeek-V4.1-Flash 등 7개 백본(레이어당 128~512개 라우팅 전문가)에 대해 MMBench-EN, MMStar, MathVista-mini 등 9개 벤치마크로 평가했다. 복구(재학습) 이전 단계에서 Nested-MoE의 전문가 정렬은 7개 중 5개 백본에서 최고 평균 점수를 기록했다. 125회의 업데이트로 복구한 뒤에는 폭 슬라이싱 기반 슈퍼넷(Star Elastic, MoSE) 대비 전 백본에서 10~36점 높은 평균 점수를, Sandwich KD 대비 7개 중 6개 백본에서 더 높은 점수를 얻었다. 예를 들어 Qwen3.5-35B-A3B는 절반 용량(35.4GiB, 메모리 45.9% 절감)에서 교사 모델 점수의 97.1%를, DeepSeek-V4.1-Flash는 메모리 28.8%(134.5GiB) 절감 시 98.4%를 유지했다. 또한 빈 답변 발생률에서도 폭 슬라이싱 기법보다 크게 낮았다(16분의 1 용량에서 Nested-MoE 12.0% vs. Star Elastic 29.6%, MoSE 최대 52.8%).</p>
+<h2>한계점</h2>
+<p>2단계 학습은 결정론적 검증기에 의존하므로, 정답을 명확히 판별할 수 없는 개방형(open-ended) 프롬프트에서는 일반 공동 증류로 되돌아가며, 검증용 응답을 생성하는 과정에서 추가 학습 비용(약 2.2배)이 든다. 또한 현재는 모든 레이어가 각 예산에서 동일한 전문가 수를 유지하는데, 레이어별로 비균일한 예산을 허용하면 저용량 구간의 정확도를 더 높일 수 있을 것으로 보인다. 이 방법은 BF16 전문가 가중치를 대상으로 하며 양자화나 KV 캐시 압축과는 독립적(직교적)이어서 결합 시 추가적인 메모리 절감이 가능하다.</p>
+<h2>시사점</h2>
+<p>전문가 자체의 투영 형태를 바꾸지 않고 통째로 유지한 채 순서를 매겨 중첩 서브모델을 구성하는 방식이, 폭을 잘라내는 기존 슈퍼넷 방식보다 사전학습된 표현을 훨씬 덜 훼손한다는 것을 보여준다. 또한 추론 종결 지점에서의 보존 제약과, 검증 기반의 선택적 그래디언트 차단이 작은 모델의 정답 능력을 보호하면서도 전체 모델 패밀리의 성능을 끌어올리는 데 효과적임을 시사하며, 이는 하나의 체크포인트로 다양한 하드웨어 예산을 서비스해야 하는 실제 배포 시나리오에 실용적인 해법을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.37744" target="_blank" rel="noopener">huggingface.co/papers/2612.37744</a> · 2026-12-24</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

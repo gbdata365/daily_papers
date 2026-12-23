@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>아스트라브레인</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-24</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 55</span>
+    </div>
+    <h1 class="article-title">AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles</h1>
+    <p class="article-title-ko">아스트라브레인: 동시적 인간 상호작용과 상시 역할을 위한 실시간 에이전틱 로보틱스</p>
+    <p class="article-sub">매장 호객이나 안내처럼 사람들과 계속 상호작용해야 하는 "상시 역할(standing role)" 로봇을 위해, 실시간 대화(System 1)와 비동기 역할 수행(System 2)을 장애 격리된 이중 속도 런타임으로 분리하고 다섯 가지 불변식으로 조율하는 아키텍처 AstraBrain-Agent를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.30173" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.30173" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles</li>
+<li><strong>저자</strong>: Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin, Qing Luan, Li Yi (Galbot, Tsinghua University 소속)</li>
+<li><strong>출처</strong>: arXiv:2612.30173v1 [cs.RO] (2026년 12월 18일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.30173">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>매장 호객이나 안내처럼 사람들과 계속 상호작용해야 하는 "상시 역할(standing role)" 로봇을 위해, 실시간 대화(System 1)와 비동기 역할 수행(System 2)을 장애 격리된 이중 속도 런타임으로 분리하고 다섯 가지 불변식으로 조율하는 아키텍처 AstraBrain-Agent를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존의 에이전틱 로보틱스 연구는 대부분 고정된 목표를 가진 단일 에피소드의 물체 조작(tabletop/kitchen 벤치마크)에 초점을 맞추고 있으며, 모델이 숙고하는 동안 환경이 멈춰 있다고 가정한다. 그러나 매장 호객, 방문객 안내, 메시지 전달, 순찰처럼 사람들과 함께 열린 공간에서 지속적으로 수행하는 "상시 역할"에서는 로봇이 숙고하는 동안에도 환경이 계속 변하고, 사람이 중간에 말을 걸거나 요청을 바꿀 수 있다. 저자들은 이로 인해 (1) 서로 다른 시간 척도 간 동시성과 장애 격리, (2) 의사결정의 신선도(staleness)와 출력 소유권 문제, (3) 장시간 운영 시 상태를 유한하게 유지하는 문제라는 세 가지 시스템 과제를 제시한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li>숙고 중에도 환경이 계속 활성 상태인 상시 역할을 위한 실시간 아키텍처: 실시간 대화·안전정지를 담당하는 System 1과 역할을 비동기로 관리하는 System 2를 장애 격리된 이중 속도 구조로 분리하고, 다섯 가지 명시적 불변식(I1~I5)으로 통제한다.</li>
+<li>지속 운영을 위한 런타임 의미론: 경계가 있는 이벤트 소싱 메모리(Context OS), 오래된 결정이 실행되지 않도록 하는 인과적 출력 소유권(Output Arbiter의 철회 가능한 리스), 선언적 Task Skill에 대한 가드레일을 통해 구현되며, 스킬 실행기나 로봇 몸체(embodiment)에 독립적이다.</li>
+<li>고정된 파운데이션 모델을 사용한 실환경 평가: 멀티시간 엣지/실로봇 실험으로 메모리 사용량과 전경(foreground) 상호작용 지연을 측정하고, self-action provenance와 task guidance에 대한 통제된 제거(ablation) 실험 및 재현 가능한 평가 프로토콜을 제시한다.</li>
+</ol>
+<h2>방법론</h2>
+<p>System 1(실시간 상호작용 에이전트)은 음성 대화와 안전정지를 즉시 처리하고, System 2(비동기 Reasoner)는 이벤트 기반으로 상시 역할을 조율한다. 두 계층은 Context OS, Output Arbiter, 타입이 지정된 브리지를 통해서만 통신한다. Context OS는 이벤트를 append-only 로그에 기록하고, 이를 접어(fold) 일관된 스냅샷을 만들어 모델 입력 컨텍스트 패키지를 결정적으로 컴파일하며, 슬라이딩 윈도우·백프레셔 처리·손상 복구·콘텐츠 중복제거를 통해 메모리를 유한하게 유지한다(불변식 I4). Output Arbiter는 모든 음성/표현 출력에 대해 철회 가능한 리스를 발급해 단일 소유권을 강제하고(I1), 요청 수락·응답 생성·재생 시작·완료 확인의 네 단계를 구분해(I2) 사람이 말하기 시작하면 역할 출력의 권한을 즉시 철회한다. 또한 각 제안이 숙고 시작 시점의 관측 커서에 묶여 있어, 사용자가 먼저 말하면 해당 제안을 "오래됨(stale)"으로 거부한다(I3). System 2가 관리하는 각 상시 역할은 느슨한 가이드, 런타임이 강제하는 가드레일(유효 능력 범위 = 로봇 능력 ∩ 스킬 능력 ∩ 현장 허용 능력), 권위 있는 지원 상태, 회귀 테스트 번들로 구성된 선언적 Task Skill로 정의된다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>System 1은 Qwen-Audio-3.1-Realtime-Plus, System 2 Reasoner는 DeepSeek-V4.1-Flash(일부 실험은 Qwen3.8-Max) 등 고정된 모델을 사용했다. Jetson Orin에서의 8시간 가속 워크로드(약 42만 이벤트) 실험에서, 경계가 있는 Context OS 구성은 종료 시점 메모리 사용량을 712MiB에서 68MiB로(약 90.4% 감소), 디스크 사용량을 4.48GB에서 2.73GB로(약 39.1% 감소) 줄였고, 스냅샷 p95 지연은 70.6ms에서 2.9ms로 단축되었다. 2시간 실시간 운영에서는 이벤트 누락이 0건이었다. 실로봇 24건(1,096회 인지 호출) 재생 실험에서, 전체 컨텍스트(자기 행동 이력 포함) 사용 시 로봇이 자신의 손을 사람의 제스처로 오인하는 사례가 0건이었던 반면, 이전 모델 출력을 제외하면 13건 중 6~7건에서 오인이 발생했다. 매장 호스팅 등 세 가지 스크립트 테스트에서 역할 가이드를 제거하면 통과율이 6/10→3/10, 7/10→1/10, 13/15→3/15로 크게 하락했다. 실시간 시뮬레이션 비교에서는 System 2가 활성 상태일 때도 전경 응답 지연의 중앙값(p50)이 유휴 상태와 비슷했고(495ms vs 499ms) 상위 꼬리(p90)에서는 오히려 더 짧았다(1,140ms vs 1,508ms).</p>
+<h2>한계점</h2>
+<p>저자들은 다음을 명시적 한계로 밝힌다: (1) 보행·정밀 조작과 같은 하드웨어 구동은 아직 MuJoCo 시뮬레이션에서만 검증되었고 실물 저수준 제어기가 더 필요함, (2) 밀집된 군중에서의 화자 식별(multi-speaker attribution)이 제한적임, (3) 일부 시험에서 System 1이 작업 취소 요청을 System 2로 전달하지 않고 구두로만 확인하는 문제가 관찰되었음(워치독으로 완화), (4) 제안된 단일 루프 ReAct 기준선과의 3축 비교 평가 및 시뮬레이션-실물 전이 검증이 아직 계획 단계로 완료되지 않았음.</p>
+<h2>시사점</h2>
+<p>이 연구는 로봇이 "멈춰 있는 세계"를 전제로 한 기존 조작 중심 하네스 설계에서 벗어나, 사람들과 상시 공존하며 끊임없이 변화하는 환경에서도 안전하고 일관되게 작동하는 에이전틱 로봇 런타임 설계 원칙(출력 소유권, 신선도 검증, 유한 메모리, 장애 격리)을 제시한다. 이는 매장 접객, 안내, 순찰 등 서비스 로봇 상용화에 필요한 실용적인 시스템 설계 지침을 제공하며, 향후 이동 조작 및 게이트 기반의 자기개선형 로봇 에이전트로 확장될 수 있는 기반을 마련한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.30173" target="_blank" rel="noopener">huggingface.co/papers/2612.30173</a> · 2026-12-24</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>비디오 생성 사전지식을 활용한 3D 장면 간 변환</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-24</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 19</span>
+    </div>
+    <h1 class="article-title">Scene-to-Scene Translation in 3D with Video Generative Priors</h1>
+    <p class="article-title-ko">비디오 생성 사전지식을 활용한 3D 장면 간 변환</p>
+    <p class="article-sub">S2S3D는 2D 이미지 편집기로 3D 가우시안 장면의 희소한 앵커 뷰만 편집한 뒤, 비디오 생성 모델을 이용해 그 편집 내용을 모든 시점에 일관되게 전파함으로써 스타일화·인테리어 리디자인·환경 변화·조명 변경 등 다양한 "장면 간 변환" 작업을 하나의 프레임워크로 해결한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.36757" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.36757" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Scene-to-Scene Translation in 3D with Video Generative Priors</li>
+<li><strong>저자</strong>: Yuheng Liu 외 (UC Irvine, City University of Hong Kong, Netflix 소속 연구진)</li>
+<li><strong>출처</strong>: arXiv:2612.36757v1 [cs.CV] (2026년 12월 22일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.36757">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>S2S3D는 2D 이미지 편집기로 3D 가우시안 장면의 희소한 앵커 뷰만 편집한 뒤, 비디오 생성 모델을 이용해 그 편집 내용을 모든 시점에 일관되게 전파함으로써 스타일화·인테리어 리디자인·환경 변화·조명 변경 등 다양한 "장면 간 변환" 작업을 하나의 프레임워크로 해결한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>3D 가우시안 스플래팅(3DGS)으로 재구성된 장면의 모습(스타일, 재질, 조명, 날씨 등)을 시점 간 일관되게 바꾸려면, 편집 전후의 멀티뷰 쌍 데이터가 대량으로 필요하지만 이를 실제 장면에서 수집하기는 매우 어렵다. 기존 방법들은 특정 과제(스타일 전이, 리라이팅 등)에 특화되어 있거나, 멀티뷰 최적화·점수 증류 기반의 범용 3D 편집기는 편집 결과 간 불일치가 발생하기 쉽고, 피드포워드 편집기는 합성 데이터로 학습되어 다양한 도메인에 일반화되기 어렵다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>"무엇을 바꿀지"(2D 희소 편집)와 "어떻게 전체 장면에 전파할지"(비디오 생성 전파)를 분리하는 새로운 문제 설정을 제시.</li>
+<li>편집되지 않은 실제 비디오만으로 미세조정한 단일 비디오 모델이 스타일·재질·날씨·조명 등 다양한 편집을 별도의 3D 편집 지도학습 데이터 없이 전파할 수 있음을 보임.</li>
+<li>생성 과정에서 3D 가우시안 장면을 "진행 중인 공간 메모리"로 활용(3D-in-the-loop)하여 클립 간 일관성을 유지하고, 이후 기하와 색상을 모두 풀어 최종 장면에 베이킹하는 2단계 절차를 설계.</li>
+</ul>
+<h2>방법론</h2>
+<p>원본 3DGS의 색상을 제거(탈색)하고, 2D 이미지 편집기(예: GPT Image 2.5)로 편집한 소수의 앵커 뷰를 이 탈색된 장면에 맞춰(diffuse color fitting) 부분적으로 색이 채워진 장면을 만든다. 이렇게 되면 편집 전파 문제가 "기하 조건부 비디오 완성" 문제로 재정의된다. 사전학습된 비디오 생성 모델(MiniMax-H3 기반)을 편집되지 않은 실제 비디오에 대해 자기지도 방식(플로우 매칭)으로 미세조정하여, 희소한 앵커로부터 전체 시점의 색을 채우는 법을 학습시킨다. 추론 시에는 같은 모델에 편집된 앵커를 입력하여 여러 클립을 순차 생성하며, 각 클립 생성 후 중간 3DGS의 색을 갱신하고 재렌더링하여 다음 클립의 조건으로 사용한다(3D-in-the-loop 전파). 전체 비디오 생성 후에는 고정했던 기하와 색상 파라미터를 모두 풀어 재조밀화·가지치기를 포함한 최적화로 완성된 영상을 최종 3DGS 장면에 통합한다(adaptive Gaussian baking). 또한 병렬 디코딩 증류(Parallel Decoding Distillation)로 추론 속도를 4.2배가량 높인 경량 학생 모델을 사용한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>DL3DV 등에서 수집한 약 9천 개 장면(약 10만 개 학습 샘플)으로 비디오 전파 모델을 학습하고, Tanks and Temples, Mip-NeRF 360, ScanNet++, InteriorGS 등 다양한 데이터셋에서 예술적 스타일화, 텍스트/참조이미지 기반 인테리어 리디자인, 환경 변화(눈·안개·가뭄·단풍 등), 실내외 조명 변경 네 가지 과제를 평가했다. 동일한 비디오 모델 하나만으로 각 과제에 특화된 베이스라인(AnyStyle, Stylos, Edit3r, DreamCatalyst, ReStyle3D, EditSplat, WeatherEdit, FPGS, GR3EN, DiffusionRenderer 등)과 비교했을 때 대부분의 정량 지표(LPIPS, FLIP, MEt3R, CLIP-T/I, PSNR 등)에서 동등하거나 더 우수한 성능을 보였고, 사용자 평가에서도 모든 12건의 베이스라인 비교에서 시각 품질과 시점 일관성 모두 S2S3D가 더 선호되었다.</p>
+<h2>한계점</h2>
+<p>논문에 명시된 한계점으로는, 기하를 고정한 채로만 색을 전파하면 눈·붓자국 같은 새로운 세부 디테일을 완전히 반영하지 못해 최종 단계에서 기하까지 다시 최적화해야 한다는 점이 있으며, 이는 추가 연산 비용을 수반한다. 또한 비디오 모델의 전파 품질은 2D 편집기의 편집 결과 품질에 의존적이라는 구조적 한계가 있다.</p>
+<h2>시사점</h2>
+<p>비디오 생성 모델의 멀티뷰 일관성 사전지식을 "편집 전파기"로 재활용함으로써, 과제별 지도학습 데이터 없이도 범용적인 3D 장면 편집이 가능함을 보여준다. 이는 3D 콘텐츠 제작에서 데이터 수집 병목을 우회하는 일반적인 전략으로, 향후 다양한 3D 편집·생성 응용에 적용될 수 있는 설계 원칙을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.36757" target="_blank" rel="noopener">huggingface.co/papers/2612.36757</a> · 2026-12-24</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

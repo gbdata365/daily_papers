@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>오로루아</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-24</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 21</span>
+    </div>
+    <h1 class="article-title">AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</h1>
+    <p class="article-title-ko">오로루아: 반성적 미세조정으로 VLM을 오픈소스 로봇 사용 에이전트로 훈련하기</p>
+    <p class="article-sub">AuroRUA는 상호 보완적인 도구 모음(harness)과 실패 턴부터 반성(reflection) 기반으로 재탐색하는 자기학습 기법(ReF²T)을 결합해, 오픈소스 비전-언어 모델(VLM)을 빠르고 범용적인 로봇 조작 에이전트로 훈련한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.31345" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.31345" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</li>
+<li><strong>저자</strong>: Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan (난양공대 S-Lab, ACE Robotics)</li>
+<li><strong>출처</strong>: arXiv:2612.31345v1 [cs.RO] (2026년 12월 18일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://auro-rua.github.io/">auro-rua.github.io</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.31345">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>AuroRUA는 상호 보완적인 도구 모음(harness)과 실패 턴부터 반성(reflection) 기반으로 재탐색하는 자기학습 기법(ReF²T)을 결합해, 오픈소스 비전-언어 모델(VLM)을 빠르고 범용적인 로봇 조작 에이전트로 훈련한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>독점 VLM은 로봇 조작에서 뛰어난 성능을 보이지만, 이에 상응하는 오픈소스 로봇 사용 에이전트를 훈련하는 방법은 아직 정립되지 않았다. 기존 연구는 고정된 상위 레벨 도구만 쓰면 학습은 쉽지만 행동의 유연성이 떨어지고, 저수준 코드 출력을 쓰면 다양성이 커서 교사 시연을 모방하기 어렵다는 딜레마가 있었다. 또한 강화학습(RL) 기반 후속 학습은 에이전트의 자유 탐색에 의존하는데, 어려운 과제일수록 성공 경험이 희소해 학습이 비효율적이다.</p>
+<h2>핵심 기여</h2>
+<p>(1) 모델 학습에 적합하도록 설계된 상호 보완적 도구 모음(harness)을 제안했다. (2) 실패 복구 경로로부터 배우는 반성 기반 자기학습 기법인 ReF²T(reflective fine-tuning)를 제안했다. (3) LIBERO-PRO, ManiSkill3, 실제 로봇 실험에서 기존 학습 기반 방법들보다 높은 성능과 5~50배 빠른 추론 속도를 동시에 달성함을 보였다.</p>
+<h2>방법론</h2>
+<p>먼저 지각(perception)과 실행(execution) 측면에서 서로 보완적인 기능을 제공하는 도구 모음을 설계한다. 지각 도구는 직접 좌표 질의, 격자/평면 피팅을 활용한 보조 질의, SAM 3·Contact-GraspNet 같은 사전학습 비전 모델의 세 단계로 구성되며, 실행 도구는 스크립트 기반 동작과 VLA(π0.5) 호출을 모두 지원한다. 교사 모델(GPT-6.1-Sol)의 시연으로 지도 미세조정(SFT)을 수행한 뒤, ReF²T 단계에서는 SFT 에이전트를 굴려 실패한 에피소드를 수집하고, 감사 에이전트(audit agent)가 시뮬레이터 상태·시간순 프레임·압축된 행동 기록을 종합해 실패의 근본 원인이 된 턴(turn)을 찾아 반성문(reflection)을 생성한다. 에이전트는 그 턴부터 반성문의 안내를 받아 재탐색하고, 성공한 재시도만 골라(반성문 자체는 입력에서 제외) 추가 학습 데이터로 사용한다. 이는 반성의 구체적 내용이 유출되지 않도록 사후 검수 과정도 포함한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>LIBERO 자산(610개 과제, 단일 Franka 팔)만으로 시뮬레이션에서 Qwen3.8-27B를 학습시켰다. 동일 분야 평가인 LIBERO-PRO에서 80.9%의 종합 성공률로 기존 학습 기반 방법(RoboRSI 61.5%, PEAR 57.5% 등)을 능가했고, 다른 시뮬레이터인 ManiSkill3에서도 53.8%로 최고 성능을 보였다. 추론 지연은 평균 3.1초로 PEAR 대비 50배 이상, RoboRSI 대비 5.8배 빠르다. 훈련 때 보지 못한 실물 로봇(AgileX Piper, 단일팔·양팔)에서도 역기구학(IK) 오류 회피, 깊이 센서 결측 대응, 양팔 충돌 회피 등 미학습 오류에 스스로 대처하며 단일팔 과제 68%, 양팔 과제(핸드오버·들기) 각 70%의 성공률을 보였다. 소거 실험은 보완 도구 모음, 실패 턴 재시작, 반성 안내 각각이 성능 향상에 기여함을 보였고, 독점 모델 대신 학습된 감사 에이전트를 써도 성능이 거의 동일했다.</p>
+<h2>한계점</h2>
+<p>시뮬레이션(LIBERO) 데이터의 다양성이 아직 제한적이며, 가벼운 출력과 도구 호출 방식이 효율적이지만 더 복잡한 코드 생성으로의 확장은 향후 과제로 남아 있다. 또한 ReF²T는 시뮬레이터의 특권적 상태 정보를 이용한 복원에 의존하므로 현재는 시뮬레이션에 더 적합하고 실제 로봇에서 직접 실행하기는 어렵다. 반복 학습을 거듭할수록 성능 향상 폭이 줄어드는 경향도 보고되었다.</p>
+<h2>시사점</h2>
+<p>상위 레벨 고정 도구와 저수준 코드 출력 사이의 절충점으로 설계된 보완적 도구 모음과, 무작위 탐색 대신 실패 지점에서 목표 지향적으로 재탐색하는 반성 기반 자기학습 방식이 결합되면, 적은 데이터로도 빠르고 일반화 가능한 오픈소스 로봇 에이전트를 만들 수 있음을 보여준다. 이는 고비용 RL 탐색에 의존하지 않고도 효율적인 로봇 학습 파이프라인을 구축하는 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.31345" target="_blank" rel="noopener">huggingface.co/papers/2612.31345</a> · 2026-12-24</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

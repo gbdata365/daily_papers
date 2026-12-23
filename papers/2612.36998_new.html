@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>루핑(Looping)을 통한 LLM 자기평가 개선</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-24</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 36</span>
+    </div>
+    <h1 class="article-title">Looping Can Improve LLM Self-Assessment</h1>
+    <p class="article-title-ko">루핑(Looping)을 통한 LLM 자기평가 개선</p>
+    <p class="article-sub">루프형(loop) LLM에서 명시적 추론(explicit reasoning)보다 반복 깊이(recurrent depth)를 늘리는 것이 모델의 자기평가(자신감 보정) 능력을 더 비용 효율적으로 개선한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.36998" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.36998" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Looping Can Improve LLM Self-Assessment</li>
+<li><strong>저자</strong>: Shiyu Ni, Minghao Tang, Sunhao Dai, Jiafeng Guo, Keping Bi (중국과학원 계산기술연구소·AI 안전 국가핵심연구실, 중국과학원대학)</li>
+<li><strong>출처</strong>: arXiv:2612.36998v1 [cs.CL] (2026년 12월 22일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음 (코드: https://github.com/ShiyuNee/LoopConf)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.36998">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>루프형(loop) LLM에서 명시적 추론(explicit reasoning)보다 반복 깊이(recurrent depth)를 늘리는 것이 모델의 자기평가(자신감 보정) 능력을 더 비용 효율적으로 개선한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LLM은 자신의 답이 맞을 확률을 잘 추정하지 못하고 대체로 과신(overconfidence)하는 경향이 있다. 명시적 사고사슬(chain-of-thought) 추론은 모델이 답을 재검토하게 해 자신감 보정에 도움이 될 수 있지만, 동시에 생성된 추론 내용 자체가 confirmation bias처럼 작용해 confidence 추정을 왜곡할 수 있다. 최근 등장한 루프형(loop) LLM(GLM-5.4, MiMiMo, Inkling 2 Mini 등)은 토큰을 더 생성하지 않고도 같은 레이어 블록을 여러 번 반복 통과시켜(implicit reasoning) 연산량을 늘릴 수 있다. 저자들은 이러한 암묵적 추론이 자기평가에 미치는 영향이 아직 충분히 연구되지 않았다는 점에 주목한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>루프형 LLM에서의 자기평가를 체계적으로 조사한 최초의 연구로, 반복 깊이 증가와 명시적 추론 노력(reasoning effort) 증가가 자신감 보정(calibration)과 구분력(discrimination)에 미치는 영향을 비교.</li>
+<li>가변 반복 깊이를 지원하는 연구용 모델(TML-d24-varloop-research, VarLoop)을 활용해 모델 크기·학습 데이터를 고정한 채 암묵적·명시적 추론을 독립적으로 통제하는 실험 설계를 제시.</li>
+<li>반복 깊이 증가가 명시적 추론 증가보다 비용 대비 자기평가 개선 효과가 크다는 것을 실증.</li>
+</ul>
+<h2>방법론</h2>
+<p>VarLoop(총 26.4B·활성 3.4B 파라미터)를 대상으로 반복 깊이 L ∈ {1, 2, 3, 5}와 추론 노력 수준(low/high/xhigh)을 조합한 12가지 설정을 비교했다. 자기평가는 답변 전 확신도를 묻는 "질의 수준(query-level)"과 답변과 함께 확신도를 묻는 "응답 수준(response-level)" 두 방식으로 측정했으며, 평가지표로는 기대보정오차(ECE, 보정도)와 AUROC(정답/오답 구분력)를 사용했다. 비교를 위해 Qwen3.6-35B-A3B, GPT-OSS-20B, GPT-OSS-120B 등 비루프형 모델에서 명시적 추론 노력을 조절한 결과도 함께 분석했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>SimpleQA, NQ, HotpotQA, HLE-K(지식 집약), GPQA, HLE-R(추론 집약) 등 6개 벤치마크에서 실험한 결과: (1) 루프형 모델도 모든 벤치마크에서 여전히 과신 상태이며, 답변 후 과신이 오히려 심해지는 경향을 보였다. (2) 반복 깊이를 늘리면 정확도가 오르고 특히 오답에 대한 확신도가 낮아져, 대부분의 벤치마크에서 보정과 구분력이 함께 개선됐다. (3) 반대로 명시적 추론 노력을 늘리면 정답·오답 모두에서 확신도가 함께 상승해 보정 개선 효과가 제한적이었다. (4) 비용 대비 효과를 비교하면, 낮은 노력에서 한 번에서 두 번 루프로 늘릴 때 디코딩 비용은 8.6%만 증가하면서 보정 오차는 6.3%p 줄어, 반복 계산에 추가 연산을 배분하는 것이 명시적 추론을 늘리는 것보다 전반적으로 더 비용 효율적이었다.</p>
+<h2>한계점</h2>
+<p>비용 추정은 출력 토큰 수와 레이어 통과 횟수를 곱한 근사치로, 실제 하드웨어 지연시간(latency)이나 prefill 비용은 반영하지 않았다. 또한 연구 대상 루프형 모델이 VarLoop라는 연구용 변형 모델 하나에 집중되어 있어, 다른 아키텍처의 루프형 모델에 결과가 어느 정도까지 일반화될지는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>추론 시점 연산을 어떻게 배분하느냐가 단순히 정확도뿐 아니라 모델이 자신의 한계를 얼마나 잘 인식하는지에도 큰 영향을 미친다는 점을 보여준다. 신뢰할 수 있는 확신도 추정이 필요한 응용에서는 명시적 사고사슬을 늘리기보다 반복(루프) 깊이를 늘리는 쪽이 더 효율적인 선택일 수 있음을 시사하며, 두 방식이 일부 과제에서는 상호 보완적일 수 있다는 점도 확인했다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.36998" target="_blank" rel="noopener">huggingface.co/papers/2612.36998</a> · 2026-12-24</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

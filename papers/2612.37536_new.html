@@ -1,0 +1,110 @@
+<meta charset="UTF-8">
+<title>무엇을 기억할지 학습하기</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-25</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 164</span>
+    </div>
+    <h1 class="article-title">Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</h1>
+    <p class="article-title-ko">무엇을 기억할지 학습하기: 장기 AI 에이전트를 위한 전용 기억 작성자</p>
+    <p class="article-sub">범용 LLM에 프롬프트만 주는 방식으로는 장기 기억 시스템의 "무엇을 기억할지" 결정을 안정적으로 수행할 수 없다는 문제의식에서, 품질과 효율성을 조절 가능한 전용 기억-작성(writer) 모델 MemoraX-Text-Writer-1.0(MemoraX W1)을 Qwen3.5-9B 기반으로 학습시켰다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.37536" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.37536" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</li>
+<li><strong>저자</strong>: Heng You, Jinyi Liu, Haoran Li 외 MemoraX AI Team 소속 연구진</li>
+<li><strong>출처</strong>: arXiv:2612.37536v1 [cs.AI] (2026년 12월 22일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://www.memoraxai.com/">memoraxai.com</a>, 코드: <a href="https://github.com/memorax-ai">github.com/memorax-ai</a>, 모델: <a href="https://huggingface.co/memoraxai">huggingface.co/memoraxai</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.37536">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>범용 LLM에 프롬프트만 주는 방식으로는 장기 기억 시스템의 "무엇을 기억할지" 결정을 안정적으로 수행할 수 없다는 문제의식에서, 품질과 효율성을 조절 가능한 전용 기억-작성(writer) 모델 MemoraX-Text-Writer-1.0(MemoraX W1)을 Qwen3.5-9B 기반으로 학습시켰다.</p>
+<h2>배경 및 문제의식</h2>
+<p>장기 기억 기반 에이전트는 보통 기억 작성자(writer)와 검색자(retriever), 답변 모델로 구성되며, writer가 상호작용 이력에서 무엇을 장기 저장할지 결정하는 역할을 맡는다. 그러나 정보를 빠짐없이 저장하려 하면 저장 비용과 검색 간섭이 커지고, 반대로 지나치게 압축하면 중요한 정보가 유실되어 하위 구성 요소가 이를 복원할 수 없다. 또한 writer의 성능은 전체 파이프라인(검색·답변·채점)을 통해서만 관찰되기 때문에, writer 자체의 기여도를 분리해 평가하기 어렵다는 두 번째 난점이 있다. 저자들은 "품질-효율의 조절 가능한 지점을 제공하면서 하위 작업에 대한 유용성을 유지하는 전용 writer를 어떻게 학습·평가할 것인가"를 연구 질문으로 설정한다.</p>
+<h2>핵심 기여</h2>
+<p>1) bucket_type, subject_key, predicate_key, text, source_ids의 다섯 필드로 구성된 통일된 기억 작성 프로토콜과, 이를 학습하는 전용 모델 MemoraX W1(Quality Writer, Efficient Writer 두 체크포인트) 제안.
+2) 콘텐츠 기반 다중 경로 데이터 파이프라인과, 지도학습(SFT) 이후 두 단계의 순차적 GRPO 강화학습(품질 중심 → 효율 중심)으로 이어지는 2단계 학습 절차 구축.
+3) writer만을 독립적으로 비교할 수 있도록 검색자·답변 모델·판정자를 고정하는 평가 프레임워크 EvalFramework와, 31개 소스·7개 능력군을 포괄하는 비공개 벤치마크 MemoraX-MemBench를 구축.
+4) 방향성 선호 최적화(directional DPO)와 이중 교사 오프라인 증류를 결합해, 하나의 모델이 시스템 프롬프트만으로 Quality/Efficient 두 모드를 전환할 수 있음을 탐색적으로 확인.</p>
+<h2>방법론</h2>
+<p>먼저 금융, 의료, 동반자 대화, 업무, 소설 등 다양한 출처의 데이터를 표준화·선별·분할하여 "이전 맥락+현재 발화" 형태의 맥락 창(context window)과 다섯 필드 기억 타깃을 짝지은 SFT 데이터를 구성한다(정보가 없을 때는 빈 타깃도 포함해 "쓰지 않아야 할 때"도 학습). 이 데이터로 Qwen3.5-9B를 전체 파라미터 SFT하여 SFT 모델을 얻은 뒤, 동일한 보상 함수(하위 QA 성능 + 출력 길이 패널티)를 사용하는 GRPO 강화학습을 두 단계로 순차 적용한다: 1단계는 QA 성능에 비중을 두어 Quality Writer를, 2단계는 Quality Writer에서 이어받아 길이 패널티에 비중을 두어 Efficient Writer를 얻는다. 평가 시에는 EvalFramework가 writer → 검색 → 답변 생성 → 판정의 4단계 파이프라인에서 검색자·답변 모델·판정자를 고정한 채 writer 교체만으로 시스템 성능을 비교한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>LoCoMo, LoCoMo-Refined, PersonaMem-32K, PersonaMem-v2-32K, Travel, Shop, ScriptMem, BEAM-1M 등 8개 공개 벤치마크와 비공개 MemoraX-MemBench에서 MemOS, EverMemOS, Supermemory, Mem0, Hy-Memory, OpenBear AI 등 기존 기억 시스템 및 미세조정 전 베이스 모델과 비교했다. 8개 공개 벤치마크 전체에서 최고 점수는 항상 Quality Writer 또는 Efficient Writer 기반 시스템이 달성했으며(Quality Writer가 6개 벤치마크, Efficient Writer가 Travel·Shop 2개 벤치마크에서 1위), 내부 모니터링 세트 기준 Efficient Writer는 Quality Writer 대비 직렬화된 기억 토큰 수를 52.1% 줄이면서 평균 오프라인 QA 점수는 3.13점 하락에 그쳐, 품질-효율 간 조절 가능한 트레이드오프를 보였다. 품질-효율 통합 모델 실험에서도 방향성 DPO + 이중 교사 증류를 거친 단일 모델이 시스템 프롬프트로 두 모드를 전환할 수 있음을 확인했다.</p>
+<h2>한계점</h2>
+<p>논문은 품질-효율 통합 모델 실험을 "오프라인 탐색"이자 "향후 배포 통합을 위한 별도 방향"으로 명시하며, 이 통합 접근을 주력 2-모델(Quality/Efficient Writer) 학습·평가 결과와 분리해서 보고한다. 또한 MemoryHarness Lite라는 경량 Add/Search 하네스로 writer를 평가했을 뿐 완전한 운영용 MemoraX 시스템으로 평가한 것은 아니라는 점, 그리고 writer의 add-only 쓰기 방식이 기존 기억의 중복 제거나 버전 관리를 수행하지 않는다는 점이 설계상의 범위로 명시되어 있다. 그 외 세부 한계는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>이 연구는 장기 기억 시스템에서 "무엇을 기록할지 결정하는" writer 역할을 범용 LLM의 부수적 기능이 아니라 독립적으로 학습·평가 가능한 전용 구성 요소로 분리해낼 수 있음을 보여준다. 하위 구성 요소를 고정한 통제된 평가 설계는 메모리 시스템 연구에서 재현 가능한 성능 비교의 기준을 제시하며, 품질과 효율성을 명시적으로 조절할 수 있는 모델은 저장 비용에 민감한 실제 서비스 환경에 배치할 때 실용적 이점을 가질 것으로 보인다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.37536" target="_blank" rel="noopener">huggingface.co/papers/2612.37536</a> · 2026-12-25</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

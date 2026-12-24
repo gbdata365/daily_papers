@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>에이전트비너스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-25</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 53</span>
+    </div>
+    <h1 class="article-title">Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</h1>
+    <p class="article-title-ko">에이전트비너스: 효율적 에이전틱 지능에서 능력-안전 프런티어 발전시키기</p>
+    <p class="article-sub">Ant Group이 공개한 Agent-Venus는 125B(활성 6B)·35B(활성 3B) 두 가지 규모의 MoE(Mixture-of-Experts) 에이전트 모델로, "능력-안전 프런티어"를 함께 끌어올려 안전성 강화로 인한 성능 저하("safety tax") 없이 더 강력하면서도 더 안전한 에이전트를 만드는 것을 목표로 한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.39625" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.39625" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Agent-Venus: Advancing the Capability–Safety Frontier in Efficient Agentic Intelligence</li>
+<li><strong>저자</strong>: Venus Team, Ant Group</li>
+<li><strong>출처</strong>: arXiv:2612.39625v1 [cs.AI] (2026년 12월 23일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/inclusionAI/Agent-Venus">GitHub - inclusionAI/Agent-Venus</a>, <a href="https://huggingface.co/collections/inclusionAI/agent-venus">HuggingFace 모델 컬렉션</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.39625">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>Ant Group이 공개한 Agent-Venus는 125B(활성 6B)·35B(활성 3B) 두 가지 규모의 MoE(Mixture-of-Experts) 에이전트 모델로, "능력-안전 프런티어"를 함께 끌어올려 안전성 강화로 인한 성능 저하("safety tax") 없이 더 강력하면서도 더 안전한 에이전트를 만드는 것을 목표로 한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>LLM 기반 에이전트는 도구 호출, 셸 명령 실행, 웹·데스크톱 조작 등 장기적(long-horizon) 작업을 실제 환경에서 수행하는 방향으로 발전하고 있다. 그러나 능력이 강할수록 안전이 보장되는 것은 아니며, 신뢰할 수 없는 관찰 정보나 오염된 도구 메타데이터, 위험한 서드파티 스킬, 미승인 상태 변경 등에 취약할 수 있다. 반대로 안전성 정렬(safety alignment)을 과도하게 적용하면 정상 요청까지 거부(over-refusal)하거나 작업을 조기 종료하는 등 능력 저하라는 "안전세(safety tax)"가 발생한다. 저자들은 이 두 축이 최종 결과물이 아니라 상호작용 환경 내부의 과정(process) 수준 의사결정에 좌우된다는 점에서 문제가 어렵다고 지적한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>삼중 엔진 재귀적 자기개선(Tri-Engine RSI)</strong>: 반복되는 실패(recurring failures)와 비용이 큰 성공(costly successes)이라는 두 신호를 활용해 Environment Engine(검증 가능한 적응형 과제), Harness Engine(상호작용 스캐폴딩·재사용 스킬 최적화), Curation Engine(과정 감사·행동 단위 손실 마스킹·효율 기반 선택)을 공진화시키는 피드백 제어 루프.</li>
+<li><strong>공유 환경 기반 내재적 안전성 구축</strong>: 동일한 실행 가능 환경 위에서 의도(intent)·증거(evidence)·권한(permission) 세 축의 "통일된 안전 역량 분류체계(Unified Safety Capability Taxonomy)"를 따라 반사실적(counterfactual) 과제 변형을 만들고, 이를 "보정된 안전 정책(Calibrated Safe Policy)"에 매핑한다.</li>
+<li><strong>3단계 점진적 사후학습(post-training) 레시피</strong>: Mid-Training(조기 안전 노출 포함 교차 도메인 주입) → Supervised Fine-Tuning(턴 단위 손실 마스킹) → Safety Annealing(안전:재현 토큰 비율 1:15의 압축 안전 전용 단계)으로 능력·효율·안전을 통합.</li>
+</ol>
+<h2>방법론</h2>
+<p>Agent-Venus는 도구 사용 및 스킬 수행, 터미널·파일 조작, 브라우저 사용·웹 검색, 컴퓨터 사용의 4개 에이전틱 도메인에서 능력과 안전을 동시에 학습한다. 과제는 W=(Q, E, V) 형태로 정의되며(Q=사용자 요청, E=초기 상태 및 가능한 상호작용, V=결과 검증), 세 엔진이 이 정의를 중심으로 협력한다. 안전 데이터 구축에서는 동일한 과제에서 의도·증거·권한 중 하나를 바꾼 "매칭된(matched)" 반사실적 변형(클린/위험/승인됨)을 만들어, 에이전트가 승인된 작업은 완수하면서도 미승인 작업은 거부하도록 학습시킨다. 또한 궤적 수집 시 과정 감사를 통해 겉보기엔 성공한 궤적이라도 절차적 오류(예: 보호된 레코드를 비활성화했다가 복구)를 걸러내고, 실패한 호출이라도 후속 복구에 유용한 경우(유효한 탐색적 행동)는 맥락으로 유지하되 학습 대상에서는 제외하는 행동 단위 마스킹을 적용한다. 인프라 측면에서는 256K 멀티모달 컨텍스트를 처리하기 위해 TorchTurbo와 자체 "Venus Kernels"를 통해 메모리 효율적 샤딩, 선택적 활성화 관리, 교차 샤드 멀티토큰 예측 등을 적용해 국산 AI 가속기 기반 슈퍼팟에서 학습을 수행했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>20개 능력 벤치마크, 10개 에이전틱 행동 안전 벤치마크 묶음, 그리고 자체 재현한 Artificial Analysis(AA) Safety Index v1 프로토콜로 평가했다. Agent-Venus-125BA6B는 활성 파라미터 6B만으로 20개 중 18개 벤치마크에서 평가된 모든 베이스라인(DeepSeek-V4.1-Flash 552B, GLM-5.3-Flash 320B, Hy4-Flash 220B 등 훨씬 큰 모델 포함)을 능가했으며, 16개 매칭-하네스 벤치마크 중 12개에서 생성 토큰을 최대 61.7%까지 절감했다. Agent-Venus-35BA3B(활성 3B)도 GLM-5.3-Flash와 Hy4-Flash를 평균적으로 앞섰다. 안전 측면에서는 두 모델 모두 10개 행동 안전 벤치마크 평균에서 모든 베이스라인을 앞섰고, 높은 작업 유용성(task utility)을 유지하면서 백본 대비 AA Safety Index v1에서 각각 +17.0, +15.5점 향상되어 평가된 모든 오픈 웨이트 모델 중 선두를 기록했다.</p>
+<h2>한계점</h2>
+<p>논문은 안전 데이터 구축과 검증, 그리고 256K 컨텍스트 학습 인프라 등에 상당한 엔지니어링 투자가 필요함을 보여주는데, 이는 재현이나 확장에 높은 비용이 든다는 것을 시사한다. 또한 안전성 평가가 자체적으로 재현한 AA Safety Index 프로토콜에 기반하고 있어, 공식 벤치마크와의 완전한 일치 여부나 외부 독립 검증 결과는 논문에 명시되지 않음. 실제 배포 환경에서의 장기적 안전성(예: 새로운 유형의 공격이나 미지의 위험 시나리오에 대한 일반화)에 대한 논의는 제한적이다.</p>
+<h2>시사점</h2>
+<p>이 연구는 "안전하게 만들수록 능력이 떨어진다"는 통념에 맞서, 동일한 실행 가능 환경과 데이터 파이프라인을 공유함으로써 능력과 안전을 상충 관계가 아닌 공진화 관계로 설계할 수 있음을 보여준다. 특히 비교적 작은 활성 파라미터(3B~6B)로도 훨씬 큰 모델을 능가하는 성능과 안전성을 동시에 달성했다는 점은, 향후 에이전트 모델 개발에서 효율성과 안전성을 분리된 목표가 아니라 통합된 학습 목표로 다루는 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.39625" target="_blank" rel="noopener">huggingface.co/papers/2612.39625</a> · 2026-12-25</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

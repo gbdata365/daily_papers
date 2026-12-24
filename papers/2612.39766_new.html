@@ -1,0 +1,109 @@
+<meta charset="UTF-8">
+<title>웹사이트벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-25</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 192</span>
+    </div>
+    <h1 class="article-title">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</h1>
+    <p class="article-title-ko">웹사이트벤치: AI 에이전트는 브라우저 탐색만으로 웹사이트를 재구축할 수 있는가?</p>
+    <p class="article-sub">AI 에이전트가 소스코드 없이 브라우저 탐색만으로 실제 웹사이트의 동작을 추론하고 이를 그대로 재구축할 수 있는지 평가하는 벤치마크로, 최상위 모델조차 전체 테스트의 4분의 3가량을 통과하지 못할 만큼 "탐색해서 이해하고 구현하는" 능력의 한계를 드러낸다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.39766" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.39766" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</li>
+<li><strong>저자</strong>: Yuxuan Zhang 외 다수 (University of British Columbia, University of Waterloo, Carnegie Mellon University, Google 등 다수 기관 공동 연구, Core Contributor 다수 및 교신저자 다수 포함)</li>
+<li><strong>출처</strong>: arXiv:2612.39766v1 [cs.CL] (2026년 12월 23일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://website-bench.com">website-bench.com</a>, 코드: <a href="https://github.com/TIGER-AI-Lab/WebsiteBench">TIGER-AI-Lab/WebsiteBench</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.39766">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>AI 에이전트가 소스코드 없이 브라우저 탐색만으로 실제 웹사이트의 동작을 추론하고 이를 그대로 재구축할 수 있는지 평가하는 벤치마크로, 최상위 모델조차 전체 테스트의 4분의 3가량을 통과하지 못할 만큼 "탐색해서 이해하고 구현하는" 능력의 한계를 드러낸다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 웹 에이전트 벤치마크는 이미 존재하는 사이트에서 특정 작업(예: 티켓 예매)을 완수하는지만 평가하고, 웹사이트 생성 벤치마크는 스크린샷·명세서 등 완성된 입력을 처음부터 제공한다. 그러나 실제 웹사이트는 로그인 상태, 사전 조건, 페이지 간 연동 등 숨겨진 동작을 내포하고 있어, 정적인 화면만으로는 그 동작 규칙을 알 수 없다. 저자들은 "에이전트가 상호작용을 통해 낯선 환경을 학습하고 이를 재현할 수 있는가"라는 근본적 질문을 제기하며, 능동적 탐색과 구현 재현 능력을 동시에 요구하는 새로운 과제 설정이 필요하다고 본다.</p>
+<h2>핵심 기여</h2>
+<p>1) 9개 카테고리에 걸친 70개의 풀스택 웹사이트 재구축 과제로 구성된 WebsiteBench(웹사이트벤치)를 제안. 에이전트는 16시간 동안 브라우저로만 참조 사이트를 탐색하고 소스코드 없이 오프라인 복제본을 구축해야 한다.
+2) HTTP 요청(Request), 종단 간 브라우저 워크플로(Browser), 재시작 후 지속성 등 시스템 수준(System) 검증을 포함하는 46,916개의 숨겨진 테스트로 구성된 다단계 평가 프로토콜을 구축.
+3) 8개 프런티어 모델에 대한 실증 평가와 궤적(trajectory) 분석을 통해 미흡한 탐색, 관찰-구현 간 괴리, 조기 종료라는 세 가지 실패 양상을 규명.</p>
+<h2>방법론</h2>
+<p>각 과제는 세 단계로 분리된다. (a) 전문가가 기존 서비스(아마존, 이벤트브라이트 등)를 모사한 로컬 참조 웹사이트와 정답 솔루션, 숨겨진 검증기를 제작·상호 검토하여 패키징하고, (b) 에이전트 컨테이너에서는 제한된 브라우저 게이트웨이로만 참조 사이트에 접근(HTML/JS/CSS/API 응답은 차단)하면서 별도 작업 공간에 자체 프런트엔드·백엔드를 구현하고 자체 테스트로 검증하며, (c) 평가 컨테이너는 제출된 소스를 오프라인으로 빌드해 네트워크 차단 상태에서 숨겨진 테스트를 실행한다. 점수는 기능적 성공 여부와 시각적 유사도(SSIM 기준 0.99 이상) 체크포인트를 모두 통과해야 만점을 주는 방식으로 계산된다. Claude Opus 5.5, GPT-6.1 Sol, Claude Opus 5, Grok 4.6 등 상용 모델 4종과 GLM-5.3-Flash, DeepSeek-V4.1-Flash, Kimi K3, Qwen3.8-Max 등 오픈소스 모델 4종, 총 8개 모델을 Harbor 프레임워크 상에서 동일 조건으로 평가했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>전체 테스트 통과율은 7.3%(Qwen3.8-Max)에서 26.1%(Claude Opus 5.5)에 그쳤다. 개별 페이지 응답(Request) 통과율은 최고 71.2%에 달했지만, 다단계 상호작용과 상태 지속성을 요구하는 Browser 테스트는 최고 모델조차 21.8%에 머물렀다. 궤적 분석 결과, 모든 모델이 상태 변화가 있는 워크플로(8.8~36.5%)를 읽기 전용 탐색(33.8~52.9%)보다 훨씬 적게 완료했으며, 참조 사이트에서 실제로 상호작용한 상태 기반 워크플로의 89.7%가 제출물에서 재현되지 않았다. 또한 대부분의 모델이 16시간 예산의 절반도 쓰지 않고 스스로 작업을 종료했다. 인간의 탐색 기록(trace)을 제공한 보조 실험에서는 Grok 4.6의 평균 점수가 2.8%에서 9.8%로 상승했으나, 여전히 숨겨진 로직 재현 자체는 해결되지 않은 병목으로 남았다. 토큰·비용 사용량과 성능 사이에는 뚜렷한 수익 체감이 관찰되었으며, 오픈소스 모델 중 일부(GLM-5.3-Flash, DeepSeek-V4.1-Flash)는 비용 대비 성능에서 파레토 효율적인 지점을 형성했다.</p>
+<h2>한계점</h2>
+<p>논문에 명시된 한계로는, 평가 대상이 9개 카테고리의 특정 웹 서비스 유형에 한정되어 있어 결과가 모든 웹 애플리케이션 영역으로 일반화되는지는 추가 검증이 필요하다는 점, 그리고 인간 탐색 기록 보조 실험이 18개 사이트의 제한된 부분집합에서만 수행되었다는 점을 들 수 있다. 그 외 세부 한계는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>이 연구는 AI 에이전트의 '이해'가 겉핥기식 화면 탐색에 그치는 경우가 많고, 관찰한 행동을 실제 동작 가능한 코드로 번역하는 능력이 근본적으로 부족함을 정량적으로 보여준다. 이는 향후 에이전트가 레거시 시스템 이해, 리버스 엔지니어링, 또는 명세 없는 소프트웨어 재구축과 같은 실무 과제를 수행하려면, 단순한 코드 생성 능력을 넘어 능동적 탐색 전략과 발견-구현 간극을 줄이는 메커니즘(명시적 완료 검증 등)이 함께 설계되어야 함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.39766" target="_blank" rel="noopener">huggingface.co/papers/2612.39766</a> · 2026-12-25</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

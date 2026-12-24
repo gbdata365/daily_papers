@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>집중된 그래디언트가 망각을 증폭시킨다</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-25</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 60</span>
+    </div>
+    <h1 class="article-title">Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</h1>
+    <p class="article-title-ko">집중된 그래디언트가 망각을 증폭시킨다: 연속 멀티모달 학습을 위한 지배적 방향 투영</p>
+    <p class="article-sub">LoRA 기반 멀티모달 연속학습(continual learning)에서 망각(forgetting)을 증폭시키는 원인이 "업데이트가 소수 파라미터에 집중되는 현상"에 있음을 밝히고, 최근 그래디언트 스트림만으로 이 집중된 방향을 탐지·억제하는 과거 데이터 불필요 기법인 DiGPro(Dominant-direction Gradient Projection)를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.32044" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.32044" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</li>
+<li><strong>저자</strong>: Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai 등 (Amap Alibaba, University of Tübingen, University of New South Wales, CSIRO)</li>
+<li><strong>출처</strong>: arXiv:2612.32044v1 [cs.AI] (2026년 12월 19일, NeurIPS 2026 게재)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/AMAP-ML/DiGPro">https://github.com/AMAP-ML/DiGPro</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.32044">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>LoRA 기반 멀티모달 연속학습(continual learning)에서 망각(forgetting)을 증폭시키는 원인이 "업데이트가 소수 파라미터에 집중되는 현상"에 있음을 밝히고, 최근 그래디언트 스트림만으로 이 집중된 방향을 탐지·억제하는 과거 데이터 불필요 기법인 DiGPro(Dominant-direction Gradient Projection)를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>멀티모달 대규모 언어모델(MLLM)을 LoRA로 순차적 과제에 맞춰 미세조정하면, 파라미터 수가 적음에도 불구하고 치명적 망각(catastrophic forgetting)이 여전히 심각하게 발생한다. 저자들은 2차 테일러 근사를 통해 이전 과제 손실의 증가량이 "이전 과제의 파라미터 민감도(Fisher 정보)"와 "새 과제의 파라미터 변화량 제곱"의 곱으로 결정됨을 보이고, 8개 과제(오디오·이미지·비디오)에 대한 분석을 통해 두 가지 패턴을 발견한다. 첫째, 민감도가 높은 파라미터들은 과제 간에 우연 이상으로 크게 공유된다. 둘째, 같은 민감 파라미터를 공유하더라도 과제마다 업데이트를 분산시키는 정도(Fisher 유효 랭크)가 5배 이상 차이 나며, 일부 과제는 업데이트를 소수의 파라미터에 집중시킨다. 이 집중이 공유된 민감 파라미터 위에서 일어날 때 망각이 크게 증폭된다는 것이 핵심 문제의식이다.</p>
+<h2>핵심 기여</h2>
+<p>(1) LoRA 기반 멀티모달 연속 지시학습(instruction tuning)에서 망각이 "공유된 고민감도 파라미터"와 "집중된 업데이트"의 결합으로 증폭됨을 실증적으로 규명했다. (2) 이러한 집중 현상이 개별 과제의 Fisher 정보를 계산하지 않고도 최근 그래디언트들의 지배적 방향(dominant direction)에서 탐지될 수 있음을 수학적으로(명제 1) 그리고 실험적으로 보였다. (3) 과거 과제의 데이터나 저장된 부분공간 없이, 현재의 그래디언트 히스토리만으로 반복되는 지배적 방향을 탐지·억제하는 DiGPro를 제안하고 교차 모달 벤치마크와 MLLM-DCL 벤치마크에서 효과를 입증했다.</p>
+<h2>방법론</h2>
+<p>DiGPro는 최근 K개의 정규화된 그래디언트 방향을 담는 작은 링 버퍼(ring buffer)를 유지하고, 그 그램 행렬(Gram matrix)을 증분적으로(O(Kd) 비용) 갱신한다. 이 K×K 그램 행렬을 고유분해(eigendecomposition)하여 누적 고유값 에너지가 임계값 η를 넘는 최소 랭크 k를 적응적으로 선택함으로써 지배적 부분공간(dominant subspace) U를 추출한다. 매 최적화 단계에서 현재 그래디언트를 U에 대한 평행 성분과 직교 성분으로 분해하고, 평행 성분이 전체 에너지에서 차지하는 비율(겹침 비율 α)만큼 평행 성분을 감쇠시키되 직교 성분은 그대로 통과시킨다. 이로써 집중 단계에서는 강하게, 분산 단계에서는 약하게 개입하는 자기조정(self-calibrating) 특성을 가진다. 또한 저자들은 이 투영 연산이 그래디언트 노름을 절대 증가시키지 않고 원래 하강 방향과 항상 예각을 이룬다는 보수성(conservatism)을 수학적으로 증명한다(명제 2).</p>
+<h2>실험 설정 및 결과</h2>
+<p>Llama-3.1-8B 백본에 CLIP(비전), BEATs(오디오), Q-Former(프로젝터)를 결합한 모델로 8개 과제(오디오·이미지·비디오, 3가지 과제 순서)로 구성된 교차 모달 연속학습 벤치마크, 그리고 LLaVA-1.5-7B 기반의 MLLM-DCL 벤치마크(Sensing→Medical→Driving→Science→Finance)에서 평가했다. DiGPro는 A-GEM, GPM, TRGP, BiLoRA, KeepLoRA 등 기존 그래디언트 투영·LoRA 특화 기법들과 비교해 평균 망각(AvgFgt)을 일관되게 낮추면서도(예: Order I에서 38.80%→22.78%) 정확도·CIDEr 지표에서도 경쟁력 있는 성능을 유지했다. MLLM-DCL 벤치마크에서는 최고 평균 정확도(65.34%)와 최저 평균 망각(2.27%)을 동시에 달성했다. 연산 오버헤드는 LoRA-FT 대비 메모리 2.4%, 학습 시간 8.6% 증가에 그쳐, 과거 과제 그래디언트를 저장하는 기존 투영법(1.9~6.6배 시간 증가) 대비 훨씬 효율적이었다. 메커니즘 검증 실험에서는 DiGPro 적용 시 파라미터 수준에서 과제 간 공유되는 민감 파라미터가 줄고(상위 20% 기준 공유 파라미터 13.6% 감소), 그래디언트가 지배적 부분공간에 머무르는 비율(α)도 낮아짐을 확인해, 억제 메커니즘이 의도대로 작동함을 입증했다.</p>
+<h2>한계점</h2>
+<p>저자들이 직접 명시한 한계로는 (1) 7B~8B 규모 백본에서만 검증했으며 70B 등 더 큰 모델에서 지배적 부분공간 가정이 유지되는지는 확인되지 않았다는 점, (2) LoRA의 저랭크 행렬 구조(A/B 분해)를 활용하지 않고 평탄화된(flattened) 그래디언트에 대해서만 작동하여 고차원 설정에서 효율이 떨어질 수 있다는 점, (3) LoRA 외의 파라미터 효율적 기법이나 전체 미세조정(full fine-tuning)으로의 확장은 향후 과제로 남겨두었다는 점이 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 "파라미터 공유"라는 기존의 망각 설명을 넘어 "업데이트의 집중도"라는 새로운 축을 제시함으로써, 연속학습 분야에서 망각의 원인을 보다 세밀하게 이해하는 데 기여한다. 특히 과거 데이터나 저장된 부분공간 없이 현재 그래디언트 스트림만으로 간섭을 탐지·완화할 수 있다는 점은 프라이버시나 저장 비용 제약이 있는 실제 연속학습 응용(예: 지속적으로 업데이트되는 멀티모달 비서 모델)에 실용적 가치가 크다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.32044" target="_blank" rel="noopener">huggingface.co/papers/2612.32044</a> · 2026-12-25</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

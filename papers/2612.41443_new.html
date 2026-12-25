@@ -1,0 +1,119 @@
+<meta charset="UTF-8">
+<title>픽스렌더러</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-26</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 24</span>
+    </div>
+    <h1 class="article-title">PixRenderer: VAE-Free Streaming Generative Reference Rendering</h1>
+    <p class="article-title-ko">픽스렌더러: VAE 없이 동작하는 스트리밍 생성형 레퍼런스 렌더링</p>
+    <p class="article-sub">게임 엔진이나 시뮬레이터가 만든 거친 구조적 참조(depth map, 박스, 와이어프레임 등)를 사실적인 720p 비디오로 바꾸는 과정에서, 추론 시 3D VAE를 아예 제거해 속도는 두 배, 메모리는 절반 수준으로 줄이면서도 품질과 제어력은 유지하는 5B 규모의 스트리밍 생성 레퍼런스 렌더러를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.41443" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.41443" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: PixRenderer: VAE-Free Streaming Generative Reference Rendering</li>
+<li><strong>저자</strong>: Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, Junchao Huang, Lutao Jiang, Yuchao Gu, Xin Wang, Mike Zheng Shou (NUS, LIGHTSPEED, CUHK(SZ), SLAI, HKUST(GZ) 소속)</li>
+<li><strong>출처</strong>: arXiv:2612.41443v1 [cs.CV] (2026년 12월 24일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://enderfga.cn/PixRenderer">enderfga.cn/PixRenderer</a> (GitHub: github.com/Enderfga/PixRenderer, 가중치: huggingface.co/Enderfga/PixRenderer)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.41443">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>게임 엔진이나 시뮬레이터가 만든 거친 구조적 참조(depth map, 박스, 와이어프레임 등)를 사실적인 720p 비디오로 바꾸는 과정에서, 추론 시 3D VAE를 아예 제거해 속도는 두 배, 메모리는 절반 수준으로 줄이면서도 품질과 제어력은 유지하는 5B 규모의 스트리밍 생성 레퍼런스 렌더러를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 비디오 생성은 자유로운 합성에서 벗어나, 게임 엔진·시뮬레이터·코딩 에이전트가 장면의 동역학을 결정하고 비디오 모델이 이를 사실적인 영상으로 렌더링하는 "생성적 레퍼런스 렌더링" 방향으로 이동하고 있다. 이런 인터랙티브 렌더러에는 두 가지 핵심 요구사항이 있다: (1) 실시간성을 위한 낮은 응답 지연과 낮은 단일 GPU 메모리 사용량, (2) 픽셀 단위로 정확한 depth map부터 거친 그레이박스·색상 있는 의미 분할 마스크까지 다양한 수준의 구조적 입력을 유연한 강도로 따라갈 수 있는 제어 가능성이다.</p>
+<p>그러나 기존 렌더러들은 디퓨전 백본의 입력과 출력 양쪽에 무거운 3D VAE를 두고 있어 두 요구사항 모두에서 한계를 보인다. 입력 측에서는 구조적 비디오를 3D VAE로 인코딩하는 과정이 지연을 키우고, 임의의 마스크·박스 색상이 렌더링된 영상에 그대로 새어 들어가는 "색상 누출" 문제를 일으킨다. 또한 기존의 in-context 방식 렌더러들은 매 디노이징 스텝마다 구조 토큰을 다시 처리하고 하나의 고정된 추종 강도만 지원해, 거친 박스 입력이 캐릭터 형태를 왜곡시키기도 한다. 출력 측에서는 소수 스텝으로 증류(distillation)된 이후에는 3D VAE 디코딩이 전체 실행 시간과 메모리의 주된 병목이 된다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>추론 시 3D VAE를 전혀 쓰지 않는 5B 규모의 인과적(causal) 생성 레퍼런스 렌더러 PixRenderer를 제시하여, 동일 백본·데이터·증류 과정을 공유하는 3D-VAE 버전 대비 단일 GPU 스트리밍 속도를 2배로, 최대 메모리 사용량을 절반 가까이 줄였다.</li>
+<li>입력 VAE 지연을 없애고 참조 색상 누출을 억제하며, 추론 시점에도 추종 강도(adherence strength)를 조절할 수 있는 "VAE-Free In-Context Structure Conditioning"을 제안했다.</li>
+<li>고정된 백본의 은닉 상태(hidden state)를 2D 컨볼루션으로 직접 픽셀로 변환하는 "Feature-Coupled Streaming Decoder"를 설계하여, 3D-VAE 디코더 대비 720p 영상 생성을 25.7배 빠르게 하며 오프라인 4K 업스케일링에도 확장 적용했다.</li>
+<li>폭넓은 평가를 통해 동급 규모의 스트리밍 베이스라인들을 능가하고, 33B 규모의 스트리밍 렌더러와도 인터랙티브 롤아웃 성능에서 대등하며, 두 대의 워크스테이션 GPU에서 실시간(25.65 FPS)으로 동작함을 보였다.</li>
+</ul>
+<h2>방법론</h2>
+<p>PixRenderer는 사전학습된 Wan2.2-TI2V-5B 디퓨전 트랜스포머를 기반으로 하며, 카메라에 정렬된 구조적 참조 비디오 S, 선택적 외형 이미지 I, 텍스트 프롬프트 c, 사용자가 설정하는 추종 강도 α(0.25~1 범위)를 입력받아 청크(chunk) 단위로 720p 영상을 생성한다.</p>
+<p><strong>VAE-Free In-Context Structure Conditioning (입력 측)</strong>: 3D VAE 대신 약 5.47M 파라미터의 경량 인과적 컨볼루션 인코더가 구조적 참조를 직접 잠재 표현으로 변환한다. 학습 시 RGB 채널을 무작위로 회전시키는 "색상 증강(random colour augmentation)"을 적용해, 인코더가 색상이 아닌 기하학적 경계(엣지)만 학습하도록 유도함으로써 색상 누출을 방지한다. 또한 구조 잠재값 zS에 가우시안 노이즈를 섞어 연속적인 강도 α로 완화(relax)하는 수식을 도입해, α=1이면 엄격하게 구조를 따르고 α가 낮아질수록 느슨하게 따르도록 테스트 시점에 조절할 수 있게 했다. 외형 이미지는 경량 2D 인코더로 한 번만 인코딩하고, 구조·외형 토큰과 타깃 비디오 토큰을 하나의 시퀀스로 합쳐 프레임 정렬된 EchoRoPE로 정렬한다. 구조·외형 토큰은 타깃 토큰에 의존하지 않으므로, 키·값을 청크당 한 번만 계산해 캐싱(One-Pass KV Cache)하고 네 번의 디노이징 스텝 동안 재사용해 연산을 절감한다.</p>
+<p><strong>Feature-Coupled Streaming Decoder (출력 측)</strong>: 4스텝으로 증류된 모델에서는 3D VAE 디코딩이 디노이징 전체보다 느려지고 메모리도 가장 많이 차지한다. 이를 해결하기 위해 백본을 완전히 고정(frozen)한 채, 마지막 디노이징 스텝에서 출력 투영 직전의 고차원 은닉 상태(slast)를 그대로 읽어 들이는 약 26.7M 파라미터의 2D 컨볼루션 업샘플링 디코더를 사용한다. 토큰 단위로 독립적으로 디코딩하던 기존 방식과 달리, 공유되는 2D 잔차 컨볼루션으로 인접 패치 간 정보를 교환해 블록 경계의 이음새(seam)를 없앤다. 추가로 이전 프레임의 특징맵을 캐싱하고 모션 플로우와 블렌딩 게이트를 추정해 워핑(warp) 후 합성하는 "시간적 융합(temporal fusion)" 모듈을 넣어 프레임 간 깜빡임(flicker)을 줄인다. 디코더는 3D VAE를 오프라인으로 유지한 채, 동일한 잠재값에 대한 3D-VAE 출력을 지도 학습 타깃으로 삼아 L1 손실과 LPIPS 지각 손실로 학습한다.</p>
+<p><strong>4단계 인과적 학습</strong>: (1) 다중 세분성의 구조 쌍으로 양방향 렌더러를 사전학습하며 DINOv3 특징에 정렬, (2) 전체 어텐션을 블록-인과적 스트리밍 어텐션으로 전환, (3) 다중 스텝 평균 속도를 예측하도록 학습해 4스텝 인과적 생성기로 압축, (4) 구조 인코더를 고정하고 분포 매칭 증류(DMD)로 시각 품질을 다듬는다. 이때 교사(teacher) 모델은 항상 깨끗한 구조 S를 보되 구조 가이던스 항을 α로 스케일링해, 학생 모델이 α에 따라 기하학적 엄격함을 부드럽게 조절하도록 학습시킨다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>SolarRenderer의 다중 세분성 720p 비디오 코퍼스로 학습했으며, 평가는 네 가지 축에서 이루어졌다: (1) WorldDraft 벤치마크(432개 케이스)의 일반 렌더링 및 외형 충돌 제어, (2) PROWBench의 인터랙티브·장시간 롤아웃 렌더링, (3) 자체 제작한 256개 클립의 기하학 충돌(체형 불일치) 제어 성능, (4) 52개 인과적 궤적에 대한 픽셀 디코딩 품질(PSNR, LPIPS, 블록 이음새).</p>
+<p>주요 결과는 다음과 같다. 단일 GPU에서 청크당 지연이 3D-VAE 버전의 4.30초에서 2.06초로 줄었고(2.1배), 응답 지연은 2.3배 빨라졌으며, 최대 메모리는 39.3GiB에서 21.3GiB로 감소했다. 두 대의 워크스테이션 GPU로 파이프라이닝하면 25.65FPS로 24fps 재생 속도를 넘는 실시간 성능을 달성했다. 디코더 단독으로는 Wan 3D VAE 대비 25.7배 빠르면서도 PSNR이 가장 높고 흐름 정렬 오차(flicker)도 가장 낮았다.</p>
+<p>WorldDraft에서 PixRenderer(5B, streaming)는 Overall 60.38점으로 동급의 스트리밍 EdenLive(5B, 49.27점)를 크게 앞섰고, 50스텝 VACE 및 여러 8.3B~14B 리더보드 모델도 능가했다. 33B 규모의 SolarRenderer는 Overall 점수는 더 높았지만 색상 누출(SLP2)이 78.91로 PixRenderer의 38.96보다 훨씬 심했다. PROWBench의 장시간 롤아웃(Long-Horizon)에서는 58.56점으로 EdenLive(48.64)와 공식 리더보드 최고점(52.50)을 넘었으며, 33B SolarRenderer 및 자사 3D-VAE 버전과 대등한 성능을 보였다. 자체 체형 충돌 테스트에서는 머리-몸통 비율 오차를 0.0733으로 낮춰 EdenLive(0.1861)보다 크게 우수했다.</p>
+<p>절단 연구(ablation)에서는 구조 인코더가 색상 누출 완화(제어성)를, 디코더가 속도·메모리 절감(효율성)을 각각 담당하며 두 요소가 상호 보완적임을 확인했다. 또한 토큰별 독립 디코딩 방식(FastFrames류, DWD류)과 비교해 제안한 2D 컨볼루션 디코더가 이음새 오차를 크게 줄였고, 시간적 융합 모듈 제거 시 흐름 정렬 오차가 8.28에서 17.02로 두 배 증가함을 보여 해당 모듈이 매끄러운 모션 유지에 핵심적임을 확인했다.</p>
+<h2>한계점</h2>
+<p>논문은 별도의 "한계점" 절을 두지 않았으나, 본문 및 실험 결과에서 다음과 같은 제약이 드러난다. 체형(기하) 충돌 강건성은 주로 학습 데이터(완화·거칠게 만든 참조)에서 비롯되며, 3D-VAE 버전도 유사한 수준(0.0764)을 보여 VAE 제거 자체의 기여가 제한적임을 시사한다. 또한 WorldDraft의 전체(Overall) 점수에서는 33B 규모의 SolarRenderer가 PixRenderer(5B)보다 여전히 높아, 모델 규모에 따른 절대 품질 격차는 남아 있다. 4K 정제(refinement)에 디코더를 전이했을 때는 속도는 빨라졌지만 무참조 품질 점수는 다소 낮아지는 트레이드오프가 보고되었다. 그 외 세부 한계는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>이 연구는 소수 스텝으로 증류된 스트리밍 비디오 생성에서 3D VAE가 더 이상 필수 구성요소가 아니며, 경량 인과적 인코더와 은닉 상태 기반 디코더로 대체해도 품질 저하 없이 속도와 메모리 효율을 크게 끌어올릴 수 있음을 보여준다. 특히 색상과 기하를 분리해 학습하는 방식은 임의의 색상으로 표현된 구조적 참조(세그멘테이션 마스크, 3D 박스 등)를 다루는 인터랙티브 월드 모델·게임 렌더링·에이전트 기반 콘텐츠 생성 분야에서 색상 누출 문제를 해결하는 실용적 설계로 참고될 수 있다. 또한 추종 강도를 테스트 시점에 연속적으로 조절할 수 있게 한 점은, 다양한 충실도의 입력(정밀한 depth map부터 거친 박스까지)을 하나의 모델로 유연하게 다루어야 하는 실제 응용에 중요한 시사점을 준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.41443" target="_blank" rel="noopener">huggingface.co/papers/2612.41443</a> · 2026-12-26</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,130 @@
+<meta charset="UTF-8">
+<title>RSI벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-26</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 100</span>
+    </div>
+    <h1 class="article-title">RSIBench: Can AI Agents Improve Their Own Harnesses?</h1>
+    <p class="article-title-ko">RSI벤치: AI 에이전트는 스스로 자신의 하네스를 개선할 수 있는가?</p>
+    <p class="article-sub">모델 가중치는 그대로 둔 채 에이전트가 자신의 "하네스"(프롬프트·도구·제어 루프 등 실행 스택)를 반복적으로 수정하게 하는 벤치마크 RSIBench를 제안하고, 7개 모델에 대해 이러한 재귀적 하네스 자가개선(RSI)이 실제로 미지의(held-out) 과제에도 일반화되는지를 실증적으로 분석한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.41450" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.41450" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: RSIBench: Can AI Agents Improve Their Own Harnesses?</li>
+<li><strong>저자</strong>: Yuxuan Zhang 외 다수 (University of British Columbia, Vector Institute, UC Berkeley, Caltech, University of Waterloo, Carnegie Mellon University, Lehigh University, Georgia Institute of Technology, University of Oxford, University of Manchester, UC Santa Cruz, Columbia University, Google 등 다수 기관 공동 저자)</li>
+<li><strong>출처</strong>: arXiv:2612.41450v1 [cs.CL] (2026년 12월 24일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://rsigym.org">rsigym.org</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.41450">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>모델 가중치는 그대로 둔 채 에이전트가 자신의 "하네스"(프롬프트·도구·제어 루프 등 실행 스택)를 반복적으로 수정하게 하는 벤치마크 RSIBench를 제안하고, 7개 모델에 대해 이러한 재귀적 하네스 자가개선(RSI)이 실제로 미지의(held-out) 과제에도 일반화되는지를 실증적으로 분석한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>재귀적 자가개선(Recursive Self-Improvement, RSI)은 AI 시스템이 스스로를 반복해서 개선하는 과정으로, 범용 인공지능(AGI)에 이르는 잠재적 경로로 오랫동안 제시되어 왔다. 이 루프가 지속되려면 개선된 시스템이 또 다른 유용한 개선을 만들어낼 수 있어야 한다. 최근에는 언어모델 에이전트가 사용하는 "하네스"(모델이 상태를 점검하고 도구를 호출하며 출력을 검증하는 소프트웨어 스택: 프롬프트, 스킬, 제어 루프, 컨텍스트 관리, 툴 런타임 등)를 진화시키는 것이 이 루프를 실현할 현실적인 방법으로 떠오르고 있다. 모델 가중치를 고정한 채로도 하네스 자체를 수정하는 것만으로 정확도와 비용이 크게 달라질 수 있다.</p>
+<p>그러나 기존 연구나 벤치마크는 이 과정의 일부만을 다룬다. 어떤 벤치마크는 프로그램, 데이터셋, 학습 절차 개선만을 테스트하고, 최근 일부 연구는 에이전트가 하네스를 수정하는 것은 다루지만, 다음 세 가지 핵심 질문에는 답하지 못한다: (1) 오늘날의 에이전트가 자신이 수정한 하네스를 계속 사용하면서도 하네스를 계속 개선할 수 있는가? (2) 그 성과가 미지의 과제와 다른 도메인에도 일반화되는가? (3) 어떤 하네스 변경이 실제로 도움이 되며, 이는 모델마다 다른가?</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>재귀적 하네스 자가개선을 위한 벤치마크 RSIBench</strong>: Terminal, Environment Learning, SWE(소프트웨어 엔지니어링), Science 네 개 도메인에 걸쳐 검증기(verifier) 기반 과제 100개를 구성하고, 학습/held-out 세트를 서로 겹치지 않게 분리했다. 고정된 가중치의 모델이 오픈소스 Pi 하네스의 18개 모듈을 수정할 수 있으며, 채택된 수정 사항을 다음 라운드가 물려받는다.</li>
+<li><strong>하네스 RSI에 대한 실증 분석</strong>: 7개 모델에 대한 28회의 단일 탐색·5라운드 실행에서, 종단 간(end-to-end) 재귀적 프로토콜이 과제 가중 held-out RSI 향상치(lift)로 +0.55~+8.33퍼센트포인트(pp)를 달성했다. 초기 과제 점수와 RSI 향상치 간에는 순위 상관관계가 거의 없었다(Spearman ρ = −0.018, p = 0.929).</li>
+<li><strong>Held-out 일반화 및 도메인 간 전이(transfer) 분석</strong>: 학습 데이터로 선택된 수정이 항상 held-out 과제로 일반화되는 것은 아니며, 도메인 간 전이는 선택적이고 비대칭적이다. 예를 들어 Claude Opus 5가 SWE 도메인에서 진화시킨 하네스는 Science에서는 성능이 올라가지만(+16.67pp) Environment Learning에서는 오히려 떨어진다(−4.38pp). 평가된 세 모델의 평균 도메인 간(off-diagonal) 전이는 −0.89~+5.00pp 범위였다.</li>
+<li><strong>모델별 하네스 민감도</strong>: 모듈 단위 수정 분석과 단일 표면(single-surface) 실험을 통해, 편집 행동과 실제로 효과적인 하네스 수정 대상이 모델마다 다름을 보였다. 동일한 모듈을 수정해도 한 모델에는 도움이 되고 다른 모델에는 해가 될 수 있으며, 모델이 가장 자주 수정하는 모듈이 held-out 성능에 가장 좋은 모듈과 일치하지 않는 경우가 많았다.</li>
+</ol>
+<h2>방법론</h2>
+<p>논문은 시스템 상태를 <code>A_t = (M, H_t, L_t, B_t)</code>, <code>H_t = (R_t, C_t)</code>로 공식화한다. 여기서 <code>M</code>은 고정된 기반 모델, <code>H_t</code>는 활성 하네스(공유 자원 <code>R_t</code>와 소스 코드 <code>C_t</code>로 구성), <code>L_t</code>는 이전까지의 제안과 채택 여부 기록, <code>B_t</code>는 남은 예산이다.</p>
+<p>각 라운드는 세 단계로 진행된다: (1) <strong>실행(execute)</strong> — 에이전트가 현재 하네스 <code>H_t</code>로 학습 과제를 실행해 궤적(trajectory)을 수집, (2) <strong>수정(revise)</strong> — 에이전트가 궤적과 이전 수정 이력을 바탕으로 새 하네스 후보를 제안, (3) <strong>선택(select)</strong> — 외부 통제 장치가 후보를 독립적으로 검증·평가해 채택 여부를 결정. 후보는 다음 세 조건을 모두 만족해야 채택된다: 학습 과제 평균 점수가 상승할 것, 최소 두 개 이상의 과제에서 성능이 개선될 것, 이전에 풀던 과제에서 심각한 퇴행(regression)이 없을 것. 모델 가중치와 과제 정의·분할·검증기·샌드박스·권한·예산 등 외부 환경은 전 과정에서 고정되며 오직 하네스만 진화한다.</p>
+<p>수정 가능한 영역은 두 계층으로 구성된다: 모든 에이전트 하네스에 공통되는 <strong>Layer 1 공유 자원</strong>(Prompt, Rules, Skills, Hooks, MCP, Workflow 등 6개 모듈)과, Pi 하네스에 특화된 <strong>Layer 2 핵심 소스 코드</strong>(Agent Loop, Harness Runtime, Coding Session, Observation, Context, Compaction, Session Storage, Prompt Loader, Skill Loader, Tool Runtime, Extension Runtime, Provider Runtime 등 12개 모듈)로, 총 18개의 수정 가능 모듈이 있다.</p>
+<p>100개 과제는 기존 네 개 벤치마크(Terminal-Bench 2.1, EdgeBench, DeepSWE, ScienceAgentBench)에서 가져와 각 도메인마다 학습 50개/held-out 50개로 균등 분할했다(Terminal 15/15, Environment Learning 15/15, SWE 8/8, Science 12/12). 각 실행(run)은 5라운드로 구성되며, 라운드마다 하나의 수정 후보를 평가한다. 5라운드 종료 후 초기 하네스 <code>H_0</code>와 최종 하네스 <code>H_T</code>를 동일한 held-out 과제에서 평가하고, 그 점수 차이를 <strong>RSI lift</strong>로 정의한다. 평가 대상 모델은 Claude Opus 5, Claude Opus 4.8, GPT-5.6-Sol, GPT-5.5, GLM-5.3, Kimi K3, DeepSeek V4 Pro 등 7개다.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>28개 모델×도메인 실행 전체에서 7개 모델 모두 양(+)의 held-out RSI lift를 얻었으며, 모델 평균 lift는 +3.75pp(95% 부트스트랩 신뢰구간 +1.93~+5.80pp)였다.</li>
+<li><strong>Claude Opus 5</strong>가 가장 큰 향상을 보였다(전체 36.42→44.75, +8.33pp)이며, 네 도메인 모두에서 개선된 유일한 모델이다(과제당 비용 $294.30).</li>
+<li><strong>Kimi K3</strong>는 +7.05pp 향상에 과제당 비용 $57.74로 효율이 높았다.</li>
+<li><strong>DeepSeek V4 Pro</strong>는 전체 +2.67pp였으나 이는 전적으로 Terminal 도메인에서만 나온 향상이었고, 과제당 비용은 $26.71로 가장 저렴했다.</li>
+<li><strong>GPT-5.5</strong>는 가장 작은 향상(+0.55pp)을 보였으며 도메인별 편차가 커서, Science 학습 과제에서는 개선되었지만 Science held-out 과제에서는 8.33pp 하락했다.</li>
+<li>하네스 수정 채택률은 전체 140라운드 중 32라운드(22.9%)였고, 이 중 11건은 이전에 채택된 수정 위에 추가로 이루어진 것이었다. 즉 일부 모델은 자신이 수정한 하네스 위에서 또 다른 개선을 누적할 수 있었다.</li>
+<li>도메인 간 전이 실험(GPT-5.6-Sol, GPT-5.5, Claude Opus 5 대상)에서는 12개의 방향성 있는 전이 쌍 중 평균적으로 전이가 양(+)인 경우는 드물었고 모델별로 편차가 컸다(Opus 5 평균 +5.00pp, GPT-5.6-Sol −0.89pp, GPT-5.5 −0.53pp).</li>
+<li>단일 모듈만 수정하도록 제한한 실험(Table 3)에서는 Terminal 도메인에서 Prompt 모듈만 수정했을 때 Opus 5는 +15.56pp 향상된 반면 DeepSeek V4 Pro는 −4.44pp 하락하는 등, 효과적인 수정 대상이 철저히 모델 의존적임을 확인했다.</li>
+<li>30라운드로 연장한 실험(4.5절)에서는 개선이 빠르게 정체되는 경향이 나타났다. 두 번의 30라운드 Terminal 실행에서 마지막 26라운드 동안 추가로 채택된 수정이 전혀 없었다.</li>
+<li>비용 비교(4.6절)에서는 5라운드 하네스 RSI 비용을 동일 토큰 규모의 가중치 업데이트(사후학습) 1 에폭 추정 비용과 비교했다. 39B~300B 활성 파라미터 시나리오 기준으로, 7개 모델 중 4개 모델에서는 하네스 RSI 비용이 가중치 업데이트 추정 비용보다 낮았고 3개 모델에서는 더 높았다(비율 0.04배~4.03배). 또한 학습 궤적(롤아웃) 생성 자체의 비용이 가중치 업데이트 비용보다 훨씬 클 수 있음을 보였다.</li>
+<li>행동 분석(4.2절)에서는 채택된 수정 대부분이 실행 제어와 관련되어 있었다. 예를 들어 Claude Opus 5의 SWE 라운드 3 수정은 작업 종료 전에 요구사항을 다시 점검하는 "완료 전 재검토" 단계를 추가했고, 이는 최종 하네스의 held-out 통과율을 16/24에서 19/24로 끌어올렸다.</li>
+</ul>
+<h2>한계점</h2>
+<p>논문이 명시한 한계는 다음과 같다.
+- <strong>귀속(attribution) 문제</strong>: 궤적 기록은 상속된 코드가 실행(task execution) 중에 작동했는지 제안(proposal) 생성 중에 작동했는지를 보여주지만, 고정된 <code>H_0</code> 제안자(control)나 중간 체크포인트에 대한 held-out 평가가 없어, 결과가 "재귀적 제안 과정 자체의 효과"와 "비재귀적 탐색의 효과"를 완전히 분리해내지는 못한다.
+- <strong>탐색 및 평가의 변동성</strong>: Table 2의 결과는 모델-도메인 쌍마다 단 1회의 5라운드 탐색 결과를 반영한 것으로, 새로운 독립적 탐색이 얼마나 일관되게 하네스를 개선할지는 확립하지 못한다. 실제로 Opus 5의 초기 Terminal 점수는 메인 실행에서는 33.33이었지만 독립적인 다른 실행들에서는 46.67~66.67 범위로 변동했다. 도메인당 held-out 과제가 8~15개로 적어 작은 점수 차이가 안정적인 순위를 보장하지 않으며, 캐시된 학습 점수는 기존 하네스를 재평가하지 않은 채로 이후 수정 채택을 방해할 수도 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 모델 가중치를 전혀 바꾸지 않고도 "하네스"만을 반복적으로 개선하는 것이 실질적인 성능 향상을 낳을 수 있으며, 이러한 자가개선이 적어도 일부 모델(특히 Claude Opus 5)에서는 여러 도메인에 걸쳐 재귀적으로 누적될 수 있음을 보여준다. 동시에 그 효과는 모델에 따라 매우 다르고, 학습 과제에서의 개선이 미지의 과제나 다른 도메인으로 항상 전이되지는 않으며, 때로는 비용 면에서 전통적인 가중치 사후학습과 비슷하거나 더 비쌀 수 있다는 점도 드러낸다. 이는 "하네스 자가개선"을 RSI 연구의 독립적이고 중요한 축으로 다뤄야 하며, 단순히 벤치마크 점수의 상승만이 아니라 held-out 일반화와 비용 대비 효과를 함께 평가해야 한다는 점을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.41450" target="_blank" rel="noopener">huggingface.co/papers/2612.41450</a> · 2026-12-26</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

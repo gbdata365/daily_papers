@@ -1,0 +1,128 @@
+<meta charset="UTF-8">
+<title>3DGameAgentBench</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-26</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 96</span>
+    </div>
+    <h1 class="article-title">3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</h1>
+    <p class="article-title-ko">3DGameAgentBench: 변화하는 게임 요구사항에서 코딩 에이전트 평가하기</p>
+    <p class="article-sub">여러 턴에 걸쳐 요구사항이 추가·수정·철회되는 실제 게임 개발 대화를 65개의 브라우저 기반 3D 게임과 529개의 사용자 요청으로 재현하여, 코딩 에이전트가 "최신 요청"뿐 아니라 "과거에 합의된 요구사항"까지 지속적으로 지키는지를 체계적으로 측정하는 벤치마크, 3DGameAgentBench를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.41291" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.41291" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</li>
+<li><strong>저자</strong>: Yuanhang Xiao, Weijia Zhang, Qiyi Wang 외 다수(90명 이상)의 공동 저자. The Chinese University of Hong Kong, Yale University, Nanjing University, Shanghai Jiao Tong University, Tsinghua University, Peking University 등 다수 기관 및 독립 연구자가 참여</li>
+<li><strong>출처</strong>: arXiv:2612.41291v1 [cs.SE] (2026년 12월 24일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://3dgameagentbench.github.io">3dgameagentbench.github.io</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.41291">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>여러 턴에 걸쳐 요구사항이 추가·수정·철회되는 실제 게임 개발 대화를 65개의 브라우저 기반 3D 게임과 529개의 사용자 요청으로 재현하여, 코딩 에이전트가 "최신 요청"뿐 아니라 "과거에 합의된 요구사항"까지 지속적으로 지키는지를 체계적으로 측정하는 벤치마크, 3DGameAgentBench를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최근 LLM 기반 코딩 에이전트는 자연어 지시만으로 웹 애플리케이션, 3D 장면, 플레이 가능한 게임까지 만들어낼 수 있게 되었다. 그러나 실제 개발은 한 번의 요청으로 끝나지 않고, 사용자가 여러 턴에 걸쳐 기능을 추가하거나 이전 요구사항을 수정·철회하는 대화형 과정으로 이루어진다. 이 과정에서 에이전트는 최신 요청을 구현하면서도 사용자가 여전히 원하는 과거 기능들을 깨뜨리지 않아야 한다.</p>
+<p>기존 벤치마크들(GameDevBench, GameCraft-Bench, GameXpert-Bench, AAAWorld 등)은 고정된 요구사항만 다루거나, 최종 결과물만 평가하거나, 요구사항이 중간에 바뀌는 상황을 충분히 반영하지 못한다. 즉 "마지막 요청만 통과하면 과거 요구사항이 깨져도 포착되지 않는 문제"와 "모든 과거 요구사항을 그대로 유지해야 한다고 가정하면 사용자가 의도적으로 변경·철회한 기능까지 패널티를 받는 문제"가 공존한다. 저자들은 이 두 가지 함정을 모두 피하기 위해, 각 요구사항이 "언제부터 언제까지 유효했는지"를 추적하는 요구사항 생애주기(requirement lifecycle) 개념을 도입한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>65개의 브라우저 기반 3D 게임을 각각 5~11턴(중앙값 9턴)에 걸쳐 개발시킨 529개의 실제 사용자 요청으로 구성된 멀티턴 게임 개발 벤치마크 3DGameAgentBench를 구축</li>
+<li>요구사항을 "버전(version)" 단위로 추적하여, 각 요구사항이 처음 적용된 시점과 수정·철회된 시점을 명시함으로써, 수정 이후 더 이상 적용되지 않아야 하는 요구사항과 여전히 유지되어야 하는 요구사항을 구분</li>
+<li>최종 턴 테스트만으로는 포착하지 못하는 "과거 요구사항 위반"을 드러내는 평가 체계를 설계하고, 특정 빌드로 거슬러 올라가 리플레이함으로써 실패가 언제 처음 발생했는지, 요청된 변경이 이후 턴까지 유지되는지를 분석</li>
+<li>25개의 모델-하네스(coding harness) 조합과 12개 모델 제공사, 12종의 코딩 하네스를 대상으로 대규모 비교 평가를 수행하고, 블라인드 플레이테스트를 통해 자동 평가 결과와 실제 플레이어 선호도의 일치도까지 검증</li>
+</ul>
+<h2>방법론</h2>
+<p>각 게임은 Three.js로 빈 작업공간에서 시작하며, 에이전트는 매 턴마다 대화 기록과 이전 빌드를 바탕으로 새로운 플레이 가능한 빌드를 만들어야 한다. 매 턴의 빌드는 저장되어 이후 분석에 사용된다. 요구사항 테이블은 공개(public, 사용자가 명시적으로 요청한 것)와 숨김(hidden, 명시되지 않았지만 암묵적으로 기대되는 동작)으로 나뉘며, 두 경우 모두 에이전트에게는 공개되지 않는다.</p>
+<p>각 요구사항은 다시 세부적인 원자 테스트(atomic check)들로 분해되며, 시작 상태·입력·기대 효과·허용 오차·증거 형식을 구체적으로 명시한다. 평가자는 실제 브라우저(Chromium)에서 입력을 보내 게임을 플레이하며 화면·상태를 기록하고, 별도의 "레퍼런스 장면 평가자(scene evaluator)"가 같은 증거를 두 번 판정하여 의견이 갈리면 세 번째 판정을 추가해 다수결로 PASS/FAIL/UNKNOWN을 결정한다.</p>
+<p>평가는 세 가지 스위트로 나뉜다: (1) 최종 턴 테스트(final-turn, 580개), (2) 과거 턴 테스트(earlier-turn, 491개, 여전히 유효한 과거 요구사항을 최종 빌드에서 재확인), (3) 둘을 합친 전체(overall, 1,071개). 점수 산정에는 정규화된 1-파라미터 로지스틱 항목반응이론(1PL-IRT) 모델을 적용해 미해결(UNKNOWN) 판정을 확률적으로 보완하며, 주요 지표인 Module Score는 각 기능 모듈 내 테스트 통과 확률을 곱한 뒤 모듈 평균을 취하는 방식으로 계산한다. 이 밖에 Atom Pass(개별 테스트 평균), Game Pass(게임 전체가 모두 통과해야 점수를 받는 엄격한 지표)도 함께 보고한다.</p>
+<p>또한 일부 게임에서는 요구사항이 실제로 수정·철회된 시점을 추적하는 "리플레이" 분석을 수행하여, 수정이 적용된 턴 이후에도 새로운 규칙이 계속 지켜지는지, 혹은 중간 빌드에서 일시적으로 실패했다가 복구되는지를 확인한다. 아홉 개 구성에 대해서는 491개의 과거 테스트를 요구사항 도입 시점부터 최종 납품까지 모든 중간 빌드에 걸쳐 종단적으로 추적하는 별도 연구도 수행했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>25개 모델-하네스 조합(GPT-6.3-Astra+Codex, GPT-6.2-Astra+Codex, GPT-6.2-Sol+Codex, Gemini-4-Neon+Antigravity, Claude-Opus-5.5+Claude Code 등)을 65개 게임 모두에 적용해 총 1,625개의 빌드를 만들고 평가했다.</p>
+<ul>
+<li><strong>RQ1 (순위 변화)</strong>: 전체 순위와 최종 턴 순위는 상위 10개 구성이 동일했지만, 1위와 2위는 서로 뒤바뀌었다(GPT-6.3-Astra와 GPT-6.2-Astra). 전체 1위 격차는 게임 선택에 따라 민감했으며(부트스트랩 95% 구간에 0이 포함), 300개 비교쌍 중 14쌍에서 순위 역전이 발생했다.</li>
+<li><strong>RQ2 (최종 턴 테스트가 놓치는 것)</strong>: 최종 턴 테스트를 모두 통과한 53개 빌드 중 25개가 적어도 하나의 과거 요구사항 테스트에서 실패했다(16개는 모두 통과, 12개는 미해결). 예를 들어 한 게임에서는 시작 화면이 정지해 있어야 하는데도 상당수 빌드에서 배경 장면이 계속 움직였고, 다른 게임에서는 특정 타이밍 공격의 데미지 배율이 틀리는 등 문제가 발견되었다.</li>
+<li><strong>RQ3 (실패 발생 시점과 변경 지속성)</strong>: 실패로 의심된 20개 테스트-모델 쌍을 리플레이한 결과, 18개는 전 구간에서 일관되게 실패했고(즉 "퇴행"이 아니라 애초에 구현되지 않은 문제), 1개는 전 구간 통과, 1개는 미해결로 남아 실제 퇴행(한때 성공했다가 나중에 실패로 바뀐 경우)은 확인되지 않았다. 반대로 19개 게임에서 문서화된 요구사항 변경을 추적한 결과, 76회 시행 중 72회가 변경 시점에 새 규칙을 만족했고, 이 72회는 이후 모든 점검에서도 계속 규칙을 지켰다.</li>
+<li><strong>RQ4 (플레이어 선호도와의 일치)</strong>: 27명의 플레이어가 63개 게임에서 2,301회의 블라인드 비교를 수행했으며, 11개 구성에 대해 벤치마크 점수와 사람의 Elo 평가 사이 스피어만 상관계수는 전체 0.891, 최종 턴 0.927, 과거 턴 0.845로 나타나 비교적 높은 일치도를 보였다.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>요구사항 변경 이후 2턴 이상 이어진 사례(리플레이 가능한 사례)가 전체 55건의 변경 중 19건에 불과해, 벤치마크 전체의 퇴행률을 통계적으로 추정하거나 에이전트 간 유지력을 순위화하기에는 표본이 제한적임을 저자들도 인정한다.</li>
+<li>테스트는 준비된 특정 게임 상태에서 기능을 점검하는 데 초점을 맞추고 있어, 실제 자유 플레이에서 플레이어가 해당 상태에 얼마나 자주 도달하는지는 측정하지 못한다.</li>
+<li>평가에 사용한 판정 모델(채점 LLM) 간에도 일부 불일치가 존재했으며(세 평가자 간 쌍별 순위 일치율 267/300), 특히 상위 두 모델의 순위는 평가자에 따라 뒤바뀔 수 있었다.</li>
+<li>일부 과거 테스트는 평가 당시 게임 상태나 규칙 자체가 변경되어 판정이 모호해지는 경우(예: 테스트가 적용되는 게임 국면이 바뀌거나 규칙 수치가 달라짐)가 있어, 겉보기 "실패"가 실제 결함인지 평가 설계의 한계인지 구분이 필요하다고 지적한다.</li>
+<li>논문에 구체적으로 언급된 그 외의 한계는 명시되지 않음.</li>
+</ul>
+<h2>시사점</h2>
+<p>이 연구는 코딩 에이전트 평가에서 "최종 결과물만 보는 평가"가 가진 맹점을 정량적으로 보여준다. 최종 턴 테스트만으로는 통과하더라도 상당수 빌드(53개 중 25개)가 사용자가 과거에 요청하고 여전히 유효한 요구사항을 깨뜨리고 있었다는 결과는, 실제 소프트웨어 개발에서 회귀(regression) 관리가 LLM 코딩 에이전트에게도 중요한 과제임을 시사한다. 또한 요구사항의 생애주기(도입-수정-철회)를 명시적으로 추적하는 평가 설계는 게임 개발을 넘어 멀티턴 대화형 코딩 에이전트 전반의 벤치마크 설계에 참고할 수 있는 방법론을 제공하며, 벤치마크 순위가 실제 플레이어의 선호도와 상당히 일치한다는 결과는 이러한 자동화된 다중 턴 평가 방식의 실용적 타당성을 뒷받침한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.41291" target="_blank" rel="noopener">huggingface.co/papers/2612.41291</a> · 2026-12-26</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

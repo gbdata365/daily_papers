@@ -1,0 +1,120 @@
+<meta charset="UTF-8">
+<title>월드버스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-26</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 36</span>
+    </div>
+    <h1 class="article-title">WorldVerse: Any Views To Compose, One World To Traverse</h1>
+    <p class="article-title-ko">월드버스: 임의의 시점을 합성하여 탐색 가능한 하나의 세계로</p>
+    <p class="article-sub">WorldVerse는 프레임 단위 잠재표현과 순위 기반 회전 위치 인코딩(RankRoPE), 통합 3D 렌더링 가이드를 결합해, 임의로 구성된 시점 배치(이산 시점·연속 궤적·혼합)를 한 번의 생성 패스로 처리하면서도 정밀한 카메라 제어와 재방문 시 일관된 기억을 유지하는 비디오 디퓨전 기반 월드 모델이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.39578" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.39578" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: WorldVerse: Any Views To Compose, One World To Traverse</li>
+<li><strong>저자</strong>: Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu, Lue Fan, Chunchao Guo, Tengfei Wang, Zhaoxiang Zhang (중국과학원대학교(UCAS) 인공지능 스쿨, 중국과학원 자동화연구소, 텐센트 훈위안(Tencent Hunyuan) 소속)</li>
+<li><strong>출처</strong>: arXiv:2612.39578v1 [cs.CV] (2026년 12월 23일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://world-verse.github.io">world-verse.github.io</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.39578">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>WorldVerse는 프레임 단위 잠재표현과 순위 기반 회전 위치 인코딩(RankRoPE), 통합 3D 렌더링 가이드를 결합해, 임의로 구성된 시점 배치(이산 시점·연속 궤적·혼합)를 한 번의 생성 패스로 처리하면서도 정밀한 카메라 제어와 재방문 시 일관된 기억을 유지하는 비디오 디퓨전 기반 월드 모델이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>생성형 월드 모델링은 제한된 관측(단일 이미지, 비정렬 이미지 집합, 비디오 등)으로부터 사용자나 에이전트가 자유롭게 탐색할 수 있는 일관된 3D 세계를 만드는 것을 목표로 한다. 그러나 기존 방식은 두 갈래로 나뉘어 한계를 지닌다. 뷰(view) 기반 방법은 공유 장면 표현이나 다중 시점 모델링을 통해 임의의 시점을 유연하게 생성할 수 있지만, 연속 궤적을 따라가는 시간적 매끄러움을 보장하지 못한다. 반대로 궤적 기반 방법은 사전학습된 비디오 디퓨전 모델의 강한 시공간적 사전지식을 활용해 매끄러운 궤적을 만들지만, 희소한 시점만 필요한 경우에도 불필요한 전이 프레임에 연산을 낭비하고, 여러 경로나 재방문 시 일관성이 약해진다. 즉, 임의의 시점 구성과 정확한 자세(pose) 기반의 일관된 생성을 하나의 모델로 동시에 달성하는 것이 핵심 과제다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 세 가지 상호보완적 설계를 통해 이 문제를 해결하는 WorldVerse를 제시한다.
+- <strong>프레임 단위 잠재표현 + 양방향 결합 어텐션</strong>: 비디오 VAE의 시간 압축을 제거해 각 시점을 독립적인 프레임 단위 잠재(latent)로 다루고, 깨끗한 참조 잠재와 노이즈가 섞인 타깃 잠재를 양방향 어텐션으로 결합함으로써 이산 시점·연속 궤적·혼합 배치를 한 번의 패스로 생성할 수 있게 했다. 이로써 모델이 순서에 무관하게(permutation-invariant) 작동한다.
+- <strong>순위 기반 회전 위치 인코딩(RankRoPE)</strong>: 기존 3D RoPE가 사용하는 프레임 인덱스 대신, 카메라 자세(위치·시선 방향)를 정렬해 얻은 "자세 순위(pose rank)"를 순환 방식으로 주파수에 배분해 삽입한다. 이를 통해 동일한 위치를 서로 다른 프레임 인덱스로 재방문해도 동일한 순위를 부여받아 공간적 기억이 유지되며, 궤적을 따라가는 매끄러움도 보존된다.
+- <strong>통합 3D 렌더링 가이드 + 카메라 전용 학습</strong>: 포인트 클라우드나 3D Gaussian Splatting(3DGS) 등 다양한 3D 사전지식을 하나의 3DGS 렌더링 인터페이스로 통합하고, 경량 제어 분기(control branch)를 통해 타깃 시점 렌더링을 주입한다. 동시에 학습의 상당 부분(40%)을 렌더링 입력을 모두 0으로 두는 "카메라 전용" 설정에 할당해, 3D 사전지식이 없거나 손상된 영역에서도 사전학습된 생성 능력을 보존하도록 했다.
+- 추가로, 장시간 스트리밍 탐색을 위해 양방향 WorldVerse를 4단계(step) 자기회귀(autoregressive) 변형인 WorldVerse-AR로 적응시켰다.</p>
+<h2>방법론</h2>
+<p>WorldVerse는 참조 이미지들과(필요 시) 오프더셸프 3D 재구성으로 얻은 카메라 자세 및 포인트 클라우드/3DGS 사전지식을 입력받아, 목표 카메라들에 대한 이미지를 동시에 합성한다. 사전학습된 Wan2.1-I2V-14B 비디오 디퓨전 백본 위에 구축되었으며, 흐름 매칭(flow matching) 기반 속도 예측기를 학습한다. 3DGS는 통합 렌더링 표현으로 사용되며, 포인트 클라우드는 SplaTAM 방식을 따라 등방성 가우시안으로 변환해 동일한 렌더링 경로를 공유한다. 렌더링 결과와 함께 이진 "유지 마스크(keep mask)"를 두어, 신뢰할 수 있는 렌더링 영역은 보존하고 나머지는 모델이 자체적으로 복원·보완하도록 한다. 모든 토큰은 픽셀 단위 Plücker 광선으로 조건화되어 정확한 카메라 제어를 돕는다.</p>
+<p>RankRoPE는 참조·타깃 시점들의 6차원 자세 벡터(위치+시선 방향)를 각 축별로 정렬해 정수 순위를 매기고, 사전학습된 3D RoPE의 주파수들을 6개의 자세 성분에 순환적으로 배분한다. 프레임 인덱스를 자세 순위로 전환할 때 생기는 급격한 변화로 인한 불안정을 막기 위해, 1단계(유연한 시점 적응)와 2단계(코사인 어닐링을 통한 RankRoPE로의 점진적 전환)로 구성된 2단계 학습을 사용한다. 학습 데이터는 자체 제작한 Unreal Engine 5 다중 궤적 파노라마와 다양한 공개 합성/실세계/객체 중심 데이터셋을 결합해 구성했다.</p>
+<p>장시간 탐색을 위한 WorldVerse-AR은 궤적을 청크 단위로 나누어 참조뷰, 초기 청크(Sink), 직전 청크(Tail)에 조건화한 블록 구조적 인과 어텐션으로 생성하며, PDD(Parallel Decoding Distillation)와 PDMD(Projected Distribution Matching Distillation) 2단계 증류를 통해 35단계였던 샘플링을 CFG 없이 4단계로 줄였다. 추론 시에는 양방향 WorldVerse가 먼저 전역적으로 일관된 "앵커 뷰"를 생성한 뒤, 이를 참조로 추가해 WorldVerse-AR이 청크 단위로 탐색을 이어가는 앵커 가이드 방식도 제안했다. 또한 360도 파노라마 생성으로 확장한 버전도 제시했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>64개의 H20 GPU에서 DeepSpeed ZeRO Stage 3와 시퀀스 병렬화를 이용해 학습했으며, 다양한 해상도·종횡비·시점 수 버킷을 혼합해 학습했다. 주요 평가는 다음과 같다.
+- <strong>Orbia 벤치마크(단일 이미지 세계 탐색)</strong>: 전체 720개 테스트 케이스 기준으로 WorldVerse는 전체 2위(오픈소스 중 1위, 77.41점)를 기록했으며, 오픈소스 모델 중 Control Alignment·Temporal Stability·Input Preservation·Generated-Content Persistence 항목에서 최고 점수를 달성했다.
+- <strong>WorldExam Scene Revisit(재방문 공간 기억)</strong>: 복귀 성공률 1.000을 유지하면서 PSNR 26.69dB(2위 NeoVerse 대비 +4.97dB), SSIM 0.819, LPIPS 0.086으로 모든 비교 모델을 능가했다.
+- <strong>희소 시점 신규 시점 합성(DL3DV, Mip-NeRF 360)</strong>: SEVA, FrameCrafter, AnyRecon, FixAnything 등 뷰 기반 베이스라인 대비 WorldVerse와 WorldVerse-AR이 대부분의 지표에서 우수했고, 시점을 순차/셔플 순서로 바꿔 입력해도 성능이 거의 변하지 않아 순서 불변성과 시간적 매끄러움을 함께 보였다.
+- <strong>희소 시점 3DGS 개선</strong>: 3·6·9개 참조 뷰 설정 모두에서 WorldVerse가 PSNR·SSIM 기준 최고 성능을 기록했으며(예: 3뷰 DL3DV에서 최강 베이스라인 대비 +2.69dB), 다양한 3D 사전지식(카메라 전용, COLMAP, VGGT-Ω, SplatAnything, 최적화된 3DGS) 전반에서도 일관되게 향상된 결과를 보였다.
+- <strong>앵커 가이드 장시간 탐색</strong>: 1280×720 해상도의 실내(Classroom)·실외(Penang) 장면에서 3회 루프에 걸쳐 1,203/720프레임을 생성하며, 3DGS 렌더링이 거의 정보를 제공하지 못하는 영역에서도 일관된 외형을 재현했다.
+- <strong>어블레이션</strong>: RankRoPE가 프레임 인덱스 0 고정, 기존 3D RoPE, 연속/양자화 자세 인코딩, PRoPE 대체 등 대안들보다 우수했고, 코사인 어닐링과 순환 주파수 할당, (4,2,4,4,4,4) 쿼터 배분이 각각 성능에 기여함을 확인했다. PDD→PDMD 증류는 35단계에서 4단계로 줄이면서도 PSNR·SSIM·LPIPS 전반에서 AR teacher를 능가했다.
+- <strong>속도</strong>: 4단계 WorldVerse-AR은 8개 H20 GPU에서 80프레임(832×480) 생성에 35.3초가 걸렸다.</p>
+<h2>한계점</h2>
+<p>논문이 명시한 한계는 다음과 같다. 첫째, WorldVerse는 정적 3D 장면을 대상으로 하며 동적 객체의 움직임이나 물리적 상호작용은 모델링하지 않는다. 둘째, 업스트림 3D 재구성에서 발생하는 심각한 카메라 자세 오차는 여전히 타깃 정렬 품질을 저하시킬 수 있다. 셋째, 시간적 VAE 압축을 제거함에 따라 잠재 토큰 수가 늘어나 실시간 속도에는 미치지 못하며(8개 GPU로 80프레임에 35.3초), 이는 구성적 유연성과 처리량 사이의 트레이드오프를 반영한다. 저자들은 동적 4D 세계로의 확장과 추론 가속을 향후 과제로 제시했다.</p>
+<h2>시사점</h2>
+<p>WorldVerse는 뷰 기반과 궤적 기반 생성 패러다임의 장점을 하나의 모델에서 통합함으로써, 희소 시점 합성·연속 궤적 탐색·장거리 재방문이라는 서로 다른 요구를 분리된 모델 없이 처리할 수 있음을 보여준다. 특히 프레임 인덱스 대신 자세 순위를 사용하는 RankRoPE는 추가 파라미터 없이도 순서 불변성과 공간 기억을 동시에 확보하는 간단하면서도 효과적인 설계로, 향후 카메라 제어형 비디오 생성 및 월드 모델 연구에서 위치 인코딩 설계에 참고할 만한 방향을 제시한다. 또한 다양한 3D 사전지식을 하나의 렌더링 인터페이스로 통합하고 카메라 전용 학습을 병행하는 전략은, 불완전한 3D 재구성에 의존하는 실제 응용에서 견고성을 높이는 실용적 해법으로 평가된다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.39578" target="_blank" rel="noopener">huggingface.co/papers/2612.39578</a> · 2026-12-26</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

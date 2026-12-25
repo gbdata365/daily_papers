@@ -1,0 +1,131 @@
+<meta charset="UTF-8">
+<title>리싱크</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-26</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 72</span>
+    </div>
+    <h1 class="article-title">ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</h1>
+    <p class="article-title-ko">리싱크: 순환 상태 유지가 하이브리드 LLM에서 어텐션 싱크를 깨는 이유</p>
+    <p class="article-sub">Mamba-2, Gated DeltaNet(GDN), Kimi Delta Attention(KDA) 등 선형 순환(recurrence) 레이어와 softmax attention을 섞은 하이브리드 LLM에서, 서빙 중 KV 캐시만 비우고 순환 상태(recurrent state)는 그대로 유지하면 어텐션 싱크(attention sink)가 사라져 심각한 반복 루프가 발생한다는 사실을 메커니즘 수준에서 규명하고, 학습 없이 이를 정확히 복구하는 RESINK 규칙을 제안한 논문.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.32186" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.32186" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</li>
+<li><strong>저자</strong>: Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai (University of Technology Sydney, The Hong Kong University of Science and Technology (Guangzhou), The University of Western Australia, The Hong Kong University of Science and Technology)</li>
+<li><strong>출처</strong>: arXiv:2612.32186v1 [cs.AI] (2026년 12월 19일 제출)</li>
+<li><strong>프로젝트 페이지</strong>: 없음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.32186">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>Mamba-2, Gated DeltaNet(GDN), Kimi Delta Attention(KDA) 등 선형 순환(recurrence) 레이어와 softmax attention을 섞은 하이브리드 LLM에서, 서빙 중 KV 캐시만 비우고 순환 상태(recurrent state)는 그대로 유지하면 어텐션 싱크(attention sink)가 사라져 심각한 반복 루프가 발생한다는 사실을 메커니즘 수준에서 규명하고, 학습 없이 이를 정확히 복구하는 RESINK 규칙을 제안한 논문.</p>
+<h2>배경 및 문제의식</h2>
+<p>최신 장문맥(long-context) 아키텍처들은 메모리 사용량을 O(1)로 압축하는 선형 순환/상태공간(SSM) 레이어와, 메모리가 문맥 길이에 비례해 증가하지만 정확한 회상(recall)이 가능한 softmax attention 레이어를 약 3:1 비율로 섞어 쓴다. 전체 레이어의 약 25%에 불과한 attention 레이어가 전체 KV 캐시 메모리의 90% 이상을 차지하기 때문에, 서빙 시 메모리를 억제하려면 과거 KV 항목을 비우거나(eviction) 윈도잉하면서 압축된 순환 상태만 유지하는 "메모리 디커플링(memory decoupling)" 전략이 널리 쓰인다.</p>
+<p>그런데 저자들은 이렇게 KV를 비우면서 순환 상태를 유지하면 하이브리드 모델이 심각한 반복 루프와 구조가 깨진 출력을 생성하는 반면, 동일한 조건(zero-KV)에서 순수 attention 모델은 안정적으로 동작함을 관찰했다. 기존의 KV 압축·희소화 기법들(0-KV 오프로딩, 슬라이딩 윈도우, value-norm 기반 가지치기, 동적 희소 라우터 등)과 StreamingLLM류의 싱크 고정(sink pinning) 기법, 가상 싱크(virtual sink) 패치 등은 모두 어텐션 싱크를 "순환 상태와 무관한 정적 KV 항목"으로 취급하기 때문에 이 문제를 해결하지 못한다. 초기 토큰의 KV를 영구히 고정하는 방식은 추가 KV 슬롯이 필요하고 긴 문맥에서 RoPE 위치 감쇠로 성능이 저하되며, attention 레벨에서만 작동하는 가상 싱크 패치는 다운스트림 순환 상태를 보정하지 못한 채로 남겨둔다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 두 가지 주요 기여를 제시한다.</p>
+<ol>
+<li>
+<p><strong>메커니즘 진단(Mechanistic Diagnosis)</strong>: 9개 모델 패밀리, 18개 하이브리드 체크포인트를 분석하여, 초기 순환 상태가 0일 때 세그먼트의 첫 토큰이 (실제 단어 내용과 무관하게) 공유된 싱크 키(key)와 0이 아닌 싱크 값(value)으로 매핑됨을 보인다. KV를 비우면서도 0이 아닌 컨볼루션/순환 상태를 이어서 유지하면 이 트리거가 사라지고, 모든 레이어에 걸쳐 경계(boundary) 싱크가 지워진다. 또한 다운스트림 순환 레이어가 이 0이 아닌 싱크 값에 의존하기 때문에, 순수 Transformer에서는 통하는 "값이 0인 가상 싱크(zero-value virtual sink)" 보정도 하이브리드 모델에서는 통하지 않음을 밝힌다.</p>
+</li>
+<li>
+<p><strong>학습 없는 디커플링(Training-Free Decoupling)</strong>: 위 진단에 기반해, 경계 형성(boundary anchoring)과 상태 전파(state propagation)를 분리하는 RESINK를 제안한다. RESINK는 추가 KV 슬롯이나 특수 토큰 없이, 세그먼트 경계 토큰만 0 상태에서 재평가해 "신선한" 싱크를 재형성하면서, 이후 토큰들에는 기존 순환 상태를 그대로 전달한다. 레이어별로 수학적으로 정확한(zero-error) 복구가 가능함을 증명(Proposition 2)했다.</p>
+</li>
+</ol>
+<h2>방법론</h2>
+<p>하이브리드 모델은 각 선형 레이어에서 깊이별 짧은 컨볼루션(short convolution, 폭 W)과 SiLU 활성화를 거쳐 (q, k, v)를 만들고, 게이트가 있는 순환 상태 업데이트(St = αt·St-1(I − βt·kt·kt^T) + βt·vt·kt^T, ot = St·qt)를 수행한 뒤 다운스트림 softmax attention 레이어로 전달되는 구조다.</p>
+<ul>
+<li><strong>Proposition 1 (제로-바이어스 분산 절단 변화, Zero-Bias Variance Truncation Shift)</strong>: 세그먼트 시작 시 컨볼루션 버퍼가 비어 있으면(Cpre=0) 사전활성화의 2차 모멘트가 줄어들고, SiLU의 테일러 전개에서 홀수항은 기댓값에서 상쇄되지만 짝수항이 결정론적이고 단어 내용과 무관한 음의 이동(Δμ&lt;0)을 만든다. 이 공통된 이동이 (q0,k0,v0)에 실려 다운스트림 FFN의 "경계 탐지 뉴런"을 활성화시켜, 어떤 단어가 오더라도 거의 동일한 방향의 공유 싱크 키/값을 만든다.</li>
+<li><strong>Channel A/B 오염(Channel A/B contamination)</strong>: KV를 비우면서 컨볼루션 버퍼(Channel A)나 순환 상태 행렬(Channel B) 중 하나라도 0이 아닌 값을 유지하면 위의 "제로 상태 트리거"가 깨진다. 2×2 소거 실험(Table 2)으로 이것이 AND 게이트처럼 작동함을 확인했다(둘 중 하나만 정리해서는 복구되지 않고, 둘 다 정리해야 복구됨).</li>
+<li><strong>가상 싱크 실패의 수식적 설명(§3.4)</strong>: softmax attention 출력을 경계항(π0·v0)과 콘텐츠항으로 분해했을 때, 값이 0인 가상 싱크는 콘텐츠 스케일링(1−π0sink) 회복에는 도움이 되지만, 잔차 스트림에 들어가는 0이 아닌 경계 바이어스(π0·WO(gt⊙v*))는 복구하지 못해 다운스트림 순환 상태(St)에 지속적인 드리프트를 유발한다.</li>
+<li><strong>RESINK의 세 가지 규칙</strong>: (Rule 1) 경계 토큰에서 컨볼루션 버퍼를 0으로 패딩(Channel A 격리), (Rule 2) 경계 토큰의 선형 읽기 출력을 0 상태에서 계산하되(Channel B 격리) 순환 상태 자체는 이후 토큰들에 그대로 전달, (Rule 3) 유지되는 KV 항목이 있을 때 경계 토큰의 attention 행을 자기 자신에만 마스킹. 이 세 규칙을 적용하면 모든 레이어에서 "깨끗한(clean)" 상태와 정확히 동일한 결과가 나옴을 귀납적으로 증명했다(Proposition 2). 구현 시 경계 토큰과 나머지 토큰을 별도의 선형 어텐션 연산으로 분리하면 지연 시간이 크게 늘어나므로, 표준 Flash-Linear-Attention 커널은 한 번만 호출하고 경량 Triton 커널로 경계 토큰 출력만 별도 계산해 지연 시간 오버헤드를 0.7% 미만으로 유지했다.</li>
+</ul>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li><strong>대상 모델</strong>: Qwen3.8-27B, Qwen3.6-35B-A3B, Kimi-Linear-48B, Nemotron-3.5-30B, GLM-5.3-Flash 등 5개 하이브리드 모델과, 대조군으로 순수 attention 모델 Qwen3-4B를 사용했다.</li>
+<li><strong>벤치마크</strong>: 텍스트는 LongBench(QA/코드), 초장문맥(4K~1M 토큰)은 PG-19와 RULER, 영상은 Video-MME·MLVU, 추론은 GSM8K·MATH-500·HumanEval(중간 Chain-of-Thought 구간 KV 삭제)에서 평가했다.</li>
+<li><strong>비교 대상</strong>: KV 삭제 정책 7종(0-KV, 슬라이딩 윈도우, ValueDiff, SnapKV, TOVA, R-KV, H2O), 동적 희소 라우팅 3종(MoBA, NSA, Top-K DSA), 영상 KV 가지치기(VisCache, InfiniPot-V), 그리고 제로 슬롯 싱크 보정 기법(CaM, Zero-Val Sink, ACT) 및 1슬롯 기법(StreamingLLM, SinkTrack, RiRoPE-Infer 등)과 비교했다.</li>
+<li><strong>주요 결과</strong>: 대부분의 삭제 정책·희소 라우팅 조합에서 RESINK가 추가 KV 슬롯 없이 기존 방법들을 능가했다(예: Qwen3.8-27B 0-KV LongBench QA에서 Vanilla 3.13 → RESINK 18.43). PG-19 스트리밍 perplexity는 4K에서 1M 토큰까지 11.24→11.40으로 거의 변하지 않은 반면, StreamingLLM/SinkTrack은 RoPE 감쇠로 15점대까지 악화됐다. RULER에서는 0.0% 반복 루프를 512K·1M 토큰에서도 유지했다. 영상 QA(Video-MME, MLVU)와 중간 추론 구간 KV 삭제(GSM8K, MATH-500, HumanEval)에서도 대체로 1위를 기록했다. 실제 서빙 환경(vLLM 0.29, SGLang 0.5)에 변경 없이 적용했을 때, 유효 디코드 비율이 vLLM에서 54.8%→92.4%, SGLang에서 57.2%→94.4%로 높아졌고, 유효 처리량(valid goodput)이 최대 3.39배 증가했으며 P99 지연시간도 크게 줄었다.</li>
+</ul>
+<h2>한계점</h2>
+<p>논문에 별도의 "한계점" 절은 없으나, 본문에서 스스로 언급한 한계는 다음과 같다.
+- NoPE(위치 인코딩 없음) 계열인 Kimi-Linear 모델의 일부 조건(ValueDiff@5%, SnapKV@5% QA)에서는 SinkTrack이 RESINK보다 근소하게 높은 점수를 기록했다.
+- 이미 초기 시각 토큰을 유지하는 VisCache·InfiniPot-V 조건에서는 RESINK가 Video-MME에서는 근소 우위, InfiniPot-V와 MLVU 일부 지표에서는 근소하게 뒤처졌다.
+- RULER의 무작위 니들(needle) 검색처럼 고정 크기 순환 상태(약 72MB)로는 원래 희소 KV가 담던 정보를 완전히 대체할 수 없어, 0-KV 조건에서 RULER-QA 정확도를 0.7%(Vanilla)에서 21.3%까지 끌어올리는 데 그쳤다(완전한 Full-KV 수준은 아님).
+- SGLang의 Win@10% 조건에서는 모든 방법의 반복 루프율이 여전히 높게 유지되는데, 이는 초기 토큰의 90%를 비우는 것이 싱크 문제가 아니라 코드 문맥 자체의 손실을 일으키기 때문이며, RESINK는 어텐션 싱크 복구는 해결하지만 이처럼 문맥 정보 자체의 손실까지 보완하지는 못한다.</p>
+<h2>시사점</h2>
+<p>RESINK는 학습이나 가중치 수정, 추가 KV 슬롯, 특수 토큰 없이 서빙 엔진(vLLM, SGLang)에 런타임 훅 형태로 바로 적용할 수 있어 실용적인 배포 장벽이 낮다. 저자들은 RESINK가 향후 하이브리드 서빙 시스템에서 순환 메모리와 어텐션 메모리를 분리하는 기본 빌딩 블록이 될 수 있기를 기대한다고 밝혔으며, 이는 장문맥·고동시성 서빙에서 메모리 효율과 생성 안정성을 동시에 확보하려는 실무적 요구에 직접적으로 답하는 결과로 볼 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.32186" target="_blank" rel="noopener">huggingface.co/papers/2612.32186</a> · 2026-12-26</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,129 @@
+<meta charset="UTF-8">
+<title>모라월드</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-26</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 15</span>
+    </div>
+    <h1 class="article-title">MoRA-World: A World Robots Can Practice In</h1>
+    <p class="article-title-ko">모라월드: 로봇이 연습하는 세계</p>
+    <p class="article-sub">MoRA-World는 명시적 3D 구조 가이던스와 영상 생성 모델을 결합한 하이브리드 신경 시뮬레이터로, 7종의 로봇 플랫폼과 사람 손 영상 5,175시간을 학습해 실시간 VR 원격조작, 정책 학습용 데이터 합성(OMP), 폐루프 정책 평가를 모두 지원하며 실제 로봇 성공률을 18%→66%로 끌어올렸다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.40964" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.40964" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: MoRA-World: A World Robots Can Practice In</li>
+<li><strong>저자</strong>: World Model Team (저자 다수로 구성된 공동 연구팀; 세부 기여자는 Base Model, Data, Robot Application, VR Application, Advisors 등 역할별로 구분되어 논문 말미 Contributors 섹션에 명시됨). 소속 기관명은 논문에 명시되지 않음 (MiniMax의 H3 백본과 파트너사의 데이터·컴퓨트·로봇 하드웨어 지원에 감사를 표함)</li>
+<li><strong>출처</strong>: arXiv:2612.40964v1 [cs.CV] (2026년 12월 24일 제출)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://morphi-ai.github.io/world-engine/">https://morphi-ai.github.io/world-engine/</a> (코드: <a href="https://github.com/morphi-ai/MoRA-World">https://github.com/morphi-ai/MoRA-World</a>)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.40964">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>MoRA-World는 명시적 3D 구조 가이던스와 영상 생성 모델을 결합한 하이브리드 신경 시뮬레이터로, 7종의 로봇 플랫폼과 사람 손 영상 5,175시간을 학습해 실시간 VR 원격조작, 정책 학습용 데이터 합성(OMP), 폐루프 정책 평가를 모두 지원하며 실제 로봇 성공률을 18%→66%로 끌어올렸다.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 학습은 데이터를 수집하고 정책을 학습·평가할 다양한 환경에 의존하지만, 실제 로봇에서는 하드웨어 비용과 반복적인 장면 리셋 때문에 많은 시행을 병렬로 수행하기 어렵다. 물리 시뮬레이터는 접촉과 물체의 움직임을 예측할 수 있지만 실제 장면의 외관(재질, 조명 등)을 재현하려면 정교한 모델링이 필요하다. 반대로 영상 기반 월드 모델은 사람·로봇 영상으로부터 사실적인 관측을 생성할 수 있지만, 시점에 따라 파지 기하가 달라지거나 카메라가 되돌아왔을 때 물체 외관이 바뀌는 등의 문제가 있다. 저자들은 물리 시뮬레이터가 제공하는 기하·모션 정보에 영상 생성을 결속(ground)시키고, 영상 모델이 이 가이던스가 명시하지 않는 상호작용만을 추론하여 사실적인 관측을 렌더링하는 접근을 제안한다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>다중 세분도 가이던스를 갖춘 교차 체화(cross-embodiment) 시뮬레이션</strong>: 프로젝션된 그리퍼 궤적(L1)부터 로봇(L2), 로봇+조작 대상 물체(L3), 전체 장면(L4)까지 4단계 구조적 가이던스를 지원하며, 단일/양팔/모바일 로봇과 사람 손에 공통으로 쓰이는 공유 행동 공간을 사용한다.</li>
+<li><strong>장기 일관성과 실시간 상호작용</strong>: 카메라 인식 어텐션(Camera PRoPE)으로 머리·손목 시점을 정렬하고, 카메라 시야 중첩에 기반한 3D 메모리로 과거 관측을 복원한다. 증류된 모델은 분 단위 롤아웃을 지원하며, 24fps 실시간 VR 원격조작과 4단계 디노이징 렌더러(폐루프 모바일 조작 실험용)에 사용된다.</li>
+<li><strong>정책 학습 및 평가</strong>: One→Many→Photorealistic(OMP) 방법으로 5개 과제에서 실제 로봇 성공률을 높였다. 과일 분류와 병 배치의 경우, 과제당 25개의 OMP 궤적으로 학습한 정책이 동일 개수의 실제 시연으로 학습한 정책보다 더 많은 held-out 레이아웃에서 성공했다. 또한 매칭된 초기 조건에서 시뮬레이션과 실제 하드웨어의 폐루프 정책 성능을 비교했다.</li>
+</ol>
+<h2>방법론</h2>
+<p>MoRA-World는 하이브리드 신경 시뮬레이션을 조건부 다중뷰 영상 생성으로 정식화한다. 모델은 초기 RGB 앵커 이미지, 카메라 포즈·내부 파라미터, 행동과 무관한 장면 캡션, 통일된 20차원 카메라 좌표계 양팔 행동 벡터, 그리고 구조적 가이던스를 조건으로 다음 프레임들을 예측한다.</p>
+<ul>
+<li><strong>백본</strong>: MiniMax H3라는 동결(frozen)된 330억 파라미터·50층 멀티모달 영상 디퓨전 트랜스포머를 기반으로, 영상 생성용 LoRA(rank-384)와 Action AdaLN을 학습하여 약 25.9억 개의 학습 가능 파라미터를 추가한다. Rectified flow matching으로 학습한다.</li>
+<li><strong>통일된 교차 체화 행동 공간</strong>: 각 엔드이펙터(왼쪽/오른쪽)마다 상대 위치(Δx,Δy,Δz), 연속 6차원 회전, 다음 프레임 그리퍼 개폐 상태로 구성된 10차원 벡터를 정의하고, 양팔 로봇은 이를 20차원으로 결합한다. 사람 손도 동일한 인터페이스에 매핑되어, 단일 가중치 집합으로 다양한 로봇 플랫폼과 사람 손 영상을 함께 생성할 수 있다.</li>
+<li><strong>다중 세분도 구조적 가이던스</strong>: L1(그리퍼 궤적)부터 L4(전체 장면)까지의 가이던스 영상을 동일한 동결 VAE로 인코딩하고, 3D MM-RoPE로 가이던스 패치와 타깃 패치를 정렬한다.</li>
+<li><strong>카메라 인식 어텐션(Camera PRoPE)</strong>: 각 어텐션 헤드의 일부 차원을 카메라 외부 파라미터 기반의 학습 불필요한 프로젝티브 인코딩에 할당하여, 카메라 이동과 로봇 행동으로 인한 화면 변화를 구분한다.</li>
+<li><strong>프러스텀 중첩 기반 뷰 메모리</strong>: 스트리밍 중 최근 윈도우를 벗어난 과거 관측을 카메라 포즈와 함께 보관하고, 다음 청크 생성 전 커버리지·중첩·거리·중복도·최근성을 조합한 점수로 최대 5개의 관련 뷰를 검색해 함께 조건으로 사용한다.</li>
+<li><strong>5단계 학습 레시피</strong>: (1) 양방향 사전학습 → (2) 다중뷰(멀티뷰) 양방향 파인튜닝 → (3) 인과적 자기회귀(causal autoregressive) 적응(이중 스트림 teacher forcing) → (4) 메모리 LoRA 파인튜닝 → (5) Self-Gradient Forcing(SGF)과 Distribution Matching Distillation(DMD)을 결합한 4단계 소수-스텝 증류로, 청크당 디노이징 스텝을 약 30단계에서 4단계로 줄여 실시간 추론을 가능하게 한다.</li>
+<li><strong>OMP(One→Many→Photorealistic)</strong>: 코딩 에이전트가 하나의 실제 시연을 물체 상대 모션을 기술하는 태스크 프로그램으로 변환한다. 이 프로그램은 새로운 레이아웃에 대해 궤적을 계획하고 물리 엔진(PhysX)에서 검증하며, 실패 시 재계획한다. 검증된 궤적은 MoRA-World가 렌더링한 사실적 관측과 짝지어 정책 학습에 사용되고, 실패한 실제 롤아웃으로부터 복구 시연도 생성할 수 있다.</li>
+</ul>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li><strong>실시간 증류 및 시간적 드리프트</strong>: 디노이징 스텝을 30단계에서 4단계로 줄이면 PSNR은 소폭 상승하지만 Clean-FID와 FVD는 크게 악화된다. 저자들이 제안한 4단계 SGF 방식은 히스토리를 통해 그래디언트를 전파하는 DMD 대비 Clean-FID와 FVD를 개선하며, 30단계 인과 모델에 근접한 품질을 유지하면서도 Blackwell GPU 2장에서 67.0 FPS를 달성했다.</li>
+<li><strong>기존 월드 모델과의 비교</strong>: ManipArena-100 벤치마크에서 MoRA-World는 BWM, Cosmos3-Nano-Sim-Bimanual, GE-Sim 2.0 G02, GigaWorld-1 Pro, Ropedia W0 등 기존 공개 체크포인트 대비 5개 참조 기반 지표(PSNR, SSIM, LPIPS, FID, FVD) 모두에서 최고 성능을 보였다. TriWorldBench(RoboTwin 기반 3뷰 생성)에서도 최고 종합 점수를 기록했으며, SANA-WM-Bench와 자체 구축한 임베디드 벤치마크의 카메라 추적·장면 복원(메모리) 평가에서도 메모리를 켠 MoRA-World가 가장 낮은 오차를 보였다.</li>
+<li><strong>OMP를 통한 실제 로봇 일반화</strong>: 과일 분류, 병 배치, 서랍 닫기(탁상 과제)와 비어있지 않은 쓰레기통/쓰러진 쓰레기통 처리(모바일 과제) 등 5개 과제에서, 실제 시연만으로 학습한 정책 대비 OMP 데이터로 학습하거나 파인튜닝한 정책이 더 높은 성공률을 보였다. 5개 과제 평균 실제 로봇 성공률은 18%에서 66%로 상승했다.</li>
+<li><strong>폐루프 정책 평가</strong>: 탁상 및 모바일 조작 총 6개 과제, 87쌍의 시뮬레이션-실제 성공률 비교에서 피어슨 상관계수 r=0.980, 평균절대오차(MAE) 3.7%로 시뮬레이션 성공률이 실제 하드웨어 성공률과 높은 일치도를 보였다.</li>
+</ul>
+<h2>한계점</h2>
+<ul>
+<li>뷰 메모리는 프러스텀 중첩만으로 과거 관측을 검색하기 때문에, 이전에 본 물체가 그 사이 이동했음에도 예전 위치의 모습을 그대로 불러올 수 있다. 저자들은 모션 추적을 도입해 변화한 영역만 갱신하는 방법이 도움이 될 수 있다고 언급한다.</li>
+<li>OMP는 하나의 시연에서 얻은 접촉 시퀀스를 레이아웃이 달라져도 그대로 재사용하는 방식으로, 논문의 탁상 실험은 과제당 5개 레이아웃만 다룬다. 변형 가능한(deformable) 물체의 경우 모양이 바뀌면서 파지를 다시 계획해야 할 가능성이 있다.</li>
+<li>시뮬레이션과 실제 하드웨어 성공률은 10개 조건에서 높은 일치를 보였지만, 다음 검증 과제로 저자들은 동일한 과제·매칭된 초기 레이아웃 하에서 시뮬레이션과 실제 하드웨어가 여러 정책의 순위를 동일하게 매기는지(정책 선택 용도)를 확인할 필요가 있다고 밝힌다.</li>
+</ul>
+<h2>시사점</h2>
+<p>MoRA-World는 물리 엔진의 정확한 접촉/모션 예측과 영상 생성 모델의 사실적 외관 렌더링을 분리·결합함으로써, 적은 양의 실제 로봇 경험을 다양한 시뮬레이션 상호작용으로 확장할 수 있음을 보여준다. 이는 로봇이 실제 하드웨어에 배치되기 전에 다양한 레이아웃과 실패 상황을 "연습"할 수 있는 실용적인 시뮬레이터로서, 데이터 수집 비용이 큰 로봇 학습 분야에서 정책 학습과 사전 평가를 대규모로 확장하는 방향을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.40964" target="_blank" rel="noopener">huggingface.co/papers/2612.40964</a> · 2026-12-26</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

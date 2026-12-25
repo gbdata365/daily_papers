@@ -1,0 +1,117 @@
+<meta charset="UTF-8">
+<title>비디오 생성 모델은 극단적인 시점에서 동적 장면을 재촬영할 수 있는가?</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-26</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 14</span>
+    </div>
+    <h1 class="article-title">Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</h1>
+    <p class="article-title-ko">비디오 생성 모델은 극단적인 시점에서 동적 장면을 재촬영할 수 있는가?</p>
+    <p class="article-sub">단안(monocular) 실제 영상을 극단적인 새 시점으로 재촬영(camera redirection)하는 비디오 생성 모델을 평가하기 위해, 실제로 촬영된 적 없는 목표 시점에 대해서도 의사(pseudo) 4D 정답을 구축하여 카메라 추종 정확도와 피사체 보존 충실도를 동시에 측정하는 벤치마크 RetakeBench를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.41441" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.41441" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</li>
+<li><strong>저자</strong>: Wei Cao, Hao Zhang, Jiapeng Tang, Yuxuan Xue, Yulun Wu, Yingying Li, Ning Yu, Yaoyao Liu (University of Illinois Urbana-Champaign, Technical University of Munich, University of Tübingen, Netflix)</li>
+<li><strong>출처</strong>: arXiv:2612.41441v1 [cs.CV] (2026년 12월 24일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://retakebench.cvmlgroup.web.illinois.edu/">https://retakebench.cvmlgroup.web.illinois.edu/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.41441">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>단안(monocular) 실제 영상을 극단적인 새 시점으로 재촬영(camera redirection)하는 비디오 생성 모델을 평가하기 위해, 실제로 촬영된 적 없는 목표 시점에 대해서도 의사(pseudo) 4D 정답을 구축하여 카메라 추종 정확도와 피사체 보존 충실도를 동시에 측정하는 벤치마크 RetakeBench를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>카메라 리디렉션(camera redirection)은 하나의 카메라로 찍은 동적 장면 영상을 다른 목표 카메라 궤적을 따라 다시 렌더링하는 작업으로, 자유시점 재생, 증강현실, 월드 모델 계획 등에 활용될 수 있다. 최근 비디오 생성 모델들은 그럴듯한 재촬영 영상을 만들어내지만, 기존 평가 방식(CLIP, FID/FVD, VBench 등)은 생성 영상이 실제로 목표 궤적을 따라갔는지, 움직이는 피사체가 왜곡 없이 보존되었는지를 직접 확인하지 못한다. 논문은 로봇이 계단을 오르는 예시를 통해, 카메라가 목표 시점에 전혀 도달하지 못하고 로봇 형태가 붕괴했음에도 CLIP·VBench 점수는 더 높게 나오는 사례를 제시하며 이 문제를 구체적으로 보여준다. 신뢰할 수 있는 평가를 위해서는 목표 궤적을 따라가는 참조(reference) 영상이 필요하지만, 다중 카메라 촬영 데이터는 고정된 카메라 위치만 커버하고, 합성 데이터는 실제 영상과의 도메인 차이가 있으며, 대부분의 인터넷 영상은 단일 카메라로 촬영되어 목표 시점 영상 자체가 존재하지 않는다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>실제 동적 영상에 대해, 학습이 필요 없는(training-free) 파이프라인으로 각 소스 영상을 프레임별 4D 장면으로 재구성하고, 소스 카메라가 보지 못한 피사체 영역까지 복원(completion)하여 의사 4D 정답(pseudo-4D ground truth)을 만드는 RetakeBench를 제안한다. 이를 통해 동일한 동역학(dynamics)을 여러 목표 궤적으로 재촬영해 평가할 수 있다.</li>
+<li>카메라 포즈 오차를 응용한 카메라 정확도(camera accuracy) 지표와, 매 프레임에서 피사체의 탐지 여부·인식 가능 여부·정답 마스크와의 정합도를 확인하는 object fidelity(물체 충실도) 지표를 새롭게 제안한다.</li>
+<li>로봇, 사람, 동물을 포함한 83개 사례, 7개의 최신 카메라 리디렉션 모델에 대해 벤치마킹을 수행하여, 기존 지표들이 목표 궤적을 놓치거나 피사체가 망가진 영상에 오히려 높은 점수를 주는 반면 RetakeBench 지표는 실제 사람의 판단과 더 잘 일치함을 보인다.</li>
+</ul>
+<h2>방법론</h2>
+<p>RetakeBench 구축 파이프라인은 크게 데이터 수집, 의사 4D 정답 구축, 지표 계산의 세 단계로 이루어진다.</p>
+<ol>
+<li><strong>소스 영상 수집</strong>: YouTube에서 카테고리 질의로 영상을 수집한 뒤 샷 단위로 분할하고, 컷이 있거나 움직임이 적거나 주제에서 벗어난 샷을 제거한다. Grounded-SAM 2(Grounding DINO + SAM 2)로 피사체를 추적하고 마스크를 얻으며, 다른 물체와 겹치거나 심하게 가려지거나 프레임 경계에 닿는 등 품질이 낮은 트랙은 제외하고, GPT-4o로 샘플 프레임을 추가 검증한 뒤 832×480 해상도의 피사체 중심 영상으로 정리한다.</li>
+<li><strong>의사 4D 정답 구축</strong>: FreeOrbit4D 방식을 따라 전경(피사체)과 배경을 따로 복원한 뒤 하나의 4D 포인트 클라우드로 합친다. 전경 복원에는 SV4D 2.0으로 마스킹된 피사체의 여러 시점 영상을 합성하고, VGGT-1B로 각 시점의 3D 포인트를 예측하여 소스 카메라가 보지 못한 부분까지 포함한 완전한 피사체 포인트 클라우드를 얻는다. 배경 복원에는 ViPE를 사용해 소스 카메라의 포즈·내부 파라미터·깊이를 추정하고 정적 배경 포인트 클라우드를 만든다. 두 포인트 클라우드는 피사체 마스크 내부의 3D 대응점을 이용해 스케일과 위치를 정렬한다. 목표 궤적은 첫 소스 카메라 위치에서 시작해 피사체를 중심으로 90°~120° 정도 선회하는 45프레임 궤적으로 정의되며, 이를 4D 포인트 클라우드에 래스터화하여 깊이 맵과 피사체 마스크를 얻는다. 이 마스크는 Wan2.2 VACE로 합성한 참고 영상 위에서 SAM 3로 추적·정제하여 최종 의사 정답 마스크를 만든다(이 합성 영상 자체는 정답으로 쓰이지 않음).</li>
+<li><strong>지표</strong>: (1) 카메라 정확도는 ViPE로 생성 영상에서 카메라 궤적을 복원한 뒤, 목표 궤적과의 회전 오차(RotErr)와 변위 오차(TransErr)를 계산한다. (2) Object fidelity는 SAM 3로 생성 영상에서 피사체 마스크를 추적하며, 각 프레임에서 탐지율(D), Qwen3-VL-32B를 이용한 심각한 손상 여부 판별에 기반한 인식률(R), 그리고 예측 마스크와 의사 정답 마스크 간 MaskIoU를 계산한다. 인식된 프레임에서의 평균 IoU(cMaskIoU)와, 인식 실패 프레임을 0으로 처리해 전체 프레임에 대해 평균한 R·cMaskIoU를 주요 지표로 사용한다.</li>
+</ol>
+<h2>실험 설정 및 결과</h2>
+<p>RetakeBench는 62개의 소스 영상에서 추출한 83개 사례(로봇 24, 사람 23, 동물 14, 기계 장치 1)로 구성되며, 83개 중 78개 궤적이 90° 이상 선회한다. 평가 대상은 포즈 조건부 방식인 ReCamMaster, ReDirector와 기하 조건부 방식인 TrajectoryCrafter, Gen3C, NeoVerse, WorldForge, Manifold4D 등 7개 최신 카메라 리디렉션 모델이다.</p>
+<p>전체 벤치마크 결과, Manifold4D와 NeoVerse가 카메라 정확도, 인식률, R·cMaskIoU에서 가장 우수했으며(RotErr 약 3.5°~4.6°, R≈0.96, R·cMaskIoU≈0.46~0.48), 나머지 방법들은 두 가지 실패 양상 중 하나를 보였다. ReCamMaster, ReDirector, WorldForge는 목표 궤적을 자주 놓쳤고(RotErr 12°~26°), TrajectoryCrafter와 Gen3C는 궤적은 잘 따라가지만 피사체를 자주 손상시켰다(R≈0.53~0.60). 반면 기존 지표인 CLIP, FID/FVD, VBench는 이러한 실패를 제대로 드러내지 못했다(예: 카메라 오차가 가장 큰 WorldForge가 FVD·일부 VBench 항목에서는 오히려 최고 점수를 받음). 30개 무작위 사례에 대한 블라인드 사용자 연구에서 RetakeBench가 선정한 1위 방법은 26건에서 사람 평가상 '정확함'으로 판정된 반면, 전통적 지표 기준 1위 방법은 10건에 그쳤고(Pearson r=0.93, Spearman ρ=0.86 대 전통 지표의 0.15, -0.11), PFERD 말 영상의 실제 다중 카메라 촬영 영상을 이용한 검증에서도 의사 정답 마스크 기반 점수가 실제 참조 영상 기반 점수와 매우 높은 상관관계(Pearson r=0.98, 방법 순위 Spearman ρ=1.0)를 보여 벤치마크의 신뢰성을 뒷받침했다.</p>
+<h2>한계점</h2>
+<p>RetakeBench는 하나의 주된(dominant) 피사체가 있는 장면을 가정하며, 다중 피사체 장면에는 적용되지 않는다. 다만 저자들은 파이프라인이 학습이 필요 없는(training-free) 구조이기 때문에 추후 더 큰 규모나 다중 피사체를 포함하는 벤치마크로 저비용으로 확장할 수 있다고 언급한다. 또한 평가된 모든 방법 중 가장 우수한 경우에도 R·cMaskIoU가 0.46 수준에 그쳐, 극단적 시점 변화에서의 카메라 리디렉션은 여전히 해결되지 않은 과제로 남아 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 실제 단안 영상에서는 목표 시점 영상이 애초에 존재하지 않는다는 근본적 제약 속에서도, 4D 장면 재구성과 피사체 복원을 결합해 신뢰할 수 있는 평가용 의사 정답을 구성할 수 있음을 보여준다. 이는 카메라 조건부 비디오 생성 모델 연구에서 '그럴듯해 보이는' 결과와 실제로 과제를 수행한 결과를 구분하는 더 엄밀한 평가 기준을 제공하며, 향후 카메라 리디렉션 모델 개발 시 카메라 추종 정확도와 피사체 보존을 동시에 고려해야 함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.41441" target="_blank" rel="noopener">huggingface.co/papers/2612.41441</a> · 2026-12-26</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

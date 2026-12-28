@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>단순 오류 표시를 넘어 모델에게 나아갈 길을 보여주기 - SteerGen</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2026-12-29</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 15</span>
+    </div>
+    <h1 class="article-title">Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies</h1>
+    <p class="article-title-ko">단순 오류 표시를 넘어 모델에게 나아갈 길을 보여주기 - SteerGen: 데이터-시제 정책으로 LLM 에이전트 조종하기</p>
+    <p class="article-sub">LLM 에이전트의 도구 호출이 정책을 위반하지 못하도록 사전에 차단하면서, 거부된 행동에 대해 "왜 안 되는지"와 "대신 무엇을 하면 되는지"까지 알려주는 WO-TDL(write-once temporal data logic) 기반 런타임 가드레일 SteerGen을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.39241" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.39241" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies</li>
+<li><strong>저자</strong>: Debangshu Banerjee, Hrishi Sunder, Changming Xu, Gagandeep Singh (University of Illinois Urbana-Champaign)</li>
+<li><strong>출처</strong>: arXiv:2612.39241v1 [cs.LG] (2026년 12월 23일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/uiuc-focal-lab/steergen">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.39241">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>LLM 에이전트의 도구 호출이 정책을 위반하지 못하도록 사전에 차단하면서, 거부된 행동에 대해 "왜 안 되는지"와 "대신 무엇을 하면 되는지"까지 알려주는 WO-TDL(write-once temporal data logic) 기반 런타임 가드레일 SteerGen을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>고객 응대, 예약 변경, 환불 처리 등 LLM 에이전트가 수행하는 작업은 도구 호출의 순서와 인자 값에 관한 도메인별 정책을 따라야 한다. 기존 가드레일(Agent-C, Dogwood 등)은 SMT 솔버로 각 호출의 정책 준수 여부를 판정하지만, 일반적인 1차 시제 논리의 만족가능성은 결정 불가능(undecidable)해 솔버가 결론을 내지 못하는 경우가 많고, 거부된 호출에 대해 아무런 설명 없이 모델을 재샘플링하기만 해서 모델이 같은 실수를 반복하거나 작업을 포기하게 만든다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>인증된 사용자 ID, 주문 가격처럼 한 번 기록되면 트랜잭션이 끝날 때까지 변하지 않는 "일회성 기록(write-once)" 데이터의 특성에 주목하여, 이를 활용하는 선언적 정책 언어 WO-TDL을 제안.</li>
+<li>모든 WO-TDL 정책에 대해 "부분 호출 시퀀스가 정책 준수로 이어질 수 있는가(extendability)"를 결정 가능(decidable)하게 판정하는 절차를 설계하고, 건전성·완전성·종료성을 증명(Theorem 4.4).</li>
+<li>거부 시 (a) 다른 인자로 같은 호출이 가능한지, (b) 해당 행동이 영원히 불가능한지, (c) 몇 단계를 더 거쳐야 가능한지, (d) 어떤 정책 조항이 막고 있는지를 알려주는 네 가지 실행 가능한 피드백 알고리즘을 구현.</li>
+<li>오프라인에서 정책을 기호 DFA와 레지스터로 컴파일하고 양화사 제거(quantifier elimination)로 테이블을 미리 계산해, 온라인 단계에서는 SMT 솔버 호출 없이 테이블 조회만으로 판정하도록 설계.</li>
+</ul>
+<h2>방법론</h2>
+<p>WO-TDL 정책은 이벤트의 서명과 유효성 조건(φ_a), 이벤트를 시제 논리 기호(letter)로 매핑하는 letter map, 그리고 LTL_f로 작성된 시제 공식(ψ_p)으로 구성된다. 각 이벤트는 식별자(id), 일회성 레지스터에 기록되는 지속 값(persistent), 그 이벤트에만 쓰이는 지역 값(local)으로 나뉜다. 정책은 기호 DFA로 컴파일되고, 레지스터 집합이 커질수록 단조 증가한다는 성질을 이용해 상태가 반복되지 않는 유한한 길이의 목격 시퀀스(witness)만 탐색하면 됨을 증명한다(Lemma 4.3). 이를 바탕으로 자동상태·레지스터 집합 쌍별 확장 가능성 공식을 레지스터 집합이 큰 것부터 역순으로 채워나가는 테이블을 오프라인에 구축하고, 온라인에서는 제안된 도구 호출마다 후속 상태의 테이블 값을 평가해 수락/거부를 결정한다. 거부 시에는 같은 테이블을 재사용해 유효한 대안 인자, 불가능성 여부, 최소 추가 단계 수를 계산한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>τ²-bench(항공, 통신)와 MANTRA(3개 도메인)에서 Qwen3-8B 및 GPT-5.4/5.6/6 계열 모델로 평가했다. 무제약 에이전트, DynaGuard(자연어 정책을 판정하는 파인튜닝 모델), Agent-C(SMT 기반 형식 체커)와 비교한 결과, SteerGen은 구조적으로 정책 위반을 전혀 일으키지 않으면서도 과제 완료율을 최강 베이스라인 대비 τ²-bench에서 최대 18.4%p, MANTRA에서 최대 17.0%p 향상시켰다. 피드백 기능을 제거한 버전과 비교하면 실행 가능한 피드백 자체가 평균 4.81%p, 최대 16.3%p의 추가 개선을 가져왔다. 온라인 판정은 평균 2~3ms, 피드백 계산은 최대 73ms로, Agent-C 대비 최대 750배 빠르고 Agent-C는 MANTRA 질의의 95%에서 결론을 내지 못해 정확도가 7% 미만으로 떨어졌다.</p>
+<h2>한계점</h2>
+<p>WO-TDL은 일회성(write-once) 데이터 의존성만을 다루도록 설계되어, 레지스터 값이 트랜잭션 도중 여러 번 바뀌는 정책은 표현할 수 없다. 또한 자유 형식 텍스트에 대한 판단(예: 취소 사유의 타당성)은 여전히 에이전트와 벤치마크 평가자에게 맡겨진다. 정책을 WO-TDL로 공식화하는 과정에 AI(Claude Code)를 사용했으며 수작업 검증이 필요했다.</p>
+<h2>시사점</h2>
+<p>일회성 데이터라는 현실적인 제약을 활용하면 일반적인 1차 시제 논리의 결정 불가능성을 피하면서도 실용적인 수준의 정책 표현력을 확보할 수 있음을 보여준다. 단순히 호출을 막는 이진 가드레일을 넘어, 왜 막혔고 어떻게 복구할지를 알려주는 피드백이 저비용 모델의 정책 준수 성능을 끌어올리는 데 특히 효과적이라는 점은 비용 효율적인 에이전트 배포에 중요한 시사점을 준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.39241" target="_blank" rel="noopener">huggingface.co/papers/2612.39241</a> · 2026-12-29</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

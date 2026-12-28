@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>스카이다이브 듀오</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#6 · Daily Papers 2026-12-29</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 12</span>
+    </div>
+    <h1 class="article-title">Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech</h1>
+    <p class="article-title-ko">스카이다이브 듀오: 삼키지 말고 연결하라 -- 드리프트 없는 멀티모달리티와 전이중 음성을 위한 미분 가능 잠재 브리징</p>
+    <p class="article-sub">동결(frozen)된 LLM을 전혀 건드리지 않고 미분 가능한 저랭크 "CrossLink" 브리지로 음성 타워를 연결하고, 하나의 LLM과 음성 타워를 네 개의 상태 격리 스트림으로 펼쳐 실시간 전이중(full-duplex) 음성 대화를 구현한 Skydive Duo를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.27098" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.27098" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech</li>
+<li><strong>저자</strong>: Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen 외 (XPeng Inc., 베이징대, 홍콩대 등 다기관 공동연구)</li>
+<li><strong>출처</strong>: arXiv:2612.27098v2 [cs.CL] (2026년 12월 21일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://skywalker-yqz.github.io/SkydiveDuo/">프로젝트 사이트</a>, <a href="https://github.com/Skywalker-yqz/SkydiveDuo">GitHub</a>, <a href="https://huggingface.co/Skywalker0410/SkydiveDuo">모델</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.27098">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>동결(frozen)된 LLM을 전혀 건드리지 않고 미분 가능한 저랭크 "CrossLink" 브리지로 음성 타워를 연결하고, 하나의 LLM과 음성 타워를 네 개의 상태 격리 스트림으로 펼쳐 실시간 전이중(full-duplex) 음성 대화를 구현한 Skydive Duo를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>멀티모달 LLM을 만드는 기존 방식은 두 극단 중 하나를 택해왔다. (1) 원시 신호를 토큰화해 LLM 가중치 자체를 직접 학습시키는 "통째로 삼키기" 방식은 추론 능력을 보존해온 사후학습(post-training) 선행조건을 손상시키고, (2) 음성인식(ASR)→LLM→음성합성(TTS)처럼 모듈을 텍스트로 연결하는 캐스케이드 방식은 억양·운율 같은 비언어적 정보를 잃고, 그래디언트가 끊기며, 번갈아 말해야 하는 턴 방식(turn-by-turn)을 강제한다. 특히 전이중 음성 대화(상대가 말하는 동안에도 듣고 생각하고 끼어들 수 있는 방식)에서는 이 딜레마가 가장 두드러진다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>Bridge, not swallow</strong>: 동결된 27B/313B LLM에 저랭크 CrossLink를 층별로 주입해 원시 토큰을 삼키지 않으면서도 텍스트 경로의 드리프트를 0으로 유지하는 Mixture-of-Transformers 프레임워크 제안.</li>
+<li><strong>One brain, dual histories(Duo)</strong>: 하나의 동결 LLM과 하나의 공유 음성 타워를 듣기(S1)·내적사고(L1)·응답계획및게이팅(L2)·말하기(S2) 네 개의 상태 격리 스트림으로 펼쳐, 가중치를 거의 절반만 학습시키면서 실시간 전이중 대화를 가능하게 함.</li>
+<li><strong>미분 가능한 잠재 브리지(differentiable latent bridging)</strong>: 텍스트 출력이 완전히 꺼진 상태(0-token)에서도 L1→L2 잠재 브리지만으로 음성 질의에 정확히 답할 수 있음을 보이고, 이 메커니즘을 음성을 넘어 비전·영상 디퓨전·로봇 정책으로 확장.</li>
+</ul>
+<h2>방법론</h2>
+<p>동결된 LLM의 모든 선형 투영층은 가중치를 업데이트하지 않아도 입력 활성화에 대한 정확한 그래디언트를 역전파한다는 성질을 이용해, 인과적 스트리밍 오디오 인코더(AuT)와 경량 음성 타워 S를 LLM L의 각 층에 그룹화된 저랭크 추가 투영(CrossLink)으로 연결한다. CrossLink는 음성 타워의 은닉 상태를 랭크-r 병목으로 압축한 뒤 LLM의 쿼리·키·값 투영에 더해, 제곱 비용이 드는 크로스어텐션 없이 선형 비용으로 두 모듈 간 정보를 교환한다. 생성 쪽에서는 위상에 민감한 원시 파형을 직접 예측하는 대신, LLM과 음성 타워의 상단 은닉 상태를 이어붙여 위상 불변(phase-invariant)인 이산 음성 토큰(DuoCodec)을 예측한다. 전이중 대화를 위해서는 이 (L,S) 유닛을 4개 스트림(S1,L1,L2,S2)으로 복제하되 LLM과 음성 타워의 파라미터는 공유하고 각 스트림의 인과적 KV 캐시만 독립적으로 유지한다(이중 가중치 대칭). 모든 스트림은 24ms 단위(5개 슬롯=120ms 락스텝)로 동기화되며, 비파괴적 발화 게이트(outspoken gate)가 듣기/침묵추론/도구호출 구간 동안 KV 캐시를 보존한 채 음성 출력만 음소거한다. 학습은 자연스러운 2채널 대화 데이터에 화자 채널을 50% 확률로 뒤바꿔 가중치 대칭성에 맞춘 종단 간 목적함수(코덱 음의 로그우도+게이트 이진교차엔트로피+선택적 텍스트 손실)로 이루어진다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>27B 밀집-하이브리드 및 313B-MoE(16B 활성) 두 동결 백본에 브리지를 붙여 평가했다. 전체 파라미터의 1% 미만만 갱신하면서도 텍스트 경로 드리프트는 0(최대 로짓 편차 0.0)을 유지했고, 다국어 음성인식에서 중국어 CER 5.15%, 영어 WER 3.85%를 달성했으며 12.5Hz 그룹화 설정(Duo-27B-Fast)은 실시간 대비 4.30배 속도로 디코딩하면서 ESD 감정인식 정확도 88.2%를 기록했다. 반면 인과적 AuT 인코더 없이 원시 파형을 바로 입력하면 인식 오류가 80%를 넘어 붕괴했다. 전이중 구조에서는 독립된 스트림 대신 하나의 백본을 공유함으로써 학습 파라미터를 44.7% 줄이고(6.58B→3.63B), 최초 음성 응답까지의 지연시간을 160ms로 낮췄다. 텍스트 지도 없이(λ_txt=0) 순수 음성-음성 적응만 수행해도 보류된 텍스트 앵커의 NLL이 오히려 1.054→0.941로 개선되어 성능 저하(드리프트)가 없음을 확인했다. 텍스트 출력을 완전히 차단한 0-token 테스트에서도 L1↔L2 브리지가 살아있으면 미지의 음성 질의에 정확히 답했지만 브리지를 끊으면 엉뚱한 답으로 붕괴했다. 동결된 27B 추론 모델과 3B 음성 전문가를 연결한 조합은 130B 단일 거대 모델(Chimera-130B) 대비 4분의 1 이하 활성 파라미터로 다중 턴 음성-음성 대화(4.04 vs 5.58 perplexity)와 4개 제로텍스트 연속 생성 벤치마크 전부에서 더 좋은 성능을 보였다. 음성을 넘어, 시각 LoRA 없이 비전 타워를 연결해 AVQA-921에서 91.75%를 기록했고, 동결된 Wan2.1 영상 디퓨전과 100% 동결된 π0.5 로봇 정책을 잠재 버퍼로 연결해 LIBERO 궤적 오차를 15.0% 줄였다.</p>
+<h2>한계점</h2>
+<p>영상 디퓨전-정책 결합(Wan2.1↔π0.5) 실험은 오프라인 개루프(open-loop) 궤적 오차와 미래 프레임 합성 품질로만 평가되었으며, 실제 폐루프(closed-loop) 로봇 주행 실험은 추후 과제로 남겨두었다. 또한 저자들은 제어 가능한 음성 합성과 화자 조건부 생성이 무단 음성 사칭 등 이중 용도(dual-use) 위험을 내포함을 명시하며, 본 연구는 상업적 배포가 아닌 학술 연구 목적으로만 수행되었다고 밝혔다.</p>
+<h2>시사점</h2>
+<p>동결된 백본을 "드리프트 없는 닻(anchor)"으로 유지한 채 그 주위에 전문화된 모듈("기관")을 미분 가능하게 덧붙여 키우는 방식이, 추론 능력을 희생하지 않으면서도 거대 단일 모델보다 작은 규모로 더 나은 성능을 낼 수 있음을 보여준다. 저자들은 이를 생물학적 신경계가 보존된 회로 위에 새로운 말초 기관을 키우는 과정에 비유하며, 이러한 "다음 기관 예측(next-organ prediction)" 방식이 재귀적 자기개선(RSI)으로 나아가는 구조적 경로가 될 수 있다는 가설을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.27098" target="_blank" rel="noopener">huggingface.co/papers/2612.27098</a> · 2026-12-29</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

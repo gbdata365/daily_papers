@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>스트리밍 공간 추론과 3D 재구성을 통합하는 하나의 네이티브 MLLM</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-29</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 84</span>
+    </div>
+    <h1 class="article-title">One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</h1>
+    <p class="article-title-ko">스트리밍 공간 추론과 3D 재구성을 통합하는 하나의 네이티브 MLLM</p>
+    <p class="article-sub">별도의 3D 모듈 없이, 하나의 MLLM(멀티모달 대형언어모델)이 비디오 스트림을 보면서 실시간으로 깊이·카메라 자세를 복원하는 동시에 공간 질문에도 답하는 Uspace를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.41456" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.41456" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</li>
+<li><strong>저자</strong>: Yiran Guan, Cheng Wang 등 (Huazhong University of Science and Technology, SeerRay-Lab/Xiaomi)</li>
+<li><strong>출처</strong>: arXiv:2612.41456v1 [cs.CV] (2026년 12월 24일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/H-EmbodVis/Uspace">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.41456">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>별도의 3D 모듈 없이, 하나의 MLLM(멀티모달 대형언어모델)이 비디오 스트림을 보면서 실시간으로 깊이·카메라 자세를 복원하는 동시에 공간 질문에도 답하는 Uspace를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>공간 질문(물체까지의 거리, 상대 방향, 카메라 이동 등)에 답하려면 장면의 3D 기하 구조를 이해해야 하지만, 기존 3D 재구성 모델은 깊이와 카메라 자세만 복원할 뿐 질문에 답하는 추론 능력이 없다. 반대로 MLLM은 공간 질문에 답할 수 있지만 기하학적 출력을 전혀 만들지 않거나(내부적으로만 3D 교사 모델의 지도를 받음), 단일 이미지 깊이나 카메라 자세 등 부분적인 기하 정보만 내놓거나, 별도의 무거운 3D 백본을 매 프레임 함께 구동해야 했다. 즉 스트리밍 환경(에이전트가 실시간으로 관찰하며 질문에 답해야 하는 상황)에서 깊이·카메라 자세를 모두 복원하면서 동시에 질문에 답하는 MLLM은 존재하지 않았다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>Uspace</strong>: 들어오는 비디오 프레임마다 깊이 맵과 카메라 자세를 MLLM 자신의 은닉 상태에서 직접 디코딩하면서, 동일한 은닉 상태로 질문에 답하고 언제 응답할지도 스스로 결정하는 구조.</li>
+<li><strong>StreamLink</strong>: 비전 인코더 내부에 조기 시간적 모델링을 추가해, 패치 병합 전 단계에서 각 프레임을 과거 프레임(앵커 프레임, 최근 윈도우, 카메라 메모리)과 연결시켜 프레임 간 대응 관계를 세밀하게 포착.</li>
+<li>기하학적 지도(깊이·카메라 자세 학습)가 공간 추론 성능 자체를 향상시킨다는 것을 실험적으로 확인.</li>
+</ol>
+<h2>방법론</h2>
+<p>Uspace는 Qwen3.5 계열의 causal MLLM을 기반으로 한다. 각 프레임의 시각 토큰 뒤에 학습 가능한 <code>&lt;camera&gt;</code> 쿼리 토큰을 붙여 하나의 인터리브된 시퀀스(비전 토큰–카메라 토큰–대화 토큰의 반복)를 구성하고, DPT 기반 깊이 헤드가 시각 토큰의 은닉 상태에서 밀집 깊이 맵을, VGGT 스타일의 카메라 헤드가 <code>&lt;camera&gt;</code> 토큰의 은닉 상태에서 카메라 자세(이동·회전·화각)를 각각 디코딩한다. 절대 스케일 모호성 문제는 첫 프레임의 평균 깊이로 정규화해 해결한다. StreamLink는 비전 인코더 마지막 블록과 패치 병합기 사이에 4개의 트랜스포머 블록을 삽입해, 각 프레임의 패치가 앵커 프레임·최근 프레임 윈도우(W=8)·과거 카메라 토큰으로 구성된 캐시에 어텐션하도록 하며, 두 개의 영(zero) 초기화 선형층을 통해 기존 사전학습 가중치를 초기에 그대로 보존한다. 스트리밍 대화는 <code>&lt;silence&gt;</code>, <code>&lt;standby&gt;</code>, <code>&lt;response&gt;</code> 세 가지 상태 토큰으로 조직되어, 모델이 충분한 증거가 쌓였을 때만 스스로 응답을 시작하도록 학습된다. 학습은 36개 공개 데이터셋에서 추출한 19만여 개의 기하 시퀀스와 100만 개의 공간 지시 샘플을 혼합해 단일 스테이지로 진행하며, 기하 학습 비중을 95%에서 30%로 점차 줄여간다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Uspace-4B는 Co3Dv2 카메라 자세 추정에서 스트리밍 전용 재구성 모델인 CUT3R(75.4 AUC)과 StreamVGGT(75.3)에 필적하는 75.8 AUC를 기록했고, KITTI 비디오 깊이에서는 CUT3R(AbsRel 0.111)을 능가하는 0.077을 달성했다. 공간 이해 벤치마크에서는 스트리밍 벤치마크인 OST-Bench(65.9)와 Stream3D-Bench(67.5)에서 비교 대상 MLLM 중 최고 성능을 보였으며, 응답 타이밍 정확도(ATA)는 96.1%에 달했다(경쟁 모델 Stream3D-VLM-4B는 68.5%). 오프라인 벤치마크인 VSI-Bench에서도 74.2점으로 7B급 모델들을 앞질렀다. 처리 속도는 GPU 1대에서 프레임당 약 33ms이며, 추가되는 기하 전용 파라미터는 0.31B에 불과해 1.2B 파라미터의 StreamVGGT를 별도로 구동하는 경쟁 모델보다 4.7~5.7배 빠르다. 비전 인코더와 LLM을 모두 학습해야 기하 복원 성능이 유지됨을 보이는 ablation도 제시했다.</p>
+<h2>한계점</h2>
+<p>서로 매우 다른 시점(viewpoint) 간의 상대 카메라 자세 추정이 주된 실패 원인으로, 특히 ETH3D처럼 시점 차이가 큰 벤치마크에서 포인트맵 품질이 저하된다. 또한 전체 어텐션 레이어의 KV 캐시가 스트림 길이에 비례해 계속 커지는 구조적 한계가 있다.</p>
+<h2>시사점</h2>
+<p>하나의 causal MLLM이 키-값 캐시만으로 온라인 3D 재구성기 역할을 겸할 수 있음을 보여, 별도의 3D 모듈 없이도 지도·탐색 등 공간 지능이 필요한 임베디드 에이전트를 단일 모델로 구현할 수 있는 가능성을 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.41456" target="_blank" rel="noopener">huggingface.co/papers/2612.41456</a> · 2026-12-29</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>Basil 1B</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2026-12-29</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 10</span>
+    </div>
+    <h1 class="article-title">Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</h1>
+    <p class="article-title-ko">Basil 1B: 자원 효율적 학습으로 구축한 추론 디퓨전 언어모델</p>
+    <p class="article-sub">10억 파라미터 블록 확산(diffusion) 언어모델 Basil 1B를 단일 노드(H200 GPU 8장)에서 약 1,900 GPU시간만으로 처음부터 학습시켜, 55~185배 더 많은 연산을 쓴 1.7B~8B급 확산모델들과 비슷한 수학·코드 추론 성능을 달성했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.37545" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.37545" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</li>
+<li><strong>저자</strong>: Andrea Miele, Riccardo Tripodi, Robin Faro 등 (University of Basel, Rhine AI Lab)</li>
+<li><strong>출처</strong>: arXiv:2612.37545v1 [cs.LG] (2026년 12월 22일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://basil.rhinelab.ai">basil.rhinelab.ai</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.37545">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>10억 파라미터 블록 확산(diffusion) 언어모델 Basil 1B를 단일 노드(H200 GPU 8장)에서 약 1,900 GPU시간만으로 처음부터 학습시켜, 55~185배 더 많은 연산을 쓴 1.7B~8B급 확산모델들과 비슷한 수학·코드 추론 성능을 달성했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>1~2B 규모에서 추론을 잘하는 소형 언어모델은 대부분 자기회귀(autoregressive) 방식이며, 수 조 개 토큰으로 사전학습한 뒤 더 큰 교사 모델의 증류와 강화학습으로 다듬어진다. 확산 언어모델은 양방향 주의(attention)로 여러 위치를 병렬로 정제할 수 있어 빠른 디코딩이 가능하지만, 지금까지 7~8B 규모에서 경쟁력을 갖춘 확산모델들도 역시 수 조 토큰 규모로 학습되었거나 자기회귀 체크포인트에서 변환된 것들이었다. 이 논문은 "소형 확산 언어모델을 제한된 학습 예산으로 처음부터 끝까지 학습시켰을 때 추론 능력을 얼마나 끌어올릴 수 있는가"라는 질문에 답하고자 한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>약 890억 토큰, 1,900 H200 GPU시간(총 연산량 약 2×10^21 FLOPs)만으로 처음부터 학습된 오픈소스 1B 확산 추론모델 Basil 1B를 공개. 가중치, 학습·후처리 파이프라인, 데이터, 중간 체크포인트를 모두 공개.</li>
+<li>학계 수준 예산 내의 전체 레시피 제시: 단일 노드(H200 8장)에서 전 과정을 수행.</li>
+<li>소형 확산 추론모델을 위한 후처리 레시피 제안: (1) 길게 증류된 추론 트레이스 대신 짧고 검증된 해답으로 디케이(decay), (2) 추론 포함·미포함 예시를 모두 학습, (3) 큰 교사모델 대신 모델 자신이 검증한 트레이스로 학습, (4) 세 개의 도메인 전문가(expert)를 병합할 때 각 병합 업데이트를 하나의 전문가 크기로 재조정(rescale)하여 단순 합산이 모델을 망가뜨리는 것을 방지.</li>
+<li>여러 토큰을 한 번의 순전파로 커밋하는 추론 가속 디코더와 전용 추론 엔진 설계로, 스텝별 디코딩 대비 3배 빠른 속도 달성(Basil 1B-TSD는 H200 한 장에서 초당 최대 1,419토큰).</li>
+</ul>
+<h2>방법론</h2>
+<p>Basil은 32토큰 블록 단위로 좌에서 우로 생성하며, 각 블록 내부는 균일-상태(uniform-state) 확산(DUO 방식)으로 반복적으로 디노이즈한다. 14개 블록의 확산 트랜스포머 백본에서 중간 5개 블록(2~6번째)을 반복(loop)시켜 파라미터 수 대비 더 많은 연산을 수행하며(학습 시 1~4회, 추론 시 4회 반복), 디노이징 패스 사이에는 잠재 자기조건화(latent self-conditioning, loopholing)를 적용한다.</p>
+<p>학습은 사전학습(43.7B 토큰, 수학·코드 중심 Nemotron 합성 데이터)과 지도 미세조정(SFT, 안정 단계 35.8B 토큰 + 디케이 단계 9.5B 토큰)으로 구성된다. 디케이 단계에서 긴 증류 트레이스 대신 "짧고 검증된 해답"으로 전환한 것이 반복 루프에 빠지는 실패를 크게 줄였다. 후처리는 GSM8K 워밍업 강화학습(Clipped GDSD, DUO ELBO 기반 변형), 듀얼모드(사고/무사고) SFT, 수학·코드·과학 세 도메인 전문가의 병렬 강화학습, 그리고 작업 특이값분해(SVD) 기반 극분해(polar) 병합으로 이어진다. 단순 합산 병합은 업데이트 크기가 2배로 커져 모델이 망가지지만, 저자들의 병합 방식은 각 텐서별로 병합 업데이트를 수학 전문가 업데이트 크기로 재조정해 성능 저하를 막는다. 마지막으로 시간적 자기증류(TSD)로 Basil 1B-TSD를 만들어 여러 토큰을 한 번에 커밋하는 디코딩을 지원한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>GSM8K, MATH-500, MBPP, HumanEval 등 수학·코드·과학 6개 벤치마크로 평가했다. Basil 1B-TSD는 평균 정확도 50.9%로, 185배 더 많은 연산을 쓴 것으로 추정되는 SDAR-1.7B(50.8%), 55배 더 쓴 LLaDA-1.5-8B(50.4%)와 대등했고, Gemma-3-1B·SmolLM2-1.7B·Llama-3.2-1B·OLMo-2-1B 등 비슷한 크기의 자기회귀 모델들을 능가했다. 다만 Qwen3-1.7B(사고 모드 70.3%)나 DiffusionGemma-26B, Uno-7B 같은 최강 확산모델에는 미치지 못했다. 속도 면에서는 bf16 기준 초당 903토큰(SDAR-1.7B·LLaDA-1.5-8B보다 약 6배 빠름), FP8에서는 최대 1,419토큰/초를 기록했다. 자기 추적(self-trace)으로 학습했을 때가 35B급 교사모델(Qwen3.6-35B-A3B)의 긴 추론 트레이스를 모방했을 때보다 더 나은 성능을 보였으며, 짧은 검증 해답으로 디케이했을 때 GSM8K 미완성 응답 비율이 23%에서 0.8%로 감소했다.</p>
+<h2>한계점</h2>
+<p>Basil 1B는 최강 성능의 확산·자기회귀 모델들(Qwen3-1.7B, DiffusionGemma-26B 등)보다는 여전히 낮은 정확도를 보인다. 또한 손실이 있는(lossy) 고속 디코더(OF, GOF)는 정확도를 다소 희생하는 트레이드오프가 있으며, 학습 믹스처가 수학·코드·과학에 좁게 특화되어 있어 다른 영역으로의 일반화는 검증되지 않았다.</p>
+<h2>시사점</h2>
+<p>소형 확산 언어모델도 데이터 구성(특히 디케이 단계의 트레이스 길이)과 후처리 전략을 신중히 설계하면 학계 수준의 제한된 예산으로도 훨씬 큰 연산량을 쓴 모델과 맞먹는 추론 성능을 낼 수 있음을 보여준다. 특히 "짧고 검증된 자기 생성 트레이스"와 "크기를 고려한 전문가 병합"이라는 두 가지 통찰은 향후 소형 추론모델 개발에 일반적으로 적용 가능한 설계 원칙이 될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.37545" target="_blank" rel="noopener">huggingface.co/papers/2612.37545</a> · 2026-12-29</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

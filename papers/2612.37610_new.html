@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>말하고</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-29</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 30</span>
+    </div>
+    <h1 class="article-title">Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent</h1>
+    <p class="article-title-ko">말하고, 계획하고, 전환하기: 변화하는 사용자 의도에 대응하는 벤치마크와 대화형 에이전트 하네스</p>
+    <p class="article-sub">로봇이 작업 도중 음성으로 들어오는 지시 변경에 맞춰 환경을 초기화하지 않고도 이전 물리적 상태를 이어받아 계획을 다시 세우고 작업을 전환할 수 있도록, 새로운 벤치마크 Talk2Switch와 다중 에이전트 하네스 SHINE을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.37610" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.37610" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent</li>
+<li><strong>저자</strong>: Geyi Fan, Yuji Wang 등 (Tsinghua Shenzhen International Graduate School, Tsinghua University)</li>
+<li><strong>출처</strong>: arXiv:2612.37610v2 [cs.RO] (2026년 12월 23일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://geyi-fan.github.io/Talk2Switch/">Talk2Switch 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.37610">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>로봇이 작업 도중 음성으로 들어오는 지시 변경에 맞춰 환경을 초기화하지 않고도 이전 물리적 상태를 이어받아 계획을 다시 세우고 작업을 전환할 수 있도록, 새로운 벤치마크 Talk2Switch와 다중 에이전트 하네스 SHINE을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 VLA(비전-언어-행동) 모델 기반 작업 전환 방법들은 실행 상태나 진행 상황을 활용하긴 하지만 음성 상호작용을 지원하지 않고 텍스트 지시만을 전제로 하며, 평가도 주로 미리 정의된 목표 달성 여부에 국한되어 있었다. 반대로 음성 기반 로봇 시스템들은 사용자의 음성 의도는 해석하지만, 행동을 멈추거나 팔을 거두거나 작업을 교체하는 수준에 그칠 뿐 '이전 작업이 남긴 물리적 효과 중 무엇을 되돌리고 무엇을 유지해야 하는지'는 명확히 다루지 못한다. 실제로 사용자의 음성 수정 지시는 ①사용자 의도(일시정지·취소·순서 지정), ②상호작용 이력(이전 발화·시점 참조), ③물리적 제약(옮긴 물체 복원, 열린 서랍 닫기 등) 세 측면을 동시에 요구하는데, 이를 하나의 에이전트 컨텍스트에 모두 담으면 지시·관찰·도구 출력·경험이 누적되면서 관련 증거를 선별하기 어려워진다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>Talk2Switch 벤치마크</strong>: 환경을 초기화하지 않는 작업 전환을 평가하는 LIBERO-Goal-Switch(1,540개 에피소드)와 음성 상호작용을 평가하는 Audio-Switch(370개 사례, 8가지 상호작용 유형)로 구성. 목표 달성 여부(Target SR)와 모든 제약 조건까지 만족했는지(Instr. SR)를 구분해 측정.</li>
+<li><strong>SHINE 하네스</strong>: 워딩(wording), 계획(planning), 검증(verification), 복구(recovery) 역할을 분담하는 4개의 역할 특화 에이전트가 시간 인덱스 기반 장면 메모리를 공유하며 VLA 실행기를 지휘하는 구조.</li>
+<li><strong>재귀적 자기개선(RSI) 데이터 파이프라인</strong>: 시연 수집 실패를 수집기 코드·스킬 노트에 대한 검증된 패치로 전환해, VLA 미세조정에 필요한 비초기화 작업전환 시연 데이터를 효율적으로 확보.</li>
+</ol>
+<h2>방법론</h2>
+<p>문제는 계약 $C_k = (g_k, C_k)$(목표 술어 $g_k$와 복원·보존·순서 제약 $C_k$)로 정식화된다. SHINE은 Qwen-Omni로 음성을 해석하고, 버전 관리형 작업 관리자(Versioned Task Manager)가 현재/대기 작업을 유지하며 수정·일시정지·재개·지연을 처리한다. 시간 인덱스 장면 메모리는 물체 위치, 물리적 관계, 검증된 진행 상황을 기록하며, 과거 시점을 참조하는 표현("처음 있던 자리로")을 레퍼런스 바인더(Reference Binder)가 메모리나 현재 관찰에서 좌표로 바인딩한다. 워딩 에이전트가 수락된 작업을 정규화하면, 서브골 계획 에이전트가 사전 정의된 실행 연산자 카탈로그에서 다음 서브골을 선택하고, 미세조정된 $\pi_{0.5}$ VLA 실행기가 해당 서브골의 행동 청크를 예측한다. 스테이지 검증은 규칙 기반 점검(그리퍼 상태, 물체-목표 관계, 시간적 안정성)을 우선 적용하고 필요시 검증 에이전트를 호출하며, 증거 부족이나 정체 시 복구 에이전트가 추가 관찰이나 제한된 보정 행동을 요청한다. 시연 데이터는 상태 인식 라우터가 규칙 교사(Rule Teacher), 메모리 브리지, 고정된 VLA 실행을 조합해 생성한 뒤 독립 검증과 사람 영상 검토를 거치며, RSI는 실패 피드백으로 수집기 코드와 라우팅 로직 자체를 검증된 범위 내에서 갱신한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>LIBERO-Goal-Switch에서 미세조정 없는 직접 실행은 $\pi_{0.5}$ 기준 Instr. SR 9.74%에 그쳤으나, SHINE 하네스로 가이드한 미세조정 $\pi_{0.5}$(Hard-Aug.)는 73.57%까지 상승해 63.83%포인트 개선을 달성했다(SmolVLA 기준으로는 56.17%포인트 개선). 특히 상태 보존, 물체 복원, 고정구 롤백 범주에서 개선폭이 컸으나, 여러 서브골을 순서대로 완수해야 하는 '순서 조합(OC)' 범주는 33.33%로 가장 어려운 과제로 남았다. Audio-Switch에서는 ASR+Agent 기준선 대비 상호작용 성공률(Inter. SR)이 전체 7개 유형에서 모두 개선되었고, 특히 목표 수정(0.83%→95.00%)과 지연 실행(34.17%→90.00%) 유형에서 큰 향상을 보였다. 아키텍처 비교에서는 역할 특화 4-에이전트 구조(73.57%)가 단일 통합 에이전트(62.21%)보다 11.36%포인트 높았고, 장면 메모리·서브골 계획·검증·복구 중 어느 하나를 제거해도 성능이 저하되어 각 구성요소의 기여가 확인되었다. 실제 Franka Research 3 로봇을 이용한 텍스트 기반 실험에서도 SHINE은 평균 Instr. SR 60.0%로 기본 $\pi_{0.5}$의 24.2% 대비 큰 폭으로 개선되었다.</p>
+<h2>한계점</h2>
+<p>순서가 있는 다중 서브골 작업(Ordered Composition)에서는 어느 한 단계라도 실패하면 전체 지시 만족이 어려워지는 문제가 여전히 남아 있다. 또한 현재 평가는 작업 완료 기한이나 중간 상태에 대한 더 세밀한 조건 등 보다 복잡한 프로세스 요구사항은 다루지 않는다.</p>
+<h2>시사점</h2>
+<p>역할별로 분리된 에이전트와 시간 인덱스 장면 메모리를 결합하는 설계가, 단일 에이전트 컨텍스트에 모든 추론을 몰아넣는 방식보다 변화하는 사용자 의도에 대응하는 로봇 조작에서 더 효과적임을 보여준다. 이는 음성 상호작용이 포함된 장기 작업 로봇 에이전트 설계에서 작업 관리·기억·검증·복구를 분업화하는 방향이 유망함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.37610" target="_blank" rel="noopener">huggingface.co/papers/2612.37610</a> · 2026-12-29</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

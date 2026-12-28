@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>TRACER</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-29</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 4</span>
+    </div>
+    <h1 class="article-title">TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</h1>
+    <p class="article-title-ko">TRACER: 양자화된 인과적 월드 모델의 오차 감소를 위한 시간 응답 인지 보정</p>
+    <p class="article-sub">인과적(causal) 월드 모델을 양자화(quantization)하면 긴 롤아웃(rollout)에서 화질이 점점 나빠지는 현상이 생기는데, 그 원인이 Key/Value 캐시를 구성·조회하는 K/V 프로젝션에 있음을 밝히고, 미래 청크의 어텐션이 각 캐시 채널에 얼마나 민감한지를 계산해 한정된 저랭크(low-rank) 보정 용량을 가장 중요한 채널에 배분하는 TRACER 기법을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.35525" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.35525" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</li>
+<li><strong>저자</strong>: Yufeng Yuan, Shuaiting Li 외 (난징대학교, 저장대학교, Ant Group)</li>
+<li><strong>출처</strong>: arXiv:2612.35525v1 [cs.CV] (2026년 12월 21일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.35525">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>인과적(causal) 월드 모델을 양자화(quantization)하면 긴 롤아웃(rollout)에서 화질이 점점 나빠지는 현상이 생기는데, 그 원인이 Key/Value 캐시를 구성·조회하는 K/V 프로젝션에 있음을 밝히고, 미래 청크의 어텐션이 각 캐시 채널에 얼마나 민감한지를 계산해 한정된 저랭크(low-rank) 보정 용량을 가장 중요한 채널에 배분하는 TRACER 기법을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>카메라·행동 제어가 가능한 인과적 월드 모델(예: HY-World, LingBot-World)은 실시간 상호작용 영상 생성을 가능하게 하지만, 거대한 Diffusion Transformer(DiT) 백본 때문에 메모리 사용량과 지연시간이 매우 크다. 가중치-활성값 양자화(weight-activation quantization)는 양방향(bi-directional) 영상 확산 모델에서는 효과적이지만, 인과적 월드 모델에 그대로 적용하면 시간이 지날수록 화질이 심각하게 저하된다. 그 이유는 인과적 모델이 청크 단위로 영상을 순차 생성하면서, Key/Value 프로젝션이 각 청크를 KV 캐시에 한 번 기록하면 이후의 모든 청크가 여러 디노이징 단계에 걸쳐 이를 반복 조회하고, 잠재 변수(latent)의 연속적인 롤아웃이 오차를 계속 앞으로 누적시키기 때문이다. 저자들은 실험적으로, 현재 청크의 디노이징에서만 K/V를 BF16으로 복원해도 중간 구간에서 화질이 떨어지지만, KV 캐시 구성 시점까지 BF16으로 복원하면 이런 붕괴가 사라짐을 확인해 K/V 프로젝션을 핵심 병목으로 지목했다. 그러나 모든 K/V 레이어를 BF16으로 유지하면 양자화의 메모리·속도 이득을 상당 부분 잃고, 다중 청크 롤아웃에 맞춰 양자화기를 재학습하는 것은 비용이 크고 양자화기마다 달라야 한다는 문제가 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>K/V 프로젝션을 인과적 월드 모델 양자화의 핵심 병목으로 지목하고, 미래 청크에 대한 각 캐시 채널의 중요도를 측정하는 <strong>인과적 어텐션 민감도(causal attention sensitivity)</strong> 개념을 제안함.</li>
+<li>기존 양자화기와 런타임 캐시 정밀도는 그대로 둔 채, 이 민감도와 입력 통계를 결합해 닫힌 형태(closed-form)의 저랭크 K/V 보정을 계산하는 그래디언트-프리(gradient-free) 프레임워크 TRACER를 제시함.</li>
+<li>4개의 인과적 월드 모델과 4개의 양자화기 조합에서, W3A8 환경 기준 평균 2.43점(최대 5.39점) 화질 개선, W4A8 GPTQ 기준 최대 17.05%의 지연시간 감소와 58.98%의 피크 메모리 감소를 달성해 14B 모델을 48GiB GPU 한 대에서 구동 가능하게 함.</li>
+</ul>
+<h2>방법론</h2>
+<p>단일 헤드의 인과적 어텐션에서 쿼리 q_i는 가시적인 키 k_j, 값 v_j로부터 정보를 읽는다(식 1). TRACER는 캐시된 채널 t에 대한 어텐션 출력 o_i의 1차 편미분(∂o_i/∂v_{j,t}, ∂o_i/∂k_{j,t})을 구하고, 이를 모든 인과적 상호작용에 대해 제곱합하여 값 민감도 h^V_t, 키 민감도 h^K_t를 얻는다(식 3~4). 값의 오차는 어텐션 가중치를 통해서만 전파되지만, 키의 오차는 쿼리 성분과 잔차항(v_j − o_i)에 의해 추가로 변조된다. 실측 결과, 레이어 내 채널 간 민감도의 최대/최소 비율이 키는 최대 8.9배, 값은 최대 10.9배에 달해 채널마다 중요도가 크게 다름을 확인했다.</p>
+<p>이 민감도 점수를 정규화·클리핑한 뒤 균등 사전분포(uniform prior)와 비율 ρ=0.25로 혼합하여 대각 가중 행렬 D를 구성하고(식 5), 입력의 숄레스키(Cholesky) 인수 L과 결합해 가중 리지 회귀(weighted ridge regression)의 닫힌 해로 랭크 r=32의 보정 행렬 C*를 구한다(식 6). 추론 시에는 이 보정이 저랭크 인수 쌍 (A, B)로 분해되어 기존 프로젝션 출력에 더해진다(식 7). 양자화된 모델 스스로 생성한 롤아웃(자기 생성 궤적)을 이용해 보정을 적합시키며, 보정이 적용되면 이후 청크가 조회하는 과거 맥락의 분포가 바뀌므로 보정 패스 사이에 궤적을 반복적으로 재수집(recollection)한다(P=2 패스 기본값).</p>
+<h2>실험 설정 및 결과</h2>
+<p>HY-World 1.5, LingBot-World 2.0(1.3B/14B), Matrix-Game 2.0 네 모델과 GPTQ, TurboBoA, SVDQuant, DVD-Quant 네 양자화기를 W3A8/W4A8 비트 설정에서 비교했다. WBench(VBench 기반 지표 포함)로 평가한 결과, TRACER 적용 시 전체 이미지 품질(Image)이 W3A8에서 평균 2.43점, W4A8에서 평균 0.81점 향상되었고, 영상 끝부분의 품질(Image tail)은 각각 평균 3.22점, 1.12점 향상되어 장기 롤아웃에서의 시간적 드리프 억제 효과가 더 뚜렷했다. LingBot-World 2.0 1.3B에서는 GPTQ W3A8 기준 최대 5.39점의 이미지 품질 향상을 보였다. 기존 저랭크 보정 기법(LoRC, QERA-Exact, Residual RRR)과 동일한 파라미터 수 조건에서 비교했을 때도 TRACER가 5개 지표 모두에서 최고 점수를 기록했다. 효율성 측면에서는 GPTQ 대비 최대 2.95% 지연·0.05GiB 메모리만 추가되며, BF16 대비 최대 30.7%의 지연 감소(비동기 VAE 디코딩 적용 시)와 59.0%의 피크 메모리 감소를 보였다.</p>
+<h2>한계점</h2>
+<p>TRACER는 다운스트림 벤치마크 점수를 직접 최적화하는 것이 아니라 전체 정밀도(BF16) 모델의 K/V 출력에 정렬시키는 방식이므로, 양자화된 베이스라인이 특정 지표에서 우연히 BF16보다 높은 경우에는 그 지표가 TRACER 적용 후 오히려 소폭 낮아질 수 있다(예: LingBot-World 2.0 14B의 공간 일관성 지표). 또한 민감도 계산은 교차-토큰·교차-채널 결합, 후속 쿼리의 변화, 여러 디노이징 단계를 거친 오차 전파를 생략한 "대각(diagonal) 근사"이며, RoPE(회전 위치 임베딩) 좌표를 선형 투영 좌표로 되돌리는 과정에서도 키 정규화의 야코비안을 생략하는 등 단순화가 들어가 있다. 보정 패스 수를 4로 늘려도 추가 성능 향상 없이 포화되었다.</p>
+<h2>시사점</h2>
+<p>TRACER는 양자화기 자체나 캐시 저장 정밀도를 바꾸지 않고도 플러그-앤-플레이 방식으로 장기 인과적 영상 생성의 화질 저하를 완화할 수 있음을 보여, 실시간 상호작용 월드 모델을 저비용 GPU 환경에서 구동하는 데 실용적인 경로를 제시한다. 특히 전체 어텐션 응답을 기준으로 보정 방향을 정하는 방식이, 단순히 국소 출력 오차만 맞추는 기존 저랭크 보정(Residual RRR 등)보다 다운스트림 생성 품질에 더 효과적이라는 점은 양자화 오차 보정 연구 전반에 시사하는 바가 크다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.35525" target="_blank" rel="noopener">huggingface.co/papers/2612.35525</a> · 2026-12-29</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

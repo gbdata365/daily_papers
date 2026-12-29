@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>콘트라스트플로우</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#12 · Daily Papers 2026-12-30</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 9</span>
+    </div>
+    <h1 class="article-title">Improving Generalist Policies via Contrastive Flow at Test-Time</h1>
+    <p class="article-title-ko">콘트라스트플로우: 테스트 시점 대조 플로우를 통한 범용 로봇 정책 개선</p>
+    <p class="article-sub">범용 로봇 정책이 이미 주목(attention)하고 있는 시각 영역을 가려서 얻은 "부정 참조"와의 대조를 이용해, 추가 학습이나 보조 모델 없이 테스트 시점에서 행동을 현재 장면에 더 잘 맞도록 유도하는 기법 ContrastFlow를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.27445" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.27445" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Improving Generalist Policies via Contrastive Flow at Test-Time</li>
+<li><strong>저자</strong>: Dwip Dalal, Chahit Jain, Aditya Potnis 등 (University of Illinois Urbana-Champaign, Apple, University of California, Irvine 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.27445v2 [cs.RO] (2026년 12월 22일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://contrastflow.github.io">contrastflow.github.io</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.27445">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>범용 로봇 정책이 이미 주목(attention)하고 있는 시각 영역을 가려서 얻은 "부정 참조"와의 대조를 이용해, 추가 학습이나 보조 모델 없이 테스트 시점에서 행동을 현재 장면에 더 잘 맞도록 유도하는 기법 ContrastFlow를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>범용 비전-언어-행동(VLA) 로봇 정책은 학습 때 보지 못한 장면에서도 작동해야 하지만, 실제로는 학습 장면에서 배운 행동 분포를 그대로 따라 하는 경향이 있다. 예를 들어 "검은 그릇을 접시에 올려라"라고 학습한 정책에 테스트 시 접시와 다른 물체(라메킨)의 위치를 바꾸면, 정책은 접시로 이동했던 시선(attention)은 올바르게 새 위치로 옮기면서도, 실제로 생성하는 행동은 여전히 접시의 과거 학습 위치를 향한다. 즉 정책은 과제에 맞는 시각 영역을 이미 정확히 찾아내고 있음에도, 생성된 행동이 그 영역에 충분히 조건화(conditioning)되지 않는 현상이 관찰된다. 저자들은 이 문제를 "주목하지만 따르지 않는다"는 현상으로 규정하고, 추가 학습 없이 테스트 시점에서 이를 교정하는 방법을 모색한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>범용 로봇 정책이 과제와 관련된 시각 영역을 텍스트-비전 주목 패턴으로 이미 정확히 국소화하면서도 생성된 행동은 그 영역에 충분히 조건화되지 않는다는 현상을 발견.</li>
+<li>정책 스스로가 생성한 주목 맵을 이용해 해당 영역의 시각 토큰을 가린 "부정 참조"를 만들고, 원본 예측과의 속도(velocity) 차이를 증폭해 플로우 매칭 적분 과정에 더하는 추가 학습·보조 모델 불필요 테스트 시점 기법 ContrastFlow를 제안.</li>
+<li>π0.5, Cosmos3를 포함한 세 가지 서로 다른 아키텍처, 다섯 개 모델에 대해 시뮬레이션과 실제 로봇 실험 모두에서 일관된 성능 향상을 입증하고, 추론 지연은 베이스 정책과 거의 동일하게 유지됨을 보임.</li>
+</ul>
+<h2>방법론</h2>
+<p>최근의 범용 로봇 정책들은 플로우 매칭으로 행동을 생성하며, 비전-언어 모델의 잠재 표현이나 비디오 생성 스트림의 시각 잠재값에 주목(attention)하여 행동을 비전에 조건화한다. ContrastFlow는 각 재계획(replanning) 시점마다, 명령어 토큰들이 시각 토큰에 보내는 주목 가중치를 층별·헤드별로 평균 내어 "주목 점수 지도"를 만들고(이때 내용과 무관하게 높은 점수를 받는 '주목 싱크' 토큰은 별도 필터로 제거), 가장 많이 주목받는 상위 비율(ρ)의 시각 토큰을 0으로 가려 "가려진 관측"을 만든다. 동일한 동결된 정책이 원본 관측에서는 기본 속도(v)를, 가려진 관측에서는 대조 속도(v⁻)를 각각 예측하며, 두 속도의 차이(G = v − v⁻)에 안내 강도(ω)를 곱해 원래 속도에 더한 안내된 속도(v + ωG)로 플로우 적분 단계를 수행한다. 이는 기존의 분류기-자유 안내(CFG)가 무조건부 예측과의 차이를 이용하는 것과 달리, 별도의 무조건부 학습 없이 정책 자신의 주목을 이용해 부정 참조를 얻는다는 점이 특징이다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>시뮬레이션 벤치마크 RoboLab-120에서 ContrastFlow는 π0.5의 성공률을 27.1%에서 33.7%로, 난이도가 높아질수록 더 큰 폭(단순 과제 +4.9%p, 복잡 과제 +11.8%p)으로 향상시켰다. 물체 위치를 맞바꿔 암기된 행동 분포에서 벗어나게 하는 LIBERO-PRO 벤치마크에서는 π0.5를 26.9%에서 33.1%로, Cosmos3를 19.1%에서 23.9%로 향상시켜 기존의 여러 안내 기법(ACG, CAG, TAG, PCD)을 모두 앞질렀다. 실제 7자유도 로봇팔(xArm7)을 이용한 케이블 삽입, 어댑터 재배치, 원심분리기 튜브 적재, 적정(titration) 등 네 가지 정밀 조작 과제에서도 베이스 정책 대비 성공률이 모두 두 배 이상 향상되었으며(예: 케이블 삽입 목표 위치 이동 시 0%→70%), π0.5·MolmoAct2·Cosmos3-Edge·Qwen-GR00T·Anchor-Align 등 세 아키텍처에 걸친 다섯 모델 모두에서 일관되게 성능이 개선되었다. 추가 분석에서는 ContrastFlow가 행동 계획의 편향을 줄이고(제곱 편향 약 9% 감소) 분산도 절반 가까이(약 49%) 줄여, 계획을 목표 쪽으로 이동시키면서 동시에 일관성도 높인다는 것이 확인되었다.</p>
+<h2>한계점</h2>
+<p>마스킹 비율(ρ)이 너무 커지면(예 35% 이상) 가려진 관측이 더 이상 원래 증거만을 고립시키지 못해 효과가 떨어지는 것으로 나타나, 안내 강도와 마스킹 비율에 대한 적절한 범위 설정이 필요하다. 또한 방법은 정책이 이미 어느 정도 올바른 영역에 주목하고 있다는 전제에 의존하므로, 애초에 주목 자체가 과제와 무관한 영역에 쏠려 있는 경우에는 효과가 제한적일 수 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 이미지/비디오 생성에서 쓰이던 "안내(guidance)" 개념을, 별도의 무조건부 학습 없이 정책 자신의 내부 주목 신호만을 이용해 로봇 행동 생성에 적용할 수 있음을 보여준다. 이는 재학습이 불가능하거나 비용이 큰 상용 배포 환경에서, 기존 정책의 분포 밖 일반화 성능을 손쉽게 끌어올릴 수 있는 실용적인 경로를 제시하며, 힘·촉각 센서 없이도 정밀한 삽입 과제를 해결할 수 있다는 점에서 저비용 로봇 시스템에도 의미가 크다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.27445" target="_blank" rel="noopener">huggingface.co/papers/2612.27445</a> · 2026-12-30</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

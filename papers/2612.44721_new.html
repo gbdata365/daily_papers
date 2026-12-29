@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>LLaDA3.0-Live</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2026-12-30</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 62</span>
+    </div>
+    <h1 class="article-title">LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex</h1>
+    <p class="article-title-ko">LLaDA3.0-Live: 실시간 풀 듀플렉스에서의 듣기, 말하기, 위임하기</p>
+    <p class="article-sub">듣기·말하기·작업 위임을 하나의 인과적 타임라인에서 동시에 처리하는 오픈소스 풀 듀플렉스(full-duplex) 음성-음성 모델로, 자기추측 디코딩과 10ms 수준의 초저지연 음성 합성을 통해 실시간 대화형 AI의 성능과 효율을 모두 끌어올렸다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.44721" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.44721" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex</li>
+<li><strong>저자</strong>: Haoxing Chen 등 Ant Group(Inclusion AI, AntAfu, Venus Team) 소속 다수 저자</li>
+<li><strong>출처</strong>: arXiv:2612.44721v1 [cs.SD] (2026년 12월 28일)</li>
+<li><strong>프로젝트 페이지</strong>: GitHub https://github.com/inclusionAI/LLaDA3.0-Live / HuggingFace https://huggingface.co/inclusionAI/LLaDA3.0-Live</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.44721">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>듣기·말하기·작업 위임을 하나의 인과적 타임라인에서 동시에 처리하는 오픈소스 풀 듀플렉스(full-duplex) 음성-음성 모델로, 자기추측 디코딩과 10ms 수준의 초저지연 음성 합성을 통해 실시간 대화형 AI의 성능과 효율을 모두 끌어올렸다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 음성 에이전트는 대부분 음성 활동 감지(VAD)에 의존해 사용자의 발화가 끝나기를 기다렸다가 응답하는 반이중(half-duplex) 방식이었다. 그러나 실제 대화는 듣는 동시에 말하고, 끼어들기·맞장구·중간에 말을 바꾸는 등 미세한 타이밍 조율이 필요한 전이중(full-duplex) 상호작용이다. 또한 검색이나 컴퓨터 제어 같은 외부 도구 호출(위임)은 대화 턴을 넘어서 지속되는 경우가 많아, 대화 흐름을 끊지 않으면서 백그라운드 작업을 처리하는 것도 난제로 남아 있었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>사용자 입력, 모델 출력, 위임 호출, 백그라운드 실행 결과를 하나의 인과적 타임라인으로 정렬하여 턴테이킹·응답 생성·작업 위임이 동시에 진행되는 구조를 설계.</li>
+<li>대화를 끊지 않고 검색·컴퓨터 사용 에이전트 같은 외부 기능을 비동기로 호출하고 결과를 자연스럽게 응답에 통합하는 위임 메커니즘.</li>
+<li>별도의 드래프트 모델 없이, 자기회귀(AR)와 블록 확산(BD) 목적을 공유 백본에서 함께 학습해 자기추측 디코딩(self-speculative decoding)을 가능하게 함.</li>
+<li>운율·감정·방언 등 세밀한 제어가 가능한 스트리밍 음성 디코더 Talker(최초 프레임 지연 약 10ms).</li>
+</ul>
+<h2>방법론</h2>
+<p>모델은 스트리밍 오디오 인코더(Qwen3-Omni의 AuT 기반), 7.9B 파라미터(활성 1.3B) MoE 언어 백본인 Thinker, 스트리밍 오디오 디코더 Talker로 구성된 Thinker-Talker 구조다. Thinker는 블록 단위 양방향 선형 어텐션(BiKDA)을 도입해 블록 내부에서는 양방향, 블록 간에는 인과적인 구조를 유지하며, 블록 확산 경로가 여러 토큰을 병렬로 초안 생성(draft)하면 자기회귀 경로가 이를 검증해 그리디 디코딩과 일치하는 가장 긴 접두사를 채택하는 방식으로 디코딩 속도를 높인다. 학습은 음성-언어 정렬, 멀티모달 사전학습, 장문맥 사전학습, 자기추측 디코딩 사전학습의 4단계와 지시 추종·전이중 대화·강화학습의 3단계 사후학습으로 구성된다. Talker는 Qwen3-TTS 기반 계층적 자기회귀 구조에 코드북 다중토큰 예측을 적용해 16개 코드북을 효율적으로 디코딩한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Artificial Analysis Intelligence Index Conversational Dynamics 벤치마크에서 94.3점(오픈소스 중 최고), 끼어들기 응답 600ms·재개 990ms의 지연시간을 기록했다. Full-Duplex-Bench v3에서는 53점으로 오픈소스 시스템 중 가장 높았으며, 스트리밍 음성 합성 품질에서 GPT-Realtime-2를 능가했다. CUDA Graph 적용 시 초당 426.33 텍스트 토큰의 처리량을 보였고, 자기추측 디코딩은 순방향 패스당 평균 2.63토큰을 생성해 자기회귀 대비 디코딩 패스 수를 약 62% 줄였다. 다만 도구 인자(argument) 추출 정확도나 일부 반이중 멀티턴 과제(τ-Voice)에서는 상용 모델이나 일부 오픈소스 모델에 뒤처지는 항목도 있었다.</p>
+<h2>한계점</h2>
+<p>언어 백본의 규모가 비교적 작아 복잡하고 긴 호흡의 추론 과제에서 성능이 제한될 수 있다. 또한 음성 발화 인자 추출의 정확도가 상용 시스템(GPT-Realtime)에 못 미치며, 일부 반이중 벤치마크(τ-Voice)에서는 오픈소스 경쟁 모델보다 낮은 완료율을 보였다.</p>
+<h2>시사점</h2>
+<p>음성 에이전트가 영상·시각 정보까지 포함하는 완전한 옴니모달 전이중 인터페이스로 발전할 수 있는 방향을 제시하며, 저자들은 음성과 화면 관찰을 함께 처리하는 후속 모델 LLaDA-Dive를 예고했다. 컴퓨터 사용 에이전트(Agent-Venus)와의 결합 사례는 음성 비서가 실시간으로 GUI 작업을 교정·조정하는 실용적 활용 가능성을 보여준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.44721" target="_blank" rel="noopener">huggingface.co/papers/2612.44721</a> · 2026-12-30</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

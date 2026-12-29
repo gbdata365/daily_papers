@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>함께 내다보고 지역적으로 행동하기</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2026-12-30</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 31</span>
+    </div>
+    <h1 class="article-title">Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</h1>
+    <p class="article-title-ko">함께 내다보고 지역적으로 행동하기: 다중 로봇 조작을 위한 공유 예측 뇌 학습</p>
+    <p class="article-sub">여러 로봇이 협업하여 물체를 조작할 때, 팀 전체를 조망하는 공유 예측 모듈 "Brain"이 미래 3D 장면을 예측해 각 로봇의 개별 행동 전문가(Action Expert)에게 안내를 제공함으로써, 모듈성을 유지하면서도 중앙집중형 수준의 협응을 달성한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.45387" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.45387" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</li>
+<li><strong>저자</strong>: Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung (대만국립대학교), Sheng-Yu Huang, Chi-Pin Huang, Yu-Chiang Frank Wang (대만국립대학교·NVIDIA)</li>
+<li><strong>출처</strong>: arXiv:2612.45387v1 [cs.RO] (2026년 12월 28일), ICLR 2027 게재 논문</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://look-ahead-together.github.io">https://look-ahead-together.github.io</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.45387">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>여러 로봇이 협업하여 물체를 조작할 때, 팀 전체를 조망하는 공유 예측 모듈 "Brain"이 미래 3D 장면을 예측해 각 로봇의 개별 행동 전문가(Action Expert)에게 안내를 제공함으로써, 모듈성을 유지하면서도 중앙집중형 수준의 협응을 달성한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>다중 로봇 조작에는 두 가지 접근이 있다. 분산형(decentralized) 정책은 로봇별 독립 제어기를 유지해 재사용이 쉽지만, 각 로봇이 자신의 국소 관측만으로는 동료 로봇의 진행 상황이나 공유 물체의 변화를 알기 어렵다. 중앙집중형(centralized) 정책은 모든 로봇의 관측을 통합해 팀 간 의존관계를 모델링할 수 있지만, 협응과 개별 행동 생성이 하나의 모델에 강하게 결합되어 있어 사전학습된 단일 로봇 정책을 독립적으로 교체·재사용하기 어렵다는 단점이 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>팀 차원의 조율을 전담하는 공유 예측 Brain과 로봇별 독립 행동 생성기 Action Expert를 분리하는 다중 로봇 조작 프레임워크 제안.</li>
+<li>여러 깊이(depth)의 Brain 은닉 표현을 미래 3D 특징(동결된 3D 파운데이션 모델 VGGT의 특징)과 정렬시키는 멀티-뎁스(multi-depth) 미래 3D 특징 정렬 기법 개발.</li>
+<li>사전학습된 단일 로봇 정책을 Brain의 안내에 따라 적응시켜, Brain이나 다른 Expert를 재학습하지 않고도 개별 Expert를 교체할 수 있는 모듈형 구조 구현.</li>
+</ul>
+<h2>방법론</h2>
+<p>Brain은 모든 로봇의 현재 RGB 관측과 언어 지시를 함께 처리하는 비전-언어 모델(VLM)로, 로봇마다 별도의 학습 가능한 쿼리 토큰 집합을 두어 로봇별 안내(guidance)를 생성한다. 학습 시에는 미래 시점(H 프레임 뒤)의 멀티뷰 관측을 동결된 3D 파운데이션 모델(VGGT)로 처리해 얻은 목표 특징과 Brain의 여러 레이어 깊이에서 뽑은 쿼리 은닉 상태를 정렬시킨다. 이렇게 학습된 Brain은 이후 동결되고, 각 로봇의 사전학습된 단일 로봇 정책(Diffusion Policy 기반)에 잔차형 가이던스 어댑터(제로 초기화 선형층을 포함한 크로스 어텐션)를 추가해 Brain의 안내를 국소 관측과 결합하도록 적응시킨다. 추론 시 Brain은 매 재계획 주기마다 한 번 실행되고, 각 Expert는 이를 캐시하여 로컬 관측과 함께 행동 청크를 생성한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>RoboFactory(2~4대 로봇, 6개 과제)와 RoboTwin 2.0(양팔 4개 과제) 시뮬레이션 벤치마크에서 평가했다. RoboFactory에서 평균 성공률 86.8%로, 최고 성능의 분산형 기준선(CLS-DP, 37.7%)과 중앙집중형 기준선(GauDP, 19.7%)을 각각 49.1%p, 67.1%p 크게 앞섰다. 특히 순차적 의존성이 강한 과제(3로봇 큐브 쌓기, 사진 찍기)에서 격차가 가장 컸다. RoboTwin 2.0 양팔 과제에서도 평균 73.5%로 기존 기준선 대비 18.5~20.5%p 높은 성능을 보였다. 소거 실험을 통해 미래 정렬, 멀티뷰 입력, 멀티-뎁스 가이던스가 모두 성능에 기여함을 확인했으며, Brain을 고정한 채 특정 로봇의 Action Expert만 더 강력한 모델(GR00T N1.7)로 교체해도 성공률이 개선됨을 보여 모듈형 설계의 실용성을 입증했다.</p>
+<h2>한계점</h2>
+<p>공유 예측 Brain이 동결된 3D 파운데이션 모델(VGGT)의 특징에만 의존해 학습되므로, 로봇 팔에 의한 심한 가림이나 뷰 중첩 부족으로 교사 모델의 기하 추정이 부정확할 경우 그 오류가 가이던스에 그대로 반영될 수 있다. 다만 각 Expert가 자체 관측과 자기수용감각(proprioception)도 함께 사용하므로 일부 보완은 가능하다.</p>
+<h2>시사점</h2>
+<p>단일 로봇용으로 사전학습된 범용 정책을 재사용하면서도 팀 단위의 예측적 협응을 더할 수 있다는 점에서, 제조·물류·가사 보조 등 다중 로봇이 필요한 실세계 응용에 비용 효율적으로 확장 가능한 방향을 제시한다. 다만 실제 로봇 배치 시에는 충돌 방지와 사람의 감독 등 추가적인 안전장치가 필요하다고 저자들은 밝히고 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.45387" target="_blank" rel="noopener">huggingface.co/papers/2612.45387</a> · 2026-12-30</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>옴니모달 LLM에서 전이 가능한 상호작용 능력 학습하기</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2026-12-30</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 12</span>
+    </div>
+    <h1 class="article-title">Learning Transferable Interaction Capabilities in Omni-modal LLMs</h1>
+    <p class="article-title-ko">옴니모달 LLM에서 전이 가능한 상호작용 능력 학습하기</p>
+    <p class="article-sub">음성·영상·대화 이력이 뒤섞인 실제 상호작용 환경에서 옴니모달 LLM(Omni-LLM)이 약한 이유를 밝히고, 새로운 데이터 합성 파이프라인과 "검증된 샘플링 파인튜닝(VSFT)"을 통해 기존 멀티모달 이해 능력을 해치지 않으면서 음성 멀티턴 상호작용 능력을 학습시키는 프레임워크 OmniStream을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.31986" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.31986" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Learning Transferable Interaction Capabilities in Omni-modal LLMs</li>
+<li><strong>저자</strong>: Xingrui Wang, Nilesh Kulkarni, Varun Nagaraja (Meta), Alan Yuille (Johns Hopkins University)</li>
+<li><strong>출처</strong>: arXiv:2612.31986v1 [cs.AI] (2026년 12월 19일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://xingruiwang.github.io/projects/omnistream/">https://xingruiwang.github.io/projects/omnistream/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.31986">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>음성·영상·대화 이력이 뒤섞인 실제 상호작용 환경에서 옴니모달 LLM(Omni-LLM)이 약한 이유를 밝히고, 새로운 데이터 합성 파이프라인과 "검증된 샘플링 파인튜닝(VSFT)"을 통해 기존 멀티모달 이해 능력을 해치지 않으면서 음성 멀티턴 상호작용 능력을 학습시키는 프레임워크 OmniStream을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>옴니모달 LLM은 비전·오디오·텍스트를 통합해 강력한 멀티모달 이해 성능을 보이지만, 사용자가 실제로 말로 질문하고 여러 턴에 걸쳐 후속 질문을 던지는 "상호작용" 상황에서는 성능이 뚝 떨어진다. 저자들은 텍스트 질문을 음성으로 바꾸기만 해도 Daily-Omni, WorldSense 벤치마크에서 최대 15.0%p 정확도가 하락함을 보였다. 또한 "다음엔 뭘 하지?"처럼 이전 대화와 관찰 내용을 함께 참조해야 하는 후속 질문은 기존 멀티모달 이해 벤치마크에서 거의 다뤄지지 않는다. 즉, 멀티모달 "이해" 능력이 자동으로 멀티모달 "상호작용" 능력으로 이어지지 않는다는 문제의식에서 출발한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>텍스트와 스피치의 성능 격차(최대 15.0%p)를 정량화하고, 연속적인 오디오-비주얼 스트림 위에서의 음성 멀티턴 상호작용 과제를 정식화.</li>
+<li>6단계 데이터 합성 파이프라인으로 94.6K 턴, 63.4K 대화로 구성된 OmniStream-Instruct 데이터셋과 평가용 OmniStream-Bench를 구축. 1인칭·3인칭·오디오 전용 등 다양한 출처를 포괄하고, 자연스러운 구어체 질문과 맥락에 맞는 화자 목소리를 입혀 현실감을 높임.</li>
+<li>관측과 대화 응답을 시간순으로 교차 배치하는 interleaved 입력 아키텍처와, 사전학습 분포를 보존하면서 새로운 상호작용 행동을 학습시키는 검증된 샘플링 파인튜닝(VSFT) 기법 제안.</li>
+<li>Qwen3-Omni, Nemotron-3-Nano-Omni, Gemma-4 세 백본에 적용해 멀티턴 정확도를 20.1%→42.6%(Qwen3-Omni 기준)까지 끌어올리고, 외부 벤치마크로도 전이됨을 확인.</li>
+</ul>
+<h2>방법론</h2>
+<p>OmniStream은 사용자의 음성 요청이 장면 오디오 안에 직접 섞여 있고(전사본은 모델 입력에서 제외), 새 관측과 과거 응답이 시간순으로 교차되는 멀티턴 대화를 다룬다. 데이터는 ①기본 주석(시간 정렬 캡션) → ②단일턴 QA 생성 → ③멀티턴 재작성(엔티티 생략·대체로 후속 질문 생성) → ④구어체 재작성(LLM으로 자연스러운 말투·필러 추가) → ⑤음성 합성 및 장면 혼합(Qwen3-TTS로 화자 특성·음량을 장면에 맞춰 합성) → ⑥검증(grounding, 미래 정보 누출 방지, 시간 정렬, 자연스러움 점수화)의 6단계로 생성된다. 학습 방법인 VSFT는 표준 SFT가 레퍼런스 답안에 과도하게 의존해 기존 능력을 해칠 수 있다는 문제를 해결하기 위해, 먼저 동결된 원본 모델에서 응답을 샘플링해 검증기로 정답 여부를 확인하고, 실패하면 참조 정보를 제공해 재샘플링하며, 그래도 실패하면 레퍼런스 답안으로 폴백하는 방식으로 학습 타깃을 구성한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen3-Omni-30B-A3B, Nemotron-3-Nano-Omni-30B-A3B, Gemma-4-E4B-it 세 백본에 LoRA로 VSFT를 적용해, OmniStream-Bench(단일턴/멀티턴), 그리고 외부 전이 벤치마크(QIVD, EgoConv, OmniMMI, AudioMC)에서 평가했다. Qwen3-Omni 기준 멀티턴 정확도는 사전학습 모델 20.1%에서 VSFT 적용 후 42.6%로 상승했고, 단일턴은 20.9%→41.9%로 개선됐다. 외부 벤치마크에서도 QIVD +10.7%p, EgoConv +7.5%p, OmniMMI +2.5%p, AudioMC +1.2%p의 일관된 향상을 보였다. 표준 레퍼런스 SFT와 비교했을 때 VSFT는 QIVD·EgoConv·OmniMMI에서 더 높은 전이 성능을 보이며 AudioMC(오디오 전용 대화) 성능도 유지한 반면, 레퍼런스 SFT와 텍스트 기반 재작성 방식은 OmniMMI·AudioMC 점수를 오히려 떨어뜨렸다. GRPO, On-Policy Distillation 같은 추가 강화학습 기법은 VSFT 대비 최대 1.3%p의 미미한 추가 개선만 보였다.</p>
+<h2>한계점</h2>
+<p>Gemma 백본에서는 EgoConv 벤치마크에 한해 VSFT가 레퍼런스 SFT보다 성능이 낮았는데, 저자들은 Gemma의 사전학습 성능 자체가 낮은 영역에서는 원본 분포를 보존하는 전략의 이점이 제한적이라고 설명한다. 그 외 구체적 한계는 논문에 명시되지 않음.</p>
+<h2>시사점</h2>
+<p>이 연구는 멀티모달 "이해"와 "상호작용"이 별개의 능력이며, 상호작용 능력을 학습시키려면 입력 형식(교차 배치)과 학습 목적함수(원본 분포 보존) 양쪽에 대한 설계가 모두 필요함을 보여준다. 특히 VSFT처럼 모델 자신의 응답 분포에서 출발해 검증을 거쳐 학습 타깃을 구성하는 방식이, 기존의 레퍼런스 답안 기반 SFT보다 새로운 행동을 안전하게 가르치면서도 기존 능력을 유지하는 데 효과적이라는 점은 다른 모달리티·태스크의 파인튜닝 전략에도 일반화될 수 있는 시사점을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.31986" target="_blank" rel="noopener">huggingface.co/papers/2612.31986</a> · 2026-12-30</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

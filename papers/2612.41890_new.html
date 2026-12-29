@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>크로니클</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-30</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 10</span>
+    </div>
+    <h1 class="article-title">Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</h1>
+    <p class="article-title-ko">크로니클: 실시간 듀얼 브레인 음성 에이전트를 위한 통합 데이터·후속학습·평가 프레임워크</p>
+    <p class="article-sub">실시간으로 사용자와 대화하는 "프론트 브레인"과 코드 에이전트처럼 비동기로 긴 작업을 수행하는 "백 브레인"을 조율하는 음성 에이전트를 위해, 데이터 합성·후속학습·평가를 하나로 묶은 프레임워크 Chronicle과 벤치마크 WavAgentBench를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.41890" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.41890" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</li>
+<li><strong>저자</strong>: Yangzhuo Li, Yifu Chen, Shengpeng Ji 등 (Xiamen University, Zhejiang University, Nanjing University 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.41890v1 [eess.AS] (2026년 12월 25일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/NARUTO-2024/Chronicle">GitHub</a>, <a href="https://naruto-2024.github.io/chronicle.github.io/">프로젝트 사이트</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.41890">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실시간으로 사용자와 대화하는 "프론트 브레인"과 코드 에이전트처럼 비동기로 긴 작업을 수행하는 "백 브레인"을 조율하는 음성 에이전트를 위해, 데이터 합성·후속학습·평가를 하나로 묶은 프레임워크 Chronicle과 벤치마크 WavAgentBench를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>사람과 자연스럽게 협업하려면 AI가 (1) 음성·화면 등을 실시간으로 지속적으로 인지하고, (2) 끼어들기(barge-in)가 가능한 저지연 전이중(full-duplex) 대화를 하며, (3) 동시에 복잡한 추론과 도구 실행까지 해내야 한다. 그러나 실시간 대화와 복잡한 작업 실행은 서로 상충한다. 이를 해결하기 위해 실시간 음성 처리를 담당하는 "프론트 브레인"과, Codex나 Claude Code 같은 비동기 범용 에이전트가 맡는 "백 브레인"을 분리하는 듀얼 브레인 구조가 제안되어 왔다. 하지만 기존 연구들은 1) 서로 다른 하니스(조율 런타임) 간 공정한 비교가 불가능한 벤치마크 부재, 2) 실제 실행 환경과 분리된 정적 대화 데이터에 의존하는 문제, 3) 지도학습(SFT)을 넘어서는 체계적 강화학습(RL) 레시피의 부재라는 세 가지 병목에 부딪혀 있었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>프론트 브레인의 협업 행동을 직접 채팅, 로컬 도구 사용, 비동기 위임(delegation)이라는 세 가지 라우팅 모드와 13가지 위임 후 중재(mediation) 행동, 단일/복합/이중 작업(U/C/D) 디스패치 토폴로지로 공식화하고, 이를 평가하는 하니스-불가지론적(harness-agnostic) 벤치마크 WavAgentBench(1,007개 실시간 샌드박스 사례)를 공개.</li>
+<li>오프라인 사용자 행동 명세(persona, 지식 경계, 조건부 노드 시퀀스)와 온라인 에이전틱 사용자 시뮬레이터를 분리하는 실시간 샌드박스 폐루프 데이터 수집 파이프라인을 구축하고, 컨테이너 없이도 동작하는 "노드-프리 시뮬레이션 백 브레인"으로 73.85배 빠른 데이터 수집을 달성.</li>
+<li>SFT 3단계와 온라인 RL을 결합한 후속학습 레시피를 제안하며, 희소한 종단 보상 문제를 해결하는 "술어 그래프(Predicate Graph) 과정 보상"과 결정적 실패 턴을 찾아내는 "형제 분기(Sibling Branching) 반사실적 재현" 기법을 도입.</li>
+</ul>
+<h2>방법론</h2>
+<p>전체 시스템은 프론트 브레인(F), 백 브레인(B), 둘을 잇는 조율 런타임(하니스, R)로 구성된다. 데이터 수집 단계에서는 실제 소프트웨어 엔지니어링·범용 과제에서 추출한 사용자 행동 명세를 바탕으로, 에이전틱 사용자 시뮬레이터가 읽기 전용 관찰과 비동기 타이밍 결정을 통해 실시간 음성 지시를 생성하고, 이를 Docker 샌드박스 안에서 프론트 브레인·백 브레인과 상호작용시켜 트레이스를 수집한다. 후속학습은 3단계로 진행된다: 1단계는 전이중 음성 인터랙션의 기초를 다지는 SFT, 2단계는 두 종류의 하니스(Gander, Realtime-Venus)에 걸친 다중 라우팅 모드 혼합 SFT, 3단계는 온라인 RL이다. RL에서는 작업 명세의 필수 노드들로 구성된 술어 그래프를 기반으로 각 노드별 국소 어드밴티지를 계산해 핵심 위임 지점을 구분하고, 실패한 궤적에서 첫 번째 오류 지점을 찾아 교사모델이 수정한 행동을 주입한 뒤 재시행하는 형제 분기 기법으로 원인 턴을 인과적으로 특정한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>WavAgentBench에서 후속학습된 Chronicle-Gander(RL)는 자사 네이티브 하니스에서 기본 모델 대비 단일 작업 종단간 완료율을 16.2%p 끌어올렸고, 여섯 개 폐쇄형 실시간 음성 모델과 대등하거나 그 이상의 성능(54.9% 평균)을 보이면서도 하니스 간 성능 편차를 9.1%p에서 0.3%p로 크게 줄였다. 컨테이너 없는 시뮬레이션 백 브레인은 그룹당 RL 롤아웃 시간을 1,533.8초에서 20.8초로(73.85배) 단축하면서도 실제 완료율은 오히려 소폭 상승했으나, 대화 품질 지표(채팅, 중재, 사용자 경험)는 다소 하락했다. 외부 벤치마크(VoiceBench, Full-Duplex-Bench v3, τ-Voice)에서도 기초 음성 능력을 유지하며 도구 실행·협업 능력이 향상됨을 확인했다.</p>
+<h2>한계점</h2>
+<p>시뮬레이션 백 브레인은 완료율은 높이지만 응답의 다양성이 부족해 형식적인 발화가 늘어나는 경향이 있다. 또한 정보 방화벽이나 위반 단락 회로 같은 안전장치를 제거하면 시뮬레이션-실제 전이 성능이 급격히 붕괴하는 것으로 나타나, 해당 안전장치 설계에 성능이 민감하게 의존한다는 점이 한계로 지적된다.</p>
+<h2>시사점</h2>
+<p>실시간 대화와 복잡한 작업 실행이라는 상충하는 요구를 하나의 모델이 아니라 역할이 분리된 두 개의 모델과 이를 조율하는 하니스로 나누는 접근이, 모델 자체를 재학습하지 않고도 최신 범용 에이전트와 함께 계속 발전할 수 있는 실용적 경로임을 보여준다. 특히 하니스에 독립적인 벤치마크와 데이터 파이프라인을 공개함으로써, 서로 다른 음성 에이전트 시스템 간 공정한 비교와 후속 연구의 재현성을 높이는 데 기여할 것으로 보인다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.41890" target="_blank" rel="noopener">huggingface.co/papers/2612.41890</a> · 2026-12-30</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

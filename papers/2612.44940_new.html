@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>이미지 모델은 신호에 맞춰 애니메이션을 만들 수 있는가? GIF 생성을 위한 벤치마크와 에이전틱 워크플로우</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-30</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 12</span>
+    </div>
+    <h1 class="article-title">Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation</h1>
+    <p class="article-title-ko">이미지 모델은 신호에 맞춰 애니메이션을 만들 수 있는가? GIF 생성을 위한 벤치마크와 에이전틱 워크플로우</p>
+    <p class="article-sub">이미지 생성 모델이 한 장의 스프라이트 시트에 여러 프레임을 그려 GIF로 자르는 방식의 애니메이션 생성을 전문적으로 평가하는 GIFGen-Bench를 제안하고, 좋은 개별 프레임이 반드시 잘 통제된 움직임을 보장하지 않는다는 것을 밝힌 뒤, 모델 자체를 수정하지 않고 프레임을 기획·검토·수정하는 에이전트 워크플로우 GIFGen으로 성능을 끌어올린다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.44940" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.44940" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation</li>
+<li><strong>저자</strong>: Maohua Li, Qirui Li, Peng Chen, Yiduo Li, Hanlin Tang, Yixuan Xu, Kan Liu, Tao Lan (Alibaba RTP), Shao-Qun Zhang (난징대)</li>
+<li><strong>출처</strong>: arXiv:2612.44940v1 [cs.CV] (2026년 12월 28일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.44940">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>이미지 생성 모델이 한 장의 스프라이트 시트에 여러 프레임을 그려 GIF로 자르는 방식의 애니메이션 생성을 전문적으로 평가하는 GIFGen-Bench를 제안하고, 좋은 개별 프레임이 반드시 잘 통제된 움직임을 보장하지 않는다는 것을 밝힌 뒤, 모델 자체를 수정하지 않고 프레임을 기획·검토·수정하는 에이전트 워크플로우 GIFGen으로 성능을 끌어올린다.</p>
+<h2>배경 및 문제의식</h2>
+<p>최신 이미지 생성 모델들은 한 장의 그리드(스프라이트 시트) 위에 애니메이션의 각 프레임을 함께 그려 GIF로 잘라내는 방식으로 "애니메이션"을 만들 수 있게 되었다. 그러나 개별 프레임이 각각 보기 좋아도 피사체가 프레임 사이에서 갑자기 튀거나, 고정 카메라가 흔들리거나, 동작이 마지막 단계 전에 멈추는 등의 문제가 흔하다. GIF 생성 요청은 무엇이 움직이고 무엇이 고정되는지, 프레임 수와 표시 시간, 루프 여부를 명시하는 "큐시트"와 같은데, 기존 이미지 벤치마크는 정지 이미지 한 장이나 과정의 몇몇 핵심 상태만 평가하고, 비디오 벤치마크는 연속적인 영상에 대한 움직임·일관성만 평가해, "요청된 프레임 예산 안에 동작이 맞춰졌는가", "마지막 프레임이 첫 프레임으로 자연스럽게 이어지는가(루프)" 같은 GIF 특유의 요구사항은 다루지 않는다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>이미지 모델을 이용한 GIF 생성을 전문적으로 평가하는 최초의 벤치마크 GIFGen-Bench를 제안: 텍스트/정지 이미지/기존 GIF를 입력으로 받는 205개 케이스와, 움직임 제어·시간적 품질, 스토리보드·프레임 구조, 참조 충실도, 장시퀀스라는 4개 범주 19개 평가 차원으로 구성.</li>
+<li>16개 이미지 모델(상용 11개, 오픈웨이트 5개)을 평가해, 좋은 프레임 품질이 곧 통제된 움직임을 보장하지 않으며, 긴 시퀀스일수록 일관성보다 움직임이 더 크게 손상되고, 오픈웨이트 모델은 특히 "기획"과 "움직임" 능력에서 상용 모델에 크게 뒤처짐을 발견.</li>
+<li>이미지 모델 자체는 건드리지 않고 프레임별 동작을 미리 계획하고, 생성된 시트에서 셀 간 경계(이음매)를 탐지해 정확히 잘라내며, 완성된 GIF를 프레임 단위로 검토해 수정하는 에이전트 워크플로우 GIFGen을 제안. 적용한 10개 모델 모두에서 평균 8.1점(오픈웨이트는 11.4점) 점수 향상을 달성.</li>
+</ul>
+<h2>방법론</h2>
+<p>GIFGen-Bench는 각 GIF를 VLM 심판(gpt-6.2-astra, xhigh reasoning)이 케이스별로 작성된 기준에 따라 채점하며, 고정 카메라 안정성(M1)은 랜드마크 추적, 움직임 연속성(M5)·루프 연속성(M6)은 VLM 판단에 프레임 보간(BiM-VFI)과 광학 흐름 신호를 결합해 보정한다. 400개 GIF에 대한 사람 평가와의 상관은 차원 평균 Spearman ρ=0.93으로 높은 신뢰도를 보인다. GIFGen은 ①명세 추출(프레임 수, 표시 시간, 루프 여부 확정) → ②스토리보드 작성(고정 요소와 변화 요소를 분리해 프레임별 동작 기술) → ③렌더링(스토리보드를 템플릿 프롬프트로 변환해 이미지 모델에 전달) → ④추출·인코딩(격자선이 아닌 실제 셀 경계(이음매)를 탐지해 정확히 자르고 GIF로 인코딩) → ⑤검토 및 제한된 수정(접촉시트와 각 프레임을 검토해 최대 8개의 문제를 grid/crop/content/motion/loop/timing으로 분류하고, 문제 유형에 따라 재크롭·재인코딩·재생성 중 하나를 선택)의 파이프라인으로 동작하며, 작업당 최대 2장의 시트만 렌더링하도록 제한된다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>GPT Image 2.5/2.6, Nano Banana 2/2.1/Pro, Qwen Image, Seedream 5.0 Pro 등 상용 11개와 Qwen Image 2.1, MiniMax H3 Image, FLUX 3 Image Klein, MOSS Image SFT, Krea 2 Turbo 등 오픈웨이트 5개, 총 16개 모델을 평가했다. 상용 모델 11개 중 9개가 교차 프레임 일관성(R5)에서 80점을 넘었지만, 루프 연속성(M6)에서는 8개가 60점 미만이었고 최고 점수도 68.9에 그쳤다. Nano Banana 2.1은 포토리얼리즘 충실도(R4) 95.8점을 받았지만 고정 카메라 안정성(M1)은 25.0점에 불과했다. 긴 시퀀스에서는 상용 모델 평균 움직임 연속성이 75.9→59.2로 크게 떨어진 반면 교차 프레임 일관성은 87.5→79.7로 상대적으로 덜 떨어졌다. 오픈웨이트 모델은 프레임 예산 적응(S1)에서 상용 모델보다 33.8점, 루프 연속성(M6)에서 28.9점 낮았지만, 포토리얼리즘(R4)·일관성(R5) 격차는 각각 9.3점, 7.7점에 그쳐 "그리기"보다 "기획"에서 더 뒤처짐을 보였다. GIFGen을 적용한 10개 모델은 전체 평균 8.1점(오픈웨이트 11.4점) 상승했으며, 특히 프레임 크롭 품질(S3, +20.1), 프레임 예산 적응(S1, +14.4), 루프 연속성(M6, +13.3)에서 큰 개선을 보였다. Qwen Image 2.1에 대한 ablation에서는 균일 크롭 대비 전체 워크플로우가 Overall 12.27점 향상되었고, 이 중 상당 부분(8.24점)이 "프레임 기획과 프롬프트 준비" 단계에서 나왔다.</p>
+<h2>한계점</h2>
+<p>저자들이 명시한 주된 한계는 GIFGen이 이미지 모델 자체를 학습시키지 않는다는 점으로, 모델 스스로가 그리기 어려워하는 요소(예: 고정 카메라 유지)는 에이전트 워크플로우로도 크게 개선되지 않는다. 고정 카메라 안정성(M1), 참조 충실도(R1), 포토리얼리즘(R4), 교차 프레임 일관성(R5)은 GIFGen 적용 후에도 평균 3점 미만의 개선에 그쳤고 일부 모델은 오히려 소폭 하락했다.</p>
+<h2>시사점</h2>
+<p>이 연구는 "좋은 프레임을 그리는 능력"과 "요청된 동작을 만드는 능력"이 서로 다른 역량임을 보여주며, 현재 이미지 생성 모델들이 전자에는 강하지만 후자, 특히 프레임 예산 안에서의 기획과 장시퀀스에서의 움직임 유지에는 약하다는 구조적 한계를 드러낸다. 모델을 재학습시키지 않고도 기획·검토·수정의 에이전트 레이어만으로 유의미한 개선이 가능하다는 결과는, 향후 이미지 모델을 "애니메이션을 계획할 수 있도록" 직접 학습시키는 방향이 자연스러운 다음 단계임을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.44940" target="_blank" rel="noopener">huggingface.co/papers/2612.44940</a> · 2026-12-30</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

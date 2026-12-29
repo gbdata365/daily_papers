@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>디시전 어시스턴트</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2026-12-30</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 9</span>
+    </div>
+    <h1 class="article-title">Decision Assistants</h1>
+    <p class="article-title-ko">디시전 어시스턴트: 행동 결과를 예측하는 의사결정 보조 AI</p>
+    <p class="article-sub">행동의 결과를 자유 형식 자연어로 예측하도록 언어모델을 "리더 결과 보상(Reader Outcome Rewards, ROR)"으로 강화학습시켜, 594B급 모델까지 Claude Opus 5.5와 Gemini 4 Neon을 약 50배 낮은 비용으로 능가하는 의사결정 보조 모델을 만들었다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.37771" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.37771" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Decision Assistants</li>
+<li><strong>저자</strong>: Shashwat Goel, Shashwat Chandra, Advay Pal 등 (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Carnegie Mellon University 등 공동 연구팀)</li>
+<li><strong>출처</strong>: arXiv:2612.37771v1 [cs.CL] (2026년 12월 22일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://decision-assistants.com">decision-assistants.com</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.37771">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>행동의 결과를 자유 형식 자연어로 예측하도록 언어모델을 "리더 결과 보상(Reader Outcome Rewards, ROR)"으로 강화학습시켜, 594B급 모델까지 Claude Opus 5.5와 Gemini 4 Neon을 약 50배 낮은 비용으로 능가하는 의사결정 보조 모델을 만들었다.</p>
+<h2>배경 및 문제의식</h2>
+<p>AI 에이전트의 실행 속도는 빨라지고 있지만, 정작 "무엇을 할지" 결정하는 능력이 병목이 되고 있다. 언어모델이 수학 난제를 풀 정도로 발전했음에도, 어떤 행동이 가져올 결과를 미리 예측해 사람이 더 나은 결정을 내리도록 돕는 데에는 크게 기여하지 못하고 있다. 문제는 실세계 의사결정이 비싸고 되돌리기 어려우며 결과 확인에 오랜 시간이 걸려, 흔히 쓰이는 종단간 결과 보상 학습이 적용되기 어렵다는 점이다. 또한 자유 형식의 장문 예측은 정답과의 단순 일치나 형식적 검증 규칙으로 채점할 수 없어, 어떻게 "불확실성 하에서의 장문 예측"을 평가하고 학습시킬지가 핵심 과제로 떠오른다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>"리더 결과(reader outcomes)"라는 새로운 평가 방식을 제안: 장문의 예측을 또 다른 리더 모델에게 주고, 그 예측만으로 독립적으로 생성된 검증 가능한 하위 질문(객관식)에 답하게 하여 Brier 스킬 점수로 채점함으로써, 장문 예측의 정보성과 보정(calibration) 수준을 사람의 선호 평가 없이 실세계 결과에 기반해 측정.</li>
+<li>개인적(Reddit), 공공(뉴스), 과학적(Nature Communications 등) 세 영역에서 이미 결과가 알려진 실제 의사결정 사례를 웹에서 수집하여 훈련·평가용 데이터셋을 구축하고 공개.</li>
+<li>리더 결과 보상(ROR)으로 Qwen4-35B부터 594B급 모델까지 강화학습시켜, 개인적 의사결정에서는 모든 최정상급 모델을, 공공 의사결정에서는 Astra 6.3을 제외한 모든 모델을 능가하는 성능을 달성.</li>
+</ul>
+<h2>방법론</h2>
+<p>먼저 웹 문서에서 불확실성 하에 내려진 실제 의사결정 사례를 찾아, 결정이 내려진 상황(배경)과 그 결과에 대한 개방형 질문, 그리고 사후에 알려진 정답(ground-truth)을 구성한다. 이후 정답을 보지 않은 별도의 모델이 해당 질문과 관련된 검증 가능한 하위 객관식 질문들을 만들고, 정답을 참고해 그 객관식 질문들의 정답을 매긴다. 학습 시에는 정책 모델이 개방형 질문에 장문으로 답하면, Claude Haiku 5.5를 "리더"로 사용해 그 장문 답변만 보고 하위 객관식 질문들에 확률을 할당하게 한 뒤, 실제 결과와 비교한 Brier 스킬 점수를 보상으로 사용해 강화학습(IPO, StableReinforce 등)을 수행한다. 추가로 문체 품질 규칙(장황함, 모호함, 불필요한 조언 등 7개 기준) 위반 시 소폭의 보상 패널티를 부여해 응답의 간결성과 명료성을 함께 학습시킨다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>2026년 10월~12월의 최신 사례로 구성된 테스트셋(각 영역 650개)에서, 제안한 ROR 학습은 지도학습(SFT), 리더 모델 증류, 자기증류 등 여러 베이스라인을 모두 능가했다. 특히 가장 강력한 후속학습 모델인 Inkling 2 Small은 개인적 의사결정에서 모든 최정상급 모델(Claude Opus 5.5, Gemini 4 Neon 포함)을, 공공 의사결정에서는 Astra 6.3을 제외한 모든 모델을 능가했다. 학습 후 모델은 중요한 결과를 더 잘 예견하면서도 응답 길이는 줄어들었고(예: Qwen 4 35B는 692단어→293단어), 직접 객관식 예측이나 구조화된 예측 등 대안적 평가 방식에서도 일관된 향상을 보였다. 다만 과학적 의사결정에서는 최정상급 폐쇄형 모델과의 격차가 크게 좁혀지지 않았다.</p>
+<h2>한계점</h2>
+<p>현재 평가는 이미 결과를 알고 있는 사례에 대한 역추적(back-test) 방식이며, 실제로 사람들이 결정을 내리는 데 이 모델이 얼마나 도움이 되는지를 확인하는 종단적 인간 실험은 수행하지 못했다. 또한 선택된 행동과 선택되지 않은 행동의 분포가 다르기 때문에, 과거에 선택된 행동 데이터로 학습한 모델이 선택되지 않은 행동의 결과도 잘 예측하는지는 불분명하다. 아울러 Inkling 모델에서는 학습 데이터가 지식 컷오프 이전이라는 점으로 인해 기억에 의존하려는 경향이 늘어나는 부작용도 관찰되었고, 다른 과학적 예측 벤치마크로 일반화할 때 일부 범용 능력의 퇴화도 나타났다.</p>
+<h2>시사점</h2>
+<p>이 연구는 사람에게 "무엇을 해야 하는지" 알려주는 자율적 의사결정과, 사람이 스스로 판단하도록 "행동의 결과를 예측해 보여주는" 의사결정 보조를 명확히 구분하고, 후자에 집중함으로써 사람의 자율성과 주체성을 존중하면서도 AI의 도움을 받을 수 있는 방향을 제시한다. 검증 가능한 하위 질문을 통해 장문의 불확실한 예측을 채점하는 리더 결과 보상 방식은, 형식적 검증이 어려운 다른 개방형 과제들에도 적용될 수 있는 일반적인 평가·학습 프레임워크로 확장될 잠재력이 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.37771" target="_blank" rel="noopener">huggingface.co/papers/2612.37771</a> · 2026-12-30</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

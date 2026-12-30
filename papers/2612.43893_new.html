@@ -1,0 +1,114 @@
+<meta charset="UTF-8">
+<title>하이퍼클로바X 옴니</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#5 · Daily Papers 2026-12-31</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 32</span>
+    </div>
+    <h1 class="article-title">HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</h1>
+    <p class="article-title-ko">하이퍼클로바X 옴니: 실세계 서비스를 위한 유용하고 신뢰할 수 있는 에이전트 오케스트레이션</p>
+    <p class="article-sub">텍스트·이미지·영상·음성을 입력받아 도구 호출로 행동하는 네이버의 플래그십 멀티모달 에이전트 모델로, 실제 한국어 웹 서비스에서 유용성·비용 효율성·통제 가능성을 모두 갖추도록 설계되었다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.43893" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.43893" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</li>
+<li><strong>저자</strong>: HyperCLOVA X Team (NAVER Cloud / NAVER Corp)</li>
+<li><strong>출처</strong>: arXiv:2612.43893v2 [cs.CV] (29 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음 (NAVER 서비스 및 NAVER CLOUD 사업에 배포 예정)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.43893">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>텍스트·이미지·영상·음성을 입력받아 도구 호출로 행동하는 네이버의 플래그십 멀티모달 에이전트 모델로, 실제 한국어 웹 서비스에서 유용성·비용 효율성·통제 가능성을 모두 갖추도록 설계되었다.</p>
+<h2>배경 및 문제의식</h2>
+<p>실세계 서비스에 배치되는 에이전트가 신뢰받으려면 세 가지가 필요하다: (1) 한국어 웹사이트처럼 실제 사람들이 쓰는 서비스에서 과제를 완수하는 유용성, (2) 작업당 모델을 여러 번 호출하므로 비용이 감당 가능해야 하는 경제성, (3) 식당 좌석이나 한정 재고처럼 여러 사람이 공유하는 자원을 다룰 때 사용자의 요구를 그대로 따르기보다 서비스 운영자가 정한 선을 지키는 통제 가능성이다. 저자들은 정책을 프롬프트에 적어 넣는 것만으로는 어떤 모델도 이를 충분히 지키지 못한다는 점을 자체 벤치마크로 보이며, 이를 모델과 하네스(실행 체계)에 함께 내재화해야 한다고 주장한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>비전 인코더·오디오 인코더·혼합전문가(MoE) 언어모델로 구성된 HyperCLOVA X OMNI를 제시, 브라우저 조작·검색·코드 실행·자체 이미지 생성모델·다른 모델(워커)까지 하나의 도구 호출 인터페이스로 통합</li>
+<li>자국 웹 벤치마크 K-OnlineWebArena(24개 실제 한국 사이트, 692개 과제)에서 비전 기반 모드로 88.3% 완료, 비교 대상 중 최고 상용 API 모델과 3.9점 차이</li>
+<li>과제당 0.46센트(GPU 대여가 기준)로 비교한 6개 모델 중 가장 저렴, 비전 인코더 출력 캐싱이 비용 절감의 핵심</li>
+<li>사실관계를 먼저 서술하게 하는 하네스 설계로 정책 준수율을 34.4%→47.2%로 향상시키는 통제 메커니즘 도입</li>
+<li>하나의 모델이 여러 워커(동일 모델, 도메인 특화 변형, 경량 엣지 모델)를 지휘해 긴 영상 요약, 다중 드론 탐색 같은 과제를 분할·병렬 수행·병합하는 하네스 제공</li>
+<li>온디바이스용 경량 모델 HyperCLOVA X OMNI Edge와, 텍스트 없이 확률 기반으로 결정(좌표 등)만 반환하는 HyperCLOVA X OMNI Edge Decisions 변형 공개</li>
+</ul>
+<h2>방법론</h2>
+<p>비전 인코더(자체 학습 ViT, 약 6.37억 파라미터)와 오디오 인코더(약 8.42억 파라미터 causal Transformer, CTC로 학습)를 2계층 MLP 프로젝터로 하이브리드(상태공간모델+어텐션) MoE 언어모델에 연결한다. 영상은 프레임 길이에 따라 토큰 예산을 선형적으로 늘리는 방식(최대 768프레임)으로 샘플링한다. 학습은 텍스트 백본에서 시작해 4T 토큰 규모의 멀티모달 사전학습 → 통합 지도미세조정(SFT) → 통합 DPO → 검증 가능 보상 기반 강화학습(RL) → 6개 교사(멀티모달 3종, 텍스트 3종)를 활용한 다중교사 온폴리시 증류(MOPD) 순으로 진행된다. 에이전틱 과제(웹/데스크톱 조작, 드론 제어 등)는 별도의 두 전문가(tool-and-search, computer-use) 모델로 학습한 뒤 MOPD와 가중치 평균으로 최종 모델에 합친다. 학습 종료 후에는 LLM 에이전트가 가중치·활성값을 직접 분석해 GUI 그라운딩 실패와 장문 컨텍스트 검색 저하라는 두 가지 문제를 가중치 공간에서 직접 수정(weight-space programming)했다. 안전/통제 측면에서는 비가역적 행동 직전, 로그인 등 사용자만 할 수 있는 입력이 필요할 때, 사용자만 결정할 수 있는 선택지가 빠졌을 때만 사용자에게 되묻도록 훈련했다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen4, Qwen3.6, Qwen3.5, Gemma 4, Nemotron 3 Nano Omni 등 비슷한 규모의 오픈 MoE 모델과 비교했다. 한국어 비전-언어(12개 중 7개 벤치마크 1위, KCSAT 2026에서 +12.5점), 도구 사용·계획(12개 중 6개 1위), 공간 이해에서 최고 평균을 기록했으나, 일반 이미지 이해와 비전 중심 영상 이해에서는 각각 Qwen4, Qwen3.5에 소폭 뒤처졌다. 자체 벤치마크인 H²WA에서는 harness가 요청의 사실관계를 먼저 서술하게 할 때 정책 준수율이 34.4%에서 47.2%로 올랐다(최고 모델은 72.9%). 드론 탐색 실험에서는 조종사 단독으로는 10회 중 한 번도 목표를 찾지 못했지만, 상위 지휘 계층을 추가하자 10회 중 6회 성공했다. 시간 단위 영상에서는 도구를 이용한 검색이 최대 768프레임을 한 번에 읽는 것보다 훨씬 우수했다(평균 IoU 34.1 대 9.0).</p>
+<h2>한계점</h2>
+<p>고해상도 스크린샷에서 세부 요소를 찾는 ScreenSpot-Pro 등 일부 과제에서는 Qwen4 대비 21.8점 뒤처지는 등 이미지 이해와 비전 중심 영상 이해에서 최고 오픈모델에 못 미친다. 또한 본문 서술에 따르면 in-context 예시 활용 능력은 명시적으로 학습되지 않으면 오히려 성능이 떨어지며(그라운딩 과제에서 모델이 예시의 좌표를 그대로 베끼는 현상), 모델이 그라운딩을 잘 수행하게 된 이후에는 그라운딩 점수가 더 이상 실제 과제 완수율을 잘 예측하지 못하는 한계도 보고되었다.</p>
+<h2>시사점</h2>
+<p>실서비스에 배치되는 에이전트는 단순한 과제 완수율뿐 아니라 비용과 "운영자가 정한 선을 지키는" 통제 가능성을 함께 설계해야 하며, 이는 프롬프트 수준의 정책 명시만으로는 달성되지 않고 모델 학습과 실행 하네스 양쪽에 내재화해야 한다는 점을 시사한다. 또한 긴 영상이나 복잡한 실세계 과제는 단일 모델이 전부 처리하기보다, 하나의 모델이 여러 워커(경량 모델 포함)를 지휘하는 계층적 멀티에이전트 구조가 더 효과적일 수 있음을 보여준다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.43893" target="_blank" rel="noopener">huggingface.co/papers/2612.43893</a> · 2026-12-31</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

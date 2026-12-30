@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>픽셀월드</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2026-12-31</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 20</span>
+    </div>
+    <h1 class="article-title">PixelWorld: Physically Consistent Video Generation with Pixel Programming</h1>
+    <p class="article-title-ko">픽셀월드: 픽셀 프로그래밍을 통한 물리적으로 일관된 영상 생성</p>
+    <p class="article-sub">LLM이 3D 엔진이나 확산 모델 없이 Python 코드를 직접 작성·실행해 장면 동역학을 계산하고 RGB 프레임을 바로 출력하는 "픽셀 프로그래밍(pixel programming)" 패러다임을 제안해, 물리적 일관성이 필요한 영상·이미지 생성 다수 벤치마크에서 기존 확산 모델과 3D-하이브리드 기법을 능가한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.47147" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.47147" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: PixelWorld: Physically Consistent Video Generation with Pixel Programming</li>
+<li><strong>저자</strong>: Siyuan Ma, Ruotian Peng, Yuntian Wang 외 (CUHK, ByteDance, Westlake University, CUHK-SZ 등 다수 기관, SphereLab)</li>
+<li><strong>출처</strong>: arXiv:2612.47147v1 [cs.AI] (29 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://spherelab.ai/PixelWorld">spherelab.ai/PixelWorld</a>, <a href="https://github.com/Sphere-AI-Lab/PixelWorld">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.47147">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>LLM이 3D 엔진이나 확산 모델 없이 Python 코드를 직접 작성·실행해 장면 동역학을 계산하고 RGB 프레임을 바로 출력하는 "픽셀 프로그래밍(pixel programming)" 패러다임을 제안해, 물리적 일관성이 필요한 영상·이미지 생성 다수 벤치마크에서 기존 확산 모델과 3D-하이브리드 기법을 능가한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>확산·플로우·자기회귀 기반 비디오 생성 모델들은 시각적 사실성은 높지만 물리적 일관성에서 반복적으로 실패한다. LLM을 3D 엔진(예: Blender)과 결합해 장면을 구성하고 이를 확산 모델로 렌더링하는 하이브리드 접근이 등장했지만, 3D 장면 구성이 기하·재질을 왜곡시키거나 후속 확산 렌더링이 지정된 동작을 다시 바꿔버리는 문제가 남아 있었다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>외부 물리 엔진·3D 렌더러·확산 모델 없이, LLM이 Python 코드를 작성·실행해 장면 동역학을 계산하고 RGB 프레임을 직접 출력하는 학습 불필요(training-free) 파이프라인 "픽셀 프로그래밍" 정의</li>
+<li>14개 LLM과 9개 벤치마크(물리 영상, 체화(embodied) 영상, 이미지 과업)를 아우르는 평가 프레임워크 PixelWorld 구축: GPT-6.3-Astra 기반 PixelWorld가 모든 벤치마크 주요 지표에서 비교 대상 확산/하이브리드 베이스라인을 능가</li>
+<li>비용 효율성 분석: 픽셀 프로그래밍이 상용 비디오 API보다 낮은 생성 비용으로도 높은 정확도를 달성할 수 있고, 시각 토큰(이미지 인식)을 아예 제거해도 GPT-6.3-Astra 기반 모델이 비디오 확산 베이스라인을 능가함을 확인</li>
+</ul>
+<h2>방법론</h2>
+<p>각 과제는 텍스트 프롬프트, 선택적 시각 입력, 해상도·프레임 수 등 출력 사양으로 정의된다. LLM은 EDIT(프로그램 수정)·EXEC(실행)·INSPECT(결과 검사) 행동으로 구성된 반복적 코딩 에이전트 루프 안에서, 고립된 Python 작업공간(NumPy, SciPy, OpenCV, Pillow만 허용, 네트워크·사전학습 비전모델·외부 시뮬레이터 접근 불가) 안에서 프로그램을 작성해 직접 RGB 프레임을 생성한다. 예를 들어 로봇이 과일을 옮기는 과제에서는 손과 과일을 분할해 배경을 복원하고, 매 시간 단계마다 강체 변환으로 접촉을 유지하며, 레이어를 뒤에서 앞으로 합성해 가림 순서를 일관되게 만든다. 분석 결과 LLM은 과제 특성에 따라 명시적 물리 시뮬레이션(중력·충돌 등 운동방정식을 먼저 풀고 렌더링)과 휴리스틱 이미지 공간 합성(유체·변형체처럼 방정식을 세우기 어려운 경우 2D 궤적·마스크를 직접 파라미터화)을 적응적으로 선택한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Physics-IQ, World Models' Last Exam, PhyGenBench, PCVE(반사실적 물리 편집), RBench·RoboJudge·WorldArena2(체화 영상), OmniPhys·PhyEditBench(물리 이미지) 등 9개 벤치마크에서, GPT-6.3-Astra 기반 PixelWorld는 전 벤치마크 주요 지표에서 최고 점수를 기록했다. 특히 PCVE(질량·마찰 등 반사실적 물리 속성 편집)에서는 모든 단독 비디오 생성기가 0점 미만(편집 방향과 반대로 작동)인 반면, 14개 평가 LLM 모두 양의 편집 점수를 달성했다. GPT-6.2-Sol을 고정한 통제 비교에서도 픽셀 프로그래밍은 Blender 단독 및 Blender+확산 하이브리드를 모든 벤치마크에서 능가했으며, 이는 3D 프록시 재구성이 표면 질감·재질 역학을 왜곡시키고 후속 확산이 반사실적 동작을 전형적인 궤적으로 되돌리는(damping) 두 가지 병목을 픽셀 프로그래밍이 동시에 회피하기 때문으로 분석되었다. 시각 토큰 없이(순수 코드 기반 인식) 작동해도 GPT-6.3-Astra는 여전히 모든 비디오 확산 베이스라인을 능가했으며, 비용-정확도 측면에서도 상용 비디오 API보다 우월한 파레토 프론티어를 형성했다.</p>
+<h2>한계점</h2>
+<p>참조 픽셀(이미지·영상)이 없는 텍스트 전용 생성에서는 처음부터 질감을 절차적으로 합성해야 하므로 시각적 사실성이 비디오 확산 모델보다 뒤처진다. 또한 단일 프레임에서 초기 속도 등 물리 파라미터를 추정하는 데 모호성이 있어 순방향 예측 정확도에 한계가 있으며, 카메라 이동, 큰 가림(disocclusion), 실행 지연(latency) 등은 여전히 해결 과제로 남아 있다.</p>
+<h2>시사점</h2>
+<p>실행 가능한 코드로 세계를 모델링하는 방식은 신경망 생성 모델과는 다른 귀납적 편향을 제공하며, 물리 과정과 실패 원인을 코드 수준에서 해석·추적 가능하게 만든다는 장점이 있다. 저자들은 프로그램적 물리 구조와 학습된 시각 사전(prior)을 결합하는 방향, 반사실적 파라미터·시점 변화에 일반화되는 상호작용형 월드 프로그램, 폐루프 체화 제어를 위한 실행 가속화 등을 향후 연구 방향으로 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.47147" target="_blank" rel="noopener">huggingface.co/papers/2612.47147</a> · 2026-12-31</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

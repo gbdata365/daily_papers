@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>초장기 호라이즌 에이전트 강화학습을 위한 포컬 신용 할당</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2026-12-31</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 16</span>
+    </div>
+    <h1 class="article-title">Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</h1>
+    <p class="article-title-ko">초장기 호라이즌 에이전트 강화학습을 위한 포컬 신용 할당</p>
+    <p class="article-sub">초장기(ultra long-horizon) 에이전트 강화학습에서 GRPO가 트라젝토리 전체에 동일한 보상을 부여해 발생하는 신용 할당(credit assignment) 문제를, 결정적 오류 지점을 국소적으로 찾아내 그 지점에서만 집중적으로 재학습하는 FocalRL로 해결한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.37570" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.37570" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</li>
+<li><strong>저자</strong>: Shengda Fan, Zihao Tang, Shengze Huang, Murong Ma, Haizhen Huang, Weiwei Deng, Yeyun Gong, Jian Jiao, Yankai Lin (Renmin University of China, Microsoft, Zhejiang University, National University of Singapore)</li>
+<li><strong>출처</strong>: arXiv:2612.37570v1 [cs.LG] (22 Dec 2026, ICLR 2027 게재 확정)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/microsoft/FocalRL">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.37570">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>초장기(ultra long-horizon) 에이전트 강화학습에서 GRPO가 트라젝토리 전체에 동일한 보상을 부여해 발생하는 신용 할당(credit assignment) 문제를, 결정적 오류 지점을 국소적으로 찾아내 그 지점에서만 집중적으로 재학습하는 FocalRL로 해결한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>딥리서치·소프트웨어 엔지니어링 에이전트는 수백 턴, 최대 256K 토큰에 이르는 긴 상호작용을 거치는데, GRPO 같은 결과 기반(outcome-based) RL은 트라젝토리의 모든 행동에 동일한 어드밴티지를 부여한다. 저자들은 정책 그래디언트 분석을 통해 이 트라젝토리 수준 어드밴티지가 이상적인 행동별 신용(credit)과 두 가지 이유로 어긋난다는 것을 보인다: (1) 이전 상호작용에서 물려받은 가치(value) 변화, (2) 이후 상호작용의 확률적 변동성. 실증 분석 결과, 실패한 트라젝토리에서는 턴이 진행될수록 상태 가치가 점점 낮아지고, 초반 상태일수록 결과의 분산이 크며, 가치가 급격히 떨어지는 지점은 소수의 행동에 집중되어 있음을 확인했다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>GRPO의 트라젝토리 어드밴티지를 "행동별 신용 + 히스토리 가치 오프셋 + 이후 상호작용의 확률적 노이즈" 세 항으로 분해하는 정책 그래디언트 분석 제시</li>
+<li>LLM 기반 로케이터(locator)가 실패한 트라젝토리에서 결정적 오류 지점을 찾고 수정 루브릭(repair rubric)을 생성 → 비용이 큰 스텝별 몬테카를로 가치 추정 없이도 핵심 지점을 저비용으로 식별</li>
+<li>식별된 오류 직전 상태로 컨텍스트를 복원한 뒤, 제한된 턴 수의 국소(local) 롤아웃을 샘플링하고 루브릭 기반으로 채점해, 전체 트라젝토리 결과 기반 그룹과 결합해 GRPO 업데이트에 사용</li>
+<li>BrowseComp, GAIA, SWE-bench Verified 등에서 GRPO 및 관련 기법 대비 우수한 성능. 특히 Qwen3.5-9B 기반 딥리서치 에이전트가 BrowseComp에서 57.9%를 달성해 10B 이하 모델 중 SOTA 기록</li>
+</ul>
+<h2>방법론</h2>
+<p>각 입력에 대해 정책으로부터 완전한 트라젝토리 그룹을 샘플링한 뒤, 실패한 트라젝토리마다 과제·정답·동일 그룹 내 성공한 참조 트라젝토리를 LLM 로케이터에 제공해 결정적 오류 지점(k)과 수정 루브릭(ρ_k, "오류 회피"와 "방향 전환" 두 기준)을 얻는다. 해당 지점 직전의 히스토리를 공유 컨텍스트로 고정하고 그로부터 최대 L턴의 국소 트라젝토리들을 추가로 샘플링한다. 국소 트라젝토리는 보통 과제를 끝까지 마치지 못하므로, 최종 정답 대신 LLM을 프로세스 리워드 모델(PRM)로 활용해 루브릭 충족 여부에 따라 0/0.5/1의 보상을 부여한다. 전체 롤아웃(결과 보상)과 국소 롤아웃(루브릭 보상) 각각에서 그룹 정규화된 어드밴티지를 계산해 함께 GRPO 업데이트에 사용한다. 이 방식은 공유된 히스토리로 인해 오류 지점 이전의 가치 오프셋을 0으로 만들고, 짧은 보상 지평으로 노이즈를 줄이며, 결정적 지점에 집중된 타겟 supervision을 제공한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>Qwen3.5-4B/9B를 백본으로 BrowseComp, BrowseComp-ZH, xbench-2505/2510, GAIA-text(딥리서치) 및 SWE-bench Verified/Lite(SW 엔지니어링)에서 평가했다. FocalRL-4B는 4B급 검색 에이전트 중 5개 벤치마크 전부에서 최고 성능을 기록했고, FocalRL-9B는 BrowseComp에서 57.9%로 30B급 에이전트(Tongyi-DeepResearch, OpenSeeker-v2 등)를 능가했다(동일 설정 GRPO 베이스라인 대비 +14.4점). SWE-bench Verified/Lite에서도 GRPO 대비 각각 +5.0, +6.4%p 향상되었다. Tree-GRPO, ARPO 등 대안적 신용 할당 기법과 비교해도 학습이 진행될수록 FocalRL의 우위가 커졌으며(최종 10스텝 평균 정확도 기준 +6.6~10.6%p), 더 긴 탐험을 유도하고 유효한(informative) 학습 신호 비율을 높이는 것으로 나타났다. 로케이터 성능 비교에서는 4종의 LLM 로케이터 모두 엔트로피 기반·무작위 선택 베이스라인을 능가했으며, 루브릭을 사용한 PRM이 사용하지 않은 경우보다 AUC가 0.60→0.71로 향상되었다. 학습 비용은 GRPO 대비 약 +7.0%(비용), +25%(시간) 증가하는 수준이었다.</p>
+<h2>한계점</h2>
+<p>국소 보상은 과제 성공의 대리 지표(surrogate)이며, 그 효과는 오류 위치 추정의 정확도와 과제 목표와의 정합성에 의존한다. 또한 로케이터와 PRM 호출에 따른 추가 연산 비용이 발생하며, 루브릭이 여전히 주관적이거나 객관적으로 검증 불가능할 수 있다는 점을 저자들도 인정한다.</p>
+<h2>시사점</h2>
+<p>초장기 에이전트 RL에서 희소한 결과 보상만으로는 신용 할당이 어렵다는 근본 문제에 대해, 비용이 큰 스텝별 가치 추정이나 상태 중복에 의존하는 기존 기법과 달리 LLM 기반 오류 진단과 국소 재샘플링만으로 효과적인 대안을 제시했다는 점에서, 향후 장기 호라이즌 에이전트의 프로세스 감독(process supervision) 설계에 새로운 방향을 제공한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.37570" target="_blank" rel="noopener">huggingface.co/papers/2612.37570</a> · 2026-12-31</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

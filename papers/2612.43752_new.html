@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>하나의 궤적</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2026-12-31</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 20</span>
+    </div>
+    <h1 class="article-title">One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering</h1>
+    <p class="article-title-ko">하나의 궤적, 여러 세계: 품질 인식 생성적 재렌더링으로 로봇 영상-행동 데이터 확장하기</p>
+    <p class="article-sub">하나의 로봇 시연 영상을 고정된 비디오 생성기로 외형만 바꿔 재렌더링하되, 원본과 생성 영상의 로봇·물체 궤적을 정밀 비교해 행동 라벨과 실제로 맞는 영상만 선별함으로써, 동일한 기록된 행동(action)으로 다양한 시각적 "세계"를 만들어내는 ManyWorlds 프레임워크와 8만여 쌍의 데이터셋을 제시한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.43752" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.43752" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering</li>
+<li><strong>저자</strong>: Yuzhuo Chen, Xinyu Wang, Huafeng Shi 외 (University of Science and Technology of China, Tsinghua University, Zhejiang University 등)</li>
+<li><strong>출처</strong>: arXiv:2612.43752v1 [cs.RO] (27 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: Project Page / GitHub / Dataset (Hugging Face, ModelScope) (논문에 구체 URL 명시되지 않음)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.43752">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>하나의 로봇 시연 영상을 고정된 비디오 생성기로 외형만 바꿔 재렌더링하되, 원본과 생성 영상의 로봇·물체 궤적을 정밀 비교해 행동 라벨과 실제로 맞는 영상만 선별함으로써, 동일한 기록된 행동(action)으로 다양한 시각적 "세계"를 만들어내는 ManyWorlds 프레임워크와 8만여 쌍의 데이터셋을 제시한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>로봇 정책 학습을 다양한 환경으로 확장하려면 보통 더 많은 시연을 수집하거나 시뮬레이터를 무작위화해야 한다. 비디오 생성 모델로 장면의 조명·재질·배경 등을 바꿔 기존 녹화 영상을 재렌더링하면 저비용으로 다양성을 늘릴 수 있지만, 생성된 영상이 아무리 사실적으로 보여도 원래 기록된 행동 라벨과 실제 동작 타이밍이 어긋날 수 있다(예: 손가락이 닫히기도 전에 물체가 이미 들려 있는 장면). 저자들은 파일럿 실험에서 "실사와 비슷해 보이는 정도"로 생성기를 고르면 "행동이 실제로 보존되었는지"와 완전히 반대의 순위가 나온다는 것을 보였다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>편집이 성공적이려면 (1) 원본과의 상호작용/행동 보존(Preservation)과 (2) 요청된 시각적 변경 완료(Edit completion)를 모두 만족해야 한다는 형식적 기준을 정의</li>
+<li>원본 영상을 증거로 활용해 편집을 계획(Proposer)하고, 카메라·로봇 키포인트·물체 경로·타이밍·노출 등 8가지 체크를 모두 통과한 영상만 선별(Verifier)하는 방법 제안. 생성기(frozen MiniMax-H3-turbo)는 행동을 읽거나 예측하지 않고, 기록된 행동 라벨은 생성과 무관하게 그대로 유지됨</li>
+<li>25개 로봇 종류(embodiment)에 걸친 80,894개의 검증된 비디오-행동 쌍으로 구성된 ManyWorlds-Dataset-81K 공개</li>
+<li>인간 평가에서 행동 비호환 영상의 비율을 23.9%에서 선별 후 3.3%로 낮췄고, 동일한 수의 영상으로 학습했을 때 RoboTwin 평균 성공률이 무작위 선택 29.2%에서 선별 38.3%로 상승함을 입증</li>
+</ul>
+<h2>방법론</h2>
+<p>각 시연은 RGB 영상, 행동, (가능하면) 로봇/물체 상태로 구성된다. Evidence Extractor는 SAM 3.1/2.1과 CoWTracker로 로봇 키포인트·마스크, 물체 경로, 접촉 지표를 추출한다. Proposer는 이 증거를 바탕으로 "카메라·로봇 동작·타이밍·접촉은 유지하되 특정 외형만 바꾸라"는 편집 요청을 만들며(장면·조명·재질·방해물·로봇 외형·물체의 6개 편집군, 강도 3단계), 보이지 않는 로봇 부위는 설명하지 않아 '유령 팔'이 그려지는 것을 방지한다. 고정된 비디오 생성기(MiniMax-H3-turbo, 4스텝 증류)가 원본 RGB 영상과 텍스트 요청으로부터 후보 영상을 렌더링하면, Verifier가 카메라 자세(SIFT/ECC), 로봇 모션(대칭 PCK), 물체 경로(SAM), 유령 부위 여부, 시작 상태 유출, 시간적 아티팩트(RAFT), 노출, 요청된 편집 완료 여부(Qwen3-VL)를 원본과 비교해 전부 통과한 첫 후보만 채택한다. 실패 시 새 시드로 재시도(최대 K회)하며, 모두 실패하면 아무것도 배포하지 않는다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>동일한 수의 추가 영상을 쓰는 통제 비교에서, RoboTwin 4개 과업(Hammer, Bell, Pot, Bottles)에 대해 Diffusion Policy를 학습시킨 결과 평균 성공률이 무작위 선택(Unverified) 29.2%에서 선별(Verified) 38.3%로 상승했으며, 36개의 개별 시드 비교 중 34개에서 Verified가 우세했다. 선별된 영상은 2개 과업에서 가장 강한 2D 증강 기법보다도 우수했다. 실제 로봇(Franka FR3) 실험에서도 조명·배경·방해물 변화 조건 평균 성공률이 Unverified 35.6%에서 Verified 45.0%로 상승했으며, 특히 새로운 배경 조건에서 2D 증강(16.7%) 대비 Verified(41.7%)의 이득이 가장 컸다. 인간 평가(100개 영상 샘플)에서 행동 비호환 비율이 선별 전 23.9%에서 선별 후 3.3%로, 전반적 사용 불가 비율이 21.3%에서 7.2%로 감소했다. 독립적인 LLM(Opus, GPT-5.6) 기반 감사에서도 행동 비호환 비율이 각각 25.0%→7.0%, 12.4%→4.8%로 줄어 결과가 재확인되었다.</p>
+<h2>한계점</h2>
+<p>선별 규칙은 적용 가능한 경우에만 작동하며, 일부 체크(예: 대칭 모션 체크)는 다지(multi-finger) 로봇이나 특정 편집 유형에는 적용되지 않아 "엄격(strict)" 등급 데이터가 비어 있을 수 있다. 접촉 순간이 손에 가려지는 등 단일 시점 영상으로는 깊이·접촉력을 완전히 검증할 수 없으며, 모션 체크는 손가락이 닫히는 타이밍의 미세한 어긋남을 종종 놓친다(936개의 통제된 시프트 중 3개만 포착). 또한 새로운 카메라 각도나 테이블 높이 조건에서는 선별된 데이터가 2D 증강보다 열세인 경우도 있었고, 시뮬레이터 도메인 무작위화(새 전문가 궤적 수집)가 여러 설정에서 ManyWorlds보다 우수했다.</p>
+<h2>시사점</h2>
+<p>비디오 생성기로 만든 "그럴듯해 보이는" 편집이 반드시 올바른 행동 라벨과 맞는 것은 아니며, 사실성(realism) 기준으로 생성기를 선택하면 오히려 행동 보존성과 반대의 결과를 얻을 수 있음을 실증적으로 보였다. 원본 시연 영상을 "정답(ground truth)"으로 삼아 생성 결과를 체크 단위로 비교·검증하는 절차가, 동일한 예산(생성 영상 수)에서 로봇 정책 학습 성능을 유의미하게 끌어올릴 수 있는 효율적인 데이터 증강 전략이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.43752" target="_blank" rel="noopener">huggingface.co/papers/2612.43752</a> · 2026-12-31</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

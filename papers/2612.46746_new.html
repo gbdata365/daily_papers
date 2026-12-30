@@ -1,0 +1,113 @@
+<meta charset="UTF-8">
+<title>로스슬라이스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#9 · Daily Papers 2026-12-31</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 16</span>
+    </div>
+    <h1 class="article-title">LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers</h1>
+    <p class="article-title-ko">로스슬라이스: 공유 KV 트랜스포머에서 컨텍스트 접근과 토큰 갱신의 분리</p>
+    <p class="article-sub">멀티턴 에이전트 학습에서 손실(loss)에 기여하는 토큰은 전체의 9~15%에 불과하다는 점에 착안해, 공유 KV(Shared-KV) 트랜스포머의 상위(reader) 레이어가 감독되지 않은 위치를 굳이 갱신하지 않고도 전체 그래디언트를 보존하도록 만드는 LossSlice 기법을 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.46746" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.46746" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers</li>
+<li><strong>저자</strong>: Zhiyi Hong, Shilin Li, Shoukun Han, Yuyang Ding, Mingqing Yuan, Juntao Li (Soochow University, Meta-Stone (Pinghu) Co., Ltd.)</li>
+<li><strong>출처</strong>: arXiv:2612.46746v1 [cs.CL] (29 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/ACEEE-1222/LossSlice">GitHub</a>, <a href="https://aceee-1222.github.io/LossSlice/">프로젝트 사이트</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.46746">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>멀티턴 에이전트 학습에서 손실(loss)에 기여하는 토큰은 전체의 9~15%에 불과하다는 점에 착안해, 공유 KV(Shared-KV) 트랜스포머의 상위(reader) 레이어가 감독되지 않은 위치를 굳이 갱신하지 않고도 전체 그래디언트를 보존하도록 만드는 LossSlice 기법을 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>검색 에이전트나 코딩 에이전트의 멀티턴 학습에서는 짧은 행동(답변)과 긴 툴 출력(관찰)이 번갈아 나타나며, 실제로 손실에 기여하는 위치는 전체의 일부에 불과하다(저자들이 조사한 두 코퍼스에서 9~15%). 그런데 표준 Transformer는 모든 레이어에서 모든 위치의 표현을 새로 계산하므로, 나중 예측이 과거 관찰 내용을 참조하려면 그 관찰의 표현도 계속 갱신되어야 한다는 가정이 깔려 있다. 하지만 YOCO, Gemma-4 같은 공유 KV 구조에서는 상위 reader 레이어가 하위 producer 레이어가 계산한 키-값(KV)을 그대로 재사용할 수 있어, "얼마나 많은 컨텍스트를 읽는가"와 "얼마나 많은 컨텍스트를 갱신하는가"를 분리할 수 있다는 가능성이 있다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>감독된(supervised) 위치로부터 의존성을 역추적해, 각 reader 레이어가 실제로 갱신해야 할 위치만 식별하는 LossSlice 플래너 제안</li>
+<li>Zero-writeback(Class I, 예: Gemma-4) 구조에서는 감독되지 않은 reader 갱신을 전부 건너뛰면서도 모든 파라미터 그래디언트를 정확히 보존함을 이론적으로 증명(Theorem 1)</li>
+<li>Local-writeback(Class II, 예: DeepSeek-V4.1-Flash)처럼 슬라이딩 윈도우를 통해 인접 위치끼리 정보가 전파되는 구조에서는, 근처 윈도우 하나만 "재생(replay)"해도 대부분의 예측 충실도를 회복하는 bounded replay 기법 제시</li>
+<li>GPU 간 활성 행(row) 수 불균형을 줄이는 미분 가능한 All-to-All 분산 실행 기법</li>
+<li>Gemma-4-E4B에서 3에폭 파인튜닝을 검색 1.47배, 코딩 1.37배 가속, 온라인 GRPO 정책 업데이트를 1.20배 가속. DeepSeek-V4.1-Flash에서는 윈도우 하나만 재생해도 로컬 히스토리를 생략했을 때 발생하는 사후 예측 발산의 94%를 제거하며, 32K LoRA 업데이트를 1.54배 가속</li>
+</ul>
+<h2>방법론</h2>
+<p>각 reader 레이어가 손실 위치로부터 몇 단계 떨어져 있는지에 따라 실제로 필요한 입력 행(active rows) 집합을 역산하는 CPU 플래너를 둔다. Zero-writeback 구조에서는 감독 위치 집합 T만 있으면 충분하지만(수식 A(d)=T), local-writeback 구조에서는 각 '공백(gap)' 구간이 로컬 윈도우 반경(w)×남은 레이어 수(d)만큼 영향을 줄 수 있어 이를 수식화해 포함시킨다. 완전 실행이 비효율적일 만큼 로컬 의존성이 넓게 퍼지는 경우, 재생 범위(B)를 제한하는 bounded replay를 도입해 "감독 위치 직전 B개 위치"만 복원한다. 분산 환경에서는 선택된 활성 행을 GPU 간에 균등하게 재배치하는 미분 가능한 All-to-All 연산으로 처리 시간의 0.2% 이하 오버헤드만으로 불균형을 완화한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>네이티브 공유 KV 모델인 Gemma-4-E4B(Class I)와 DeepSeek-V4.1-Flash(Class II, 2.13B LoRA)를 OpenResearcher(검색)·SWE-smith(코딩) 코퍼스로 파인튜닝하고, BrowseComp-Plus와 SWE-bench Verified로 평가했다. Gemma에서는 LossSlice가 Full 대비 검색 1.47배, 코딩 1.37배 가속되었으며 정확도(BrowseComp-Plus 19.28%, SWE-bench 9.60%)는 Full/Tight Span과 동등했다. DeepSeek에서는 완전 실행(Exact)이 79.3%의 reader 갱신을 필요로 해 가속이 제한적이었으나(1.10배), 윈도우 하나만 재생하는 B128은 갱신 비율을 26.2%로 낮추며 1.54배 가속을 달성하고 검증 NLL은 Full과 동일한 0.6380을 유지했다. Qwen3-30B/32B, GLM-4.5-Air 등으로 확장한 실험에서도 컨텍스트 길이가 길어질수록(최대 128K) 가속 효과가 커짐을 확인했다(최대 1.56배). 또한 read-only reader 레이어를 반복("루프형" 트랜스포머)해도 LossSlice 하에서는 추가 패스 비용이 Full 대비 15%에 불과해, 희소 감독 하에서 깊이를 저비용으로 늘릴 수 있는 가능성을 보였다.</p>
+<h2>한계점</h2>
+<p>MoE(Mixture-of-Experts) 모델에서는 라우팅 결정이 버려진 행(discarded rows)과 독립적이어야 정확성 보장이 성립하는데, 전문가 용량 제한이나 전역 보조 손실이 있으면 이 가정이 깨질 수 있다. 실제로 반복 레이어 실험에서 행렬 형태(shape) 변화가 BF16 하에서 라우팅과 반올림에 민감하게 영향을 주는 현상이 관찰되었다. 또한 bounded replay는 완전한 정확도 보장을 포기하는 근사이며, 재생 범위(B)를 늘릴수록 속도 이득이 줄어드는 트레이드오프가 존재한다.</p>
+<h2>시사점</h2>
+<p>멀티턴 에이전트 학습·강화학습에서 모델이 "얼마나 많은 컨텍스트를 참조할 수 있는가"와 "얼마나 많은 컨텍스트를 실제로 갱신해야 하는가"를 분리하는 설계가 학습 비용을 크게 줄일 수 있음을 보여준다. 긴 히스토리에 대한 접근성은 유지하면서 로컬 갱신의 전파 범위를 제한하는 아키텍처가, 향후 컨텍스트 길이와 모델 깊이를 동시에 확장하는 데 있어 유망한 방향이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.46746" target="_blank" rel="noopener">huggingface.co/papers/2612.46746</a> · 2026-12-31</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

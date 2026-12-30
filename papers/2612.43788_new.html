@@ -1,0 +1,119 @@
+<meta charset="UTF-8">
+<title>룰러에스아이</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#3 · Daily Papers 2026-12-31</span>
+      <span class="cat-tag">모델·기법</span>
+      <span class="upvote-tag">▲ 45</span>
+    </div>
+    <h1 class="article-title">Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</h1>
+    <p class="article-title-ko">룰러에스아이: 에이전트 자기개선을 위한 노이즈 보정 적응형 검증</p>
+    <p class="article-sub">LLM 에이전트의 자기개선(self-improvement) 과정에서 후보 수정안을 검증할 때, 평가 노이즈와 후보별 결정 안정화 속도가 서로 다르다는 점에 착안해 평가 예산을 적응적으로 배분하는 플러그인 검증 프레임워크 Ruler-SI를 제안하며, 평가 토큰을 35% 줄이면서도 기존 검증 전략과 동등한 성능을 유지한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.43788" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.43788" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</li>
+<li><strong>저자</strong>: Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu, Zehong Wang, Yanfang Ye, Chuxu Zhang (University of Connecticut, Nanyang Technological University, University of Notre Dame)</li>
+<li><strong>출처</strong>: arXiv:2612.43788v1 [cs.LG] (27 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://zmli6.github.io/project/ruler-si">프로젝트 사이트</a> / <a href="https://github.com/zmli6/ruler-si">GitHub</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.43788">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>LLM 에이전트의 자기개선(self-improvement) 과정에서 후보 수정안을 검증할 때, 평가 노이즈와 후보별 결정 안정화 속도가 서로 다르다는 점에 착안해 평가 예산을 적응적으로 배분하는 플러그인 검증 프레임워크 Ruler-SI를 제안하며, 평가 토큰을 35% 줄이면서도 기존 검증 전략과 동등한 성능을 유지한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>프롬프트·워크플로우·하네스 코드를 반복적으로 개선하는 자기개선형 에이전트에서, 각 후보 수정안을 받아들일지 결정하는 검증 단계는 이후 탐색 방향을 좌우한다. 기존 방식은 두 극단으로 나뉜다: (1) 소수의 태스크(예: 3개)만으로 빠르게 판정하는 방식은 노이즈에 취약해 유익한 수정과 해로운 수정을 잘 구분하지 못하고, (2) 통계적으로 유의미한 개선을 요구하는 엄격한 방식은 실제 평가 예산 제약 하에서 유익한 수정 대부분을 기각한다. 저자들은 (a) 평가 노이즈가 모델·벤치마크 조합에 따라 크게 다르고(95% 노이즈 밴드가 ±2.1~±7.4점), (b) 같은 설정 내에서도 후보마다 결정이 안정화되는 데 필요한 평가량이 최대 5배까지 차이 난다는 두 가지 관찰에서 출발해, "어떻게 각 수정안에 맞게 평가 예산을 적응적으로 배분할 것인가"라는 질문을 던진다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>후보 생성 방식은 그대로 둔 채 검증 단계만 교체 가능한 플러그인 프레임워크 Ruler-SI 제안</li>
+<li>관측된 점수 차이를 추정 표준오차로 정규화(noise-normalized score)하여 노이즈를 고려한 비교 수행</li>
+<li>가망 없는 후보를 조기에 기각하고(early rejection), 학습된 게이트(logistic regression)로 추가 평가가 결정을 바꿀 가능성이 낮을 때 비교를 조기 중단하여 절약된 예산을 더 불확실한 비교에 재배분</li>
+<li>conformal risk control로 조기 중단 임계값을 보정해 조기 중단으로 인한 기대 손실을 제한</li>
+<li>평가된 태스크 수가 후보마다 다름을 고려해, 평균 이득이 아닌 신뢰구간 하한(lower confidence bound)으로 최종 하네스를 선택</li>
+<li>4개 옵티마이저(Meta-Harness, SkillOpt, HarnessFix, TextGrad), 4개 벤치마크(HotpotQA, HoVer, BFCL, WebShop), 2개 백본 모델(Qwen3-14B, GPT-6 Luna)에서 검증</li>
+</ul>
+<h2>방법론</h2>
+<p>후보 하네스 H와 기준 하네스 H_ref를 동일한 태스크에서 평가해 얻은 쌍별 점수 차이를 누적하며, j개 태스크 평가 후 평균과 표준편차로 정규화 점수 z_j를 계산한다. 일정 블록(ℓ=10개 태스크) 단위로 평가를 진행하며 매 블록 후 두 가지 점검을 적용한다: ① 목표 이득 δ(노이즈 표준편차와 가용 예산으로부터 산출)에 못 미치는 후보를 불확실성 마진을 고려해 조기 기각, ② 정규화 점수·조기기각 경계까지의 거리·평가 진행률 등을 특징으로 하는 로지스틱 회귀 게이트로 "지금 결정이 전체 예산 소진 시 결정과 일치할 확률"을 추정해, 뒤집힐 가능성이 낮으면 조기 종료. 절약된 평가는 공유 예산 풀로 돌아가 더 불확실한 비교에 재배분된다. 게이트의 중단 임계값 τ는 조건부 손실(큰 성능 차이를 간과할수록 더 큰 손실 부여)에 대해 conformal risk control로 보정한다. 최종 선택 단계에서는 초기 하네스 H0를 공통 기준으로 삼아 각 후보의 신뢰구간 하한이 가장 높은 것을 채택한다.</p>
+<h2>실험 설정 및 결과</h2>
+<ul>
+<li>종단간(end-to-end) 탐색: 4개 옵티마이저·2개 백본 모델 평균에서 평가 토큰을 35% 절감하면서 원래 검증 전략과 동등한 테스트셋 성능 유지(절감 폭은 세팅에 따라 6%~64%로 상이)</li>
+<li>동일 후보군에서의 최종 선택: 고정 예산 평가 대비 평균 테스트 정확도 0.52%p 향상, 기존 통계적 게이트(HarnessBank, PACE, RRSI) 대비 1.7~2.8점 우세, H0를 그대로 유지하는 비율도 Ruler-SI 5~11%로 통계적 게이트(31~69%)보다 훨씬 낮음</li>
+<li>결정 재연(decision replay): 동일 예산에서 Ruler-SI는 가용 개선분의 89%를 포착(원래 검증 87%, 고정예산 68%, 기존 통계 게이트 28~57%)하며, 고정예산 대비 21%p, 기존 통계적 검정 대비 최소 31%p 우세</li>
+<li>제거 실험(ablation): 학습된 중단 게이트를 빼면 비용이 55%→71%로 증가하지만 포착 이득은 2%p만 상승해 "안정화 이후 추가 평가의 이득이 제한적"임을 확인. 조기 기각을 빼면 비용과 거짓수락률(FAR) 모두 악화</li>
+</ul>
+<h2>한계점</h2>
+<p>Ruler-SI의 효과는 기반 옵티마이저와 평가 환경에 의존하며, 평가 예산이 이미 작은 옵티마이저에서는 절감 여지가 적다. 논문에서 다룬 노이즈 패턴과 다른 도메인에서의 적용 가능성은 추가 검증이 필요하다. 또한 검증 단계만 개선할 뿐 후보 생성 방식은 그대로 두므로, 전체 개선 폭은 애초에 제안되는 수정안의 질에 의해 제한된다는 점을 저자들이 명시한다.</p>
+<h2>시사점</h2>
+<p>평가 노이즈 수준과 후보별 결정 안정화 속도가 서로 다르다는 사실을 명시적으로 모델링하면, 통계적 유의성을 요구하지 않고도 더 적은 평가로 더 신뢰할 수 있는 검증 결정을 내릴 수 있음을 보여준다. 이는 후보 생성 전략과 독립적으로 "꽂아 넣을 수 있는" 검증 계층으로서, 다양한 자기개선형 에이전트 옵티마이저의 효율성과 신뢰성을 동시에 높이는 범용적 접근으로 기능할 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.43788" target="_blank" rel="noopener">huggingface.co/papers/2612.43788</a> · 2026-12-31</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

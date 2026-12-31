@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>프리사이즈젠</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#7 · Daily Papers 2027-01-01</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 37</span>
+    </div>
+    <h1 class="article-title">PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</h1>
+    <p class="article-title-ko">프리사이즈젠: 통합 멀티모달 모델에서의 정밀 이미지 생성과 편집</p>
+    <p class="article-sub">통합 멀티모달 모델(UMM)의 이해 타워가 가진 시각적 그라운딩·추론 능력을 생성 타워에 명시적으로 전달하는 Plan-and-Execute 프레임워크를 제안해, 다중 객체 생성과 정밀한 위치·크기 편집을 크게 개선한 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.47191" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.47191" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</li>
+<li><strong>저자</strong>: Yawen Luo 외 7인</li>
+<li><strong>출처</strong>: arXiv:2612.47191v1 [cs.CV] (29 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://luo0207.github.io/PreciseGen/">https://luo0207.github.io/PreciseGen/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.47191">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>통합 멀티모달 모델(UMM)의 이해 타워가 가진 시각적 그라운딩·추론 능력을 생성 타워에 명시적으로 전달하는 Plan-and-Execute 프레임워크를 제안해, 다중 객체 생성과 정밀한 위치·크기 편집을 크게 개선한 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 통합 멀티모달 모델들은 이해와 생성 타워를 하나의 아키텍처로 묶어 함께 학습하지만, 실제로는 다중 객체의 위치·속성을 정확히 제어하거나 객체를 재배치·리사이즈하는 등 세밀한 편집에 취약하다. 저자들은 이 문제의 근본 원인이 이해 타워가 가진 강력한 시각적 그라운딩 및 계획 능력이 생성 타워로 효과적으로 전달되지 못하는 "내부 능력 단절(capability disconnect)"에 있다고 지적한다. 실제로 이해 타워는 목표 크기와 좌표를 정확히 특정할 수 있지만, 동일한 지시를 직접 생성에 사용하면 엉뚱한 크기나 위치의 이미지가 나오고, 계획 텍스트를 그대로 생성 타워에 넣어주어도 텍스트 좌표를 실제 2D 위치로 매핑하지 못해 실패한다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 1) 외부 모델 없이 UMM 자체의 이해 능력만으로 객체 단위의 바운딩 박스와 캡션으로 이루어진 명시적 계획을 세우고 이를 생성에 반영하는 Plan-and-Execute 프레임워크 PreciseGen을 제안하고, 2) 계획을 충실히 실행시키기 위한 두 가지 coarse-to-fine 메커니즘인 Region-Aware Routing Attention과 Boundary-Aligned RoPE를 도입하며, 3) 생성 및 편집을 위한 객체 단위 바운딩 박스·캡션 주석을 담은 36만 개 규모의 고품질 데이터셋 PreciseGen360K를 구축했다고 밝힌다. 두 메커니즘 모두 추가 학습 파라미터나 모듈 없이 동작한다는 점이 특징이다.</p>
+<h2>방법론</h2>
+<p>PreciseGen은 SenseNova-U1이라는 Mixture-of-Transformers 기반 UMM을 베이스로 하며, 계획 단계에서 이해 타워가 생성(또는 편집 대상)할 각 객체에 대해 소스/타깃 캡션과 바운딩 박스로 구성된 구조화된 Object-Level Visual Plan을 산출한다. 실행 단계에서는 이 계획을 그대로 텍스트 프롬프트로 주는 대신, Region-Aware Routing Attention을 통해 각 객체 캡션이 오직 해당 박스 내 시각 토큰에만 주의를 기울이도록 라우팅 마스크로 제한하여 토큰 수준의 위치 지정을 강제하고 객체 간 속성 누출을 방지한다. 또한 시각 토큰이 패치 단위로 다운샘플링되어 박스 경계가 모호해지는 문제를 해결하기 위해, 경계에 걸친 시각 토큰이 해당 객체 캡션을 바라볼 때만 RoPE 위치 좌표를 패치 중심에서 실제 박스 경계로 동적으로 이동시키는 Boundary-Aligned RoPE를 제안한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>32개의 NVIDIA A100 GPU에서 PreciseGen360K로 3,000 스텝 동안 MoT 생성 브랜치와 flow-matching 모듈만 미세조정했으며, 학습 데이터는 다중 객체 생성 45%, 이미지 편집 45%, 일반 텍스트-이미지 생성 10%로 구성했다. COCO-MIG에서 Success Rate 53.12%, mIoU 82.48%로 비교 대상 중 최고 성능을 보였고, T2I-CoReBench의 복합 구도 생성에서도 가장 높은 점수를 얻었다. 편집 과제에서는 SpatialEdit-Bench의 IoU를 베이스 모델 대비 0.176에서 0.826(+0.650)으로 크게 향상시켰고, RefEdit-Bench와 ImgEdit-Bench에서도 추론이 필요한 편집과 비편집 영역 보존 모두에서 베이스 모델 및 GPT-Image-2.5 등 경쟁 모델을 능가하거나 대등한 성능을 보였다. Ablation 결과 객체 단위 계획과 두 가지 주입 메커니즘, 특히 Boundary-Aligned RoPE가 성능 향상에 핵심적으로 기여함을 확인했다.</p>
+<h2>한계점</h2>
+<p>저자들은 두 가지 한계를 명시한다. 첫째, 매우 복잡한 시나리오(예: 15개 공의 삼각형 배치, 조밀한 다중 인형 정렬 등)에서는 베이스 모델 자체의 용량 한계로 인해 미세한 아티팩트나 디테일 손실이 남아있으며, 이는 제안 기법만으로는 완전히 극복되지 않는다. 둘째, 이 방법은 계획(plan)의 품질에 의존하므로 계획 단계에서의 오류가 최종 합성 결과에 그대로 영향을 미친다.</p>
+<h2>시사점</h2>
+<p>이 연구는 통합 멀티모달 모델이 이미 내재하고 있는 이해·그라운딩 능력을 외부 모델 없이도 생성에 효과적으로 전이시킬 수 있음을 보여주며, 파라미터 추가 없는 범용적인 plan-and-execute 패러다임으로서 향후 더 강력한 백본과 결합하거나 계획 검증(plan verification) 기법과 결합될 경우 고도로 제어 가능하고 상호작용 가능한 이미지 생성·편집 시스템으로 확장될 잠재력을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.47191" target="_blank" rel="noopener">huggingface.co/papers/2612.47191</a> · 2027-01-01</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

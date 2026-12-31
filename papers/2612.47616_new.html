@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>생성적 라인아트 인비트위닝을 위한 모션 대응 학습</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#11 · Daily Papers 2027-01-01</span>
+      <span class="cat-tag">생성모델</span>
+      <span class="upvote-tag">▲ 19</span>
+    </div>
+    <h1 class="article-title">Learning Motion Correspondence for Generative Line-Art Inbetweening</h1>
+    <p class="article-title-ko">생성적 라인아트 인비트위닝을 위한 모션 대응 학습</p>
+    <p class="article-sub">SketchInbetween은 첫/마지막 라인아트(선화) 키프레임만으로 중간 프레임을 생성하는 프레임워크로, 희소한 점 궤적(point trajectory) 예측과 비디오 생성 과정을 함께 학습시켜 3D 동작·관절 움직임이 큰 손그림 애니메이션에서도 선의 일관성을 유지한 채 인비트위닝을 수행한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.47616" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.47616" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Learning Motion Correspondence for Generative Line-Art Inbetweening</li>
+<li><strong>저자</strong>: Yinhan Zhang 외 5인</li>
+<li><strong>출처</strong>: arXiv:2612.47616v1 [cs.CV] (30 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://yinhan-zhang.github.io/sketchinbetween">https://yinhan-zhang.github.io/sketchinbetween</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.47616">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>SketchInbetween은 첫/마지막 라인아트(선화) 키프레임만으로 중간 프레임을 생성하는 프레임워크로, 희소한 점 궤적(point trajectory) 예측과 비디오 생성 과정을 함께 학습시켜 3D 동작·관절 움직임이 큰 손그림 애니메이션에서도 선의 일관성을 유지한 채 인비트위닝을 수행한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>손그림 애니메이션 제작에서 키프레임 사이의 중간 동화(inbetween)를 그리는 작업은 매우 노동집약적이며, 이를 자동화하는 것이 핵심 과제다. 그러나 라인아트는 선이 이미지의 극히 일부만 차지하면서도 형태 정보를 담고 있어, 키프레임 사이에 어떤 대응점이 어떻게 움직였는지를 추정하기 어렵다. 저자들은 기존 접근의 세 가지 난점을 지적한다: (1) 비평면적(3D) 동작과 가려짐(occlusion) 때문에 키프레임 간 정확한 모션 궤적을 추정하기 어렵고, (2) 궤적 추정이 한 번 고정되면 후속 비디오 생성 단계의 합성 손실(synthesis loss)이 이를 교정할 피드백 경로가 없으며, (3) 밀집 시공간 어텐션(dense spatiotemporal attention)이 대부분 정보가 희박한 배경 영역에 계산을 낭비해 비효율적이라는 점이다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 세 가지를 제안한다. 첫째, 끝점 대응(endpoint correspondence)과 중간 동작의 변주를 분리하는 endpoint-constrained 궤적 표현으로 희소 궤적을 예측하는 Trajectory Predictor. 둘째, 예측된 궤적과 비디오 생성기를 straight-through estimator로 함께 학습시켜 합성 손실이 궤적 예측 자체를 교정하도록 만드는 Joint Bidirectional Training. 셋째, 궤적이 연결하는 블록들만 고정된 예산 내에서 우선 선택하여 어텐션 계산량을 약 50% 절감하는 Sparse Motion Attention(SMA).</p>
+<h2>방법론</h2>
+<p>먼저 CoTracker로 추출한 교사(teacher) 궤적을 지도 신호로 삼되, 두 장의 그림만으로 점 단위 궤적을 직접 회귀하는 것은 사실상 예측력이 없음(R²≈0)을 확인하고, 대신 DINOv2와 SuperGlue로 얻은 고신뢰 영역 매칭을 기반으로 끝점 대응을 학습한다. 각 점의 경로는 고정된 끝점을 잇는 직선 성분에 사인 기저 함수(sine-basis) 잔차를 더해 표현하며, 비디오 전체에 걸쳐 공유되는 VAE 잠재 변수로 점들 간 전역적 동작 일관성을 모델링한다. 이렇게 예측된 궤적을 따라 두 키프레임의 특징을 중간 프레임 위치에 양방향으로 전사(bidirectional feature transport)하고, 이산적인 특징 배치 연산을 통과시키기 위해 straight-through estimator를 적용해 합성 손실의 그레이디언트가 궤적 예측기까지 전달되도록 한다. 또한 동일한 궤적 정보를 이용해 시공간 어텐션에서 궤적으로 연결된 블록을 우선 선택하고 남은 예산은 쿼리-키 유사도로 채우는 Sparse Motion Attention을 적용해 Wan2.1-14B 기반 diffusion transformer의 어텐션 계산을 절반으로 줄인다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>MixamoLine240(ML240)과 Anita 데이터셋 및 RGB 영상에서 추출한 선화로 구성한 자체 합성 벤치마크(Synthetic Benchmark)에서 평가했다. SketchInbetween은 Synthetic Benchmark에서 Chamfer Distance(CD)를 차순위 방법 대비 약 61~69% 낮추고(FILM 대비 -60.99%, 차순위 대비 상대 61% 감소), 카메라 일관성(Cam-Cons)과 VBench-I2V의 주체 일관성(Subject Consistency) 등 전 지표에서 최고 성능을 보였다. ML240에서도 FILM·ToonCrafter·Framer·Wan2.1-FLF2V 등 비교 방법 대비 더 낮은 CD와 최고 수준의 주체 일관성(97.88)을 기록했으나, AnimeInbet 등 그래픽스 기반 방법들이 보이는 더 정밀한 스트로크 배치(CD 23.87)에는 미치지 못했다. 어블레이션 결과 예측 궤적을 제거하면 CD가 21.73에서 53.55로, 양방향 전사를 제거하면 50.34로, STE를 제거하면 PSNR이 18.79에서 14.56으로 악화되어 각 구성 요소의 기여가 확인되었고, SMA는 전체 어텐션 대비 품질 저하 없이 계산량을 50% 절감했다. 66개 평가 세트로 진행한 사용자 연구에서도 SketchInbetween(Dense/Sparse 모두)이 8개 베이스라인 전체보다 선 보존·모션 자연스러움·3D 연속성·의미적 정확성·전체 품질에서 더 높은 평균 점수를 받았다(단, Holm 보정 후 135개 비교 전부가 통계적으로 유의하지는 않았음).</p>
+<h2>한계점</h2>
+<p>저자들은 하드 케이스 분석을 통해 두 가지 한계를 명시한다. 첫째, 키프레임 사이에 새로운 캐릭터나 사물이 등장하는 경우 언제·어떻게 등장하는지에 대한 정보가 끝점 그림만으로는 부족해 중간 자세·배치에 오류가 생긴다. 둘째, 여러 개의 작은 물체가 가깝게 모여 있다가 흩어지는 동작에서는 개별 궤적 간 구분이 모호해져 윤곽이 겹치거나 상대적 간격이 실제와 달라지는 문제가 나타난다. 또한 Sparse Motion Attention은 모션과 의미적 정확성 지표에서 Dense 버전보다 다소 낮은 점수를 보여 희소 어텐션 예산이 품질에 일부 영향을 줄 수 있음을 시사한다.</p>
+<h2>시사점</h2>
+<p>이 연구는 궤적 예측을 단순히 추적된 모션에 맞추는 것이 아니라 합성 품질 자체에 유용하도록 공동 학습하는 접근이, 희소하고 모호한 라인아트에서도 강건한 모션 가이던스를 제공할 수 있음을 보여준다. 또한 두 하드 케이스에서 드러난 한계는 중간 이벤트·객체 상호작용에 대한 명시적 표현이나 추가 중간 키프레임 제공이 향후 개선 방향이 될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.47616" target="_blank" rel="noopener">huggingface.co/papers/2612.47616</a> · 2027-01-01</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

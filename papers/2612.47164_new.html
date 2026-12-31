@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>워브제로</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#1 · Daily Papers 2027-01-01</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 107</span>
+    </div>
+    <h1 class="article-title">WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</h1>
+    <p class="article-title-ko">워브제로: 시뮬레이션 시연으로부터 배우는 메모리·추론 기반 로봇 제어</p>
+    <p class="article-sub">9B 크기의 비전-언어 모델(VLM) 하나로 기억(memory), 추론(reasoning), 행동(act)을 모두 수행하며 텍스트 인터페이스만으로 로봇을 제어하는 WoRV-0를 제안한 연구다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.47164" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.47164" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</li>
+<li><strong>저자</strong>: Suhwan Choi 외 14인</li>
+<li><strong>출처</strong>: arXiv:2612.47164v1 [cs.RO] (29 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://worv-ai.github.io/worv-0/">WoRV-0 프로젝트 페이지</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.47164">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>9B 크기의 비전-언어 모델(VLM) 하나로 기억(memory), 추론(reasoning), 행동(act)을 모두 수행하며 텍스트 인터페이스만으로 로봇을 제어하는 WoRV-0를 제안한 연구다.</p>
+<h2>배경 및 문제의식</h2>
+<p>GPT-6 Astra 같은 프런티어 VLM은 기억·추론이 필요한 RoboMME 벤치마크에서 제로샷으로도 92.1%의 높은 성공률을 보이지만, 로봇 조작에 특화해 학습된 소형 공개 가중치 VLM들은 2.6~18.5%에 그친다. 저자들은 조작 기술을 잘 배운 모델이 과거 관측을 기억하고 행동 결과로부터 규칙을 추론하는 능력까지 자연히 갖추는 것은 아니라는 문제의식에서 출발해, 하나의 컴팩트 모델이 기억·추론·행동을 동시에 익히도록 만드는 방법을 탐구한다.</p>
+<h2>핵심 기여</h2>
+<p>논문은 세 가지를 제시한다. 첫째, 메모리와 추론을 갖춘 네이티브 로봇 제어로, 단일 9B 체크포인트가 RoboMME의 93.1%를 해결하고 Mind2Act World Clean 검증셋에서 33.8점, LIBERO-PRO에서 71.5%를 달성한다. 둘째, 시뮬레이션 경험으로부터 학습하는 데이터 엔진으로, 반응형 전문가(reactive expert)의 행동 트리를 이용해 84개 과제에 걸쳐 26K개의 시연을 생성하고, 각 의사결정 시점에 기억 갱신·추론·계획을 함께 기록한다. 셋째, 경로·도착 시간·다음 관측 시점을 하나의 응답으로 표현하는 텍스트 기반 행동 표현인 Adaptive Keypose를 도입해 학습과 추론 효율을 크게 높인다.</p>
+<h2>방법론</h2>
+<p>WoRV-0는 Qwen3.5-9B 디코더를 기반으로 로봇 제어를 여러 턴에 걸친 대화로 정식화한다. 각 턴마다 모델은 이미지, 그리퍼 자세, 이전 명령에 대한 피드백을 입력받아 메모리를 갱신하고, 현재 상황을 추론하며, 하나 또는 두 팔의 다음 행동을 계획한다. 학습 데이터는 행동 트리 기반 반응형 전문가가 시뮬레이션에서 생성하며, 전문가가 특정 순간에 알고 있던 정보만을 이용해 레이블을 만들어 모델이 그 시점에 가용했던 근거만으로 학습하도록 한다. 학습은 2단계로 이루어지는데, 먼저 접지(grounding), 공간 질의, 모션 등 임베디드 추론 데이터로 WoRV-0-Base를 구축한 뒤, 이를 LIBERO·RoboMME·Mind2Act World의 26K 시연으로 공동 미세조정한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>RoboMME, LIBERO/LIBERO-PRO, Mind2Act World 세 도메인에서 평가했다. WoRV-0는 RoboMME 800개 테스트 에피소드 중 93.1%를 해결해 PEAR(18.5%), PEAR-Go(8.9%), SPAR(2.6%) 등 비교 모델을 크게 앞섰다. Mind2Act World Clean 검증 분할에서는 33.8점으로 GPT-6 Astra(31.8점)를 능가했다. LIBERO-PRO에서는 71.5%의 성공률로 PEAR 대비 9.4점, PEAR-Go 대비 8.2점 높았다. 효율 면에서는 조인트 로봇 학습에 401 H200 GPU-시간만 소요되어 PEAR가 보고한 수치의 약 1/82이며, 에피소드당 추론 시간도 약 1/84 수준이다.</p>
+<h2>한계점</h2>
+<p>추론과 행동을 동시에 요구하는 과제에서는 성능이 크게 떨어진다. Mind2Act World에서 추론만 평가하는 Mind 항목은 56.7점이지만 실행을 평가하는 Act는 43.0점에 그치고, 둘을 결합한 전체 과제는 17.7점으로 급락한다. 또한 평가는 세 가지 시뮬레이션 도메인에 국한되어 있어, 물리 로봇으로의 전이나 시뮬레이터가 아닌 실시간 환경에서의 정밀한 타이밍 제어는 추가 검증이 필요한 과제로 남아 있다.</p>
+<h2>시사점</h2>
+<p>이 연구는 대형 범용 모델이 아니더라도 적절한 데이터 엔진과 행동 표현만 있으면 컴팩트한 VLM이 기억·추론·행동을 하나의 체크포인트로 통합 학습할 수 있음을 보여준다. 특히 데이터 엔진이 과제의 물리적 목표는 유지하면서도 정보가 드러나는 시점과 빈도를 다양화할 수 있다는 점은, 향후 더 넓고 복잡한 인지적 요구를 가진 로봇 과제로 네이티브 제어를 확장할 수 있는 가능성을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.47164" target="_blank" rel="noopener">huggingface.co/papers/2612.47164</a> · 2027-01-01</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

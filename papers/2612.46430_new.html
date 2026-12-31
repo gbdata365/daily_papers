@@ -1,0 +1,107 @@
+<meta charset="UTF-8">
+<title>비주얼FD-27k</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2027-01-01</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 26</span>
+    </div>
+    <h1 class="article-title">VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout</h1>
+    <p class="article-title-ko">비주얼FD-27k: 2.7만 시간 규모 오디오-비주얼 완전 이중 대화 데이터 구축</p>
+    <p class="article-sub">실세계 비디오로부터 시청자의 페르소나에 따라 달라지는 시각적 그라운딩 풀듀플렉스(동시 양방향) 음성 대화를 대규모로 합성하는 VISUAL-FD 프레임워크와, 이를 통해 구축한 27,318시간 규모의 중-영 이중언어 데이터셋 VisualFD-27k, 그리고 평가용 VisualFD-Bench를 제시한 연구이다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.46430" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.46430" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout</li>
+<li><strong>저자</strong>: Kuang Wang 외 13인</li>
+<li><strong>출처</strong>: arXiv:2612.46430v1 [cs.CV] (29 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: Project Page / Dataset / Code (논문에 구체적 URL은 명시되지 않음)</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.46430">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실세계 비디오로부터 시청자의 페르소나에 따라 달라지는 시각적 그라운딩 풀듀플렉스(동시 양방향) 음성 대화를 대규모로 합성하는 VISUAL-FD 프레임워크와, 이를 통해 구축한 27,318시간 규모의 중-영 이중언어 데이터셋 VisualFD-27k, 그리고 평가용 VisualFD-Bench를 제시한 연구이다.</p>
+<h2>배경 및 문제의식</h2>
+<p>멀티모달 어시스턴트는 턴 기반 질의응답에서 벗어나 보고, 듣고, 동시에 말할 수 있는 완전한 풀듀플렉스 상호작용으로 발전하고 있으며, 이 과정에서 시각적 사건이 대화 도중에도 끼어들기(interruption)나 발화 중 자기수정(self-revision)을 유발할 수 있다. 그러나 이러한 지속적인 음성-영상 정합을 담은 대규모 공개 데이터셋은 매우 부족하다. 기존의 DuplexOmni와 같은 선행 연구는 영상 기반 대화를 생성하기 전에 내용과 타이밍을 미리 계획하는 "스크립트 후 렌더링" 방식을 취하는데, 저자들은 독립적으로 전개되는 영상 스트림이 발화 타이밍과 상호작용 결정 사이에 내재적인 시간적 결합을 만들어낸다는 점—즉 시각적 사건이 발생했을 때 참가자가 실제로 무엇을 들었는지가 그 시점의 합성된 음성 타이밍에 달려있다는 점—을 간과한 선계획 방식의 한계로 지적한다.</p>
+<h2>핵심 기여</h2>
+<p>논문의 주요 기여는 1) 발화를 시간적으로 확장된 행동으로 취급해 계획(plan)과 실현(realize)을 반복하는 Streaming Causal Vision-Speech Rollout을 통해 실세계 비디오로부터 시각적으로 그라운딩된 풀듀플렉스 대화를 합성하는 VISUAL-FD 프레임워크, 2) 170만 개 후보 영상과 62만 개 사용자 페르소나를 활용해 구축한 30만여 개 영상·59.7만 대화·27.3K시간 규모의 중-영 이중언어 코퍼스 VisualFD-27k, 3) 사용자 끼어들기·사용자 자기수정·어시스턴트 자기수정의 세 과제로 구성된 시각 그라운딩 풀듀플렉스 상호작용 평가 벤치마크 VisualFD-Bench이다.</p>
+<h2>방법론</h2>
+<p>VISUAL-FD는 세 단계로 구성된다. (1) Interaction-Oriented Video Curation 단계에서는 규칙 기반, 신호 기반(샷 길이·발화 활동 비율), 의미 기반(시청자가 음성 없이도 이해 가능한지 등) 필터를 순차 적용해 9개 공개 데이터셋에서 수집한 170만 개 후보 영상 중 지속적 대화에 적합한 영상을 선별한다. (2) Role-Specific Hierarchical Visual Contexts 단계에서는 최근 세그먼트에 대한 세밀한 관찰과 이전 사건에 대한 압축 요약으로 구성된 이중 메모리를 구성하고, PersonaHub에서 추출한 62만 개 사용자 페르소나에 맞춰 동일한 시각 정보를 서로 다른 관심사·지식 수준으로 재서술(caption rewriting)한다. (3) Streaming Causal Vision-Speech Rollout 단계는 각 발화 기회마다 Plan(발화 계획)→Realize(음성 합성 및 단어 단위 타임스탬프 부여)→Reassess(새로운 시각적 사건 발생 시 계속할지, 수정할지, 끼어들지 재평가)→Commit(이미 전달된 음성 프리픽스는 고정하고 미전달 부분만 재계획)의 4단계를 반복하여 사용자와 어시스턴트의 음성 트랙을 영상 타임라인에 정합시킨다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>VisualFD-27k는 영어와 중국어가 각각 전체 상호작용 시간의 49.72%, 50.28%를 차지하는 균형 잡힌 이중언어 코퍼스로, 평균 대화 길이 164.54초, 발화당 12.13회의 다중 턴 대화(98.10%)로 구성되며, 전체 대화의 80.8%에서 끼어들기나 자기수정이 나타나고 끼어들기의 95.5%가 시각적으로 그라운딩되어 있음을 확인했다. 데이터 품질 평가에서 교차 턴 일관성 4.80/5, 응답 시점에서의 시각적 사실성 89.04% 등 높은 품질 지표를 보였다. 이 데이터로 오픈소스 풀듀플렉스 모델 MiniCPM-o 4.5를 미세조정한 결과, VisualFD-Bench에서 사용자 끼어들기 성공률이 29.1%에서 50.9%로, 사용자 의도 커버리지가 70%에서 81%로, 어시스턴트 자기수정 성공률이 8.16%에서 15.31%로 각각 향상되었다. 또한 OVO-Bench 등 4개 스트리밍 비디오 이해 벤치마크(최대 +16.89%p), 오디오-비주얼 이해 벤치마크 WorldSense(+12.64%p), 음성 전용 풀듀플렉스 벤치마크 HumDial-FDBench(양 언어 평균 +11.00점) 등에서도 일관된 교차 과제 일반화 성능 향상을 보였다.</p>
+<h2>한계점</h2>
+<p>논문에 명시되지 않음 (본문에서 별도의 한계점 절은 다루어지지 않았으며, 결론에서는 성과만을 요약함).</p>
+<h2>시사점</h2>
+<p>이 연구는 데이터 합성 단계에서부터 발화 타이밍과 시각적 사건 사이의 인과적 결합을 명시적으로 모델링함으로써, 선계획 방식으로는 포착하기 어려운 실시간 끼어들기·자기수정 행동을 담은 대규모 학습 데이터를 구축할 수 있음을 보여준다. 이는 향후 시청각 풀듀플렉스 어시스턴트의 실시간 반응성과 시각적 그라운딩 능력을 향상시키는 범용적인 데이터 구축 방법론으로 활용될 수 있음을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.46430" target="_blank" rel="noopener">huggingface.co/papers/2612.46430</a> · 2027-01-01</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

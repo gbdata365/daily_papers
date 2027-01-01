@@ -1,0 +1,111 @@
+<meta charset="UTF-8">
+<title>코절믹스</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#10 · Daily Papers 2027-01-02</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 3</span>
+    </div>
+    <h1 class="article-title">CausalMix: Benchmarking Hybrid Causal Discovery with Language Models</h1>
+    <p class="article-title-ko">코절믹스: 언어모델을 활용한 하이브리드 인과 발견 벤치마킹</p>
+    <p class="article-sub">변수명 등 의미 정보와 관측·개입 데이터를 독립적으로 조절해 LLM이 두 증거를 실제로 어떻게 결합하는지 측정하는 벤치마크 CausalMix를 제안하고, 7개 LLM과 4개 전통 기법을 31개 인과 그래프에서 비교했다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.47348" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.47348" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: CausalMix: Benchmarking Hybrid Causal Discovery with Language Models</li>
+<li><strong>저자</strong>: Yuen Chen, Hari Sundaram, Han Zhao (University of Illinois Urbana-Champaign, Siebel School of Computing and Data Science)</li>
+<li><strong>출처</strong>: arXiv:2612.47348v1 [cs.AI] (29 Dec 2026)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://chenyuen0103.github.io/causalmix/">https://chenyuen0103.github.io/causalmix/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.47348">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>변수명 등 의미 정보와 관측·개입 데이터를 독립적으로 조절해 LLM이 두 증거를 실제로 어떻게 결합하는지 측정하는 벤치마크 CausalMix를 제안하고, 7개 LLM과 4개 전통 기법을 31개 인과 그래프에서 비교했다.</p>
+<h2>배경 및 문제의식</h2>
+<p>인과 그래프 발견에는 전통적으로 수치 데이터 기반 통계적 방법(PC, GES 등)이 쓰이지만, 최근에는 LLM이 사전학습으로 습득한 변수 간 상식적 인과 지식을 활용할 수 있다는 기대가 있다. 문제는 변수명이 암시하는 관계와 실제 데이터가 일치하는 경우가 많아, 정답을 맞혔다고 해서 모델이 데이터를 실제로 분석했는지 아니면 이름만 보고 추측했는지 구분하기 어렵다는 점이다. 또한 기존 연구들은 샘플 유무나 변수명 유무를 따로따로 바꾸었을 뿐, 그래프 구조 자체가 바뀌었을 때(즉 익숙한 인과관계가 더는 성립하지 않을 때) 모델이 이를 알아채는지는 충분히 검증되지 않았다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li><strong>하이브리드 인과 발견(Hybrid-CD) 형식화 및 CausalMix-v1 공개</strong>: bnlearn 기반 31개 참조 그래프(범주형 24, 혼합형 3, 연속형 4)로 구성된 시뮬레이션·평가 스위트로, 의미 정보·관측 샘플·개입 샘플을 각각 독립적으로 켜고 끌 수 있다.</li>
+<li><strong>네 가지 통제 비교 축 설계</strong>: 레이블(원본/익명), 샘플 가용성, 샘플 예산, 그리고 레이블을 고정한 채 그래프 구조만 편집하는 비교를 통해 모델이 새 관계를 실제로 "발견"하는지, 아니면 암기한 그래프를 재현하는지를 분리해서 측정한다.</li>
+<li><strong>7개 LLM과 4개 데이터 전용 기법에 대한 실증 분석</strong>: GPT-6-Astra가 작은/중간 규모 그래프에서 고전 기법과 대등하거나 능가하지만 큰 그래프에서는 급격히 성능이 떨어지고, 그래프가 편집되어 익숙한 이름이 유지된 채 관계만 바뀌면 새로운 엣지의 절반 정도만 찾아낸다는 점을 보인다.</li>
+</ul>
+<h2>방법론</h2>
+<p>CausalMix는 알려진 DAG와 데이터 생성 메커니즘으로부터 관측 샘플 N개와 각 개입 대상별 개입 샘플 M개를 뽑아, 세 가지 프롬프트 조건(names-only, metadata-only, metadata+tables)으로 LLM에 제공한다. 메타데이터는 변수 유형·상태값·개입 프로토콜 등을 포함하되 실제 개입 결과(샘플 값)는 별도로만 노출한다. 평가는 방향이 있는 엣지 F1(directed-edge F1, 인접관계와 방향 모두 정확해야 함), 무방향 엣지 F1(skeleton F1), 구조적 해밍 거리(SHD)로 이루어진다. 그래프 편집 실험에서는 변수명은 그대로 두고 일부 엣지(약 10%)만 바꾼 뒤 새로 샘플을 생성해, 추가된 엣지 재현율(신규 엣지 recall)과 제거된 엣지 유지율(obsolete-edge retention)을 따로 측정함으로써 전체 그래프 점수가 개별 변화 탐지 실패를 가릴 수 있다는 점을 보완한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>GPT-6-Astra, GPT-6-Luna(독점 모델)와 Qwen3 계열, gpt-oss-120b, Skywork-OR1-32B 등 5개 오픈웨이트 모델을 HC-BIC, GIES, TabCausal, ENCO와 비교했다. 31개 그래프 전체에서 메타데이터에 샘플 테이블을 추가하면 GPT-6-Astra의 평균 directed-edge F1이 53.32%에서 62.63%로 상승해, 데이터 전용 최강 기법인 GIES(59.48%)를 능가했다. 그래프 크기별로 보면 20개 미만 변수 그래프에서는 GPT-6-Astra가 89.3%로 선두였고, 중간 규모(20~99개)에서도 70.4%로 고전 기법과 대등했지만, 100개 이상 변수를 가진 큰 그래프 11개 중 10개가 GPT-6-Astra의 컨텍스트 윈도를 초과해 평균 36.46%로 급락했다. 레이블을 익명화한 통제 실험에서는 개입 샘플이 있을 때 참 인접관계에 대한 방향 판정 정확도가 49.13%에서 73.93%로 상승해, 수치적 개입 증거가 인과 방향 추론에 실질적으로 기여함을 확인했다. 반대로 변수명은 그대로 두고 그래프 구조만 바꾼 실험에서는 GPT-6-Astra가 제거된(더 이상 존재하지 않는) 엣지의 89.3%를 버리지 못하고 유지하다가, 편집된 샘플을 보여주면 10.74%까지 낮췄지만 새로 생긴 엣지는 52.13%만 찾아냈다(GPT-6-Luna는 2.48%에 불과). 고전 추정치(HC-BIC)를 LLM이 수정하게 하는 그래프 개정(graph revision) 실험에서도 GPT-6-Astra만 HC-BIC 평균을 능가했고, 압축된 표 형식(packed rows, compact histogram 등)은 토큰을 68~78% 절약해 더 많은 샘플을 넣을 수 있게 했지만 동일 샘플 수 기준으로는 오히려 F1을 5~8점 낮추는 트레이드오프가 있었다.</p>
+<h2>한계점</h2>
+<p>저자들이 직접 명시한 한계는 다음과 같다: (1) 계산 자원 제약으로 독점 모델 비교는 OpenAI의 GPT-6-Astra와 GPT-6-Luna 두 개로 한정되었고, 그래프당 하나의 데이터셋에 대해 응답 3회만 반복해 독립적인 데이터셋 간 변동은 측정하지 못했다. (2) 통제된 비교(개입/레이블/그래프 편집)는 Asia, Sachs, Child, Alarm, MAGIC-NIAB 등 5개 그래프 구조에만 적용되어 다른 제공사 모델과 추가 그래프로의 일반화는 추후 검증이 필요하다. (3) HC-BIC의 개선 횟수 상한(200회)이 큰 그래프에서 엣지 수를 최대 200개로 제한해, 실제 그래프가 1,000개 이상 엣지를 가져도 이를 초과 복원할 수 없다. (4) LLM이 사전학습 중 공개 벤치마크 그래프 자체를 이미 접했을 가능성을 배제하지 못한다. (5) 시뮬레이션은 미관측 교란변수, 측정 오차, 불완전한 개입이 없는 이상적인 조건에서의 정답 그래프를 전제로 하여, 실제 과학 데이터셋으로의 확장은 향후 과제로 남는다.</p>
+<h2>시사점</h2>
+<p>이 연구는 LLM이 단순히 변수명을 암기해 그럴듯한 그래프를 재현하는 것과, 실제로 수치 증거를 읽어 인과 구조를 "발견"하는 것을 구분해서 평가해야 한다는 점을 보여준다. 전체 그래프 정확도만 보면 높은 점수를 받은 모델도 실제로는 구조가 바뀐 부분(새로운 인과관계)을 절반 가까이 놓칠 수 있어, 과학자가 다음 실험을 설계할 때 LLM의 예측을 맹신하면 정작 가장 중요한 '의외의 발견'을 놓칠 위험이 있다. 저자들은 (1) 대규모 데이터셋을 컨텍스트 제약 속에서 효율적으로 표현하는 법과 (2) 모델이 언제 사전 지식을 버리고 데이터를 신뢰해야 하는지 학습하는 법을 향후 핵심 과제로 제시하며, CausalMix를 통해 이러한 능력의 발전을 정량적으로 추적할 수 있다고 제안한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.47348" target="_blank" rel="noopener">huggingface.co/papers/2612.47348</a> · 2027-01-02</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

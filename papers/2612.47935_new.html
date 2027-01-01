@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>리플렉스-알유에이</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#4 · Daily Papers 2027-01-02</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 13</span>
+    </div>
+    <h1 class="article-title">Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</h1>
+    <p class="article-title-ko">리플렉스-알유에이: 공진화 래퍼와 정책 혼합을 통한 빠르고 비용 효율적인 로봇 사용 에이전트</p>
+    <p class="article-sub">거대 VLM(System 2)과 빠른 행동 정책(System 1)을 결합한 계층형 로봇 에이전트에서, 빠르고-느린 정책의 혼합(mixture-of-policies)과 경량 래퍼, 오프라인 재귀적 공진화를 통해 정확도는 유지하면서 API 비용과 실행 시간을 크게 줄인 Reflex-RUA를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.47935" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</li>
+<li><strong>저자</strong>: Weifeng Lin, Xuecheng Wu, Ruiqi Yan 등 CUHK MMLab, Shanghai Jiao Tong University, Peking University, ACE Inc. 소속 연구진 (Hongsheng Li 교신저자)</li>
+<li><strong>출처</strong>: arXiv:2612.47935v1 [cs.RO] (2026년 12월 30일)</li>
+<li><strong>프로젝트 페이지</strong>: 논문에 명시되지 않음</li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.47935">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>거대 VLM(System 2)과 빠른 행동 정책(System 1)을 결합한 계층형 로봇 에이전트에서, 빠르고-느린 정책의 혼합(mixture-of-policies)과 경량 래퍼, 오프라인 재귀적 공진화를 통해 정확도는 유지하면서 API 비용과 실행 시간을 크게 줄인 Reflex-RUA를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>비전-언어 모델(VLM)을 이용해 로봇을 직접 제어하거나 코드를 생성하는 방식은 비용이 크고 느리며, VLM을 System 2로 빠른 행동 정책(System 1)과 결합하는 계층형 로봇 사용 에이전트(RUA)도 단순 결합만으로는 문제가 해결되지 않는다. 기존 시스템은 System 2가 하위 정책이 어떤 지시를 수행할 수 있는지, 언제 서브태스크가 끝났는지 알지 못해 지시 불일치, 잦고 값비싼 검증 재시도, 낯선 장면에서의 실패 복구 미흡이라는 두 가지 병목에 시달린다.</p>
+<h2>핵심 기여</h2>
+<ol>
+<li><strong>빠르고-느린 혼합 정책(mixture-of-policies)</strong>: 일상적인 조작은 자체 학습한 세계-행동 모델(world-action model) ReflexWAM이 처리하고, 오류 복구·정지·정밀 작업처럼 까다로운 경우만 VLM이 3D 좌표 기반의 느린 분기(slow branch)로 직접 개입한다.</li>
+<li><strong>학습 가능한 경량 래퍼</strong>: 두 개의 소형 VLM(서브태스크 문구를 제안하는 advisor와 실행 상태를 실시간으로 감시하는 fast judge)을 두어, System 2의 검증 호출 빈도를 줄이면서 서브태스크 지시의 정합성을 높인다.</li>
+<li><strong>오프라인 재귀적 공진화(offline recursive co-evolution)</strong>: 외부 진단 에이전트가 실패 궤적을 분석해 하네스 전략과 자기 진단 방식을 반복 개선하고, 데이터 플라이휠로 두 래퍼 모델을 재학습시킨다.</li>
+<li><strong>에이전트형 서브태스크 데이터 엔진</strong>: 5단계 멀티모달 주석 파이프라인으로 117.6만 건의 서브태스크를 포함한 총 156만 건 규모의 학습 데이터를 자동 구축한다.</li>
+</ol>
+<h2>방법론</h2>
+<p>Reflex-RUA는 GPT-6.3 Astra를 System 2 백본으로 사용하며, 두 가지 실행 모드를 제공한다. Reflex-RUA-Turbo는 단일 세션에서 System 2가 매 스텝마다 빠른/느린 분기를 직접 선택해 정확도를 극대화하고, Reflex-RUA-Flash는 캐시된 프롬프트를 재사용하며 기본적으로 ReflexWAM에 먼저 맡기고 실행 오류·실패·정지가 감지될 때만 느린 분기로 전환해 속도와 비용을 우선한다. ReflexWAM은 머리/양 손목 카메라와 로봇 자기수용감각을 입력받아 41차원의 통합 행동 공간으로 다중 로봇을 제어하는 두 갈래 Mixture-of-Transformers 플로우 매칭 모델로, 비디오 전문가(사전학습된 비디오 확산 모델 기반)와 행동 전문가(ActionDiT)를 결합해 미래 영상과 1.6초 길이의 행동 청크를 함께 예측한다. 느린 분기에서는 다중 시점 기하를 이용해 2D 픽셀 질의를 3D 좌표로 변환하고, 충돌을 고려하는 모션 플래너 cuRobo로 희소 웨이포인트를 실행한다. 래퍼의 advisor는 Qwen3.5-9B를 LoRA로 미세조정했고, fast judge는 Intern-Decision-4B를 미세조정해 8프레임 클립에 대해 완료/미완료/실패 3가지 판정을 단일 순전파로 내린다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>RoboDojo 시뮬레이션 벤치마크(일반화·정밀·장기 과제·기억·개방형 어휘의 5개 차원, 총 42개 과제)에서 평가했다. Reflex-RUA-Turbo는 80.1%의 성공률과 83.5점의 진행 점수를 달성해, 4차원 평균 기준 기존 Agent+VLA/Agent+WAM 시스템보다 최소 10점 이상 높은 성공률을 보였고, API 비용은 RoboProbe 대비 86.9%, HexaShell 대비 31.9% 절감했다. Reflex-RUA-Flash는 71.5% 성공률과 77.6점을 기록하면서 HexaShell 대비 비용 69.7%, 실행 시간 31.6% 절감 효과를 냈다. 구성요소 제거 실험에서는 느린 분기를 제거하면 성공률이 29.8%로 급락해 느린 분기의 역할이 큼을 확인했고, advisor 또는 fast judge를 제거해도 각각 정확도 또는 비용·시간 효율이 크게 저하됨을 보였다.</p>
+<h2>한계점</h2>
+<p>모든 평가가 시뮬레이션에서만 이루어져 실제 로봇 검증이 남아 있다. 느린 분기의 3D 포인트 질의는 다중 시점 카메라 보정에 민감해 보정 오차, 심한 가림, 비보정 하드웨어 환경에서 취약할 수 있다. 또한 오프라인 재귀적 공진화 과정에서 ReflexWAM 자체는 고정한 채 하네스와 래퍼만 갱신하므로, 행동 정책까지 함께 진화시키는 것은 향후 과제로 남아 있다.</p>
+<h2>시사점</h2>
+<p>System 2(거대 VLM)와 System 1(빠른 행동 정책) 사이의 역할 분담을 정교한 라우팅과 경량 래퍼로 재설계하면, 정확도 손실을 최소화하면서 API 비용과 지연 시간을 크게 줄일 수 있음을 보여준다. 특히 오프라인에서 실패 사례를 분석해 하네스 전략과 보조 모델을 지속적으로 재학습시키는 재귀적 공진화 구조는, 고정된 정책에 의존하지 않고 배포 후에도 시스템이 스스로 개선될 수 있는 실용적인 경로를 제시한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener">huggingface.co/papers/2612.47935</a> · 2027-01-02</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

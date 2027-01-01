@@ -1,0 +1,112 @@
+<meta charset="UTF-8">
+<title>두 번의 기회</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#8 · Daily Papers 2027-01-02</span>
+      <span class="cat-tag">에이전트</span>
+      <span class="upvote-tag">▲ 4</span>
+    </div>
+    <h1 class="article-title">It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</h1>
+    <p class="article-title-ko">두 번의 기회: 선제적·반응적 개입을 통한 재생 실패 로봇 데이터 학습</p>
+    <p class="article-sub">실패한 로봇 시연을 "에러 직전"과 "에러 발생 시점" 두 지점에서 재생(replay)하여 각각 예방(proactive)과 회복(reactive) 시범을 동시에 뽑아내고, 이를 이용해 VLA 정책을 반복적으로 자가 개선시키는 후처리(post-training) 프레임워크 RoboITT를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.51119" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.51119" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</li>
+<li><strong>저자</strong>: Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan, Wende Tan, ZY Cui, Jingkang Yang, Shiqi Yang, Liang Wang, Chenyang Si (난징대학교, Action Intelligence, Imperial College London, 중국과학원 자동화연구소 공동 연구)</li>
+<li><strong>출처</strong>: arXiv:2612.51119v1 [cs.RO] (2026년 12월 31일)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://wozengyi.github.io/RoboITT/">https://wozengyi.github.io/RoboITT/</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.51119">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>실패한 로봇 시연을 "에러 직전"과 "에러 발생 시점" 두 지점에서 재생(replay)하여 각각 예방(proactive)과 회복(reactive) 시범을 동시에 뽑아내고, 이를 이용해 VLA 정책을 반복적으로 자가 개선시키는 후처리(post-training) 프레임워크 RoboITT를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>비전-언어-행동(VLA) 정책이 실패한 시행(trial)은 "어디서 문제가 생겼는지"는 보여주지만 "그 순간 무엇을 했어야 하는지"는 알려주지 않는다. 성공한 궤적만 재학습하는 방법이나 보상 기반 강화학습은 실패의 원인 지점에서 어떤 행동이 옳았는지 구체적으로 알려주지 못하며, 전문가가 개입해 시범을 보이는 기존 상호작용적 모방학습(interactive imitation learning)은 에러를 눈치챘을 때는 이미 예방 시점이 지나버리는 한계가 있다. 저자들은 실패한 궤적을 재생하여 과거 시점으로 되돌아가면, 같은 실패에서 "예방"과 "회복" 두 종류의 교정 시범을 모두 얻을 수 있다는 점에 주목한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>실패 궤적을 에러 발생 이전(proactive)과 에러 발생 시점(reactive) 두 트랙에서 독립적으로 재생·개입하는 이중 트랙(dual-track takeover) 방식을 제안.</li>
+<li>시뮬레이션에서는 고정된 정책(frozen model) 또는 상태 인식 프로그램이, 실물 로봇에서는 정책 또는 사람이 개입(takeover)하여 교정 행동을 생성.</li>
+<li>개입 이전의 원본 행동(prefix)과 회복 과정 중의 실패한 하위 시도(예: 빈 그립)를 학습 손실에서 제외하는 세그먼트 단위 감독(segment-level supervision) 기법을 도입.</li>
+<li>매 라운드마다 새로 수집된 교정 데이터를 원본 시연 및 이전 라운드의 교정 데이터와 함께 누적 학습시키는 반복적 자가개선(RSI) 루프를 구성.</li>
+</ul>
+<h2>방법론</h2>
+<p>각 라운드는 (1) 현재 정책으로 롤아웃을 수행해 실패 사례를 기록하고, Failure Attribution Agent가 멀티뷰 영상·자세·접촉 신호를 분석해 에러가 처음 관측되는 시점 ℓ_τ를 찾는 단계, (2) 해당 시점 이전 5~25 스텝 지점들을 가까운 순서로 시도하는 proactive 트랙과 ℓ_τ 시점에서 최대 3회 재시도하는 reactive 트랙으로 나누어 장면을 리셋·재생 후 검증하는 단계, (3) 성공한 연속 행동 중 실제로 유효한 구간만 남기고 실패한 하위 동작(예: 허공을 쥐는 행동)을 제거하는 Data QC Agent의 세그먼트 선별 단계, (4) 선별된 교정 데이터를 원본 시연 및 과거 교정 데이터 풀에 합쳐 플로우 매칭(flow matching) 기반 VLA(π0.5)를 재학습하는 단계로 구성된다. 시뮬레이션에서는 프로그램 기반 실행기가 현재 로봇/물체 상태를 파악해 남은 동작을 계획하며, 배치 사이마다 Repair Agent가 프로그램을 점검·개선한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>RoboTwin 2.0의 50개 양팔 조작 과제와 5개 실물 로봇 과제(페그 삽입, 헤드폰 걸기, 블록 조립, 서랍 인출, 카세트 플레이어 조작)에서 평가했다. 시뮬레이션에서는 2라운드 학습 후 π0.5의 성공률이 Clean 기준 70.68%→83.28%, Random 기준 43.74%→57.14%로 향상되었다. 880회의 쌍대 비교 스윕에서 에러 시점보다 15스텝 앞서 개입했을 때 분기 성공률이 41.93%에서 50.34%로 상승함을 확인했으며, 개입 이전 행동까지 학습 대상에 포함시키면 Clean 성공률이 80.16%에서 62.64%로 크게 하락함을 보여 세그먼트 단위 감독의 중요성을 입증했다. 실물 로봇 실험에서는 기본 정책(BC)의 평균 성공률 14%가 1라운드 후 67%, 2라운드 후 84%까지 상승했다.</p>
+<h2>한계점</h2>
+<p>논문 자체에 별도의 "한계점" 절은 없으나 본문 논의에서 다음이 드러난다. 개방루프(open-loop) 속도 예측 오차 분석은 실제 폐루프 실패와의 인과관계를 규명하지 못하며(논문 명시), 교정 데이터의 샘플링 비율 재조정 실험에서도 여러 요인이 얽혀 개별 기여도를 분리하지 못한다고 저자들이 직접 밝히고 있다. 또한 시뮬레이션 프로그램 기반 개입은 과제별로 수작업 설계·보정이 필요하고, 실물 로봇 실험은 사람의 원격 조작 개입에 의존하므로 확장성 면에서 추가적인 인력 비용이 따른다. 과제당 실패 수집은 최대 200회 롤아웃/50회 실패로 제한되어 있어 더 어려운 과제에서는 충분한 교정 데이터 확보가 어려울 수 있다.</p>
+<h2>시사점</h2>
+<p>실패 시행을 단순히 버리지 않고 "재생"을 통해 예방과 회복이라는 두 가지 학습 신호를 동시에 추출할 수 있다는 아이디어는, 고가의 전문가 시연을 새로 수집하지 않고도 VLA 정책을 반복적으로 자가 개선시킬 수 있는 실용적 경로를 제시한다. 특히 개입 시점 이전 행동과 실패한 하위 동작을 학습 손실에서 제외하는 세그먼트 단위 마스킹은, 겉보기에 유사한 장면에서 서로 충돌하는 학습 타깃이 주어지는 문제를 완화하는 일반적인 데이터 큐레이션 원칙으로 다른 모방학습·RSI 연구에도 적용될 수 있다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.51119" target="_blank" rel="noopener">huggingface.co/papers/2612.51119</a> · 2027-01-02</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>

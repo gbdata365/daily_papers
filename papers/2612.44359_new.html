@@ -1,0 +1,116 @@
+<meta charset="UTF-8">
+<title>웹프로그램벤치</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-alt:#f5f5f7; --text:#1d1d1f; --text-secondary:#6e6e73;
+    --accent:#0071e3; --accent-hover:#0077ed; --line: rgba(0,0,0,0.08);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--accent); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+
+  #nav{ position:sticky; top:0; z-index:10; height:52px; display:flex; align-items:center;
+    background:rgba(255,255,255,0.85); backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  #nav .wrap{ display:flex; align-items:center; justify-content:space-between; max-width:900px; }
+  #nav .back{ font-size:0.86rem; color:var(--text-secondary); font-weight:500; }
+  #nav .back:hover{ color:var(--text); }
+  #nav .brand{ font-weight:600; font-size:0.92rem; }
+
+  header.article-head{ padding: 3.4rem 0 2.2rem; border-bottom:1px solid var(--line); }
+  .kicker-row{ display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+  .rank{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-secondary); }
+  .cat-tag{ font-size:0.72rem; font-weight:600; color:var(--accent); background:rgba(0,113,227,0.1); border-radius:980px; padding:0.25rem 0.7rem; }
+  .upvote-tag{ font-family:var(--font-mono); font-size:0.78rem; font-weight:600; color:var(--accent); }
+  h1.article-title{ font-size:clamp(1.5rem,2vw + 1rem,2.1rem); font-weight:700; letter-spacing:-0.01em; line-height:1.35; margin:0; }
+  .article-title-ko{ margin-top:0.6rem; font-size:clamp(1.15rem,1.4vw + 0.8rem,1.5rem); font-weight:600; color:var(--text-secondary); letter-spacing:-0.01em; line-height:1.4; }
+  .article-sub{ margin-top:1.1rem; font-size:1.02rem; color:var(--text-secondary); }
+  .meta-links{ margin-top:1.4rem; display:flex; gap:1.4rem; flex-wrap:wrap; font-size:0.86rem; }
+
+  article.body{ padding: 2.6rem 0 5rem; font-size:1rem; }
+  article.body h2{ font-size:1.32rem; font-weight:700; margin:2.4rem 0 1rem; letter-spacing:-0.01em; }
+  article.body h2:first-child{ margin-top:0; }
+  article.body p{ margin:0.9rem 0; color:var(--text); }
+  article.body ul{ margin:0.9rem 0; padding-left:1.3rem; }
+  article.body li{ margin:0.5rem 0; color:var(--text); }
+  article.body li p { margin: 0; display:inline; }
+  article.body strong{ font-weight:600; }
+  article.body code{ font-family:var(--font-mono); background:var(--bg-alt); padding:0.1rem 0.35rem; border-radius:5px; font-size:0.88em; }
+
+  .back-bottom{ margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
+  footer{ padding:2rem 0; border-top:1px solid var(--line); }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.8rem; color:var(--text-secondary); font-size:0.78rem; }
+</style>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="back" href="../index.html">← 목록으로</a>
+    <span class="brand">Daily Papers</span>
+  </div>
+</nav>
+
+<header class="article-head">
+  <div class="wrap">
+    <div class="kicker-row">
+      <span class="rank">#2 · Daily Papers 2027-01-02</span>
+      <span class="cat-tag">벤치마크</span>
+      <span class="upvote-tag">▲ 21</span>
+    </div>
+    <h1 class="article-title">webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</h1>
+    <p class="article-title-ko">웹프로그램벤치: 코딩 에이전트는 블랙박스 상호작용만으로 라이브 애플리케이션을 처음부터 재구성할 수 있는가?</p>
+    <p class="article-sub">코딩 에이전트가 소스 코드 없이 오직 실행 중인 레퍼런스 웹 애플리케이션과의 블랙박스 상호작용만으로, 동일하게 동작하는 풀스택 애플리케이션을 처음부터 재구성할 수 있는지를 실행 기반으로 검증하는 최초의 벤치마크 webProgramBench를 제안한다.</p>
+    <div class="meta-links">
+      <a href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener">Hugging Face 페이지 →</a>
+      <a href="https://arxiv.org/abs/2612.44359" target="_blank" rel="noopener">arXiv 원문 →</a>
+    </div>
+  </div>
+</header>
+
+<article class="body">
+  <div class="wrap">
+<ul>
+<li><strong>제목</strong>: webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</li>
+<li><strong>저자</strong>: Xuanwang Zhang, Yuteng Han 등 (Nanjing University, SenseTime) 공동 연구진, 교신저자 Zhen Wu</li>
+<li><strong>출처</strong>: arXiv:2612.44359v2 [cs.SE] (2026-12-29)</li>
+<li><strong>프로젝트 페이지</strong>: <a href="https://github.com/NJUNLP/webProgramBench">코드 저장소</a>, <a href="https://webprogrambench.com/">리더보드</a></li>
+<li><strong>원문 PDF</strong>: <a href="https://arxiv.org/pdf/2612.44359">arXiv PDF 보기</a></li>
+</ul>
+<h2>한 줄 요약</h2>
+<p>코딩 에이전트가 소스 코드 없이 오직 실행 중인 레퍼런스 웹 애플리케이션과의 블랙박스 상호작용만으로, 동일하게 동작하는 풀스택 애플리케이션을 처음부터 재구성할 수 있는지를 실행 기반으로 검증하는 최초의 벤치마크 webProgramBench를 제안한다.</p>
+<h2>배경 및 문제의식</h2>
+<p>기존 코딩 에이전트 벤치마크는 대부분 이미 존재하는 저장소에서의 버그 수정이나 기능 추가처럼 국소적인 수정 과제에 머물러 있거나, 레포 생성 과제라 해도 함수/클래스 시그니처 같은 스캐폴딩을 미리 제공해 에이전트의 아키텍처 설계 능력을 충분히 평가하지 못한다. 또한 스크린샷이나 자연어 요구사항 기반의 웹사이트 생성 벤치마크는 상태 의존적 동작(state-dependent behavior)을 포착하지 못하고, 사람이 작성한 기능 테스트와 모델 판정에 의존해 평가의 엄밀성과 확장성이 떨어진다는 한계가 있다. 저자들은 "실제 환경에서 동작을 관찰하고 추론하여 독립적으로 동등한 시스템을 재구현할 수 있는가"라는 엔지니어의 핵심 역량을 코딩 에이전트가 갖추었는지 검증할 공식적 평가 체계가 없었다고 지적한다.</p>
+<h2>핵심 기여</h2>
+<ul>
+<li>실제 상용 수준의 상태 유지형(stateful) 웹 애플리케이션을 소스 코드 없이 라이브 레퍼런스로부터 블랙박스 탐색만으로 재구성하도록 요구하는 최초의 벤치마크를 제시.</li>
+<li>인터페이스, 서비스(백엔드), 영속성(데이터베이스) 계층을 동시에 검증하는 실행 기반 cross-layer 평가 프로토콜을 도입해, 프론트엔드만 흉내 낸 "지름길" 해법이 통과하지 못하도록 방지.</li>
+<li>전문가 수작업 없이 테스트를 생성·반복 개선하는 완전 자동화 파이프라인을 구축, 대규모로 높은 커버리지의 검증된 테스트를 확보.</li>
+<li>5개 최신 LLM에 대한 종합 실험을 통해 현재 모델들이 완전한 실전 애플리케이션 재구성과는 거리가 멀다는 것을 실증.</li>
+</ul>
+<h2>방법론</h2>
+<p>에이전트에게는 엔드포인트(HTTP 메서드/경로)와 데이터베이스 스키마(테이블·컬럼·기본키)에 대한 구조적 계약(contract)과 간단한 과제 설명만 주어지고, 레퍼런스 앱의 소스 코드와 DB는 접근 불가능하다. 에이전트는 독립된 구현 작업공간에서 배포 가능한 애플리케이션을 처음부터 구축해야 한다. 평가는 "ordered cross-layer test suite"로 수행되는데, 각 테스트는 브라우저 상호작용으로 하나의 엔드포인트 동작을 유발한 뒤 인터페이스(단계적 시맨틱 검증), 서비스(HTTP 요청/응답 어설션), 영속성(DB 레코드 상태) 세 계층을 모두 검증하며, 세 계층이 모두 통과해야 해당 테스트가 통과로 인정된다. 테스트 스위트 자체도 정적 분석(행위 의존 그래프 구성) → 상태 기반 실행 계획 수립 → cross-layer 테스트 합성 → 레퍼런스 앱 대비 반복 정제의 4단계 자동 파이프라인으로 생성된다. 또한 소스 코드 유출을 방지하기 위해 "Deep Research Agent"가 과제별 소스 저장소 URL 목록을 사전에 탐지해 차단하는 안티치팅 장치를 포함한다.</p>
+<h2>실험 설정 및 결과</h2>
+<p>40개의 실제 오픈소스 웹사이트(6개 도메인, 16개 언어 카테고리, 총 1,851만 줄 코드)를 기반으로 14,302개의 검증된 cross-layer 테스트와 526,229개의 어설션을 구축했다. GPT-6.1 Sol, GPT-6.3 Astra, Claude Opus 5, Gemini 4 Neon, DeepSeek V4.1 Flash 1214 등 5개 모델을 mini-swe-agent(Chrome DevTools MCP 탑재) 환경에서 평가한 결과, 가장 우수한 GPT-6.3 Astra조차 Cross-Layer Test Pass Rate 41.02%에 그쳤고, 40개 애플리케이션 중 단 하나도 완전히 재구성(Solved)하거나 거의 완성(Almost-Solved, 95% 이상) 수준에 도달하지 못했다. 모든 모델에서 Cross-Layer Reward가 Pass Rate보다 24.75~35.92%p 높게 나타나, 개별 어설션은 맞히지만 계층을 아우르는 일관된 정답성은 갖추지 못함을 보였다. 또한 웹사이트의 복잡도(테스트 개수로 근사)가 높아질수록 통과율이 급격히 떨어졌으며(쉬운 과제 평균 52.79% → 어려운 과제 10.66%), 계층별 평가(Ablation)에서 부분 계층만 검증할 경우 통과율이 크게 과대평가됨을 확인했다.</p>
+<h2>한계점</h2>
+<ul>
+<li>논문에 공개하는 40개 레퍼런스 환경 중 20개의 테스트 스위트만 공개하고, 나머지 20개는 테스트 유출과 보상 해킹 위험을 줄이기 위해 비공개로 유지한다고 명시.</li>
+<li>평가에 사용한 하네스(mini-swe-agent)는 모델별 특화 프롬프팅 없이 최소한으로 구성되어, 더 정교한 에이전트 스캐폴딩을 적용했을 때의 성능 차이는 다루지 않음.</li>
+<li>소스 코드 유출 방지를 위한 블록리스트 기반 안티치팅 장치가 완벽하지 않을 수 있다는 점은 논문에 명시되지 않음.</li>
+</ul>
+<h2>시사점</h2>
+<p>webProgramBench는 코딩 에이전트의 능력을 "코드를 고치는 것"에서 "관찰된 행동으로부터 시스템을 설계하고 계층 간 일관되게 구현하는 것"으로 평가 축을 확장한다. 현재 프론티어 LLM들이 개별 기능은 구현하되 인터페이스·서비스·영속성을 아우르는 통합적 이해(compositional understanding)는 갖추지 못했다는 결과는, 향후 에이전트 연구가 단일 턴 코드 생성을 넘어 탐색-검증-반복의 폐루프(closed-loop) 엔지니어링 능력을 강화하는 방향으로 나아가야 함을 시사한다.</p>
+    <div class="back-bottom">
+      <a href="../index.html">← Daily Papers 목록으로 돌아가기</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <span>출처: <a href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener">huggingface.co/papers/2612.44359</a> · 2027-01-02</span>
+    <span>my-design 시스템 적용</span>
+  </div>
+</footer>
